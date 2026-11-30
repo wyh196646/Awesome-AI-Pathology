@@ -1,0 +1,233 @@
+{
+  "new_formal_entries": [
+    {
+      "source": "miccai",
+      "id": "https://papers.miccai.org/miccai-2026/0691-Paper2543.html",
+      "title": "Multimodal-Conditioned Flow Matching for Pathology Nuclei Data Augmentation",
+      "paper_url": "https://papers.miccai.org/miccai-2026/0691-Paper2543.html",
+      "verification_sources": [
+        "https://papers.miccai.org/miccai-2026/0691-Paper2543.html"
+      ],
+      "action": "add_conference",
+      "reason": "Verified scope, original source and publication identity; no matching active entry.",
+      "scope_reason": "Verified scope, original source and publication identity; no matching active entry.",
+      "final_title": "Multimodal-Conditioned Flow Matching for Pathology Nuclei Data Augmentation",
+      "final_url": "https://papers.miccai.org/miccai-2026/0691-Paper2543.html",
+      "venue": "MICCAI 2026",
+      "publication_year": 2026
+    },
+    {
+      "source": "miccai",
+      "id": "https://papers.miccai.org/miccai-2026-sat/MISO_009.html",
+      "title": "MINT-ST: Multi-Dataset Integration and Pretraining for Histology-Based Spatial Transcriptomics Gene Expression Prediction",
+      "paper_url": "https://papers.miccai.org/miccai-2026-sat/MISO_009.html",
+      "verification_sources": [
+        "https://papers.miccai.org/miccai-2026-sat/MISO_009.html"
+      ],
+      "action": "add_conference",
+      "reason": "Verified scope, original source and publication identity; no matching active entry.",
+      "scope_reason": "Verified scope, original source and publication identity; no matching active entry.",
+      "final_title": "MINT-ST: Multi-Dataset Integration and Pretraining for Histology-Based Spatial Transcriptomics Gene Expression Prediction",
+      "final_url": "https://papers.miccai.org/miccai-2026-sat/MISO_009.html",
+      "venue": "MICCAI 2026 Workshops",
+      "publication_year": 2026
+    },
+    {
+      "source": "miccai",
+      "id": "https://papers.miccai.org/miccai-2026-sat/REG2026_001.html",
+      "title": "Schema-Guided Tree-Structured Reasoning for Whole-Slide Pathology Workflows",
+      "paper_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_001.html",
+      "verification_sources": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_001.html"
+      ],
+      "action": "add_conference",
+      "reason": "Verified scope, original source and publication identity; no matching active entry.",
+      "scope_reason": "Verified scope, original source and publication identity; no matching active entry.",
+      "final_title": "Schema-Guided Tree-Structured Reasoning for Whole-Slide Pathology Workflows",
+      "final_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_001.html",
+      "venue": "MICCAI 2026 Workshops",
+      "publication_year": 2026
+    },
+    {
+      "source": "europepmc",
+      "id": "10.21203/rs.3.rs-2680912/v1",
+      "version": 1,
+      "title": "A Survey on Deep Learning-based Cervical Cytology Screening: from Cell Identification to Whole Slide Image Analysis",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-2680912/v1",
+      "first_posted_verified": "2023-03-15",
+      "year": 2023,
+      "index_source": "PPR",
+      "index_id": "PPR631182",
+      "retrieval_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+OR+PUB_TYPE%3Apreprint%29+AND+UPDATE_DATE%3A%5B2026-11-08+TO+2026-11-29%5D+AND+NOT+%28DOI%3A10.1101%2A+OR+DOI%3A10.64898%2A+OR+DOI%3A10.48550%2A%29+AND+%28TITLE_ABS%3A%22nucleus+detection%22+OR+TITLE_ABS%3Amitosis+OR+TITLE_ABS%3Amitotic+OR+TITLE_ABS%3A%22gland+segmentation%22+OR+TITLE_ABS%3AGleason+OR+TITLE_ABS%3Aglomerul%2A+OR+TITLE_ABS%3A%22blood+smear%22+OR+TITLE_ABS%3A%22bone+marrow%22+OR+TITLE_ABS%3A%22Pap+smear%22+OR+TITLE_ABS%3A%22tissue+microscopy%22+OR+TITLE_ABS%3A%22multiplex+immunofluorescence%22+OR+TITLE_ABS%3A%22imaging+mass+cytometry%22+OR+TITLE_ABS%3A%22CODEX+imaging%22+OR+TITLE_ABS%3AMIBI+OR+TITLE_ABS%3Apathology+OR+TITLE_ABS%3Apathologist%2A+OR+TITLE_ABS%3Ahistopath%2A+OR+TITLE_ABS%3Acytology+OR+TITLE_ABS%3Acytologic%2A+OR+TITLE_ABS%3A%22tissue+image%2A%22+OR+TITLE_ABS%3A%22cell+image%2A%22+OR+TITLE_ABS%3A%22cell+segmentation%22+OR+TITLE_ABS%3A%22nucleus+segmentation%22+OR+TITLE_ABS%3A%22nuclei+detection%22+OR+TITLE_ABS%3A%22virtual+histology%22+OR+TITLE_ABS%3Astain-free+OR+TITLE_ABS%3A%22stain+free%22+OR+TITLE_ABS%3A%22stain+translation%22+OR+TITLE_ABS%3A%22whole-slide+imaging%22+OR+TITLE_ABS%3A%22slide+review%22+OR+TITLE_ABS%3A%22slide+navigation%22+OR+TITLE_ABS%3A%22digital+slide%2A%22%29&format=json&resultType=core&pageSize=1000&cursorMark=%2A",
+      "verification_sources": [
+        "https://europepmc.org/article/PPR/PPR631182",
+        "https://api.crossref.org/works/10.21203%2Frs.3.rs-2680912%2Fv1",
+        "https://api.crossref.org/works/10.21203%2Frs.3.rs-2680912%2Fv1",
+        "https://www.researchsquare.com/article/rs-2680912/v1",
+        "https://api.crossref.org/works/10.1007%2Fs10462-023-10588-z",
+        "https://api.crossref.org/works?query.title=A+Survey+on+Deep+Learning-based+Cervical+Cytology+Screening%3A+from+Cell+Identification+to+Whole+Slide+Image+Analysis&rows=3"
+      ],
+      "verification_errors": [],
+      "action": "add_formal",
+      "reason": "Verified scope, original source and publication identity; no matching active entry.",
+      "scope_reason": "This survey specifically reviews deep learning-based cervical cell and whole-slide screening methods and datasets.",
+      "final_title": "A systematic review of deep learning-based cervical cytology screening: from cell identification to whole slide image analysis",
+      "final_url": "https://doi.org/10.1007/s10462-023-10588-z",
+      "venue": "Artificial Intelligence Review",
+      "publication_year": 2023
+    }
+  ],
+  "metadata_changes": [
+    {
+      "id": "2607.03851",
+      "action": "publication_migration",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- ContiStain: Cross-Domain Relation-Preserving Distillation for Continual Multi-Domain Virtual IHC Staining [[paper](https://arxiv.org/abs/2607.03851)][[code](https://github.com/ccitachi/ContiStain)]",
+      "after": "- ContiStain: Cross-Domain Relation-Preserving Distillation for Continual Multi-domain Virtual IHC Staining [[paper](https://papers.miccai.org/miccai-2026/0199-Paper0693.html)] [[preprint](https://arxiv.org/abs/2607.03851)][[code](https://github.com/ccitachi/ContiStain)]"
+    },
+    {
+      "id": "2606.27935",
+      "action": "publication_migration",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- Controllable Histopathology Image Synthesis with Training-free Structural Initialization and Textural Modulation [[paper](https://arxiv.org/abs/2606.27935v2)] [[code](https://github.com/IBIL-Code/CHIS)] — *Computational pathology; preprint; first posted 2026-06-26*",
+      "after": "- Controllable Histopathology Image Synthesis with Training-Free Structural Initialization and Textural Modulation [[paper](https://papers.miccai.org/miccai-2026/0204-Paper1821.html)] [[preprint](https://arxiv.org/abs/2606.27935v2)] [[code](https://github.com/IBIL-Code/CHIS)]"
+    },
+    {
+      "id": "2609.10914",
+      "action": "publication_migration",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- Seamless Whole Slide Label-Free Virtual Staining [[paper](https://arxiv.org/abs/2609.10914v1)] [[code](https://github.com/dou0000/COMB)] — *Computational pathology; preprint; first posted 2026-09-09*",
+      "after": "- Seamless Whole Slide Label-Free Virtual Staining [[paper](https://papers.miccai.org/miccai-2026/0929-Paper4124.html)] [[preprint](https://arxiv.org/abs/2609.10914v1)] [[code](https://github.com/dou0000/COMB)]"
+    },
+    {
+      "id": "2608.14309",
+      "action": "publication_migration",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- Spatial Message Passing in Language Space for Pathology Image Interpretation [[paper](https://arxiv.org/abs/2608.14309)]",
+      "after": "- Spatial Message Passing in Language Space for Pathology Image Interpretation [[paper](https://papers.miccai.org/miccai-2026-sat/iMIMIC_008.html)] [[preprint](https://arxiv.org/abs/2608.14309)]"
+    },
+    {
+      "id": "2608.10131",
+      "action": "publication_migration",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- P3CA: Encoder-Agnostic Interpretation of Vision Foundation Model Embeddings via Spatial Probing [[paper](https://arxiv.org/abs/2608.10131)]",
+      "after": "- P3CA: Encoder-Agnostic Interpretation of Vision Foundation Model Embeddings via Spatial Probing [[paper](https://papers.miccai.org/miccai-2026-sat/iMIMIC_020.html)] [[preprint](https://arxiv.org/abs/2608.10131)]"
+    },
+    {
+      "id": "10.1016/j.media.2026.104352",
+      "action": "year_correction",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2027.md",
+      "before": "- Streamline pathology foundation model by cross-magnification distillation [[paper](https://doi.org/10.1016/j.media.2026.104352)] [[preprint](https://arxiv.org/abs/2509.23097)] — *Online first (2026); issue assignment pending*",
+      "after": "- Streamline pathology foundation model by cross-magnification distillation [[paper](https://doi.org/10.1016/j.media.2026.104352)] [[preprint](https://arxiv.org/abs/2509.23097)] [[code](https://github.com/AI4Path-Lab/XMAG)]"
+    },
+    {
+      "id": "10.21203/rs.3.rs-4707959/v1",
+      "action": "identity_link",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- ResSAT: enhancing spatial transcriptomics prediction from H&E-stained histology images with an interactive spot transformer [[paper](https://doi.org/10.1186/s13059-026-04168-x)] — *Computational pathology*",
+      "after": "- ResSAT: enhancing spatial transcriptomics prediction from H&E-stained histology images with an interactive spot transformer [[paper](https://doi.org/10.1186/s13059-026-04168-x)] — *Computational pathology* [[preprint](https://www.researchsquare.com/article/rs-4707959/v1)]"
+    },
+    {
+      "id": "2610.28339",
+      "action": "revision_update",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- HistoLoop: Iterative Contextual Inference with a Looped Transformer for Histology-Based Spatial Gene Expression Prediction [[paper](https://arxiv.org/abs/2610.28339v1)] — *Spatial omics*",
+      "after": "- HistoLoop: Coarse-to-Fine Spatial Context Integration with a Looped Transformer for Histology-Based Spatial Gene Expression Prediction [[paper](https://arxiv.org/abs/2610.28339v2)] — *Spatial omics*"
+    },
+    {
+      "id": "2602.01951",
+      "action": "revision_update",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- Enabling Progressive Whole-slide Image Analysis with Multi-scale Pyramidal Network [[paper](https://arxiv.org/abs/2602.01951)]",
+      "after": "- Towards progressive whole-slide image analysis with multi-scale pyramidal network, a pathologist inspired approach [[paper](https://arxiv.org/abs/2602.01951v3)]"
+    },
+    {
+      "id": "2611.19905",
+      "action": "revision_update",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- HEmIF-Bench: Benchmarking H&E-to-mIF Models BeyondVirtual-StainFidelity [[paper](https://arxiv.org/abs/2611.19905v1)] — *preprint · first posted 2026-11-15*",
+      "after": "- HEmIF-Bench: Benchmarking H&E-to-mIF Models Beyond Virtual-Stain Fidelity [[paper](https://arxiv.org/abs/2611.19905v2)] — *preprint · first posted 2026-11-15*"
+    },
+    {
+      "id": "10.64898/2026.10.03.26364596",
+      "action": "revision_update",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- An interpretable cell-centric representation of pancreatic ductal adenocarcinoma matches multiple-instance learning for clinical outcomes and leads to novel pathologist-driven histological biomarkers [[paper](https://www.medrxiv.org/content/10.64898/2026.10.03.26364596v1)] — *Computational tissue analysis*",
+      "after": "- An interpretable cell-centric representation of pancreatic ductal adenocarcinoma matches multiple-instance learning for clinical outcomes and leads to novel pathologist-driven histological biomarkers [[paper](https://www.medrxiv.org/content/10.64898/2026.10.03.26364596v2)] — *Computational tissue analysis*"
+    },
+    {
+      "id": "2611.25194",
+      "action": "revision_update",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- MADJEPA: Enhanced Multi-Stage Joint-Embedding Predictive Architecture for Medical Anomaly Detection [[paper](https://arxiv.org/abs/2611.25194v1)] — *preprint · first posted 2026-11-18* [[code](https://github.com/Sabina085/madjepa)]",
+      "after": "- MADJEPA: Enhanced Multi-Stage Joint-Embedding Predictive Architecture for Medical Anomaly Detection [[paper](https://arxiv.org/abs/2611.25194v2)] — *preprint · first posted 2026-11-18* [[code](https://github.com/Sabina085/madjepa)]"
+    },
+    {
+      "id": "2611.30589",
+      "action": "identity_link",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- DARE: Dual-Level Adversarial Learning with Domain-Aware Regularization for Whole Slide Image Classification [[paper](https://neurips.cc/virtual/2026/poster/154306)]",
+      "after": "- DARE: Dual-Level Adversarial Learning with Domain-Aware Regularization for Whole Slide Image Classification [[paper](https://neurips.cc/virtual/2026/poster/154306)] [[preprint](https://arxiv.org/abs/2611.30589v1)]"
+    },
+    {
+      "id": "2605.03144",
+      "action": "revision_update",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- NucEval: A Robust Evaluation Framework for Nuclear Instance Segmentation [[paper](https://arxiv.org/abs/2605.03144)][[code](https://github.com/masih4/nuc_eval)]",
+      "after": "- NucEval: Revisiting and Extending Evaluation Metrics for Nuclear Instance Segmentation [[paper](https://arxiv.org/abs/2605.03144v2)][[code](https://github.com/masih4/nuc_eval)]"
+    },
+    {
+      "id": "10.64898/2026.11.03.763968",
+      "action": "revision_update",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference [[paper](https://www.biorxiv.org/content/10.64898/2026.11.03.763968v3)] — *Single-cell methods; preprint; first posted 2026-11-04*",
+      "after": "- Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference [[paper](https://www.biorxiv.org/content/10.64898/2026.11.03.763968v4)] — *Single-cell methods; preprint; first posted 2026-11-04*"
+    },
+    {
+      "id": "10.64898/2026.10.12.758706",
+      "action": "revision_update",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- Auditing Confidence-Calibrated Benchmarking of Single-Cell Perturbation Models [[paper](https://www.biorxiv.org/content/10.64898/2026.10.12.758706v1)] — *Single-cell methods*",
+      "after": "- Auditing Confidence-Calibrated Benchmarking of Single-Cell Perturbation Models [[paper](https://www.biorxiv.org/content/10.64898/2026.10.12.758706v2)] — *Single-cell methods*"
+    },
+    {
+      "id": "2611.20368",
+      "action": "identity_link",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- HoloGene: Learning to Lift Sliced Spatial Transcriptomics to Holistic 3D Gene Fields [[paper](https://neurips.cc/virtual/2026/poster/152255)]",
+      "after": "- HoloGene: Learning to Lift Sliced Spatial Transcriptomics to Holistic 3D Gene Fields [[paper](https://neurips.cc/virtual/2026/poster/152255)] [[preprint](https://arxiv.org/abs/2611.20368v1)]"
+    },
+    {
+      "id": "2606.20757",
+      "action": "publication_migration",
+      "from_path": "papers/2026.md",
+      "to_path": "papers/2026.md",
+      "before": "- Evidential Fusion Network for Multimodal Survival Prediction under Missing Modalities [[paper](https://arxiv.org/abs/2606.20757)] — *Computational tissue analysis*",
+      "after": "- Evidential Fusion Network for Multimodal Survival Prediction Under Missing Modalities [[paper](https://papers.miccai.org/miccai-2026/0355-Paper6476.html)] [[preprint](https://arxiv.org/abs/2606.20757)] [[code](https://github.com/YuchengXing99/EMMS)]"
+    }
+  ],
+  "unresolved": [
+    {
+      "doi": "10.1109/TPAMI.2026.3743436",
+      "status": "publisher/issue unresolved",
+      "evidence": "Publisher access or Crossref verification timed out; retain verified current year."
+    }
+  ]
+}

@@ -12,16 +12,8 @@
       "last_successful_until": "2026-11-01"
     }
   },
-  "last_audit": "docs/updates/2026-11-23.json",
+  "last_audit": "docs/updates/2026-11-30.json",
   "pending_publication_checks": [
-    {
-      "arxiv_id": "2509.23097",
-      "doi": "10.1016/j.media.2026.104352",
-      "current_year": 2026,
-      "publisher_url": "https://www.sciencedirect.com/science/article/pii/S1361841526004214",
-      "reason": "Publisher online-first 2026-10-10 conflicts with Crossref provisional January2027 volume115. Recheck publisher assigned issue before changing collection year.",
-      "last_checked": "2026-11-02"
-    },
     {
       "arxiv_id": "2610.07694",
       "doi": "10.1109/TPAMI.2026.3743436",
@@ -420,6 +412,22 @@
       "title": "Privacy-Preserving Large Language Model Deployment for Oncology Registry Abstraction: Structure-Aware Evaluation in a Real-World Clinical Setting",
       "reason": "Need full-text confirmation of substantive pathology workflow/report contribution within general oncology-note abstraction.",
       "last_checked": "2026-11-23"
+    },
+    {
+      "id": "10.64898/2026.11.25.769142",
+      "source": "biorxiv",
+      "title": "A BMP-to-GREM1 cancer-associated fibroblast switch at the colorectal cancer invasive front, revealed by histology-anchored spatial transcriptomics",
+      "action": "pending_method",
+      "reason": "The abstract names H&E segmentation and tumour detection models, but the specific neural architecture and its methodological contribution need verification.",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "id": "10.64898/2026.11.20.768241",
+      "source": "biorxiv",
+      "title": "A harmonized human glioblastoma single-cell chromatin accessibility atlas (snATAC-seq, 10 studies, 67 patients, 1.65M nuclei, 2.08M peaks)",
+      "action": "pending_method",
+      "reason": "The abstract describes a relevant harmonized atlas, but does not establish a neural method or a direct deep-learning evaluation role.",
+      "last_checked": "2026-11-30"
     }
   ],
   "pending_acceptance_checks": [
@@ -466,28 +474,29 @@
   ],
   "pending_recall_review": {
     "scope_revision": "2026-11-02",
-    "retrieval_cutoff_utc": "2026-11-22",
-    "pending_item_level_review": 2838,
+    "retrieval_cutoff_utc": "2026-11-29",
+    "pending_item_level_review": 3241,
     "files": [
-      "docs/updates/2026-11-23-pending-01.json",
-      "docs/updates/2026-11-23-pending-02.json",
-      "docs/updates/2026-11-23-pending-03.json",
-      "docs/updates/2026-11-23-pending-04.json",
-      "docs/updates/2026-11-23-pending-05.json",
-      "docs/updates/2026-11-23-pending-06.json",
-      "docs/updates/2026-11-23-pending-07.json",
-      "docs/updates/2026-11-23-pending-08.json",
-      "docs/updates/2026-11-23-pending-09.json",
-      "docs/updates/2026-11-23-pending-10.json",
-      "docs/updates/2026-11-23-pending-11.json",
-      "docs/updates/2026-11-23-pending-12.json",
-      "docs/updates/2026-11-23-pending-13.json"
+      "docs/updates/2026-11-30-pending-01.json",
+      "docs/updates/2026-11-30-pending-02.json",
+      "docs/updates/2026-11-30-pending-03.json",
+      "docs/updates/2026-11-30-pending-04.json",
+      "docs/updates/2026-11-30-pending-05.json",
+      "docs/updates/2026-11-30-pending-06.json",
+      "docs/updates/2026-11-30-pending-07.json",
+      "docs/updates/2026-11-30-pending-08.json",
+      "docs/updates/2026-11-30-pending-09.json",
+      "docs/updates/2026-11-30-pending-10.json",
+      "docs/updates/2026-11-30-pending-11.json",
+      "docs/updates/2026-11-30-pending-12.json",
+      "docs/updates/2026-11-30-pending-13.json",
+      "docs/updates/2026-11-30-pending-14.json"
     ],
-    "arxiv_revision_coverage": "pending_HTTP429_and_official_index_recall_gaps",
+    "arxiv_revision_coverage": "atom_batches_completed_after_retry_official_HTML_gap_and_partial_review",
     "checkpoint_rule": "Recover pending records and complete the relevant source interval review before advancing that source checkpoint.",
-    "latest_batch": "docs/updates/2026-11-23.json",
-    "pending_total": 3076,
-    "biorxiv_interval_coverage": "pending_pagination_total_drift_refresh"
+    "latest_batch": "docs/updates/2026-11-30.json",
+    "pending_total": 3477,
+    "biorxiv_interval_coverage": "complete_date_pages_review_pending"
   },
   "pending_conference_checks": [
     {
@@ -511,24 +520,24 @@
     "europepmc_preprints": {
       "last_successful_until": null,
       "bootstrap_since": "2023-01-01",
-      "last_retrieval_until": "2026-11-22",
+      "last_retrieval_until": "2026-11-29",
       "retrieval_status": "complete",
       "review_status": "partial",
-      "pending_index_candidates": 25548,
+      "pending_index_candidates": 25843,
       "pending_files": [
-        "docs/updates/2026-11-23-additional-queue-01.json",
-        "docs/updates/2026-11-23-additional-queue-02.json",
-        "docs/updates/2026-11-23-additional-queue-03.json",
-        "docs/updates/2026-11-23-additional-queue-04.json",
-        "docs/updates/2026-11-23-additional-queue-05.json",
-        "docs/updates/2026-11-23-additional-queue-06.json"
+        "docs/updates/2026-11-30-additional-queue-01.json",
+        "docs/updates/2026-11-30-additional-queue-02.json",
+        "docs/updates/2026-11-30-additional-queue-03.json",
+        "docs/updates/2026-11-30-additional-queue-04.json",
+        "docs/updates/2026-11-30-additional-queue-05.json",
+        "docs/updates/2026-11-30-additional-queue-06.json"
       ],
-      "pending_external_records": "docs/updates/2026-11-23-external-pending.json",
-      "official_domain_leads": "docs/updates/2026-11-23-queries.json",
+      "pending_external_records": "docs/updates/2026-11-30-external-pending.json",
+      "official_domain_leads": "docs/updates/2026-11-30-queries.json",
       "checkpoint_rule": "Finish source review and publish before advancing. Retrieve recent updates independently while preserving the historical queue.",
       "pending_manifest_format": "consolidated_snapshot",
-      "pending_snapshot_date": "2026-11-23",
-      "latest_delta": "docs/updates/2026-11-23-additional-pending.json"
+      "pending_snapshot_date": "2026-11-30",
+      "latest_delta": "docs/updates/2026-11-30-additional-pending.json"
     }
   }
 }

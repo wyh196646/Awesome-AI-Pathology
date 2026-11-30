@@ -43,14 +43,15 @@ def main():
             raise ValueError(f"Duplicate venue heading: {path}")
         total = sum(n for _, n in venues)
         totals += total
-        body, replacements = re.subn(r"\*\*[\d,]+ publications\*\*, organized by journal and conference\.",
-                                     f"**{total:,} publications**, organized by journal and conference.", body, count=1)
+        publication_label = "publication" if total == 1 else "publications"
+        body, replacements = re.subn(r"\*\*[\d,]+ publications?\*\*, organized by journal and conference\.",
+                                     f"**{total:,} {publication_label}**, organized by journal and conference.", body, count=1)
         if replacements != 1:
             raise ValueError(f"Missing annual total: {path}")
         body = re.sub(r"^\[Back to collection\].*$", "[Back to collection](../README.md#papers) · " +
                       " · ".join(f"[{y}]({y}.md)" for y in years if y != year), body, count=1, flags=re.M)
         path.write_text(body.rstrip() + "\n", encoding="utf-8", newline="\n")
-        sections.extend([f"# {year}", "", f"**{total:,} publications** · [Browse the complete {year} list](papers/{year}.md)", ""])
+        sections.extend([f"# {year}", "", f"**{total:,} {publication_label}** · [Browse the complete {year} list](papers/{year}.md)", ""])
         sections.extend(f"- [{v}](papers/{year}.md#{slug(v)}) ({n})" for v, n in venues)
         sections.extend(["", "---", ""])
         print(year, total)

@@ -6455,6 +6455,18 @@
       "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
       "evidence_basis": "explicit_method_in_title_and_metadata",
       "source_url": "https://doi.org/10.21203/rs.3.rs-3299902/v1"
+    },
+    {
+      "title": "A systematic review of deep learning-based cervical cytology screening: from cell identification to whole slide image analysis",
+      "title_sha256": "85aaafe7da2a93a300b924ea365b24b9bb91698d12d4c63dbba57e05dcac514b",
+      "paper_urls": [
+        "https://doi.org/10.1007/s10462-023-10588-z",
+        "https://www.researchsquare.com/article/rs-2680912/v1"
+      ],
+      "relation": "supporting_resource",
+      "scope_rationale": "This survey specifically reviews deep learning-based cervical cell and whole-slide screening methods and datasets.",
+      "evidence_basis": "Full abstract and primary publication metadata",
+      "source_url": "https://link.springer.com/article/10.1007/s10462-023-10588-z"
     }
   ]
 }

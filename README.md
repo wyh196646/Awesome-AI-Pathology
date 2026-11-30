@@ -24,7 +24,7 @@ See the [verified journal policy](config/journal-policy.json).
 
 ## Highlights
 
-- 📚 4,166 curated publication entries in computational pathology and tissue omics
+- 📚 4,212 curated publication entries in computational pathology and tissue omics
 - 🧠 Foundation models, WSI analysis, VLMs, agents, and spatial omics
 - 🏛️ Top conferences and journals: CVPR, ICCV, NeurIPS, ICML, ICLR, MICCAI, MIDL, Nature, Cell, Lancet, IEEE TPAMI, IEEE TMI, MedIA
 - 📊 Year-by-year and venue-by-venue paper tracking
@@ -103,17 +103,25 @@ These are representative venues. The [machine-readable allowlist](config/journal
 
 - [Surveyed Venue List](#surveyed-venue-list)
 - [AI in Pathology](#papers)
-- [2026](papers/2026.md) · [2025](papers/2025.md) · [2024](papers/2024.md) · [2023](papers/2023.md)
+- [2027](papers/2027.md) · [2026](papers/2026.md) · [2025](papers/2025.md) · [2024](papers/2024.md) · [2023](papers/2023.md)
 - [Scope and keyword policy](docs/weekly-maintenance.md)
 
 # Papers
 
-The complete 2023–2026 lists are stored in annual files linked below.
+The annual lists from 2023 onward are linked below.
 Earlier years remain on this page.
+
+# 2027
+
+**1 publication** · [Browse the complete 2027 list](papers/2027.md)
+
+- [Medical Image Analysis](papers/2027.md#medical-image-analysis) (1)
+
+---
 
 # 2026
 
-**1,849 publications** · [Browse the complete 2026 list](papers/2026.md)
+**1,893 publications** · [Browse the complete 2026 list](papers/2026.md)
 
 - [Nature](papers/2026.md#nature) (3)
 - [Nature Medicine](papers/2026.md#nature-medicine) (6)
@@ -128,7 +136,7 @@ Earlier years remain on this page.
 - [Cell](papers/2026.md#cell) (3)
 - [Light: Science & Applications](papers/2026.md#light-science--applications) (2)
 - [Advanced Science](papers/2026.md#advanced-science) (30)
-- [Medical Image Analysis](papers/2026.md#medical-image-analysis) (70)
+- [Medical Image Analysis](papers/2026.md#medical-image-analysis) (69)
 - [IEEE Transactions on Medical Imaging](papers/2026.md#ieee-transactions-on-medical-imaging) (38)
 - [Pattern Recognition](papers/2026.md#pattern-recognition) (13)
 - [eBioMedicine](papers/2026.md#ebiomedicine) (1)
@@ -173,17 +181,17 @@ Earlier years remain on this page.
 - [ICML 2026](papers/2026.md#icml-2026) (48)
 - [NeurIPS 2026](papers/2026.md#neurips-2026) (39)
 - [NeurIPS 2026 Workshops](papers/2026.md#neurips-2026-workshops) (1)
-- [MICCAI 2026](papers/2026.md#miccai-2026) (98)
-- [MICCAI 2026 Workshops](papers/2026.md#miccai-2026-workshops) (2)
+- [MICCAI 2026](papers/2026.md#miccai-2026) (103)
+- [MICCAI 2026 Workshops](papers/2026.md#miccai-2026-workshops) (6)
 - [AAAI 2026](papers/2026.md#aaai-2026) (38)
 - [The Web Conference 2026](papers/2026.md#the-web-conference-2026) (1)
 - [MIDL 2026](papers/2026.md#midl-2026) (23)
 - [ECCV 2026](papers/2026.md#eccv-2026) (20)
 - [IJCAI 2026](papers/2026.md#ijcai-2026) (7)
 - [WACV 2026](papers/2026.md#wacv-2026) (13)
-- [arXiv](papers/2026.md#arxiv) (624)
-- [bioRxiv](papers/2026.md#biorxiv) (272)
-- [medRxiv](papers/2026.md#medrxiv) (80)
+- [arXiv](papers/2026.md#arxiv) (645)
+- [bioRxiv](papers/2026.md#biorxiv) (281)
+- [medRxiv](papers/2026.md#medrxiv) (85)
 - [TechRxiv](papers/2026.md#techrxiv) (1)
 - [BMVC 2026](papers/2026.md#bmvc-2026) (1)
 - [ISBI 2026](papers/2026.md#isbi-2026) (11)
@@ -193,7 +201,7 @@ Earlier years remain on this page.
 - [CBMS 2026](papers/2026.md#cbms-2026) (1)
 - [ICETCI 2026](papers/2026.md#icetci-2026) (1)
 - [ICIP 2026](papers/2026.md#icip-2026) (1)
-- [Research Square](papers/2026.md#research-square) (60)
+- [Research Square](papers/2026.md#research-square) (61)
 - [Preprints.org](papers/2026.md#preprintsorg) (12)
 - [ScienceOpen Preprints](papers/2026.md#scienceopen-preprints) (2)
 - [SSRN](papers/2026.md#ssrn) (5)
@@ -378,7 +386,7 @@ Earlier years remain on this page.
 
 # 2023
 
-**462 publications** · [Browse the complete 2023 list](papers/2023.md)
+**463 publications** · [Browse the complete 2023 list](papers/2023.md)
 
 - [Nature Medicine](papers/2023.md#nature-medicine) (2)
 - [Nature Methods](papers/2023.md#nature-methods) (3)
@@ -442,6 +450,7 @@ Earlier years remain on this page.
 - [BIBM 2023](papers/2023.md#bibm-2023) (3)
 - [TrustCom 2023](papers/2023.md#trustcom-2023) (1)
 - [Research Square](papers/2023.md#research-square) (1)
+- [Artificial Intelligence Review](papers/2023.md#artificial-intelligence-review) (1)
 
 ---
 

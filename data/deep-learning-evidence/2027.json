@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "policy": "config/literature-keywords.json",
+  "entries": [
+    {
+      "title": "Streamline pathology foundation model by cross-magnification distillation",
+      "title_sha256": "20e88a857c185d5ff6b3cf3d1da82e379ea264e46a681c3fc798aa0887845216",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2026.104352",
+        "https://arxiv.org/abs/2509.23097"
+      ],
+      "relation": "research",
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "Full abstract and primary publication metadata",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S1361841526004214"
+    }
+  ]
+}

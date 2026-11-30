@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-30",
+  "cutoff_utc": "2026-11-29",
+  "baseline_commit": "626666371c5ab3308873077fdfb0e40aace1431b",
+  "baseline_entries": 4166,
+  "additions": 46,
+  "preprint_additions": 42,
+  "formal_journal_additions": 1,
+  "formal_conference_additions": 3,
+  "formal_migrations": 6,
+  "revision_updates": 8,
+  "corrections": 4,
+  "total_entries": 4212,
+  "reviewed_records": 83,
+  "review_actions": {
+    "publication_migration": 6,
+    "add_conference": 3,
+    "year_correction": 1,
+    "identity_link": 3,
+    "add_formal": 1,
+    "add_preprint": 42,
+    "revision_update": 8,
+    "duplicate_existing": 1,
+    "exclude_scope": 16,
+    "pending_method": 2
+  },
+  "by_venue": {
+    "MICCAI 2026": 1,
+    "MICCAI 2026 Workshops": 2,
+    "Artificial Intelligence Review": 1,
+    "Research Square": 1,
+    "arXiv": 27,
+    "bioRxiv": 9,
+    "medRxiv": 5
+  },
+  "core_pending": 3477,
+  "additional_index_pending": 25843,
+  "retrieval_cursor_advanced": {
+    "europepmc_preprints": "2026-11-29"
+  },
+  "successful_checkpoints_advanced": false,
+  "source_status": {
+    "arxiv": "configured_Atom_batches_complete_after_retry_html_recall_gap_partial_review",
+    "biorxiv": "complete_API_interval_partial_review",
+    "medrxiv": "complete_API_interval_partial_review",
+    "europepmc_preprints": "complete_index_queries_partial_review"
+  },
+  "query_file": "docs/updates/2026-11-30-queries.json",
+  "decision_file": "docs/updates/2026-11-30-decisions.json",
+  "publication_evidence_file": "docs/updates/2026-11-30-publication-evidence.json"
+}
