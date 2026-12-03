@@ -32,14 +32,18 @@ CASSIA 的单细胞注释和 Nature Communications 的肿瘤微环境图学习�
 | 病理基础模型与表征 | RudolfV 2、PathPool、MerMED-FM |
 | MLLM、报告与定位 | ReferralSeg、PaiXBench、Graph-Constrained Visual Grounding |
 | Agent、工具调用与诊断工作流 | PathTrace、TissueLab、Nature Cancer 自主肿瘤决策 Agent |
-| 空间组学与缺失模态 | QUERY-ST、FIRB、PAST、CIPHER、Image2Count、GEASO |
+| 空间组学与缺失模态 | QUERY-ST、FIRB、PAST、[CIPHER，原题 Scaling integrated spatial proteomics](../../papers/2026.md#medrxiv)、[Image2Count，原题 Prediction of single cell expression](../../papers/2026.md#npj-precision-oncology)、GEASO |
 | 单细胞、微环境和组织结构 | CASSIA、GASTON-VI、SpaCEy |
 | 核分割、染色、细胞学与成像 | MetaSSL、PointFormer、HemaHier、TriPath、GramGAN、SputNet |
 | 分型、预后与治疗反应 | 结直肠癌多中心预后、MIST、卵巢癌病理化疗反应评测 |
 | 可靠性、基准与临床泛化 | COSAS、肾活检罕见病灶的跨医院和跨扫描仪验证 |
 
 本轮也补入 Lanfeng Zhong 合著的 **MetaSSL** 和 **DGHFA**，分别通过 DigestPath
-组织分割实验和组织病理图像上的模型蒸馏实验核实。PathMMU 改用 ECCV 正式版，
+组织分割实验和组织病理图像上的模型蒸馏实验核实。DGHFA 的单章出版年份为 2026，
+官方会议与论文集标题均为 MICCAI 2025，按会议年份归档。
+[Springer 会议与章节信息](https://link.springer.com/chapter/10.1007/978-3-032-04978-0_14)
+
+PathMMU 改用 ECCV 正式版，
 PathFinder 补 ICCV 论文链接，ACMIL 代码链接从另一篇随机采样 MIL 纠回。
 COSAS 和 HyM2Surv 先在线发表，出版社已安排在 2027 年卷，依卷期归档。
 
