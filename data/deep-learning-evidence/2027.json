@@ -13,6 +13,28 @@
       "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
       "evidence_basis": "Full abstract and primary publication metadata",
       "source_url": "https://www.sciencedirect.com/science/article/pii/S1361841526004214"
+    },
+    {
+      "title": "The COSAS 2024 challenge: Cross-Organ and Cross-Scanner Adenocarcinoma Segmentation for domain generalization in computational pathology",
+      "title_sha256": "7b317cbcaf6137f57d33980a8590115076cc1b12dfd00d0de8da18a79faaa025",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2026.104390"
+      ],
+      "relation": "supporting_resource",
+      "scope_rationale": "COSAS evaluates neural adenocarcinoma segmentation across organs and scanners, including encoder and foundation-model baselines.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S1361841526004597"
+    },
+    {
+      "title": "HyM2Surv: Hypergraph learning for cross-magnification and microbiome-attentive multimodal survival prediction",
+      "title_sha256": "03e35cf2f39a54ffb8a8a275113708643f18893743c9039ed539c686c5906de1",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2026.104343"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses neural hypergraph aggregation for cross-magnification histology and microbiome-aware cancer survival modeling.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42868931/"
     }
   ]
 }

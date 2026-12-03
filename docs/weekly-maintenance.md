@@ -161,6 +161,16 @@ When such a version is added, retain its identity links and document the decisio
 
 ## Yearly conference and journal search
 
+### 按综述和研究方向组织补查
+
+按[研究方向表](search-method.md#先读综述再按研究方向补查)取用代表性综述、方法表、
+数据集和引用。对每个方向分别查正式论文及新预印本。用会议论文集、期刊和最新科研
+记录独立检验综述的覆盖盲区。沿用逐篇深度学习证据、出版去重和分区准入规则。
+记录查询实际边界、待核条目和发现的漏项。周更可以按多个主题追踪同一篇工作，
+正式索引只保留一条主记录。
+
+
+
 Search each publication year separately, starting with 2023. Use primary
 publisher records, official proceedings/programs, PubMed and Crossref. Recheck
 previous exclusions under the expanded scope. Include titles without pathology

@@ -6467,6 +6467,17 @@
       "scope_rationale": "This survey specifically reviews deep learning-based cervical cell and whole-slide screening methods and datasets.",
       "evidence_basis": "Full abstract and primary publication metadata",
       "source_url": "https://link.springer.com/article/10.1007/s10462-023-10588-z"
+    },
+    {
+      "title": "Distribution based MIL pooling filters: Experiments on a lymph node metastases dataset",
+      "title_sha256": "9aa6c9f5ddb4949b11a79fe2ca970837f06a2c265120c6898ee528f38bc9e470",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2023.102813"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses distribution pooling within a neural feature-extraction and bag-classification pipeline on CAMELYON16 lymph-node metastasis tasks.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37120993/"
     }
   ]
 }

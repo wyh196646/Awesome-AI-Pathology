@@ -10,6 +10,7 @@ historical additions, paper metadata and counts are not the current bibliography
 or an inclusion allowlist. The October 4 and October 5 audits predate the journal
 filter; their removed entries remain recoverable in Git history.
 
+- [2026-12-03 按综述与方向补查](2026-12-03-topic-backfill.md) — 96 篇新增、主题覆盖与筛选记录。
 - [2026-11-30 每周维护](2026-11-30.md) — 46 篇新增、6 篇发表迁移、8 个修订与来源覆盖状态。
 - [2026-11-23 每周维护](2026-11-23.md) — 124 篇新增、9 个修订、1 篇撤回移出与检索缺口。
 - [2026-11-16 全库深度学习范围审计](2026-11-16-deep-learning-scope.md) — 4,043 条保留、1,053 条移出、28 条待核实与可恢复档案。

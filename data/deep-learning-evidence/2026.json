@@ -3,6 +3,18 @@
   "policy": "config/literature-keywords.json",
   "entries": [
     {
+      "title": "IMILIA: interpretable multiple instance learning for inflammation prediction in IBD from H&E whole slide images",
+      "title_sha256": "74f4597a345bd59c19a7f286e71dd5d97319e252988cd81934836a263a6b7cbc",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_025.html",
+        "https://arxiv.org/abs/2512.13440v1"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses attention MIL to predict inflammation in IBD slides and cellular profiling to interpret high-attention tissue.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_025.html"
+    },
+    {
       "title": "Clinical-grade autonomous cytopathology through whole-slide edge tomography",
       "title_sha256": "1ff80cfacd771ed694186c545546ef70bc853479cda0aba52dfb59a19c2911dc",
       "paper_urls": [
@@ -12163,13 +12175,13 @@
       "title": "MIST: Multimodal Survival Prediction with Genomic-Guided Histology Attention",
       "title_sha256": "9d8ebd07917d4e8f3d1d657084199ee3aa79f7f3b16aa811c55a81a106e35eae",
       "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_072.html",
         "https://arxiv.org/abs/2609.21811"
       ],
       "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Scientific review identifies a substantive neural/generative/agentic model, study of learned pathology features or deep-model behavior, or a directly supporting dataset/benchmark/tool. Classical calibration, selection or statistical components do not remove its direct deep-model research role.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "http://arxiv.org/abs/2609.21811v1"
+      "scope_rationale": "Uses genomic tokens to attend to pathology foundation-model embeddings for multimodal survival prediction.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_072.html"
     },
     {
       "title": "ERCPMP-Gx: Endoscopic Image and Video Dataset for Morphological, Histopathological, and Genomic Characterization of Colorectal Polyposis",
@@ -12239,15 +12251,13 @@
       "title": "HemaHier: Chain-Conditioned Ordinal Hierarchies for Lineage-Aware Bone-Marrow Cytology",
       "title_sha256": "9ca24d6a351a0338c3efed438152a1f26876433aad542915a8bb9dfaf36bd122",
       "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_054.html",
         "https://arxiv.org/abs/2609.12835"
       ],
       "relation": "research",
-      "method_terms": [
-        "foundation model"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "http://arxiv.org/abs/2609.12835v1"
+      "scope_rationale": "Learns an ordinal and lineage-aware maturity head on top of a bone marrow cytology foundation model.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_054.html"
     },
     {
       "title": "Conditioning noise is a free regularizer for LoRA fine-tuning: no pathology encoder required for diffusion-based artifact detection in histopathology",
@@ -12686,17 +12696,13 @@
       "title": "Lymphocyte Mimicry Correction via Region-Level Tissue Reasoning and Unbalanced Optimal Transport",
       "title_sha256": "3283a73457d4221cb32d10123ed862eec1a007c87a2398a58b42a53de208f609",
       "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_064.html",
         "https://arxiv.org/abs/2608.17151"
       ],
       "relation": "research",
-      "method_terms": [
-        "MLP",
-        "foundation model",
-        "foundation models"
-      ],
-      "scope_rationale": "Reviewed evidence directly studies neural/vision-language models, neural generative methods, or their calibration, reasoning, privacy, efficiency and evaluation.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://arxiv.org/abs/2608.17151v1"
+      "scope_rationale": "Uses pathology MLLM-derived tissue priors and pretrained cellular encoders in a hybrid neural-plus-transport pipeline to resolve cell mimicry.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_064.html"
     },
     {
       "title": "CytoFormer: A Molecularly Supervised Cell Foundation Model for Histopathology Cell Classification",
@@ -12773,13 +12779,13 @@
       "title": "Decomposing Whole Slide Image Report Generation with Graph-Constrained Multiple Instance Learning Workflows",
       "title_sha256": "7e97dd175d7aa5323634b3f05652191a16710f5e87d0015d280f4e38afab3479",
       "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_011.html",
         "https://arxiv.org/abs/2608.15353"
       ],
       "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Scientific review identifies a substantive neural/generative/agentic model, study of learned pathology features or deep-model behavior, or a directly supporting dataset/benchmark/tool. Classical calibration, selection or statistical components do not remove its direct deep-model research role.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://arxiv.org/abs/2608.15353v1"
+      "scope_rationale": "Uses graph-constrained gated MIL for tissue-grounded reasoning and report generation from WSIs.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_011.html"
     },
     {
       "title": "KHiM-Mamba: Injecting Pathology Knowledge into Mamba via Hidden-State Modulation for Whole Slide Image Analysis",
@@ -12811,15 +12817,13 @@
       "title": "ProBAG: Prototype-Guided Boundary-Aware Graph Diffusion for Weakly Supervised Histopathology Segmentation",
       "title_sha256": "6f8d8308d3b97c70879f6b5aa18092d14809e174da5e15d4e4daa4ea6f90ed32",
       "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_027.html",
         "https://arxiv.org/abs/2608.11765"
       ],
       "relation": "research",
-      "method_terms": [
-        "transformer"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://arxiv.org/abs/2608.11765v1"
+      "scope_rationale": "Uses UNI and CONCH representations with prototype-constrained graph diffusion to generate weak tissue segmentation masks.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_027.html"
     },
     {
       "title": "An Information Theory Analysis of Whole Slide Image Pathology AI and Diagnostic Field Selection AI Under Limited Resources",
@@ -13017,18 +13021,13 @@
       "title": "SAGE: Semantic Explainability of Attention-Based Survival Models in Computational Pathology",
       "title_sha256": "c74889991265f11efce3982e914e74eb1a43554d1f57725192c87879c9687a7d",
       "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/iMIMIC_019.html",
         "https://arxiv.org/abs/2608.02803"
       ],
       "relation": "research",
-      "method_terms": [
-        "Attention-based multiple instance",
-        "foundation model",
-        "foundation models",
-        "vision-language model"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://arxiv.org/abs/2608.02803v1"
+      "scope_rationale": "Evaluates language-grounded global explanations of an ABMIL survival model.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/iMIMIC_019.html"
     },
     {
       "title": "OncoTriad-QA: A Patient-Level Radiology-Pathology-Genomics Benchmark for Pan-Cancer Reasoning",
@@ -13066,15 +13065,13 @@
       "title": "Understanding Synergistic Interactions among Pathology Foundation Models via Adaptive Fusion",
       "title_sha256": "6914677bb8677da4e8bca870fd534073edda1376d2bd5fff3aa02b6543689b17",
       "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/iMIMIC_003.html",
         "https://arxiv.org/abs/2608.01370"
       ],
       "relation": "research",
-      "method_terms": [
-        "Foundation Models"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://arxiv.org/abs/2608.01370v1"
+      "scope_rationale": "Learns sample-conditioned feature fusion across frozen pathology foundation-model encoders.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/iMIMIC_003.html"
     },
     {
       "title": "What Carries the Signal in Pathology Foundation-Model Atlases? A Patient-Level Controlled Benchmark in Breast Cancer",
@@ -13106,15 +13103,13 @@
       "title": "Beyond Classification: Pathology Foundation Models as Detection Encoders for Mitotic Figures",
       "title_sha256": "40725a20be50b75a8ce2158d30bca317765ee1f049d8e4bd08d38b604ecb42c9",
       "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_023.html",
         "https://arxiv.org/abs/2607.28007"
       ],
-      "relation": "research",
-      "method_terms": [
-        "Foundation Models"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://arxiv.org/abs/2607.28007v1"
+      "relation": "supporting_resource",
+      "scope_rationale": "Tests whether frozen pathology foundation model embeddings can localize mitotic figures when paired with dense neural object detection.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_023.html"
     },
     {
       "title": "SAFViT: Spatial Attention Fusion Gating for Vision Transformer-Based Nucleus Segmentation and Classification",
@@ -13772,15 +13767,13 @@
       "title": "Vision-Language Models as Zero-Annotation Oracles in Histopathology",
       "title_sha256": "f9d90ab3e6acb9a68859373f98fddb9d99b81256d62522abe79fd7ea6d0103a0",
       "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_012.html",
         "https://arxiv.org/abs/2606.16658"
       ],
       "relation": "research",
-      "method_terms": [
-        "Vision-Language Models"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://arxiv.org/abs/2606.16658v1"
+      "scope_rationale": "Uses a vision-language model as a zero-annotation foreground segmentation expert and benchmarks renal transplant slides across stains.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_012.html"
     },
     {
       "title": "In-Domain Supervised Pathology Report Classification: A Reproducible Pipeline from Data Curation to Production-Matched Evaluation",
@@ -14510,15 +14503,13 @@
       "title": "Leveraging Cell-level Spatial Transcriptomics as Weak Supervision for Nuclei Classification",
       "title_sha256": "e8596dbc237fb5036f1b38fbc3c159053f1c1d877da058ed771445fdd7ea5867",
       "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/MISO_005.html",
         "https://arxiv.org/abs/2604.23481v2"
       ],
       "relation": "research",
-      "method_terms": [
-        "Deep learning"
-      ],
-      "scope_rationale": "Reviewed primary evidence directly studies deep-model predictions, reasoning, representations, robustness or training, or supplies a specifically supporting benchmark, review or tool.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://arxiv.org/abs/2604.23481"
+      "scope_rationale": "Uses spatially matched cell-type labels and masks as weak supervision for neural histology nuclei classification.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/MISO_005.html"
     },
     {
       "title": "A Digital Pathology Resource for Liver Cancer Quantification with Datasets, Benchmarks, and Tools",
@@ -17515,15 +17506,13 @@
       "title": "CoDiR: Confidence-Guided Diffusion Refinement for Semi-Supervised Histopathology Segmentation",
       "title_sha256": "325af147487164376a6aa675fe3bd4ae761d1074e5e35b1caacf1ef2824dc532",
       "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_020.html",
         "https://arxiv.org/abs/2608.11807v1"
       ],
       "relation": "research",
-      "method_terms": [
-        "conditional diffusion"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://arxiv.org/abs/2608.11807v1"
+      "scope_rationale": "Applies conditional diffusion to refine uncertain pseudo-labels in a mean-teacher gland segmentation pipeline.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_020.html"
     },
     {
       "title": "BagShift: Measuring How Patch Selection Changes the Evidence Seen by Whole-Slide MIL",
@@ -17700,15 +17689,13 @@
       "title": "Cellular-Communication-Level Interpretability for Pathology Foundation Models via Graph Distillation on Microenvironment",
       "title_sha256": "02b8a304aef37c837148a77d8afaa8c9ad669840b60912ebe6ff2d0bd326d693",
       "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/iMIMIC_004.html",
         "https://arxiv.org/abs/2609.26073v1"
       ],
       "relation": "research",
-      "method_terms": [
-        "Foundation Models"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://arxiv.org/pdf/2609.26073"
+      "scope_rationale": "Distills pathology foundation-model features to cellular graph neural networks to evaluate microenvironment-level interpretability.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/iMIMIC_004.html"
     },
     {
       "title": "StainBridge: Stain-Aware Pairwise Registration of Serial Renal Biopsy Whole-Slide Images Across Structural and Immunohistochemical Stains",
@@ -24011,12 +23998,13 @@
       "title": "From Cross-Section to Cross-Omics: Conditional Cell Nucleus Image Editing in Spatial Transcriptomics",
       "title_sha256": "c0d90525f841cffc1a74e623168d4ed957587a87584375d935f7c282ad373ef8",
       "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/MISO_002.html",
         "https://arxiv.org/abs/2611.00226v1"
       ],
       "relation": "research",
-      "scope_rationale": "VAE and manifold-aware diffusion edit cell nucleus images conditional on transcriptomic and morphological factors.",
-      "evidence_basis": "full retrieved abstract",
-      "source_url": "https://arxiv.org/abs/2611.00226v1"
+      "scope_rationale": "Learns conditional editing of cell nucleus images using spatial transcriptomics while accounting for variable cross-section area.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/MISO_002.html"
     },
     {
       "title": "Continuous 3D Spatial Transcriptomics Reconstruction via Histology-Informed Implicit Neural Representations",
@@ -25664,6 +25652,898 @@
       "scope_rationale": "Uses shared decoders and dataset-matched controls to evaluate frozen single-cell foundation-model embeddings across tissues and perturbation benchmarks.",
       "evidence_basis": "Full abstract and primary publication metadata",
       "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.01.714123v3"
+    },
+    {
+      "title": "How Much Information Is Enough? A Benchmark of Foundation Models for Thyroid Histopathology under Limited Patch Sampling",
+      "title_sha256": "7cadaadbc2326859df441f5094a195ece092415b43986b74834a681f40e7484c",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_004.html"
+      ],
+      "relation": "supporting_resource",
+      "scope_rationale": "Tests frozen pathology foundation-model encoders in an attention-MIL thyroid WSI benchmark with progressively reduced patch budgets.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_004.html"
+    },
+    {
+      "title": "ProtoDiffSurv: Differential Prototype Learning for Weakly Supervised Survival Analysis",
+      "title_sha256": "75156bb182e992da6bc0d4e72ecbbaf88ea3ec25ebbbe887afaf2133141e6889",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_006.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Learns differential prognostic prototypes from weak slide labels and integrates genomic features when molecular inputs are missing.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_006.html"
+    },
+    {
+      "title": "When Histopathology Images Degrade: A Robustness Benchmark for Pathology Foundation Models",
+      "title_sha256": "9a5b54df3f15680063316505def4011c078455b18875c650cdccc274d3958a71",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_007.html"
+      ],
+      "relation": "supporting_resource",
+      "scope_rationale": "Benchmarks UNI, Phikon-v2, Virchow and ResNet50 on realistic H&E corruptions including blur, compression and stain shifts.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_007.html"
+    },
+    {
+      "title": "Distance-Guided Vision Transformer based Foundation Model for Fluorescence Nuclei Instance Segmentation",
+      "title_sha256": "b8ead945253c35fe427beabe98d50d2fdf5fa7f079dbd461142268c62e785bd2",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_008.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "A DINO-pretrained ViT predicts nuclei instance masks in fluorescence microscopy using a learned Euclidean-distance head.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_008.html"
+    },
+    {
+      "title": "FIRB: Fusion, Interaction and Robustness Benchmark for Multimodal Learning in Computational Pathology",
+      "title_sha256": "02b4f31ab4428de7261aa5e936d7be30d280e2b9f2812aae7b8c60320f13a960",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_009.html"
+      ],
+      "relation": "supporting_resource",
+      "scope_rationale": "Compares nine neural multimodal fusion paradigms under clinically motivated missing-modality regimes on four pathology cohorts.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_009.html"
+    },
+    {
+      "title": "Learning to Organ-ize: Low-resolution Tissue Segmentation for Preclinical Toxicological Pathology",
+      "title_sha256": "9451c30fd6807b26c98d9eb2e382df4bd689657954524e436356fb4c00b83591",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_010.html"
+      ],
+      "relation": "supporting_resource",
+      "scope_rationale": "Produces whole-slide tissue-segmentation benchmarks from toxicologic histology and evaluates several SAM2 segmentation models.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_010.html"
+    },
+    {
+      "title": "Modeling Intra-spot Cellular Context for Histology-to-Spatial Transcriptomics Prediction",
+      "title_sha256": "6c35594a8e9c764fad636a7bfc55656525f6ccebc0c39782c1d313062bfed2c0",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_014.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "A contextual cell transformer aggregates interacting nucleus embeddings into spot-level gene-expression estimates.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_014.html"
+    },
+    {
+      "title": "NegZoom: Negative-Constraint Coarse-to-Fine Retrieval in Whole Slide Images",
+      "title_sha256": "c749bdf0d36c416c4321062186655ac707552a7e3b3d2a84abe4fd9e3537c971",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_015.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses positive and negative text prompts with a frozen pathology VLM for coarse-to-fine tissue retrieval and compact MIL aggregation.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_015.html"
+    },
+    {
+      "title": "Local Validation and Workflow Integration of Pathology Foundation Models for Colorectal WSI Classification",
+      "title_sha256": "ebc3b32d5b2f2ba88a2a5febc222f8a0ba4aa52b3a7953db3585f185efa381f6",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_016.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Benchmarks pathology encoders and attention MIL under institutional shift and evaluates model-assisted allocation in a reader study.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_016.html"
+    },
+    {
+      "title": "Linearized MIL Attention Reveals a Traversable Direction in the Virchow2 Embedding Space",
+      "title_sha256": "ea29ce5c04aad31ae1a8c36981cd830efd6594e70f8f23f613422a567c467e01",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_018.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Links slide-level MIL attention to a direction in Virchow2 embeddings and learns a generator to visualize movement along it.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_018.html"
+    },
+    {
+      "title": "CIPS-Net: Text-Instructed Conditional Nucleus Instance Segmentation Network in Histopathology",
+      "title_sha256": "cb3be15048c29db65c6c0d9bdc3d465a6c383b638c8382bd3f1f90c5719f42ff",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_019.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Fuses a DINOv2 vision encoder and a clinical text encoder through cross-attention to segment queried nucleus types.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_019.html"
+    },
+    {
+      "title": "Bidirectional Translation Between ISH and H&E Glioblastoma Tissue Sections via Attention-Enhanced CycleGAN",
+      "title_sha256": "e3d505ae25e7efd4ef8088504a3e8f2baee1676f12952ca6d5f4cbca84efbe9f",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_026.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Implements an attention-enhanced CycleGAN for unpaired ISH-to-H&E and H&E-to-ISH translation of glioblastoma tissue sections.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_026.html"
+    },
+    {
+      "title": "Program-space Diffusion for Morphology-to-Transcriptomics Prediction",
+      "title_sha256": "91c99301ac0fbb55a4744d0ec8277bf479cdd6322c33dfbd59d9df36a7dcf813",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_029.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Learns conditional diffusion in transcriptional program space to predict spatial gene expression from tissue morphology.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_029.html"
+    },
+    {
+      "title": "What Do Pathology Foundation Models Learn Beyond Gleason Grade in Prostate Cancer?",
+      "title_sha256": "bc4d2ae1bc12919fb7a4e2d09d1cc7154b06f62db084fe35bfea0043dbe35106",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_032.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses adversarial disentanglement in a foundation-model MIL pipeline to test recurrence prediction beyond Gleason grade.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_032.html"
+    },
+    {
+      "title": "PathTrace: A Trace-Based Evidence Harness for Auditing Whole-Slide Pathology Agents",
+      "title_sha256": "70dd795e0fd64bed080f207a38248708eab73c4c513367892e8f0f6ec7e6be12",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_034.html"
+      ],
+      "relation": "supporting_resource",
+      "scope_rationale": "Evaluates neural WSI agents with spatial trace replay, inspection metrics and claim-to-region grounding on PANDA biopsies.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_034.html"
+    },
+    {
+      "title": "Investigation of Factors Contributing to Domain Generalization in Single-Shot Autofocus",
+      "title_sha256": "222861db59aa139a429da1fd2180489062456606cc033904c246ba5cb5129050",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_035.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Tests deep single-shot microscope autofocus across stains and scanners and evaluates the effects of spectral input transforms and augmentation.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_035.html"
+    },
+    {
+      "title": "Disentangled Shared Representations Improve Morpho-Transcriptomic Integration",
+      "title_sha256": "bdd771aae6e28091fa60d387af762589b7edcc2a62e80e52cfc31c334e6d9aa1",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_036.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Studies learned shared and modality-private representations for integration of matched H&E and spatial transcriptomics.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_036.html"
+    },
+    {
+      "title": "Investigating Test-Time Training for Patch Classification in Pathology",
+      "title_sha256": "51d81473760963679d8a4a42abc6763cb2a94f53a3a1271a8035b2dac67a617e",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_037.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Evaluates test-time training of pathology foundation models for cross-center patch classification.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_037.html"
+    },
+    {
+      "title": "AutoVLAK - An Automated Pipeline for Vision-Language Knowledge Base Curation from Open-Access Medical Literature",
+      "title_sha256": "78ee4e05a67df55a73b3af6799b7a4de47971e6c7c5a923897e3e3f3d1b54b05",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_040.html"
+      ],
+      "relation": "supporting_resource",
+      "scope_rationale": "Curates melanocytic-lesion histopathology image-caption pairs and demonstrates their use in a visual retrieval-augmented assistant.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_040.html"
+    },
+    {
+      "title": "A Benchmark of Foundation Models for Chemotherapy Response Scoring in High-Grade Serous Ovarian Cancer",
+      "title_sha256": "1bcd78eddbd5fa2006056ffc4e8a88340fac420d52d8afc5b491665ead92ea73",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_044.html"
+      ],
+      "relation": "supporting_resource",
+      "scope_rationale": "Benchmarks seven neural pathology encoders for assigning chemotherapy response scores from ovarian-cancer histology.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_044.html"
+    },
+    {
+      "title": "Beyond the capture area: Imputation of spatial gene expression from H&E",
+      "title_sha256": "4212d292f58ebc8c307ccfea2c9113fdadb21eb65ad993ebfa158b4ed2146be7",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_045.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Adapts H-Optimus-1 and trains a contrastive gene-panel decoder to predict spatial gene expression outside capture areas.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_045.html"
+    },
+    {
+      "title": "Virtual immune cell prediction from H&E Whole Slide Images",
+      "title_sha256": "497df735cac77aacf99cfbb4e98ded7ef2cca0de7ec7767bc917ecf96c469481",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_047.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses a learned histology-to-immune composition predictor benchmarked against cell-resolved multiplex immunofluorescence.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_047.html"
+    },
+    {
+      "title": "Post-hoc Shrinkage of Acquisition-Induced Variability in Histopathology Vision Foundation Model Embeddings",
+      "title_sha256": "c5f1773e8d76b356dc9ae1a812d6ec201f80985abaa4d5634f828b2b9c890ea1",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_049.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Directly evaluates and adjusts neural pathology-embedding sensitivity to acquisition differences in matched multi-scanner data.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_049.html"
+    },
+    {
+      "title": "Unified Multimodal Fusion for Cancer Survival Prediction: A Missing-Robust Framework across Histopathology, Radiology, Genomics, and Clinical Data",
+      "title_sha256": "8112f042bba6385948376eb4dc7a0eabcd868ff05e890357c5dff3e58cbb8138",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_050.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Learns neural fusion of H&E, radiology, genomic and clinical embeddings for survival prediction under missing modalities.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_050.html"
+    },
+    {
+      "title": "Morphology-Preserving Virtual Staining from H&E to PAS and IHC using Enhanced Diffusion Models",
+      "title_sha256": "accb5d6e45ff68e049f5ca6e8fb870a41f3b0f452ce56ce4647fb8adb8c267a9",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_051.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Adapts diffusion models for unpaired H&E-to-PAS and H&E-to-IHC synthesis with tissue morphology preservation.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_051.html"
+    },
+    {
+      "title": "Dual-CellNucDETR: Context-Aware Object-Level Cell Analysis",
+      "title_sha256": "da69d19569762f4fa98e4deb6adcd292453a4be924e876e6b92568c79e109f78",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_052.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Transfers nuclei detections from a small field of view to a second Deformable DETR for contextual cell classification.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_052.html"
+    },
+    {
+      "title": "Act or defer? Multimodal intraoperative diagnosis of CNS tumours: A proof-of-concept study",
+      "title_sha256": "f8cbf048ad482e9525c1c227ca1f750d16678e7c7122eb8d8cf1b4cf1e954d60",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_056.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Evaluates a CNN classifier on stimulated Raman histology relative to methylation diagnoses and studies when to defer.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_056.html"
+    },
+    {
+      "title": "QLabelMIL: Inter-Pathology Query Decoding for Multi-Label Gastric Histopathology",
+      "title_sha256": "9f26d8a0ce3d66f85345465369a6ea58e1e4ef4d4992b8d0c45c41e9d74c6b07",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_060.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses class-specific transformer queries for multi-label MIL across gastric precursor conditions.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_060.html"
+    },
+    {
+      "title": "QUERY-ST: Language-Guided Retrieval Across Histology and Spatial Transcriptomics",
+      "title_sha256": "f4ab046ad264b7508d5e7265a0a9472f511b1e86bf348dcd80494f482d0785f0",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_061.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Contrastively aligns H&E, spatial RNA features and tissue descriptions for natural-language retrieval on Xenium cohorts.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_061.html"
+    },
+    {
+      "title": "Thumbnail-Based Tile Selection for Efficient Whole-Slide Image Classification in Resource-Limited Pathology",
+      "title_sha256": "41e85065ef168b3f8a09849fe224bf0db8964845eb2dbceab357520a148119b4",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_065.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Evaluates thumbnail-guided tile selection for foundation-model inference with attention MIL across three whole-slide tasks.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_065.html"
+    },
+    {
+      "title": "Semantic-Guided Multimodal Preprocessing for Vision Transformer-Based Clear Cell Renal Cell Carcinoma Grading",
+      "title_sha256": "5a2a8166ffcc813ed658e7332e85a328df79a6f906614cdd14560102ed741317",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_066.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Tests nuclei-derived semantic maps as input to a vision transformer for clear-cell renal carcinoma grading.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_066.html"
+    },
+    {
+      "title": "DreaMS-Align: Zero-Shot Spectrum-Embedding Surrogates for Scalable WSI-MSI Co-registration",
+      "title_sha256": "efe0891ecada451f752b81da6b8fb1319a41c6a734cb24e2bbfde1dc4a498eeb",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_067.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Builds mass spectrometry imaging surrogates using pretrained neural spectral embeddings for histology-to-MSI co-registration.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_067.html"
+    },
+    {
+      "title": "ReferralSeg: A Multi-Cancer Benchmark for Clinician-Style Language-Guided Segmentation in Histopathology",
+      "title_sha256": "d3f3d3cb9cbc07d167ffc7f047850c2a0d04207dd9e241db0ce424ffac289d57",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_071.html"
+      ],
+      "relation": "supporting_resource",
+      "scope_rationale": "Benchmarks vision-language segmentation models with clinician-style text, region masks and quality labels across four cancers.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_071.html"
+    },
+    {
+      "title": "When RNA is Missing: A Multimodal Fusion Benchmark for BCG Progression Prediction in HR-NMIBC",
+      "title_sha256": "58406065fc5b7bdb77fe873305a18a82b160f3b64c38f4a329f896ac884ee79b",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_074.html"
+      ],
+      "relation": "supporting_resource",
+      "scope_rationale": "Systematically evaluates multimodal deep fusion with missing RNA-seq for bladder cancer progression prediction.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_074.html"
+    },
+    {
+      "title": "PaiXBench: Benchmarking Vision-Language Models under Real-World Conditions",
+      "title_sha256": "eb94141abb70383b8a7db2775e8717b28edec3f2c16616ee42809aea0d13b9ee",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_076.html"
+      ],
+      "relation": "supporting_resource",
+      "scope_rationale": "Evaluates pathology vision-language models on open-answer telepathology cases from multiple countries and organ systems.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_076.html"
+    },
+    {
+      "title": "OrdPath-MIL: Ordinal Multiple Instance Learning for Pathology Whole-Slide Image Grading",
+      "title_sha256": "27c4353561bf8475668ff047345489174e12738466ae172a1fdbf033727a92d2",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_077.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses target-gated neural MIL and ordinal distribution modeling to learn whole-slide grade ordering.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_077.html"
+    },
+    {
+      "title": "Explainable Slide-Level Analysis for High-Risk Disease in Colorectal Polyps using Foundation Models",
+      "title_sha256": "fd07359284dc323bba995979d61aa6f9cb80e4fadcc1f340e2cc4b0f1d972b1a",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_078.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses pathology foundation models with slide-level aggregation to triage focal high-risk colorectal lesions.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_078.html"
+    },
+    {
+      "title": "PathPool: Decoupled and Pooled Feature Serving for Pathology Foundation Models",
+      "title_sha256": "78dcc715195661829491c5ee25250d979886eb6e45028de6d5b486af18b320ab",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/COMPAYL_079.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Evaluates shared scheduling and inference of frozen pathology foundation models for multiple whole-slide workflows.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/COMPAYL_079.html"
+    },
+    {
+      "title": "DUET: Dual-Paradigm Adaptive Expert Triage with Single-cell Inductive Prior for Spatial Transcriptomics Prediction",
+      "title_sha256": "6e1154634efc2b0c2cd678f5b545d242d7456d68da82ba5ee38420ac3adf480e",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/MISO_001.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses expert routing and single-cell priors to predict spatial gene expression from histology.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/MISO_001.html"
+    },
+    {
+      "title": "Decoupling Structure from Perception: A Deterministic-DAG Report Generator with Leak-Fair Cross-Site Recognition for Computational Pathology",
+      "title_sha256": "ab0145dfc28e3aaa24d1b891368c29d8f926e7cdb5e66c9c63c340caf32ad234",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_002.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses frozen CONCH pathology image-text scores for diagnostic attributes in an explicit report graph and tests cross-site calibration.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_002.html"
+    },
+    {
+      "title": "Slide-Impression-Guided Modular Reasoning for Pathology Report Generation",
+      "title_sha256": "070b508108b1dd9d83f71cbfa7298442411130782175e613e4c00102caf98427",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_003.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses frozen tile embeddings and attention MIL heads to form diagnostic impressions guiding report reasoning.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_003.html"
+    },
+    {
+      "title": "Multi-Scale MIL and Multi-Modal Large Language Modeling for Pathology Workflow Reasoning and Visual Grounding",
+      "title_sha256": "be935cea900f073563ffd5ca8d351e5e4f99d066c50cc8d7d8a77245ccf9c82b",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_004.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses multiscale UNI2-h features, an ensemble of TransMIL networks and multimodal LLMs for WSI reasoning and image grounding.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_004.html"
+    },
+    {
+      "title": "SlotPath: Structured Slot Prediction and Retrieval for Reasoning-Guided Pathology Reporting",
+      "title_sha256": "05cd9a791beafd61cf1d93f1a99ecd23a47a20421cf8deb2264cca1ed931441b",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_005.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Combines two pathology foundation models and gated-attention MIL to predict structured slots for diagnostic retrieval and reporting.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_005.html"
+    },
+    {
+      "title": "PathChain: Reproducing the Pathologist’s Diagnostic Workflow from Whole-Slide Images",
+      "title_sha256": "3f33be264b941f0d66dc62f3e3fe01a77b8377174abd8a16095fb86dddb3f24a",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_006.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Compresses CONCH features with a Perceiver resampler and trains a DeepSeek-R1 decoder to generate diagnostic workflow outputs.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_006.html"
+    },
+    {
+      "title": "Grounded Ontology Walker: Interpretable Diagnostic Reasoning and Report Generation for Whole Slide Images",
+      "title_sha256": "c6d32c730baebf19c93669fe3faa89b4dbe62827105f9cde5fd99fadf329d986",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_007.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses question-conditioned attention over Virchow2 patches to localize evidence for graph-structured diagnosis and reporting.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_007.html"
+    },
+    {
+      "title": "Diagnosis-Conditioned Retrieval for Structured Pathology Workflows",
+      "title_sha256": "1071cf370c3a418c46587e15c2aa074285ce2fb007f4f93a37ba0119d1fe2b8b",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_008.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses trained organ-specific attention models and pathology embeddings for diagnosis-conditioned workflow retrieval.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_008.html"
+    },
+    {
+      "title": "Diagnostic Pathology Reporting and Reasoning via Autoregressive and Retrieval-Based Chain-Of-Thought",
+      "title_sha256": "1728524d2e0f5cec2eebfbfa5bc8a6d2c4161a867e6a71110e24728b9806a37e",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_009.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses UNI2-h embeddings and per-organ gated attention MIL ensembles for autoregressive and retrieval-based report reasoning.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_009.html"
+    },
+    {
+      "title": "PRG-RGen: Pathologist Reasoning-Guided Report Generation on WSIs via Multimodal LLMs",
+      "title_sha256": "eaf4b134db9128af668bb9785808bbbd03044917ff83c6393e3f4ec8b46139c1",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_010.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Pairs multimodal LLM reasoning with a region classifier trained through consistency loss for pathology report grounding.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_010.html"
+    },
+    {
+      "title": "A Branch-Aware, Confidence-Gated Reasoning Framework for Whole Slide Images",
+      "title_sha256": "03d3cdada22fe402c1551221dfb5edf70cc964a0237f949c205c56e385317537",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_012.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Trains lightweight branch-aware neural heads over frozen slide features to gate the evidence supporting reports.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_012.html"
+    },
+    {
+      "title": "Diagnosis-Grounded Structured Decoding for Pathologist Reasoning-Trajectory and Report Generation",
+      "title_sha256": "d6af1313af928e733d654f5206226723d71bb8e9a930fe79097baa97b70fdc55",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_013.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Trains organ-specific MIL over pathology encoders and evaluates structured retrieval against LoRA-tuned language generation.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_013.html"
+    },
+    {
+      "title": "Graph-Constrained Visual Grounding for Pathology Reasoning",
+      "title_sha256": "ed4988571dddfe50b416a48e9bdc7d81ef4b7cb618135bdf793961e4b22a02e0",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_014.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses CONCH, TITAN and PubMedBioBERT with question-conditioned attention and a BioGPT decoder to ground reports in tissue.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_014.html"
+    },
+    {
+      "title": "Ensembled Foundation-Model Pipeline for Reasoning-Guided Pathology Report Generation: A REG2 Challenge Submission",
+      "title_sha256": "a222a395b1b4ca1709af291b2ffcd481798a046433d9ba986324786f0e1ddace",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_015.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses frozen pathology features, attention MIL ensembles and a tuned medical vision-language model for diagnostic workflows and reports.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_015.html"
+    },
+    {
+      "title": "Reporting Without Generating: Retrieval-Based Chain-of-Thought Answering for Pathology",
+      "title_sha256": "e892a3e51be45a5952fb61c23d072f0813f0e6e86de220022db2fc365098fda5",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_016.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Compares a frozen TITAN WSI representation with retrieval of structured diagnostic answers, explicitly benchmarking a deep encoder in a pathology task.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_016.html"
+    },
+    {
+      "title": "Structured Context Rendering for Consistent Pathology Workflows and Reports from Whole-Slide Images",
+      "title_sha256": "2e8259309eb323981d281f40241963dfd232ed8d0609ecf814baab3953868f22",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_017.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses frozen multi-encoder features to predict and refine structured clinical context and measure workflow-report consistency.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_017.html"
+    },
+    {
+      "title": "Reasoning as Retrieval: Template-Grounded Chain-of-Thought Report Generation from Whole-Slide Images",
+      "title_sha256": "29ab979f1d39158f331aec1aaf15312a46af0e4fb784108c01bd46b2e1ee1d2e",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_018.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Learns gated-attention MIL on frozen pathology encoder features to retrieve template-grounded diagnosis and reporting trajectories.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_018.html"
+    },
+    {
+      "title": "Faithful Per-Task Attention for Chain-of-Thought Whole-Slide Pathology Report Generation",
+      "title_sha256": "054f1b3bc4b384a624287962d4e48587e8411ba7d72882684f41cc1963360f86",
+      "paper_urls": [
+        "https://papers.miccai.org/miccai-2026-sat/REG2026_019.html"
+      ],
+      "relation": "research",
+      "scope_rationale": "Trains separate gated attention pools over pathology features for each of 93 diagnostic questions and validates their use in report workflows.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://papers.miccai.org/miccai-2026-sat/REG2026_019.html"
+    },
+    {
+      "title": "CytoAL: Toward Label-Efficient Cytology Diagnosis via Cellularity-Guided Active Learning",
+      "title_sha256": "92a7844a2a7259637f2ebd633c04780c489afbdbe2006d8708b2c3c7b2b5cf57",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2026.3720517"
+      ],
+      "relation": "research",
+      "scope_rationale": "Combines a learned active selection ranker with attention-based MIL for thyroid cytology and releases a labeled WSI dataset.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42579589/"
+    },
+    {
+      "title": "Artificial Intelligence-Assisted Risk Stratification in Stage II Colorectal Cancer: Multi-Institutional Validation of Semantically Enhanced Deep Learning",
+      "title_sha256": "6b32b1373112c391bcccf88ec0f93faa3c51e38e102d7b3bdeb0f341802251c8",
+      "paper_urls": [
+        "https://doi.org/10.1053/j.gastro.2026.07.009"
+      ],
+      "relation": "research",
+      "scope_rationale": "Evaluates a semantically enriched MIL classifier for prognosis of stage II colorectal cancer across institutions.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42521098/"
+    },
+    {
+      "title": "Single-cell morpho-molecular foundation modeling from histopathology with PAST",
+      "title_sha256": "fb7b4c6b99e438dc42ccd5b4591eb39da0c930ed001f13bf30b2dd09a0dd8f66",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cels.2026.101786"
+      ],
+      "relation": "research",
+      "scope_rationale": "PAST learns paired single-cell H&E and transcriptome embeddings for gene prediction, virtual immunohistochemistry and survival modeling.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43126126/"
+    },
+    {
+      "title": "SpaCEy links spatial tissue patterns to clinical outcomes using explainable graph neural networks",
+      "title_sha256": "2f59b59727d67ac3eed8dad6c5c23c1d89a8ab6b4bd469baaa99fdbbdf1f24e2",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41467-026-77924-z"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses an explainable graph neural network to associate spatial cellular neighborhoods with clinical outcomes.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42800816/"
+    },
+    {
+      "title": "Network model for alignment, stitching and slice-to-volume 3D reconstruction of large-scale spatially resolved slices",
+      "title_sha256": "3a1ec2adccab685551d30a56732be41c69438427fb6779b5d237f6ff7cc65a27",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41467-026-71042-6"
+      ],
+      "relation": "research",
+      "scope_rationale": "GEASO learns cellular or spot representations with a graph neural network for spatial-omics slice alignment and 3D tissue reconstruction.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41862490/"
+    },
+    {
+      "title": "AGAFNet: Adaptive Gated Attention Fusion Network for Accurate Nuclei Segmentation and Classification in Histology Images",
+      "title_sha256": "a4d23717f8c7683f46138ff4d1a5d4b1c6b654640086d12c0f7cb50eff8957b8",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2025.3646471"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses an adaptive gated attention fusion network for multi-tissue histology nuclei segmentation and classification.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41447491/"
+    },
+    {
+      "title": "Multimodal AI generates virtual population for tumor microenvironment modeling",
+      "title_sha256": "76f20e567e68556f46db815e0202ed5e5e95fbd9fc071b08cc057013204f2e0d",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cell.2025.11.016"
+      ],
+      "relation": "research",
+      "scope_rationale": "GigaTIME learns a neural H&E-to-multiplex-immunofluorescence translator and evaluates tissue immune phenotyping across oncology cohorts.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41371214/"
+    },
+    {
+      "title": "Deep Learning on Histology Images for Differentiating Fibro-osseous Lesions of the Jaw",
+      "title_sha256": "a4b30988f88a4e75022925293296ed1842d8b26a5d5090210857d997f987b318",
+      "paper_urls": [
+        "https://doi.org/10.1177/00220345261415888"
+      ],
+      "relation": "research",
+      "scope_rationale": "Evaluates a weakly supervised multislide neural model for classification among three fibro-osseous jaw lesions on histology images.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41733218/"
+    },
+    {
+      "title": "MerMED-FM: Multimodal, Multi-Disease Medical Imaging Foundation Model",
+      "title_sha256": "ce938ffaaf1a9b7841d0bc3db7da1617f9f0e7c496aa48ed6b4872aad1cdcfd4",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.landig.2026.101007"
+      ],
+      "relation": "research",
+      "scope_rationale": "Develops a multimodal medical imaging foundation model and evaluates learned histology representations in dedicated pathology tasks.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42509078/"
+    },
+    {
+      "title": "Prediction of single cell expression from low-plex immunofluorescence images for guiding precision oncology",
+      "title_sha256": "afce1e06031b5da6f6574dc1fc9e7d870220064408bedf94d30d61b0df5bb7eb",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41698-026-01601-z"
+      ],
+      "relation": "research",
+      "scope_rationale": "Image2Count uses contrastive visual representations and graph neural networks to predict single-cell molecular expression from low-plex immunofluorescence.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42502133/"
+    },
+    {
+      "title": "MetaSSL: A General Heterogeneous Loss for Semi-Supervised Medical Image Segmentation",
+      "title_sha256": "6da8feba6d7ed170d74f5229c42657a40c670ef4b45a03075f60b1013ef0ad0e",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmi.2025.3605617",
+        "https://arxiv.org/abs/2509.01144v1"
+      ],
+      "relation": "research",
+      "scope_rationale": "Evaluates a meta-learning loss for semi-supervised neural segmentation, including separate whole-slide tumor segmentation experiments on DigestPath.",
+      "evidence_basis": "Primary paper methods and official journal issue",
+      "source_url": "https://arxiv.org/html/2509.01144v1#S4.SS1.SSS2"
+    },
+    {
+      "title": "Multi-institutional pan-cancer validation of pathology foundation models for whole-slide image retrieval using TCGA",
+      "title_sha256": "56eb09a916be5e59de5c8c732e17fff99a32b9a7001442e9f0d7e12df2dfd2a0",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41746-026-03122-2"
+      ],
+      "relation": "supporting_resource",
+      "scope_rationale": "Benchmarks pathology foundation models for whole-slide retrieval across multiple institutions and cancer types.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://doi.org/10.1038/s41746-026-03122-2"
+    },
+    {
+      "title": "CASSIA: a multi-agent large language model for automated and interpretable cell annotation",
+      "title_sha256": "38541b6b81b8d01029746864b8af82df23172b029a5509ae214f42652428ba20",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41467-025-67084-x"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses collaborating language models and evidence retrieval for automated interpretation and annotation of single-cell profiles.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://doi.org/10.1038/s41467-025-67084-x"
+    },
+    {
+      "title": "Reconstructing Gene Expression Fields from Histology",
+      "title_sha256": "e9a49ae9232c254cfd8ec3ba64117bd738915e3ba276f78375874d24f627275a",
+      "paper_urls": [
+        "https://arxiv.org/abs/2611.36376"
+      ],
+      "relation": "research",
+      "scope_rationale": "Learns continuous morphology-conditioned gene-expression fields from H&E with spatially structured neural representations.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2611.36376"
+    },
+    {
+      "title": "TriPath: A multimodal deep learning system for MDS diagnosis from joint bone marrow aspirate and biopsy slides",
+      "title_sha256": "c6778168eba90da616266b5ece54179b82e7bdc694face22a9db0b53a5cd82ee",
+      "paper_urls": [
+        "https://www.researchsquare.com/article/rs-10743890/v1"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses dedicated neural slide encoders and gated fusion of marrow aspirate and biopsy WSIs for hematopathology.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.researchsquare.com/article/rs-10743890/v1"
+    },
+    {
+      "title": "FGI-KAN: A Frequency-Guided and Group-Interactive KAN Framework for Efficient Segmentation across Diverse Imaging Modalities",
+      "title_sha256": "d5fa25480b3452556f80cd1d1b183c63d08991516e692ab270bbda9788b6ee5a",
+      "paper_urls": [
+        "https://www.researchsquare.com/article/rs-10822919/v1"
+      ],
+      "relation": "research",
+      "scope_rationale": "Evaluates a neural frequency-guided segmentation method on histopathology as a distinct benchmark domain.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.researchsquare.com/article/rs-10822919/v1"
+    },
+    {
+      "title": "A Survey of Knowledge-Augmented Text-Conditioned Generative Models for Histopathology Image Synthesis",
+      "title_sha256": "162677f2d05e455cb681869bf3f9876b1a3bfb966753b0a4fc8f1dd2074adfa4",
+      "paper_urls": [
+        "https://www.researchsquare.com/article/rs-11746705/v1"
+      ],
+      "relation": "supporting_resource",
+      "scope_rationale": "Systematically reviews conditional GANs, VAEs and diffusion methods for pathology image synthesis and grounding.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.researchsquare.com/article/rs-11746705/v1"
+    },
+    {
+      "title": "Keeping pathology AI reliable after deployment: a systematic review and benchmark of shift monitoring, test-time adaptation, continual learning and model merging",
+      "title_sha256": "0e69ecd363999c464f4f6cc254f745dc3ac437c2d5a5c3cbbd9f1a4d336a8a2e",
+      "paper_urls": [
+        "https://www.researchsquare.com/article/rs-11808478/v1"
+      ],
+      "relation": "supporting_resource",
+      "scope_rationale": "Reviews and benchmarks deep pathology model maintenance under stain, scanner and hospital shift.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.researchsquare.com/article/rs-11808478/v1"
+    },
+    {
+      "title": "Federated GANs for Histopathology Synthesis: Label Skew Breaks Conditional Training, and FID Can Miss Large Utility Gaps",
+      "title_sha256": "12938822b591a8c7a3d6679907b94e2d48464f67fe03b73acd82be2e7e6e53e6",
+      "paper_urls": [
+        "https://www.researchsquare.com/article/rs-11896352/v1"
+      ],
+      "relation": "research",
+      "scope_rationale": "Benchmarks how federated GAN configuration and class skew affect synthetic colorectal histology and downstream classifier utility.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.researchsquare.com/article/rs-11896352/v1"
+    },
+    {
+      "title": "GASTON-VI efficiently quantifies spatial axes and molecular gradients from multi-sample, multi-modal spatial-omics data",
+      "title_sha256": "9372febada1c86347aff9af8e0d761ad1816299c76110209025732f6e9416848",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.24.769044v1"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses a variational deep-learning model to infer coordinate axes and molecular gradients across tissue samples and assays.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769044v1"
+    },
+    {
+      "title": "Virtual Transcriptomics from Routine Histopathology Reveals Metastasis-Associated Programs and Molecular Risk States in Triple-Negative Breast Cancer",
+      "title_sha256": "ac951a25b2c307c1f1252d002cbcda22f9862a16a4be506627e69486801c1cc8",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.25.769294v1"
+      ],
+      "relation": "research",
+      "scope_rationale": "Applies the Path2Space foundation model to infer spatial expression from triple-negative breast tumor histology and validates molecular signatures externally.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769294v1"
+    },
+    {
+      "title": "SputNet: expert-level deep learning differential cell counts across whole respiratory cytospins expose the limits of manual counting",
+      "title_sha256": "bb99c3ae36082e4e8f70f0ec0fe1ab586b109a1f9a88ef8cddb4bd21a9e3a169",
+      "paper_urls": [
+        "https://www.medrxiv.org/content/10.64898/2026.11.26.26369019v1"
+      ],
+      "relation": "research",
+      "scope_rationale": "Trains a two-stage deep detector and classifier for respiratory cytospin cell counts and tests agreement against multiple cytologists.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369019v1"
+    },
+    {
+      "title": "RudolfV 2: A Family of Robust and Efficient Open-Weights Pathology Foundation Models",
+      "title_sha256": "0e0cd6c975cccdda0d644352053d4ad9f75187e72ac7f881805549207bcbda13",
+      "paper_urls": [
+        "https://www.medrxiv.org/content/10.64898/2026.11.27.26368175v1"
+      ],
+      "relation": "research",
+      "scope_rationale": "Introduces RudolfV 2 open-weight pathology encoders and evaluates distillation into smaller ViT models.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26368175v1"
+    },
+    {
+      "title": "AI-derived quantitative histologic measures of CKD are associated with kidney failure across native and allograft kidney biopsy cohorts",
+      "title_sha256": "045f0bcf3cf1cd970810eef17c52c342be8051b182e4f88bfccfb653565e7f58",
+      "paper_urls": [
+        "https://www.medrxiv.org/content/10.64898/2026.11.30.26368754v1"
+      ],
+      "relation": "research",
+      "scope_rationale": "Retrains and validates a multiclass neural PAS segmentation model, then uses its derived quantitative measures in renal biopsy outcomes research.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26368754v1"
+    },
+    {
+      "title": "Scaling integrated spatial proteomics through histological mapping reveals prognostic immune ecosystems in colorectal cancer",
+      "title_sha256": "6e20b4fe7f97542f3a3cf98805ac2c8a571e2e4568d3785d466281bdf0bafe90",
+      "paper_urls": [
+        "https://www.medrxiv.org/content/10.64898/2026.11.30.26369340v1"
+      ],
+      "relation": "research",
+      "scope_rationale": "Contrastively aligns histological and proteomic representations to infer tissue immune niches directly from colorectal WSI images.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369340v1"
     }
   ]
 }

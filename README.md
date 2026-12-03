@@ -24,7 +24,7 @@ See the [verified journal policy](config/journal-policy.json).
 
 ## Highlights
 
-- 📚 4,212 curated publication entries in computational pathology and tissue omics
+- 📚 4,308 curated publication entries in computational pathology and tissue omics
 - 🧠 Foundation models, WSI analysis, VLMs, agents, and spatial omics
 - 🏛️ Top conferences and journals: CVPR, ICCV, NeurIPS, ICML, ICLR, MICCAI, MIDL, Nature, Cell, Lancet, IEEE TPAMI, IEEE TMI, MedIA
 - 📊 Year-by-year and venue-by-venue paper tracking
@@ -113,31 +113,31 @@ Earlier years remain on this page.
 
 # 2027
 
-**1 publication** · [Browse the complete 2027 list](papers/2027.md)
+**3 publications** · [Browse the complete 2027 list](papers/2027.md)
 
-- [Medical Image Analysis](papers/2027.md#medical-image-analysis) (1)
+- [Medical Image Analysis](papers/2027.md#medical-image-analysis) (3)
 
 ---
 
 # 2026
 
-**1,893 publications** · [Browse the complete 2026 list](papers/2026.md)
+**1,975 publications** · [Browse the complete 2026 list](papers/2026.md)
 
 - [Nature](papers/2026.md#nature) (3)
 - [Nature Medicine](papers/2026.md#nature-medicine) (6)
 - [Nature Cancer](papers/2026.md#nature-cancer) (5)
 - [Nature Methods](papers/2026.md#nature-methods) (14)
-- [Nature Communications](papers/2026.md#nature-communications) (34)
+- [Nature Communications](papers/2026.md#nature-communications) (37)
 - [Nature Biomedical Engineering](papers/2026.md#nature-biomedical-engineering) (13)
-- [npj Digital Medicine](papers/2026.md#npj-digital-medicine) (27)
-- [The Lancet Digital Health](papers/2026.md#the-lancet-digital-health) (4)
-- [npj Precision Oncology](papers/2026.md#npj-precision-oncology) (24)
+- [npj Digital Medicine](papers/2026.md#npj-digital-medicine) (28)
+- [The Lancet Digital Health](papers/2026.md#the-lancet-digital-health) (5)
+- [npj Precision Oncology](papers/2026.md#npj-precision-oncology) (25)
 - [Cancer Cell](papers/2026.md#cancer-cell) (4)
-- [Cell](papers/2026.md#cell) (3)
+- [Cell](papers/2026.md#cell) (4)
 - [Light: Science & Applications](papers/2026.md#light-science--applications) (2)
 - [Advanced Science](papers/2026.md#advanced-science) (30)
 - [Medical Image Analysis](papers/2026.md#medical-image-analysis) (69)
-- [IEEE Transactions on Medical Imaging](papers/2026.md#ieee-transactions-on-medical-imaging) (38)
+- [IEEE Transactions on Medical Imaging](papers/2026.md#ieee-transactions-on-medical-imaging) (39)
 - [Pattern Recognition](papers/2026.md#pattern-recognition) (13)
 - [eBioMedicine](papers/2026.md#ebiomedicine) (1)
 - [Nature Computational Science](papers/2026.md#nature-computational-science) (11)
@@ -155,7 +155,7 @@ Earlier years remain on this page.
 - [Theranostics](papers/2026.md#theranostics) (3)
 - [Analytical Chemistry](papers/2026.md#analytical-chemistry) (5)
 - [Biotechnology Advances](papers/2026.md#biotechnology-advances) (1)
-- [Cell Systems](papers/2026.md#cell-systems) (3)
+- [Cell Systems](papers/2026.md#cell-systems) (4)
 - [Communications Biology](papers/2026.md#communications-biology) (6)
 - [Cyborg And Bionic Systems (Washington, D.C.)](papers/2026.md#cyborg-and-bionic-systems-washington-dc) (1)
 - [Genome Medicine](papers/2026.md#genome-medicine) (4)
@@ -182,16 +182,16 @@ Earlier years remain on this page.
 - [NeurIPS 2026](papers/2026.md#neurips-2026) (39)
 - [NeurIPS 2026 Workshops](papers/2026.md#neurips-2026-workshops) (1)
 - [MICCAI 2026](papers/2026.md#miccai-2026) (103)
-- [MICCAI 2026 Workshops](papers/2026.md#miccai-2026-workshops) (6)
+- [MICCAI 2026 Workshops](papers/2026.md#miccai-2026-workshops) (76)
 - [AAAI 2026](papers/2026.md#aaai-2026) (38)
 - [The Web Conference 2026](papers/2026.md#the-web-conference-2026) (1)
 - [MIDL 2026](papers/2026.md#midl-2026) (23)
 - [ECCV 2026](papers/2026.md#eccv-2026) (20)
 - [IJCAI 2026](papers/2026.md#ijcai-2026) (7)
 - [WACV 2026](papers/2026.md#wacv-2026) (13)
-- [arXiv](papers/2026.md#arxiv) (645)
-- [bioRxiv](papers/2026.md#biorxiv) (281)
-- [medRxiv](papers/2026.md#medrxiv) (85)
+- [arXiv](papers/2026.md#arxiv) (633)
+- [bioRxiv](papers/2026.md#biorxiv) (283)
+- [medRxiv](papers/2026.md#medrxiv) (89)
 - [TechRxiv](papers/2026.md#techrxiv) (1)
 - [BMVC 2026](papers/2026.md#bmvc-2026) (1)
 - [ISBI 2026](papers/2026.md#isbi-2026) (11)
@@ -201,26 +201,28 @@ Earlier years remain on this page.
 - [CBMS 2026](papers/2026.md#cbms-2026) (1)
 - [ICETCI 2026](papers/2026.md#icetci-2026) (1)
 - [ICIP 2026](papers/2026.md#icip-2026) (1)
-- [Research Square](papers/2026.md#research-square) (61)
+- [Research Square](papers/2026.md#research-square) (66)
 - [Preprints.org](papers/2026.md#preprintsorg) (12)
 - [ScienceOpen Preprints](papers/2026.md#scienceopen-preprints) (2)
 - [SSRN](papers/2026.md#ssrn) (5)
-- [Gastroenterology](papers/2026.md#gastroenterology) (1)
+- [Gastroenterology](papers/2026.md#gastroenterology) (2)
 - [EMNLP Findings 2026](papers/2026.md#emnlp-findings-2026) (1)
+- [IEEE Transactions on Image Processing](papers/2026.md#ieee-transactions-on-image-processing) (2)
+- [Journal of Dental Research](papers/2026.md#journal-of-dental-research) (1)
 
 ---
 
 # 2025
 
-**1,026 publications** · [Browse the complete 2025 list](papers/2025.md)
+**1,031 publications** · [Browse the complete 2025 list](papers/2025.md)
 
 - [Nature](papers/2025.md#nature) (4)
 - [Nature Medicine](papers/2025.md#nature-medicine) (3)
-- [Nature Cancer](papers/2025.md#nature-cancer) (2)
+- [Nature Cancer](papers/2025.md#nature-cancer) (3)
 - [Nature Methods](papers/2025.md#nature-methods) (12)
 - [Nature Communications](papers/2025.md#nature-communications) (45)
 - [Nature Biomedical Engineering](papers/2025.md#nature-biomedical-engineering) (5)
-- [npj Digital Medicine](papers/2025.md#npj-digital-medicine) (31)
+- [npj Digital Medicine](papers/2025.md#npj-digital-medicine) (32)
 - [The Lancet Digital Health](papers/2025.md#the-lancet-digital-health) (5)
 - [npj Precision Oncology](papers/2025.md#npj-precision-oncology) (29)
 - [Advanced Science](papers/2025.md#advanced-science) (16)
@@ -272,7 +274,7 @@ Earlier years remain on this page.
 - [ICCV 2025](papers/2025.md#iccv-2025) (23)
 - [NeurIPS 2025](papers/2025.md#neurips-2025) (44)
 - [ICLR 2025](papers/2025.md#iclr-2025) (11)
-- [MICCAI 2025](papers/2025.md#miccai-2025) (90)
+- [MICCAI 2025](papers/2025.md#miccai-2025) (91)
 - [AAAI 2025](papers/2025.md#aaai-2025) (19)
 - [IJCAI 2025](papers/2025.md#ijcai-2025) (10)
 - [ACM MM 2025](papers/2025.md#acm-mm-2025) (11)
@@ -297,29 +299,30 @@ Earlier years remain on this page.
 - [Research Square](papers/2025.md#research-square) (5)
 - [Authorea](papers/2025.md#authorea) (2)
 - [SciELO Preprints](papers/2025.md#scielo-preprints) (1)
+- [IEEE Transactions on Image Processing](papers/2025.md#ieee-transactions-on-image-processing) (2)
 
 ---
 
 # 2024
 
-**732 publications** · [Browse the complete 2024 list](papers/2024.md)
+**738 publications** · [Browse the complete 2024 list](papers/2024.md)
 
 - [Nature](papers/2024.md#nature) (3)
 - [Nature Medicine](papers/2024.md#nature-medicine) (10)
 - [Nature Cancer](papers/2024.md#nature-cancer) (4)
 - [Nature Methods](papers/2024.md#nature-methods) (8)
-- [Nature Communications](papers/2024.md#nature-communications) (42)
+- [Nature Communications](papers/2024.md#nature-communications) (43)
 - [npj Digital Medicine](papers/2024.md#npj-digital-medicine) (10)
-- [The Lancet Digital Health](papers/2024.md#the-lancet-digital-health) (5)
+- [The Lancet Digital Health](papers/2024.md#the-lancet-digital-health) (6)
 - [npj Precision Oncology](papers/2024.md#npj-precision-oncology) (21)
 - [Cell](papers/2024.md#cell) (1)
 - [Light: Science & Applications](papers/2024.md#light-science--applications) (2)
 - [Advanced Science](papers/2024.md#advanced-science) (5)
-- [Medical Image Analysis](papers/2024.md#medical-image-analysis) (31)
-- [IEEE Transactions on Medical Imaging](papers/2024.md#ieee-transactions-on-medical-imaging) (23)
+- [Medical Image Analysis](papers/2024.md#medical-image-analysis) (32)
+- [IEEE Transactions on Medical Imaging](papers/2024.md#ieee-transactions-on-medical-imaging) (24)
 - [Pattern Recognition](papers/2024.md#pattern-recognition) (5)
 - [eBioMedicine](papers/2024.md#ebiomedicine) (3)
-- [Nature Machine Intelligence](papers/2024.md#nature-machine-intelligence) (1)
+- [Nature Machine Intelligence](papers/2024.md#nature-machine-intelligence) (2)
 - [Annual Review of Pathology](papers/2024.md#annual-review-of-pathology) (1)
 - [Journal of Clinical Oncology](papers/2024.md#journal-of-clinical-oncology) (1)
 - [Cell Systems](papers/2024.md#cell-systems) (4)
@@ -381,12 +384,13 @@ Earlier years remain on this page.
 - [ICBME 2024](papers/2024.md#icbme-2024) (1)
 - [medRxiv](papers/2024.md#medrxiv) (7)
 - [Research Square](papers/2024.md#research-square) (4)
+- [IEEE Transactions on Image Processing](papers/2024.md#ieee-transactions-on-image-processing) (1)
 
 ---
 
 # 2023
 
-**463 publications** · [Browse the complete 2023 list](papers/2023.md)
+**464 publications** · [Browse the complete 2023 list](papers/2023.md)
 
 - [Nature Medicine](papers/2023.md#nature-medicine) (2)
 - [Nature Methods](papers/2023.md#nature-methods) (3)
@@ -398,7 +402,7 @@ Earlier years remain on this page.
 - [Cancer Cell](papers/2023.md#cancer-cell) (1)
 - [Light: Science & Applications](papers/2023.md#light-science--applications) (1)
 - [Advanced Science](papers/2023.md#advanced-science) (2)
-- [Medical Image Analysis](papers/2023.md#medical-image-analysis) (33)
+- [Medical Image Analysis](papers/2023.md#medical-image-analysis) (34)
 - [IEEE Transactions on Medical Imaging](papers/2023.md#ieee-transactions-on-medical-imaging) (29)
 - [Pattern Recognition](papers/2023.md#pattern-recognition) (1)
 - [eBioMedicine](papers/2023.md#ebiomedicine) (6)
