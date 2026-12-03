@@ -5348,15 +5348,13 @@
       "title": "PathFinder: A Multi-Modal Multi-Agent System for Medical Diagnostic Decision-Making Applied to Histopathology",
       "title_sha256": "972a25e8c04b2617d0a35a7489d429a0ee2cdee29d7ea4dd86f4d493633a871e",
       "paper_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Ghezloo_PathFinder_A_Multi-Modal_Multi-Agent_System_for_Medical_Diagnostic_Decision-Making_Applied_ICCV_2025_paper.html",
         "https://arxiv.org/abs/2502.08916"
       ],
       "relation": "research",
-      "method_terms": [
-        "transformer"
-      ],
-      "scope_rationale": "Reviewed evidence supports a substantive deep image/multimodal model, neural spatial analysis, or direct evaluation/resource/review of deep-learning systems.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://arxiv.org/abs/2502.08916v1"
+      "scope_rationale": "Evaluates multimodal agents for diagnostic decision-making from histopathology data.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Ghezloo_PathFinder_A_Multi-Modal_Multi-Agent_System_for_Medical_Diagnostic_Decision-Making_Applied_ICCV_2025_paper.html"
     },
     {
       "title": "PS3: A Multimodal Transformer Integrating Pathology Reports with Histology Images and Biological Pathways for Cancer Survival Prediction",
@@ -13504,18 +13502,6 @@
       "source_url": "https://arxiv.org/pdf/2512.14796"
     },
     {
-      "title": "IMILIA: interpretable multiple instance learning for inflammation prediction in IBD from H&E whole slide images",
-      "title_sha256": "74f4597a345bd59c19a7f286e71dd5d97319e252988cd81934836a263a6b7cbc",
-      "paper_urls": [
-        "https://arxiv.org/abs/2512.13440v1"
-      ],
-      "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://arxiv.org/abs/2512.13440v1"
-    },
-    {
       "title": "PathBench-MIL: A Comprehensive AutoML and Benchmarking Framework for Multiple Instance Learning in Histopathology",
       "title_sha256": "fef847271b6d0af9e3aa787ea540502fa13c66010edd22f0fd95511c80aeb737",
       "paper_urls": [
@@ -14338,6 +14324,72 @@
       "scope_rationale": "Abstract explicitly connects the dataset, benchmark or review to deep-learning methods.",
       "evidence_basis": "abstract_supporting_role",
       "source_url": "https://doi.org/10.1590/scielopreprints.13888"
+    },
+    {
+      "title": "Domain-adaptive semi-supervised learning for efficient rare pathological lesion detection with minimal annotation",
+      "title_sha256": "87bb704561767a53cd2e63428b10889e2bd09735098d63ea049c2b1a14351228",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41746-025-02160-6"
+      ],
+      "relation": "research",
+      "scope_rationale": "Evaluates semisupervised YOLO and residual CycleGAN domain adaptation for rare lesions in kidney biopsy histology across hospitals and scanner types.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41276625/"
+    },
+    {
+      "title": "S⁴R: Separated Self-Supervised Spectral Regression for Hyperspectral Histopathology Image Diagnosis",
+      "title_sha256": "2993c0a98f51a961f069c67c7ce78437b650d46020771ea58a1b98e740df45a9",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2025.3575183"
+      ],
+      "relation": "research",
+      "scope_rationale": "Evaluates a self-supervised spectral regression approach for neural representation learning on hyperspectral histopathology images.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40471739/"
+    },
+    {
+      "title": "PointFormer: Keypoint-Guided Transformer for Simultaneous Nuclei Segmentation and Classification in Multi-Tissue Histology Images",
+      "title_sha256": "fdc57c3496e0b5177809aa199a6aa0d13d6cbfda503b411916e2f010197c3d3d",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2025.3565184"
+      ],
+      "relation": "research",
+      "scope_rationale": "Uses a keypoint-guided transformer to segment and classify nuclei in multi-tissue histology images.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40323744/"
+    },
+    {
+      "title": "Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology",
+      "title_sha256": "9ff1b9d73035bb70689d935f2a19ad7b78ce5f33384845900d123df211561f81",
+      "paper_urls": [
+        "https://doi.org/10.1038/s43018-025-00991-6"
+      ],
+      "relation": "research",
+      "scope_rationale": "Evaluates a GPT-4 tool-using oncology system that invokes histopathology vision transformers for biomarker prediction in simulated clinical cases.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40481323/"
+    },
+    {
+      "title": "DGHFA: Dynamic Gradient and Hierarchical Feature Alignment for Robust Distillation of Medical VLMs",
+      "title_sha256": "ab290f7838f30d651abbef8c6b311cd85b6b21822b137b2b05321a1ba1536e94",
+      "paper_urls": [
+        "https://doi.org/10.1007/978-3-032-04978-0_14"
+      ],
+      "relation": "research",
+      "scope_rationale": "Distills robust medical vision-language models through dynamic gradient calibration and hierarchy-aware feature alignment evaluated on pathology and radiography.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://link.springer.com/chapter/10.1007/978-3-032-04978-0_14"
+    },
+    {
+      "title": "A co-evolving agentic AI system for medical imaging analysis",
+      "title_sha256": "3dc12a9e63a24b971d9f108bd680a60d43d7ebee49097e3392f445a296553d1d",
+      "paper_urls": [
+        "https://arxiv.org/abs/2509.20279"
+      ],
+      "relation": "research",
+      "scope_rationale": "TissueLab evaluates an agent that selects neural image analysis tools on histology and spatial omics and learns from pathologist feedback.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2509.20279"
     }
   ]
 }
