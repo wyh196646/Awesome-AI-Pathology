@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-05",
+  "cutoff_utc": "2026-12-03",
+  "primary_collectors": {
+    "arxiv_atom": {
+      "status": "failed",
+      "since": "2026-10-18",
+      "until": "2026-12-03",
+      "retrieved_unique": 0,
+      "candidates": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "partial_candidates_preserved": true
+    },
+    "arxiv_html_pathology": null,
+    "arxiv_html_spatial_single_cell": null,
+    "biorxiv": {
+      "status": "complete",
+      "since": "2026-10-18",
+      "until": "2026-12-03",
+      "retrieved_unique": 10417,
+      "candidates": 1834
+    },
+    "medrxiv": {
+      "status": "complete",
+      "since": "2026-10-18",
+      "until": "2026-12-03",
+      "retrieved_unique": 2769,
+      "candidates": 274
+    }
+  },
+  "additional_collectors": {
+    "europepmc_preprints": {
+      "status": "complete",
+      "since": "2026-11-15",
+      "until": "2026-12-03",
+      "date_field": "updated",
+      "retrieved_unique": 1801,
+      "candidates": 1266,
+      "errors": [],
+      "coverage": "Indexed preprints matching the recorded title/abstract queries. Index coverage and original server coverage are distinct."
+    },
+    "research_square_checks": [
+      {
+        "doi": "10.21203/rs.3.rs-11591396/v1",
+        "source_url": "https://www.researchsquare.com/article/rs-11591396/v1",
+        "title": "Deep learning-based detection of suspicious urothelial cells in unstained urine sediment microscopy for bladder cancer triage",
+        "first_posted": "2026-11-30",
+        "formal_doi": null,
+        "accepted_without_formal_link": false,
+        "status": "preprint_no_formal_link",
+        "submission_journal": "Scientific Reports"
+      },
+      {
+        "doi": "10.21203/rs.3.rs-10103815/v1",
+        "source_url": "https://www.researchsquare.com/article/rs-10103815/v1",
+        "title": "Artefact-Aware Semantic Segmentation for False Positive Reduction in Pap Smear Images",
+        "first_posted": "2026-12-02",
+        "formal_doi": null,
+        "accepted_without_formal_link": false,
+        "status": "preprint_no_formal_link",
+        "submission_journal": "Signal, Image and Video Processing"
+      },
+      {
+        "doi": "10.21203/rs.3.rs-11839172/v1",
+        "source_url": "https://www.researchsquare.com/article/rs-11839172/v1",
+        "title": "Generalizable representations of hematologic morphology through large-scale cell-centric pretraining",
+        "first_posted": "2026-11-30",
+        "formal_doi": null,
+        "accepted_without_formal_link": false,
+        "status": "preprint_no_formal_link",
+        "submission_journal": "Leukemia"
+      },
+      {
+        "doi": "10.21203/rs.3.rs-11799087/v1",
+        "source_url": "https://www.researchsquare.com/article/rs-11799087/v1",
+        "title": "Benchmarking Medical Vision-Language and Foundation Models: A Systematic Mapping of Datasets, Tasks, Evaluation Metrics, Grounding, and Clinical Reliability",
+        "first_posted": "2026-12-02",
+        "formal_doi": null,
+        "accepted_without_formal_link": false,
+        "status": "preprint_no_formal_link",
+        "submission_journal": "Artificial Intelligence Review"
+      }
+    ]
+  },
+  "sentinels": {
+    "PathCowork_2610.39441": {
+      "found_via": "official_arxiv_domain_search",
+      "status": "verified_in_collection"
+    },
+    "Fuji_10.21203/rs.3.rs-9949149/v1": {
+      "doi": "10.21203/rs.3.rs-9949149/v1",
+      "source_url": "https://www.researchsquare.com/article/rs-9949149/v1",
+      "title": "Genome-scale molecular profiling from routine histopathology with a multimodal pathology foundation model",
+      "first_posted": "2026-08-06",
+      "formal_doi": null,
+      "accepted_without_formal_link": false,
+      "status": "preprint_no_formal_link",
+      "submission_journal": "Nature Portfolio"
+    },
+    "SSRN_BRIGHT_10.2139/ssrn.6506743": {
+      "found_via": "official_ssrn_domain_search",
+      "status": "verified_deduped_with_arxiv"
+    }
+  },
+  "official_domain_cross_checks": [
+    {
+      "domain": "researchsquare.com",
+      "query": "\"pathology foundation model\" OR \"computational pathology\" OR \"whole slide\" 2026",
+      "status": "checked"
+    },
+    {
+      "domain": "papers.ssrn.com",
+      "query": "\"pathology foundation model\" OR \"histopathology\" \"deep learning\" 2026; \"6506743\" OR \"BRIGHT\" pathology foundation model",
+      "status": "checked_bright_hit"
+    },
+    {
+      "domain": "preprints.org",
+      "query": "\"histopathology\" OR \"whole slide\" OR \"spatial transcriptomics\" \"deep learning\" 2026",
+      "status": "checked"
+    },
+    {
+      "domain": "techrxiv.org",
+      "query": "\"histopathology\" OR \"whole slide\" OR \"computational pathology\" 2026",
+      "status": "checked_176773877_already_in_collection"
+    },
+    {
+      "domain": "authorea.com",
+      "query": "\"histopathology\" OR \"whole slide\" OR \"spatial transcriptomics\" 2026",
+      "status": "no_hit_recorded_boundary"
+    },
+    {
+      "domain": "osf.io",
+      "query": "\"histopathology\" OR \"whole slide\" OR \"computational pathology\" preprint 2026",
+      "status": "checked_non_paper_projects_excluded"
+    },
+    {
+      "domain": "scienceopen.com",
+      "query": "\"histopathology\" OR \"whole slide\" OR \"spatial transcriptomics\" preprint 2026",
+      "status": "search_summary_error_recorded_boundary"
+    }
+  ],
+  "pending_publication_check": {
+    "doi": "10.1109/TPAMI.2026.3743436",
+    "source": "https://api.crossref.org/works/10.1109/TPAMI.2026.3743436",
+    "result": "volume=null, issue=null (2026 Early Access unchanged)"
+  }
+}

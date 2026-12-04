@@ -24,7 +24,7 @@ See the [verified journal policy](config/journal-policy.json).
 
 ## Highlights
 
-- 📚 4,308 curated publication entries in computational pathology and tissue omics
+- 📚 4,359 curated publication entries in computational pathology and tissue omics
 - 🧠 Foundation models, WSI analysis, VLMs, agents, and spatial omics
 - 🏛️ Top conferences and journals: CVPR, ICCV, NeurIPS, ICML, ICLR, MICCAI, MIDL, Nature, Cell, Lancet, IEEE TPAMI, IEEE TMI, MedIA
 - 📊 Year-by-year and venue-by-venue paper tracking
@@ -121,7 +121,7 @@ Earlier years remain on this page.
 
 # 2026
 
-**1,975 publications** · [Browse the complete 2026 list](papers/2026.md)
+**2,026 publications** · [Browse the complete 2026 list](papers/2026.md)
 
 - [Nature](papers/2026.md#nature) (3)
 - [Nature Medicine](papers/2026.md#nature-medicine) (6)
@@ -189,9 +189,9 @@ Earlier years remain on this page.
 - [ECCV 2026](papers/2026.md#eccv-2026) (20)
 - [IJCAI 2026](papers/2026.md#ijcai-2026) (7)
 - [WACV 2026](papers/2026.md#wacv-2026) (13)
-- [arXiv](papers/2026.md#arxiv) (633)
-- [bioRxiv](papers/2026.md#biorxiv) (283)
-- [medRxiv](papers/2026.md#medrxiv) (89)
+- [arXiv](papers/2026.md#arxiv) (661)
+- [bioRxiv](papers/2026.md#biorxiv) (301)
+- [medRxiv](papers/2026.md#medrxiv) (90)
 - [TechRxiv](papers/2026.md#techrxiv) (1)
 - [BMVC 2026](papers/2026.md#bmvc-2026) (1)
 - [ISBI 2026](papers/2026.md#isbi-2026) (11)
@@ -201,7 +201,7 @@ Earlier years remain on this page.
 - [CBMS 2026](papers/2026.md#cbms-2026) (1)
 - [ICETCI 2026](papers/2026.md#icetci-2026) (1)
 - [ICIP 2026](papers/2026.md#icip-2026) (1)
-- [Research Square](papers/2026.md#research-square) (66)
+- [Research Square](papers/2026.md#research-square) (70)
 - [Preprints.org](papers/2026.md#preprintsorg) (12)
 - [ScienceOpen Preprints](papers/2026.md#scienceopen-preprints) (2)
 - [SSRN](papers/2026.md#ssrn) (5)

@@ -1,0 +1,1629 @@
+{
+  "audit": "2026-12-05.json",
+  "decisions": [
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.10.15.759369",
+      "title": "BiNVaST: niche boundary-preserving and synthetic data-guided variational autoencoders for concordant inference across high-resolution spatial transcriptomic platforms",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.10.15.759369v2",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.10.15.759369v2"
+      ],
+      "action": "revision_update",
+      "reason": "Updated existing bioRxiv preprint to v2 (posted 2026-11-30); first-posted year 2026 unchanged.",
+      "publication_year": 2026
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.01.763494",
+      "title": "Layer-Weighted Source-Anchored Transfer Learning for Multi-Omics Survival Prediction and Risk Stratification in Younger Breast Cancer Patients",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.01.763494v2",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.01.763494v2"
+      ],
+      "action": "revision_update",
+      "reason": "Updated existing bioRxiv preprint to v2 (posted 2026-11-22); first-posted year 2026 unchanged.",
+      "publication_year": 2026
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.00064",
+      "title": "OpenMidnight: Closing the Performance Gap Between Open and Proprietary Pathology Foundation Models",
+      "paper_url": "https://arxiv.org/abs/2611.00064v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.00064v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Replicates and refines the Midnight pathology foundation model using DINOv2 initialization on ~12,000 TCGA WSIs and evaluates across 20 THUNDER classification and segmentation benchmarks.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-10-13"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.26794",
+      "title": "Beyond Final Answers: Interpretable Tumor Immune Microenvironment Reasoning from H&amp;E and mIF",
+      "paper_url": "https://arxiv.org/abs/2611.26794v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.26794v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Introduces HERMES (4B), an R1-style multimodal LLM with process-reward supervision for step-level tumor immune microenvironment reasoning over paired H&E and mIF images.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-19"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.27143",
+      "title": "GaLF-ST: Gaussian Latent Fields for Spatial Transcriptomics Reconstruction",
+      "paper_url": "https://arxiv.org/abs/2611.27143v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.27143v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes GaLF-ST, combining learnable anisotropic Gaussian latent fields with a shared nonlinear neural decoder for spatial transcriptomics gene expression reconstruction.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-20"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.28154",
+      "title": "Beyond Fidelity: Evaluating Synthetic Medical Imaging Data",
+      "paper_url": "https://arxiv.org/abs/2611.28154v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.28154v1"
+      ],
+      "action": "add_preprint",
+      "relation": "supporting_resource",
+      "reason": "Introduces the ScoreCard Toolkit evaluating synthetic medical imaging datasets including digital pathology WSI patches using deep-learning and foundation-model representations.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-19"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.28905",
+      "title": "Beyond the section plane: Robust 3D reconstruction of multiplex immunofluorescence exposes limitations of 2D spatial cell statistics",
+      "paper_url": "https://arxiv.org/abs/2611.28905v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.28905v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Reconstructs 3D tumor TMA volumes from serial multiplex immunofluorescence sections using deep dense deformable matcher RoMa v2 to link nuclei and quantify 3D cell-cell contacts.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-21"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.28986",
+      "title": "CLASP: Complementary Layer Selection and Profiling for Zero-Shot OOD Detection using Vision-Language Models",
+      "paper_url": "https://arxiv.org/abs/2611.28986v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.28986v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes CLASP for zero-shot out-of-distribution detection using layer-prompt profiling of medical vision-language models (UniMedCLIP, BioMedCLIP) evaluated on MIDOG histopathology.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-21"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.31257",
+      "title": "scOPD: Routed On-Policy Self-Distillation for LLM-Based Single-Cell Annotation",
+      "paper_url": "https://arxiv.org/abs/2611.31257v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.31257v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes scOPD, a routed on-policy self-distillation framework for LLM-based single-cell type annotation evaluated on Qwen3-8B across CellPuzzles and four disease cohorts.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-10-19"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.34999",
+      "title": "GraphPathology enables geometry-aware reconstruction of spatial transcriptomics from sparse molecular measurements",
+      "paper_url": "https://arxiv.org/abs/2611.34999v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.34999v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Introduces GraphPathology, separating graph representation learning of histological context from observation-dependent graph molecular reconstruction of spatial transcriptomics.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-03"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.35136",
+      "title": "Cross-Scale Latent Predictive Pretraining for Whole-Slide Images",
+      "paper_url": "https://arxiv.org/abs/2611.35136v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.35136v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Presents Patch-JEPA, a cross-scale latent predictive self-supervised pretraining framework mapping coarse WSI patches to frozen fine-scale latent fields across four pathology benchmarks.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-25"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.35717",
+      "title": "CRMSurv: Learning Compact and Risk-discriminative Representations for Multimodal Cancer Survival Analysis",
+      "paper_url": "https://arxiv.org/abs/2611.35717v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.35717v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes CRMSurv with reconstructability-aware WSI patch compression, dynamic risk prototype learning, and multi-branch Q-Formers with cross-attention for multimodal cancer survival prediction.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-26"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.36326",
+      "title": "Does Agreement with Clonal Fate Measure Inferred Cell Dynamics?",
+      "paper_url": "https://arxiv.org/abs/2611.36326v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.36326v1"
+      ],
+      "action": "add_preprint",
+      "relation": "supporting_resource",
+      "reason": "Benchmarks 18 single-cell dynamics inference methods including flow matching and neural differential equations on lineage-traced clonal fate datasets against a calibrated random-walk baseline.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-26"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.36553",
+      "title": "From a Billion Poses to One: Global Registration of 2D Histology to MRI Volumes",
+      "paper_url": "https://arxiv.org/abs/2611.36553v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.36553v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Trains two cross-modal neural encoders contrastively for initialization-free 6-DoF global registration of 2D H&E and LFB histology sections to 3D MRI volumes.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-26"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.36810",
+      "title": "ESFM: Reconstructing Unbalanced Dynamics via Reduction and Extended-Space Flow Matching",
+      "paper_url": "https://arxiv.org/abs/2611.36810v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.36810v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes Extended Space Flow Matching (ESFM), a simulation-free flow-matching neural generative framework for unbalanced single-cell state and abundance dynamics.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-27"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.37044",
+      "title": "Sudoku: Understanding Spatial Organization of Tissue by Learning to Generate",
+      "paper_url": "https://arxiv.org/abs/2611.37044v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.37044v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Presents SUDOKU, a spatial transcriptomics foundation model pretrained on 49 million cells across 12 organs via spatial discrete denoising for niche retrieval, clustering, and spatial generation.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-27"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.37085",
+      "title": "Distilling Pathology Foundation Models for Mitotic Figure Classification: The Loss and Recovery of Scanner Robustness",
+      "paper_url": "https://arxiv.org/abs/2611.37085v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.37085v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Distills four LoRA-adapted pathology foundation models (including Virchow2 and H-optimus-0) into ResNet-18 and ConvNeXt-T students and repairs cross-scanner mitotic classification robustness on MIDOG++.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-27"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.37768",
+      "title": "Staged Contrastive Pretraining of Heterogeneous Pathology Cohorts: Aligning H&amp;E with IHC, Transcriptomics, and Proteomics",
+      "paper_url": "https://arxiv.org/abs/2611.37768v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.37768v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Presents a staged multimodal contrastive self-supervised pretraining framework aligning H&E with IHC, transcriptomics, and proteomics across ACROBAT, TCGA-BRCA, and CPTAC-BRCA using presence-masked loss.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-27"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.38045",
+      "title": "Small-lesion evidence under budgeted whole-slide acquisition: a CAMELYON17 audit with held-out centres",
+      "paper_url": "https://arxiv.org/abs/2611.38045v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.38045v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Audits learned budgeted whole-slide acquisition policy SASHA on pathology foundation-model features across 492 CAMELYON17 slides to quantify small-lesion and ITC capture loss.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-25"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.38046",
+      "title": "Auditing Liver Fibrosis Staging under Scanner Shift",
+      "paper_url": "https://arxiv.org/abs/2611.38046v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.38046v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Audits deep liver fibrosis staging under scanner shift and replicates split-induced inflation and hospital encoding across three frozen pathology foundation models on histopathology.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-25"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.38102",
+      "title": "TRITRANS: Spatial-Depth Transformer for 3D Computational Pathology",
+      "paper_url": "https://arxiv.org/abs/2611.38102v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.38102v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Introduces TRITRANS, a two-stage intra-plane and inter-depth spatial-depth Transformer built on pretrained pathology encoders for 3D computational pathology specimen diagnosis.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-27"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.38606",
+      "title": "ChromaNest: Stain-Conditioned Nested Graph Attention with Optical-Density Edge Priors for Leakage-Audited H&amp;E Histopathology Classification",
+      "paper_url": "https://arxiv.org/abs/2611.38606v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.38606v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Presents ChromaNest, a stain-conditioned nested graph transformer incorporating H&E optical-density edge priors, evaluated across six leakage-audited histopathology benchmarks.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-28"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.38715",
+      "title": "PathGeneLink: Constructing Evidence-Grounded Gene-Histomorphology Associations toward Morphology-Grounded Evaluation of Virtual Molecular Predictions",
+      "paper_url": "https://arxiv.org/abs/2611.38715v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.38715v1"
+      ],
+      "action": "add_preprint",
+      "relation": "supporting_resource",
+      "reason": "Introduces PathGeneLink, an LLM-assisted evidence-grounded pipeline constructing clinician-verified gene-expression-to-histomorphology links for morphology-grounded evaluation of virtual ST models.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-28"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.39487",
+      "title": "Guessing or Looking? Visual Evidence Tracing and Anchoring for Whole-Slide Pathology VLMs",
+      "paper_url": "https://arxiv.org/abs/2611.39487v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.39487v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes PathSleuth for visual evidence tracing across tissue patches and compressed visual slots plus evidence-anchored instruction tuning of whole-slide pathology VLMs including SlideChat.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-29"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.39556",
+      "title": "MMDA-BCST: Micro-Scale Searching Multi-Agent Data Augmentation for Biologically Consistent Spatial Transcriptomics Prediction",
+      "paper_url": "https://arxiv.org/abs/2611.39556v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.39556v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes MMDA-BCST, a multi-agent micro-scale searching data augmentation framework optimizing biologically consistent H&E-to-spatial-transcriptomics deep prediction models.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-29"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.39859",
+      "title": "One Prior, Every Encoder: Distilling Where to Look into Histopathology MIL",
+      "paper_url": "https://arxiv.org/abs/2611.39859v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.39859v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes Scout, a patch-encoder-agnostic consensus attention prior transferring lesion localization via attention knowledge distillation to WSI MIL aggregators across 15 patch encoders.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-29"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.40324",
+      "title": "PSD-GRN: Pseudotime-Enhanced Signed Directed Graph Learning for Gene Regulatory Network",
+      "paper_url": "https://arxiv.org/abs/2611.40324v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.40324v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes PSD-GRN, a pseudotime-enhanced signed directed graph neural framework using magnetic Laplacian spectral convolution for single-cell gene regulatory network inference.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.40569",
+      "title": "Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models",
+      "paper_url": "https://arxiv.org/abs/2611.40569v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.40569v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Introduces POMA, a probabilistic output-space alignment framework unifying masked likelihood objectives across pretrained biological foundation models including single-cell multi-omics.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.40601",
+      "title": "PEAR-MIL: Prototype Evidence Aggregation and Retrieval Multi-Instance Learning for Whole Slide Image Classification",
+      "paper_url": "https://arxiv.org/abs/2611.40601v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.40601v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes PEAR-MIL, jointly learning attention-guided class and background prototypes to retrieve complementary evidence tokens for WSI classification on CAMELYON16/17 and TCGA-NSCLC.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.41840",
+      "title": "ABD-TDA:Attention-Based Deep and Topological Feature Fusion for Histopathological Cancer Classification",
+      "paper_url": "https://arxiv.org/abs/2611.41840v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.41840v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes ABD-TDA, fusing pretrained Vision Transformer visual embeddings with a topological Betti-descriptor branch for histopathological cancer classification on ICIAR2018 and UT-Osteosarcoma.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.26.767862",
+      "title": "Orthogonal phenotyping from multiplex imaging across scales",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.767862v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.26.767862v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.26.767862"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Introduces scaleVAE, a hierarchical subtractive variational autoencoder for multiscale orthogonal phenotyping in multiplexed tissue imaging including PathoPlex glomerulonephritis.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.27.769702",
+      "title": "General-purpose LLMs outperform single-cell language models at cell type annotation when expected types are known",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769702v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.27.769702v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.27.769702"
+      ],
+      "action": "add_preprint",
+      "relation": "supporting_resource",
+      "reason": "Benchmarks general-purpose LLMs against embedding-based and generative single-cell language models (scLMs) for zero-shot single-cell type annotation across Cell Ontology targets.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.29.770017",
+      "title": "scPrior: a domain-specific prior boosts single-cell analysis from few labels across studies and species",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770017v2",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.29.770017v2",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.29.770017"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Introduces scPrior and scPFN, a synthetic single-cell prior for training prior-fitted neural networks that outperform single-cell foundation models and improve TabICLv2 in few-shot cell annotation.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.29.770084",
+      "title": "High-Throughput, Semi-Automated Evaluation of Interstitial Fibrosis in Cardiac Histological Sections",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770084v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.29.770084v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.29.770084"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Develops an end-to-end cardiac Masson's Trichrome histology interstitial fibrosis quantification workflow using a fine-tuned Mask R-CNN for blood vessel segmentation plus a public labeled dataset.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.28.768767",
+      "title": "TRACE integrates spatial and single-cell transcriptomics to resolve cellular composition and tissue organization",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.768767v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.28.768767v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.28.768767"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Introduces TRACE, a semi-supervised variational graph encoder with a simplex-constrained decoder integrating scRNA-seq references and spatial transcriptomics for cellular composition estimation.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.28.769829",
+      "title": "Adaptive multi-scale graph learning enhances structural resolution in spatial transcriptomics",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769829v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.28.769829v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.28.769829"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes BASGA, a boundary-aware spatial graph attention autoencoder with margin-based latent separation and cross-section links for spatial transcriptomics domain identification.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.29.769942",
+      "title": "cytoTAILOR for annotation-informed phenotyping of cyclic immunofluorescence images in Inflammatory Bowel Disease biopsies",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769942v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.29.769942v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.29.769942"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Develops cytoTAILOR, an annotation-informed cyCIF IBD biopsy phenotyping pipeline evaluating VAE and CNN learned representations against CellSighter and Nimbus across 618,547 cells.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.26.769387",
+      "title": "CARD: causal representation and continuous dynamics for generalizable cellular perturbation response prediction",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769387v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.26.769387v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.26.769387"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Introduces CARD, a generative rectified-flow model conditioned on causal regulatory representations for single-cell single-gene, dual-gene, and unseen perturbation response prediction.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.29.769941",
+      "title": "seqMAE: a sequence-based multiomics autoencoder reveals cellular transcription factor binding landscapes",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769941v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.29.769941v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.29.769941"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Introduces seqMAE, a DNA sequence-based deep multi-omics autoencoder using paired single-cell RNA and chromatin accessibility to decode cellular transcription factor binding landscapes.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.28.769826",
+      "title": "A self-evolving agentic AI system for spatial multi-omics analysis",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769826v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.28.769826v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.28.769826"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Presents ConTexture, a self-evolving LLM agentic AI system for spatial multi-omics (including Patho-DBiT and Slide-GoTags), alongside the 35-task CoAxBench benchmark.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.29.769714",
+      "title": "GPSNet: Locality-Aware Gene Queries for Scalable Subcellular Gene Spatial Pattern Classification",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769714v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.29.769714v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.29.769714"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Introduces GPSNet, an encoder-decoder transformer with KNN-restricted attention and learnable gene queries for subcellular spatial transcriptomics classification, plus the GPSBench benchmark.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.28.769723",
+      "title": "scMultiSDE: Learning stochastic developmental dynamics from unpaired multimodal single-cell data",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769723v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.28.769723v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.28.769723"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes scMultiSDE, coupling a multimodal variational autoencoder with a latent neural stochastic differential equation to learn developmental dynamics from unpaired multimodal single-cell data.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.28.769851",
+      "title": "Multi-Omics Cancer Detection and Classification using Machine Learning",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769851v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.28.769851v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.28.769851"
+      ],
+      "action": "add_preprint",
+      "relation": "supporting_resource",
+      "reason": "Benchmarks modality-specific and integrated variational autoencoders across TCGA (10,313 profiles) and external CPTAC-3/GEO cancer cohorts for multi-omics cancer classification.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.03.04.709491",
+      "title": "What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.03.04.709491v2",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.03.04.709491v2",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.04.709491"
+      ],
+      "action": "add_preprint",
+      "relation": "supporting_resource",
+      "reason": "Reviews sparse autoencoder mechanistic interpretability methods applied to biological foundation models including pathology vision transformers and single-cell foundation models.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-03-06"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.09.10.750561",
+      "title": "RamiGlyph: Self-Supervised Learning for Quantifying Continuous 3D Microglial Morphological Variation",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.09.10.750561v2",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.09.10.750561v2",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.09.10.750561"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Presents RamiGlyph, a self-supervised representation learning framework integrating topological and structural cues from unlabeled 3D microglial cell morphology reconstructions.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-09-16"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.06.03.729557",
+      "title": "STITCH: Spatial Transcriptomics Imputation via Flow Matching with Internal Learning",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.06.03.729557v2",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.06.03.729557v2",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.06.03.729557"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Presents STITCH, combining a spatial-aware graph autoencoder with optimal-transport and point-wise conditional flow matching for 2D/3D spatial transcriptomics atlas imputation.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-06-06"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770805",
+      "title": "CytoTSeg: Efficient Segmentation for Single-Cell Imaging Cytometry via Teacher-Student Learning",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770805v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.02.770805v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.02.770805"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Presents CytoTSeg, distilling a 6.6M-parameter Cellpose Cyto2 teacher into lightweight U-Net student models (1.3k–9.7k parameters) for real-time single-cell imaging cytometry segmentation.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-03"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770952",
+      "title": "Advancing gene regulatory network inference with a lightweight genomic foundation model",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770952v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.02.770952v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.02.770952"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Develops RegBench and distills AlphaGenome into lightweight genomic foundation model AlphaGemini, applied via s2fgrn for cell-type-resolved GRN inference from scATAC-seq and scRNA-seq.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-03"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.29.26369245",
+      "title": "Foundation-model cell features with multiple instance learning versus a whole-field neural network for leukemia subtyping from microscope-captured blood smear images: internal and external validation",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369245v1",
+      "verification_sources": [
+        "https://www.medrxiv.org/content/10.64898/2026.11.29.26369245v1",
+        "https://api.biorxiv.org/details/medrxiv/10.64898/2026.11.29.26369245"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Compares frozen DinoBloom cell-level foundation-model features aggregated with attention-based MIL against a whole-field DenseNet-121 neural network for leukemia subtyping from blood smear microscopy.",
+      "venue": "medRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-01"
+    },
+    {
+      "source": "europepmc_research_square",
+      "id": "10.21203/rs.3.rs-11591396/v1",
+      "title": "Deep learning-based detection of suspicious urothelial cells in unstained urine sediment microscopy for bladder cancer triage",
+      "paper_url": "https://www.researchsquare.com/article/rs-11591396/v1",
+      "verification_sources": [
+        "https://www.researchsquare.com/article/rs-11591396/v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Trains YOLO11-M with expert-in-the-loop curation to detect suspicious urothelial cells in unstained urine sediment microscopy images for bladder cancer triage.",
+      "venue": "Research Square",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "europepmc_research_square",
+      "id": "10.21203/rs.3.rs-10103815/v1",
+      "title": "Artefact-Aware Semantic Segmentation for False Positive Reduction in Pap Smear Images",
+      "paper_url": "https://www.researchsquare.com/article/rs-10103815/v1",
+      "verification_sources": [
+        "https://www.researchsquare.com/article/rs-10103815/v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Presents a staged binary-to-multiclass U-Net artefact-aware semantic segmentation framework with transfer learning to suppress false positives in Pap smear cytology images.",
+      "venue": "Research Square",
+      "publication_year": 2026,
+      "first_posted": "2026-12-02"
+    },
+    {
+      "source": "europepmc_research_square",
+      "id": "10.21203/rs.3.rs-11839172/v1",
+      "title": "Generalizable representations of hematologic morphology through large-scale cell-centric pretraining",
+      "paper_url": "https://www.researchsquare.com/article/rs-11839172/v1",
+      "verification_sources": [
+        "https://www.researchsquare.com/article/rs-11839172/v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Presents BloodCellFM, a cell-centric self-supervised foundation model pretrained on >1.5M blood and bone-marrow cell patches evaluated across 112 classification, retrieval, detection, and segmentation benchmarks.",
+      "venue": "Research Square",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "europepmc_research_square",
+      "id": "10.21203/rs.3.rs-11799087/v1",
+      "title": "Benchmarking Medical Vision-Language and Foundation Models: A Systematic Mapping of Datasets, Tasks, Evaluation Metrics, Grounding, and Clinical Reliability",
+      "paper_url": "https://www.researchsquare.com/article/rs-11799087/v1",
+      "verification_sources": [
+        "https://www.researchsquare.com/article/rs-11799087/v1"
+      ],
+      "action": "add_preprint",
+      "relation": "supporting_resource",
+      "reason": "Conducts a systematic mapping review of 1,792 studies benchmarking medical vision-language and foundation models—dominated by pathology and radiography—coding metrics, grounding, and reliability.",
+      "venue": "Research Square",
+      "publication_year": 2026,
+      "first_posted": "2026-12-02"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.05400",
+      "title": "Deep-Learning Algorithm for Indeterminate Thyroid Nodules: Comparison and Combination with Molecular Testing",
+      "paper_url": "https://arxiv.org/abs/2611.05400v1",
+      "action": "exclude_scope",
+      "reason": "Ultrasound CNN radiology study; surgical pathology used only as reference label."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.20580",
+      "title": "multiCAsp: Spatially Informed Canonical Association Analysis of Multi-Omic Data",
+      "paper_url": "https://arxiv.org/abs/2611.20580v1",
+      "action": "exclude_scope",
+      "reason": "multiCAsp is a probabilistic latent-factor EM model without deep learning."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.21975",
+      "title": "Pathology Randomization for Synthetic Priors and Zero-Shot Detection",
+      "paper_url": "https://arxiv.org/abs/2611.21975v1",
+      "action": "exclude_scope",
+      "reason": "PathoDraw is a brain MRI generative/anomaly detection model (radiology)."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.27585",
+      "title": "Leakage-Free Is Not Confounder-Free: What a Patient-Level Split Cannot Certify About a Medical Imaging Benchmark",
+      "paper_url": "https://arxiv.org/abs/2611.27585v2",
+      "action": "exclude_scope",
+      "reason": "Breast thermography benchmark confounder audit (non-pathology imaging)."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.29955",
+      "title": "When Should We Trust Medical Image Models? Evaluating Confidence Reliability under Cross-Dataset Shift",
+      "paper_url": "https://arxiv.org/abs/2611.29955v1",
+      "action": "exclude_scope",
+      "reason": "Chest X-ray confidence reliability study (radiology)."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.31108",
+      "title": "CASPER: Discovering Spatially Resolved Causal Cell-Cell Communications",
+      "paper_url": "https://arxiv.org/abs/2611.31108v1",
+      "action": "exclude_scope",
+      "reason": "CASPER is a Bayesian structural equation / GMRF model without deep learning."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.31132",
+      "title": "Genome-to-Image Translation: Reconstructing Escherichia coli Morphology from Genomic Sequences",
+      "paper_url": "https://arxiv.org/abs/2611.31132v1",
+      "action": "exclude_scope",
+      "reason": "Bacterial E. coli colony morphology generation (unrelated microbial scope)."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.31227",
+      "title": "How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling",
+      "paper_url": "https://arxiv.org/abs/2611.31227v1",
+      "action": "exclude_scope",
+      "reason": "BiPert is a linear decomposition perturbation model rather than a deep-learning method."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.32402",
+      "title": "Optimal Transport Meets t-SNE: Integrated Visualization without Batch Effects in OT-tSNE",
+      "paper_url": "https://arxiv.org/abs/2611.32402v1",
+      "action": "exclude_scope",
+      "reason": "OT-tSNE uses entropic optimal transport and t-SNE without neural networks."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.33094",
+      "title": "Bayesian Learning of Spatially Heterogeneous Causal Structure in Spatial Transcriptomics",
+      "paper_url": "https://arxiv.org/abs/2611.33094v1",
+      "action": "exclude_scope",
+      "reason": "SpaDAG is a Bayesian MCMC spatial causal DAG model without deep learning."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.33714",
+      "title": "Bayesian Latent Functional Mediation Analysis with Application to Population-Scale Single-Cell Data",
+      "paper_url": "https://arxiv.org/abs/2611.33714v1",
+      "action": "exclude_scope",
+      "reason": "Bayesian latent functional mediation model without deep learning."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.34166",
+      "title": "Cell-Type-Specific Expression Is Hard to Predict from Bulk, but It Is Still Useful",
+      "paper_url": "https://arxiv.org/abs/2611.34166v1",
+      "action": "exclude_scope",
+      "reason": "Closed-form linear deconvolution bounds and sparse Cox model without deep learning."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.34798",
+      "title": "Resolving cell states in spatial transcriptomics with SCATTER",
+      "paper_url": "https://arxiv.org/abs/2611.34798v2",
+      "action": "exclude_scope",
+      "reason": "SCATTER uses softmax/Taylor reference coupling without proposing a neural architecture."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.35935",
+      "title": "The Biophysics of Cancer-Microbe Interfaces: Current Understanding and Open Frontiers",
+      "paper_url": "https://arxiv.org/abs/2611.35935v1",
+      "action": "exclude_scope",
+      "reason": "Biophysics review of cancer-microbe active matter without substantive deep-learning focus."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.37414",
+      "title": "Transferring Dense Response Contrasts to Distinguish Unseen Perturbations",
+      "paper_url": "https://arxiv.org/abs/2611.37414v1",
+      "action": "exclude_scope",
+      "reason": "RELAY is explicitly a lightweight non-LLM kernel contrast transfer method."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.40391",
+      "title": "Ovarian cancer dissemination reveals a convergent immune ecosystem",
+      "paper_url": "https://arxiv.org/abs/2611.40391v1",
+      "action": "exclude_scope",
+      "reason": "Ovarian cancer dissemination cohort and primary-tumor MRI prediction without substantive DL pathology/omics method."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.04.14.26350865",
+      "title": "The Madrid Manic Group (MadManic) Cohort: Multi-Omics and Digital Phenotyping For the Studies of Severe Mental Disorders and Suicidality",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.04.14.26350865v2",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.27.26368904",
+      "title": "Is Twenty Plenty? Estimated Reduction in Platelet Transfusion Before Lumbar Puncture With a 20 x 10^3/uL Threshold",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26368904v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.29.26369228",
+      "title": "Associations of tau, amyloid-β, α-synuclein and TDP-43 pathologies with cholinergic basal forebrain atrophy in Alzheimer's and Lewy body disease",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369228v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.28.26368093",
+      "title": "LUMEN: Longitudinal Unified Multimodal Foundation Learning with Explainable Integration across Imaging, Wearables, and Genomics",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.28.26368093v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.04.17.26351136",
+      "title": "Multi-omic signatures of genetic mechanisms inform on type 2 diabetes biology and patient heterogeneity",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.04.17.26351136v2",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.30.26369347",
+      "title": "Resected Breast Cancer Brain Metastases and Paired Primaries: Clinicopathologic and Genomic Assessment According to Neoadjuvant Chemotherapy Response",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369347v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.29.26369222",
+      "title": "Distinct glomerular complement changes accompany proteinuria and reduced kidney function in IgA nephropathy",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369222v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.30.26369273",
+      "title": "Validation of a brief cognitive screener",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369273v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.30.26369311",
+      "title": "A 19-gene transcriptomic signature associated with immune infiltration and overall survival in triple-negative breast cancer",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369311v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.30.26369337",
+      "title": "Machine-learning inference of alternative lengthening of telomeres (ALT) from tumor sequencing defines the pan-cancer ALT landscape",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369337v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.30.26369280",
+      "title": "Sex-specific association of body composition with left ventricular geometry and function parameters beyond body mass index: Results from the NAKO-MRI study",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369280v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.27.26368971",
+      "title": "Multi-omics integration identifies a plasma biomarker panel for distinguishing benign and malignant pulmonary nodules with machine learning model development",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26368971v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.30.26369325",
+      "title": "Artificial intelligence based multi agent multimodal large language model decision support with intra-patient retrieval for patient-level colonoscopy interpretation: a retrospective two-centre evaluation",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.12.01.26369363",
+      "title": "Genital Schistosoma DNA detection and cervical abnormalities among symptomatic women in Mabalako, Democratic Republic of the Congo: a cross-sectional study",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369363v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.30.26369329",
+      "title": "Exclusion of immature granulocytes and detection of neutrophil exhaustion improves diagnostic specificity of neutrophil oxidative burst assay",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369329v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.30.26369305",
+      "title": "Tumours in their developmental context: the Central Nervous System Tumour Anatomy Database",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369305v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.12.01.26369422",
+      "title": "Influence of Clinical Photograph Evaluation on the Histopathological Diagnosis of Leprosy",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369422v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.12.01.26369388",
+      "title": "Hypoxia-OXPHOS four-gene signature and STC1 in pheochromocytoma and paraganglioma",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369388v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.12.01.26369377",
+      "title": "Screening Public Cancer CT Benchmarks for Non-Tumour Shortcuts: Prediction after Body Masking and the Limits of External Validation",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369377v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.12.01.26369379",
+      "title": "Monosomy 7 delineates a primitive acute myeloid leukemia with adverse prognosis and responsiveness to epigenetic therapy",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369379v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.12.01.26369425",
+      "title": "Histoid Leprosy: A Retrospective Study of the Clinical and Laboratory Evolution of Patients Diagnosed and Treated at a Tertiary Referral Center in the Brazilian Amazon (1990-2010)",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369425v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.12.02.26369483",
+      "title": "Differential microglial involvement in grey and white matter in frontotemporal dementia: PET, blood, clinical, and post mortem correlates",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369483v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: clinical/radiology/endoscopy/wet-lab or traditional regression/tree study without substantive DL pathology/omics contribution."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.27.769642",
+      "title": "DuckSeg: rapid, low-intervention assessment of protein recruitment after laser micro irradiation",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769642v1",
+      "action": "exclude_scope",
+      "reason": "DuckSeg uses off-the-shelf CellSAM nuclear segmentation only as routine preprocessing inside a laser microirradiation DNA-repair assay workflow."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.19.767987",
+      "title": "KiPERT predicts responses to single- and double-gene perturbations and transfers perturbation effects across cell lines",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767987v1",
+      "action": "exclude_scope",
+      "reason": "KiPERT uses biological similarity kernels, kernel regression, and optimal transport without deep learning."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.26.769553",
+      "title": "Integration of chemical structure and cellular morphology into machine learning models for virtual screening",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769553v1",
+      "action": "exclude_scope",
+      "reason": "Integrates Cell Painting clustering with supervised chemical-structure binary classifiers; no substantive deep-learning contribution."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.27.769813",
+      "title": "SampleDisco: harmonizing single-cell data across studies and modalities to reveal sample heterogeneity",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769813v1",
+      "action": "exclude_scope",
+      "reason": "SampleDisco computes multi-resolution cellular composition and reference-relative mean displacement without neural architecture."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.27.769742",
+      "title": "AnatoCoRe: A Geometry-Aware Framework for Cell-Population Correspondence and Gene Repositioning Across Tissue States",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769742v1",
+      "action": "exclude_scope",
+      "reason": "AnatoCoRe is a geometry-aware distributional similarity and statistical repositioning framework without deep learning."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.29.769963",
+      "title": "Memory-guided soft clustering for efficient single-cell integrationwith HarmonyEMA",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769963v1",
+      "action": "exclude_scope",
+      "reason": "HarmonyEMA adapts exponential moving average mini-batch soft clustering for Harmony without deep learning."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.24.769075",
+      "title": "Multi-level Prediction and Landscape Characterization of Human γδ T Cells Across Single-Cell and Spatial Transcriptomic Atlases",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769075v1",
+      "action": "exclude_scope",
+      "reason": "gdTProfiler uses a joint classifier and consensus NMF without an established deep-learning contribution."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.01.770668",
+      "title": "Imputing transcriptome-wide CRISPR perturbation responses from small gene panels",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770668v1",
+      "action": "exclude_scope",
+      "reason": "Uses greedy minimum-MSE gene panel selection and linear projection for perturbation imputation without deep learning."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.1101/2025.04.08.647764",
+      "title": "EasyDecon: Efficient Cell Type Mapping for High-Definition Spatial Transcriptomic Data",
+      "paper_url": "https://www.biorxiv.org/content/10.1101/2025.04.08.647764v5",
+      "action": "exclude_scope",
+      "reason": "EasyDecon uses marker enrichment and similarity-based cell-type mapping without deep learning (also v1 first-posted 2025-04-14)."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.30.769898",
+      "title": "Sampling-Calibrated Adjustment of Perturbation Effects harmonizes Perturb-Seq datasets and improves Virtual Cell models",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.769898v1",
+      "action": "exclude_scope",
+      "reason": "SCAPE is a sampling-calibrated statistical normalization method for Perturb-seq magnitudes rather than a neural model."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770721",
+      "title": "What is a cell state? A Schrödinger-inspired cell state language for foundation models of life",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770721v1",
+      "action": "exclude_scope",
+      "reason": "Conceptual/statistical paper evaluating gene-program noise and linear variance decomposition rather than proposing/evaluating a neural model."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770530",
+      "title": "A Generative Model for Synthesizing Single-Cell Proteomic Datasets for Dynamic Modeling of Cell Signaling Pathways",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770530v1",
+      "action": "exclude_scope",
+      "reason": "Generates synthetic single-cell proteomics via mechanistic ODE biochemical models and evaluates with Ridge regression and Random Forest."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770955",
+      "title": "Digital Dissection: An Interactive Web Tool for Spatial Transcriptomics Analysis",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770955v1",
+      "action": "exclude_scope",
+      "reason": "Digital Dissection is a browser-based Visium analysis GUI with standard clustering/deconvolution and only an optional external LLM chat interface."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.27.769661",
+      "title": "Self-supervised restoration of three-dimensional fluorescence images under coupled degradations",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769661v1",
+      "action": "pending_method",
+      "reason": "SSED embeds a learnable optical forward model in a generative optimization loop; abstract does not confirm a deep neural network architecture."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.29.769864",
+      "title": "Virtual phosphoproteomics systematically maps kinase signaling and therapy response across human cancers",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769864v1",
+      "action": "pending_method",
+      "reason": "SCP2000 infers pan-cancer phosphoproteomes from bulk and single-cell transcriptomes; abstract does not specify the model architecture."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.30.770131",
+      "title": "scTNT: self-supervised forecasting of single-cell state sequences for clonal fate prediction",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770131v1",
+      "action": "pending_method",
+      "reason": "scTNT is described as a self-supervised dynamical forecasting model for single-cell state sequences; abstract does not explicitly name the neural architecture."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.30.770306",
+      "title": "COMET: Inferring Cell-State Transitions and Gene Regulatory Networks from Unpaired Single-Cell Multiomics",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770306v2",
+      "action": "pending_method",
+      "reason": "COMET learns motif-constrained cell-specific GRNs via masked gene expression reconstruction; abstract does not confirm whether a deep neural architecture is used."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.01.770550",
+      "title": "Slide-wide association studies using whole-slide images and a label-free tile vocabulary",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770550v1",
+      "action": "pending_method",
+      "reason": "SlideWAS encodes WSI tiles as 3-byte strings for slide-wide association studies; abstract does not specify whether tile tokenization uses deep neural representations."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.26.769383",
+      "title": "ScPertComb: A virtual combination therapy model to bridge pharmacogenomic screens and patient single-cell ecosystems",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769383v1",
+      "action": "pending_method",
+      "reason": "ScPertComb transfers pharmacogenomic responses to patient single-cell ecosystems; abstract does not specify the underlying model architecture."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.25.769320",
+      "title": "Sparse Perturbation-guided Inference for Dynamic Reconstruction of Cyclic Regulatory Networks from Single-Cell Data",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769320v2",
+      "action": "pending_method",
+      "reason": "SPIDER combines local causal graphs with nonlinear and stochastic dynamical models for single-cell GRNs; abstract does not confirm a deep-learning architecture."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770482",
+      "title": "NEST: Spatial transcriptome reconstruction with native gene anchoring and selective graph learning",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770482v1",
+      "action": "pending_method",
+      "reason": "NEST performs spatial transcriptomics reconstruction via gene anchoring and selective graph propagation; abstract does not specify whether neural layers are used."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770936",
+      "title": "Seq2Pheno Enables Transcriptomic Phenotyping of Muscle Repair Across Regenerative Interventions and Human Trauma Injury",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770936v1",
+      "action": "pending_method",
+      "reason": "Seq2Pheno links RNA-seq to histology/IHC phenotypes with an AI/ML tool; abstract does not specify whether a deep-learning architecture is used."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11504878/v1",
+      "title": "Ocular Adaptations in the Rescued Bornean Sun Bear (Helarctos malayanus euryspilus): Gross Anatomy and Histological Characterisation of the Ocular Tunics",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11504878/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11714769/v1",
+      "title": "Umbilical Cord Mesenchymal Stem Cells Attenuate Parathyroid Ischemic Injury in Rabbits: Association with NR4A1/BCL2-Related Apoptosis",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11714769/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.193183.1",
+      "title": "Navigating Barriers for Large Scale and Multimodal Bioinformatics Data Analysis on the Cloud",
+      "paper_url": "https://doi.org/10.12688/f1000research.193183.1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11823236/v1",
+      "title": "Molecular High-Risk HPV Testing Detects Four-Fifths More Infections Than Conventional Cytology in Dakar, Senegal: A Cross-Sectional Comparison of 1029 Women",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11823236/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11760038/v1",
+      "title": "C6ORF120 Depletion Attenuates Macrophage M1-like Polarization and Inflammation in Experimental MASLD by Suppressing PI3K/AKT/mTOR Signaling",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11760038/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11494643/v1",
+      "title": "Residual Lymphovascular Invasion Across Breast Cancer Molecular Subtypes: Association With Residual High Nodal Burden After Neoadjuvant Systemic Therapy",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11494643/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202611.3071.v1",
+      "title": "<span class=\"word\">A <span class=\"word\">3D <span class=\"word\"><span class=\"changedDisabled\">Bioprinted <span class=\"word\"><span class=\"changedDisabled\">Model <span class=\"word\">of <span class=\"word\"><span class=\"changedDisabled\">Colorectal <span class=\"word\"><span class=\"changedDisabled\">Cancer <span class=\"word\"><span class=\"changedDisabled\">Brain <span class=\"word\"><span class=\"changedDisabled\">Metastasis – <span class=\"word\"><span class=\"changedDisabled\">Histomorphological <span class=\"word\"><span class=\"changedDisabled\">Characterization <span class=\"word\">and <span class=\"word\"><span class=\"changedDisabled\">Evaluation <span class=\"word\">of <span class=\"word\"><span class=\"changedDisabled\">Electroporation <span class=\"word\"><span class=\"changedDisabled\">Responses",
+      "paper_url": "https://doi.org/10.20944/preprints202611.3071.v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11637929/v1",
+      "title": "Avena Sativa derived Avenanthramide (AVN) and β-Glucan (BG) Induce Distinct Cellular and Molecular Responses to Enhance Wound Healing",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11637929/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11836730/v1",
+      "title": "Earthworm-Mediated Biotransformation of Textile Sludge: Chemical Characterization and Integrated BiomarkerAssessment",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11836730/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11823062/v1",
+      "title": "Behavioural, histopathological, and survival responses of the freshwater oligochaete Tubifex tubifex to acute triclocarban exposure",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11823062/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202612.0016.v1",
+      "title": "Ascites Reprograms Mesothelial Cells to Create a Metastatic Niche in Ovarian Cancer",
+      "paper_url": "https://doi.org/10.20944/preprints202612.0016.v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202612.0055.v1",
+      "title": "Chemoresistance of Serous Ovarian Carcinoma: Diagnostic Approach and Targeted Intervention",
+      "paper_url": "https://doi.org/10.20944/preprints202612.0055.v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11464224/v1",
+      "title": "Fatty Acid Metabolic Reprogramming Driven by CPT1A Fuels Hepatocellular Carcinoma Progression: Bufalin Suppresses Malignant Behavior by Targeting CPT1A",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11464224/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11770467/v1",
+      "title": "Through the Haze- Secondary Vitreoretinal Lymphoma revealing an Occult Testicular Lymphoma",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11770467/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11706840/v1",
+      "title": "The role of [68Ga]Ga-PSMA PET/CT parameters in identifying clinically significant prostate cancer",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11706840/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202611.3066.v1",
+      "title": "When Five Negative Nodes No Longer Qualify for pN0: Staging-Version Discordance in HPV-Associated Oropharyngeal Carcinoma",
+      "paper_url": "https://doi.org/10.20944/preprints202611.3066.v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11750062/v1",
+      "title": "Induced neuronal eIF5A hypusination promotes glial activation and neuroinflammatory signatures in a transgenic mouse model of TDP-43 proteinopathy",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11750062/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11633504/v1",
+      "title": "Apparent Diffusion Coefficient (ADC) Mapping for Characterization of Pediatric Posterior Fossa Tumors: Comparison with Adjacent Normal Tissue",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11633504/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202611.2964.v1",
+      "title": "Multimodal Management of Pediatric Choroidal Plexus Carcinomas: A Single-Center Retrospective Cohort Study and Prognostic Factor Analysis",
+      "paper_url": "https://doi.org/10.20944/preprints202611.2964.v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11651135/v1",
+      "title": "Lung epithelial IRF3 remotely mobilizes bone marrow neutrophils through CXCL1 to drive severe bacterial pneumonia",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11651135/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202612.0027.v1",
+      "title": "A Biophysical Derivation of the Global Pathology Index (<em>0.80</em>): Scaling Cumulative Low-PPM Nitrous Oxide Exposure to Proteomic and Cellular Scaffold Collapse",
+      "paper_url": "https://doi.org/10.20944/preprints202612.0027.v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11675279/v1",
+      "title": "Silent Spread: Olfactory Bulb α-Synuclein Seeding Drives Persistent Pathology and Region-Specific Neuroinflammation Without Functional Decline",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11675279/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11815659/v1",
+      "title": "Ependymal cells as therapeutic targets for the periventricular surface-in gradient of myelinated axon loss in progressive multiple sclerosis",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11815659/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11436163/v1",
+      "title": "CSF Aβ38 tracks brain clearance in advanced amyloid pathology of Alzheimer’s disease",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11436163/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11897402/v1",
+      "title": "Hybrid Medical Image Classification Using Local 3-bit Binary Patterns and Deep Feature Fusion",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11897402/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202611.3140.v1",
+      "title": "Artiﬁcial Intelligence in Magnetic Resonance Imaging Systems: Accelerated Reconstruction, Motion Correction, Workﬂow and Safety",
+      "paper_url": "https://doi.org/10.20944/preprints202611.3140.v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11007992/v1",
+      "title": "CSD-Spine: anatomy-focused spectral-edge processing and confound-suppressed deep learning for scoliosis and spondylolisthesis classification on Jordanian radiographs",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11007992/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11916347/v1",
+      "title": "Spectral Harmonic Routing: A MechanisticInterpretability Framework for Tracing AcousticBiomarkers in Vision Transformers",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11916347/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11814519/v1",
+      "title": "Robust Long-Term Prediction of Preserved Renal Function in CAKUT Using an Amniotic Fluid Proteomic Signature",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11814519/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11003178/v1",
+      "title": "Cardiomyocyte identity crisis, not rejuvenation: a multi-scale atlas of incomplete dedifferentiation and intercellular communication rewiring in the infarcted human heart",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11003178/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11779325/v1",
+      "title": "Integrated analysis of single-cell and bulk transcriptomics reveals the prognostic value and underlying mechanisms of nerve-cancer cross-talk-related genes in oral squamous cell carcinoma",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11779325/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11601467/v1",
+      "title": "Non-additive molecular programs define comorbid opioid use disorder and depression across human cortical cell types",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11601467/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11723260/v1",
+      "title": "Integrative single-cell and bulk transcriptomic analysis identifies an AR-driven metabolic signature for breast cancer liver metastasis",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11723260/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11419998/v1",
+      "title": "A T-cell-centric prognostic signature linking genetic susceptibility to tumor biomechanics and ECM remodeling in head and neck squamous cell carcinoma",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11419998/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11805490/v1",
+      "title": "A MAPK-high pheochromocytoma state links stromal COL4A1-ITGB1 signaling to an aggressive tumor-cell program",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11805490/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11774148/v1",
+      "title": "Integrating multi-omics with machine learning reveals stromal– epithelial crosstalk in ovarian cancer peritoneal metastasis, defines a dissemination-associated prognostic score and nominates OLFML3 as a metastatic target",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11774148/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202611.3104.v1",
+      "title": "One Gene, Many Products: From Molecular Evidence to Clinical Interpretation at Long Noncoding RNA Loci",
+      "paper_url": "https://doi.org/10.20944/preprints202611.3104.v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11642295/v1",
+      "title": "Amino-acid metabolic reprogramming in pancreatic ductal adenocarcinoma: from tumour microenvironment ecology to circulating biomarker translation",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11642295/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11506756/v1",
+      "title": "AML-GraphRx: graph-informed discovery of a reproducible pathway expression contrast in acute myeloid leukemia",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11506756/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11415207/v1",
+      "title": "Spatially resolved AP-SMALDI mass spectrometry imaging of bioadsorption-related molecular features on bovine enamel and dentin: a feasibility study",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11415207/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11346887/v1",
+      "title": "Fractional-Order Modeling of Tumor-Immune-Tissue Dynamics Using theAtangana-Baleanu Operator and Sumudu Transform",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11346887/v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202611.3173.v1",
+      "title": "Beyond the Signal: Molecular Morphology and Cancer Nanodiagnostics in Honour of Maria Gazouli",
+      "paper_url": "https://doi.org/10.20944/preprints202611.3173.v1",
+      "action": "exclude_scope",
+      "reason": "Full-abstract review: wet-lab/clinical/radiology/audio/toxicology/bulk-omics/ODE/narrative piece lacking direct DL computational pathology, cell-imaging, or spatial/single-cell contribution."
+    }
+  ]
+}
