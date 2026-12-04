@@ -12,7 +12,7 @@
       "last_successful_until": "2026-11-01"
     }
   },
-  "last_audit": "docs/updates/2026-11-30.json",
+  "last_audit": "docs/updates/2026-12-05.json",
   "pending_publication_checks": [
     {
       "arxiv_id": "2610.07694",
@@ -20,7 +20,7 @@
       "current_year": 2026,
       "publisher_url": "https://ieeexplore.ieee.org/document/11735099/",
       "reason": "2026 TPAMI DOI verified; volume/issue pending. Recheck publisher assignment.",
-      "last_checked": "2026-11-02"
+      "last_checked": "2026-12-05"
     }
   ],
   "pending_metadata_checks": [
@@ -428,6 +428,78 @@
       "action": "pending_method",
       "reason": "The abstract describes a relevant harmonized atlas, but does not establish a neural method or a direct deep-learning evaluation role.",
       "last_checked": "2026-11-30"
+    },
+    {
+      "id": "10.64898/2026.11.27.769661",
+      "source": "biorxiv",
+      "title": "Self-supervised restoration of three-dimensional fluorescence images under coupled degradations",
+      "action": "pending_method",
+      "reason": "SSED embeds a learnable optical forward model in a generative optimization loop; abstract does not confirm a deep neural network architecture.",
+      "last_checked": "2026-12-05"
+    },
+    {
+      "id": "10.64898/2026.11.29.769864",
+      "source": "biorxiv",
+      "title": "Virtual phosphoproteomics systematically maps kinase signaling and therapy response across human cancers",
+      "action": "pending_method",
+      "reason": "SCP2000 infers pan-cancer phosphoproteomes from bulk and single-cell transcriptomes; abstract does not specify the model architecture.",
+      "last_checked": "2026-12-05"
+    },
+    {
+      "id": "10.64898/2026.11.30.770131",
+      "source": "biorxiv",
+      "title": "scTNT: self-supervised forecasting of single-cell state sequences for clonal fate prediction",
+      "action": "pending_method",
+      "reason": "scTNT is described as a self-supervised dynamical forecasting model for single-cell state sequences; abstract does not explicitly name the neural architecture.",
+      "last_checked": "2026-12-05"
+    },
+    {
+      "id": "10.64898/2026.11.30.770306",
+      "source": "biorxiv",
+      "title": "COMET: Inferring Cell-State Transitions and Gene Regulatory Networks from Unpaired Single-Cell Multiomics",
+      "action": "pending_method",
+      "reason": "COMET learns motif-constrained cell-specific GRNs via masked gene expression reconstruction; abstract does not confirm whether a deep neural architecture is used.",
+      "last_checked": "2026-12-05"
+    },
+    {
+      "id": "10.64898/2026.12.01.770550",
+      "source": "biorxiv",
+      "title": "Slide-wide association studies using whole-slide images and a label-free tile vocabulary",
+      "action": "pending_method",
+      "reason": "SlideWAS encodes WSI tiles as 3-byte strings for slide-wide association studies; abstract does not specify whether tile tokenization uses deep neural representations.",
+      "last_checked": "2026-12-05"
+    },
+    {
+      "id": "10.64898/2026.11.26.769383",
+      "source": "biorxiv",
+      "title": "ScPertComb: A virtual combination therapy model to bridge pharmacogenomic screens and patient single-cell ecosystems",
+      "action": "pending_method",
+      "reason": "ScPertComb transfers pharmacogenomic responses to patient single-cell ecosystems; abstract does not specify the underlying model architecture.",
+      "last_checked": "2026-12-05"
+    },
+    {
+      "id": "10.64898/2026.11.25.769320",
+      "source": "biorxiv",
+      "title": "Sparse Perturbation-guided Inference for Dynamic Reconstruction of Cyclic Regulatory Networks from Single-Cell Data",
+      "action": "pending_method",
+      "reason": "SPIDER combines local causal graphs with nonlinear and stochastic dynamical models for single-cell GRNs; abstract does not confirm a deep-learning architecture.",
+      "last_checked": "2026-12-05"
+    },
+    {
+      "id": "10.64898/2026.12.02.770482",
+      "source": "biorxiv",
+      "title": "NEST: Spatial transcriptome reconstruction with native gene anchoring and selective graph learning",
+      "action": "pending_method",
+      "reason": "NEST performs spatial transcriptomics reconstruction via gene anchoring and selective graph propagation; abstract does not specify whether neural layers are used.",
+      "last_checked": "2026-12-05"
+    },
+    {
+      "id": "10.64898/2026.12.02.770936",
+      "source": "biorxiv",
+      "title": "Seq2Pheno Enables Transcriptomic Phenotyping of Muscle Repair Across Regenerative Interventions and Human Trauma Injury",
+      "action": "pending_method",
+      "reason": "Seq2Pheno links RNA-seq to histology/IHC phenotypes with an AI/ML tool; abstract does not specify whether a deep-learning architecture is used.",
+      "last_checked": "2026-12-05"
     }
   ],
   "pending_acceptance_checks": [
@@ -474,8 +546,8 @@
   ],
   "pending_recall_review": {
     "scope_revision": "2026-11-02",
-    "retrieval_cutoff_utc": "2026-11-29",
-    "pending_item_level_review": 3241,
+    "retrieval_cutoff_utc": "2026-12-03",
+    "pending_item_level_review": 3476,
     "files": [
       "docs/updates/2026-11-30-pending-01.json",
       "docs/updates/2026-11-30-pending-02.json",
@@ -490,13 +562,14 @@
       "docs/updates/2026-11-30-pending-11.json",
       "docs/updates/2026-11-30-pending-12.json",
       "docs/updates/2026-11-30-pending-13.json",
-      "docs/updates/2026-11-30-pending-14.json"
+      "docs/updates/2026-11-30-pending-14.json",
+      "docs/updates/2026-12-05-pending.json"
     ],
-    "arxiv_revision_coverage": "atom_batches_completed_after_retry_official_HTML_gap_and_partial_review",
+    "arxiv_revision_coverage": "atom_http_429_official_html_2_batches_supplement_partial_review",
     "checkpoint_rule": "Recover pending records and complete the relevant source interval review before advancing that source checkpoint.",
-    "latest_batch": "docs/updates/2026-11-30.json",
-    "pending_total": 3477,
-    "biorxiv_interval_coverage": "complete_date_pages_review_pending"
+    "latest_batch": "docs/updates/2026-12-05.json",
+    "pending_total": 3712,
+    "biorxiv_interval_coverage": "complete_373_pages_2026-10-18_to_2026-12-03_review_pending"
   },
   "pending_conference_checks": [
     {
@@ -520,10 +593,10 @@
     "europepmc_preprints": {
       "last_successful_until": null,
       "bootstrap_since": "2023-01-01",
-      "last_retrieval_until": "2026-11-29",
+      "last_retrieval_until": "2026-12-03",
       "retrieval_status": "complete",
       "review_status": "partial",
-      "pending_index_candidates": 25843,
+      "pending_index_candidates": 27012,
       "pending_files": [
         "docs/updates/2026-11-30-additional-queue-01.json",
         "docs/updates/2026-11-30-additional-queue-02.json",
@@ -533,11 +606,11 @@
         "docs/updates/2026-11-30-additional-queue-06.json"
       ],
       "pending_external_records": "docs/updates/2026-11-30-external-pending.json",
-      "official_domain_leads": "docs/updates/2026-11-30-queries.json",
+      "official_domain_leads": "docs/updates/2026-12-05-queries.json",
       "checkpoint_rule": "Finish source review and publish before advancing. Retrieve recent updates independently while preserving the historical queue.",
       "pending_manifest_format": "consolidated_snapshot",
       "pending_snapshot_date": "2026-11-30",
-      "latest_delta": "docs/updates/2026-11-30-additional-pending.json"
+      "latest_delta": "docs/updates/2026-12-05-additional-pending.json"
     }
   }
 }
