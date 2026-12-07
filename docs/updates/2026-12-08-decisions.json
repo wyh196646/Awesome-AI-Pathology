@@ -1,0 +1,608 @@
+{
+  "audit": "2026-12-08.json",
+  "excluded_scope_counts": {
+    "arxiv_reviewed_excluded": 59,
+    "medrxiv_reviewed_excluded": 39,
+    "biorxiv_reviewed_excluded": 60,
+    "europepmc_reviewed_excluded": 43
+  },
+  "decisions": [
+    {
+      "source": "arxiv",
+      "id": "2609.29523",
+      "paper_url": "https://arxiv.org/abs/2609.29523v2",
+      "action": "revision_update",
+      "reason": "Updated existing arXiv preprint to v2 (posted 2026-12-01) and added verified project link; first-posted date 2026-08-25 unchanged.",
+      "publication_year": 2026
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.22519",
+      "paper_url": "https://arxiv.org/abs/2610.22519v2",
+      "action": "revision_update",
+      "reason": "Updated existing arXiv preprint to v2 (posted 2026-11-30); first-posted date 2026-10-15 unchanged.",
+      "publication_year": 2026
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.24366",
+      "paper_url": "https://arxiv.org/abs/2611.24366v2",
+      "action": "revision_update",
+      "reason": "Updated existing arXiv preprint to v2 (posted 2026-11-30) and added verified code link; first-posted date 2026-11-18 unchanged.",
+      "publication_year": 2026
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.18729",
+      "paper_url": "https://arxiv.org/abs/2611.18729v4",
+      "action": "revision_update",
+      "reason": "Updated existing arXiv preprint to v4 (posted 2026-11-29); first-posted date 2026-11-10 unchanged.",
+      "publication_year": 2026
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.31451",
+      "paper_url": "https://arxiv.org/abs/2611.31451v2",
+      "action": "revision_update",
+      "reason": "Updated existing arXiv preprint to v2 (posted 2026-11-27); first-posted date 2026-11-23 unchanged.",
+      "publication_year": 2026
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.08.20.745848",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.08.20.745848v3",
+      "action": "revision_update",
+      "reason": "Updated existing bioRxiv preprint to v3 (posted 2026-12-04) with revised official v3 title and synchronized evidence table.",
+      "publication_year": 2026
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.04.21.717342",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.04.21.717342v2",
+      "action": "revision_update",
+      "reason": "Updated existing bioRxiv preprint to v2 (posted 2026-12-04); first-posted date 2026-04-24 unchanged.",
+      "publication_year": 2026
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.03.763968",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.03.763968v5",
+      "action": "revision_update",
+      "reason": "Updated existing bioRxiv preprint to v5 (posted 2026-12-06); first-posted date 2026-11-04 unchanged.",
+      "publication_year": 2026
+    },
+    {
+      "source": "arxiv",
+      "id": "2603.19802",
+      "title": "μClass: Object-aware Classification with Vision Foundation Models in Biomedical Imaging",
+      "paper_url": "https://arxiv.org/abs/2603.19802v3",
+      "verification_sources": [
+        "https://arxiv.org/abs/2603.19802v3"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Uses vision foundation model embeddings pooled over cell/object instance masks for semantic classification and tissue segmentation across 10 datasets including histopathology and multiplexed spatial proteomics.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-03-20"
+    },
+    {
+      "source": "arxiv",
+      "id": "2605.29429",
+      "title": "One Click per Cell Type Suffices: Training-free Group Interaction for Cell Instance Segmentation",
+      "paper_url": "https://arxiv.org/abs/2605.29429v3",
+      "verification_sources": [
+        "https://arxiv.org/abs/2605.29429v3"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Introduces Chain-of-Prompts over frozen Segment Anything (SAM) for training-free interactive cell instance segmentation evaluated on histopathology and non-H&E microscopy cohorts.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-05-28"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.36411",
+      "title": "PULSE: Single-Pass Pixel-Level Uncertainty for Medical Image-to-Image Models with a Beta Output Head",
+      "paper_url": "https://arxiv.org/abs/2611.36411v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.36411v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes a Beta-distribution neural output head for single-pass pixel-level uncertainty estimation, improving segmentation error ranking on nucleus segmentation over Bernoulli heads.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-26"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.38641",
+      "title": "FedGEM: Federated Gradient-Energy Guided Multi-metric Aggregation for Federated Few-Shot Learning",
+      "paper_url": "https://arxiv.org/abs/2611.38641v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2611.38641v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes a federated few-shot learning neural aggregation framework with gradient-based adaptive metric weighting and validates accuracy gains on whole-slide image classification.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-28"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.00451",
+      "title": "BlurQuery: Blur in Physical Pixels as an Acquisition Test for Vision Models",
+      "paper_url": "https://arxiv.org/abs/2612.00451v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.00451v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes an acquisition-stress benchmark testing pathology foundation models on 441 whole-slide images and fluorescence microscopy for physical-pixel blur robustness.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-11-30"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.01018",
+      "title": "CytoAgent: An Agentic AI System Integrating Multiple Diagnostic Tools for Pulmonary Cytology",
+      "paper_url": "https://arxiv.org/abs/2612.01018v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.01018v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Develops CytoAgent, a multi-tool LLM/VLM diagnostic reasoning system combining 27B multimodal backbones and domain tools for pulmonary cytopathology interpretation.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-01"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.01058",
+      "title": "Does Cross-Panel Pretraining Transfer Under Marker Heterogeneity? A Large-Scale Empirical Study in Clinical Flow Cytometry",
+      "paper_url": "https://arxiv.org/abs/2612.01058v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.01058v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Pretrains a neural encoder across 89,324 flow cytometry single-cell samples spanning 525 marker panels and demonstrates cross-panel zero-shot clinical transfer.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-01"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.01864",
+      "title": "PerturbAlign: Adaptive Multi-Reference Learning for Cell Perturbation Response Prediction with LLMs",
+      "paper_url": "https://arxiv.org/abs/2612.01864v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.01864v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Adapts LLM fine-tuning and Group Relative Policy Optimization (GRPO) to predict single-cell transcriptional responses to perturbations across cellular contexts.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-01"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.02224",
+      "title": "Evaluating and Improving Concept Prediction Models for Histopathological Discovery",
+      "paper_url": "https://arxiv.org/abs/2612.02224v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.02224v1"
+      ],
+      "action": "add_preprint",
+      "relation": "supporting_resource",
+      "reason": "Introduces HistoConceptBench to evaluate contrastive vision-language models on zero-shot and supervised histopathological concept prediction for biomarker discovery.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-01"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.02356",
+      "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+      "paper_url": "https://arxiv.org/abs/2612.02356v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.02356v1"
+      ],
+      "action": "add_preprint",
+      "relation": "supporting_resource",
+      "reason": "Constructs an open medical agent evaluation harness and benchmark ecosystem explicitly covering digital pathology tasks including PD-L1 whole-slide image scoring.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-01"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.02849",
+      "title": "DUET: A Dual Horizon Pipeline for Uncertainty-Aware Tumor Segmentation",
+      "paper_url": "https://arxiv.org/abs/2612.02849v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.02849v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes an uncertainty-aware segmentation and out-of-distribution detection pipeline evaluated on whole-slide tumor segmentation using ResNet34, DINOv2, and UNI2-h backbones.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-01"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.03678",
+      "title": "HealthRouter: Routing Each Image to the Right Collection of Expert Models",
+      "paper_url": "https://arxiv.org/abs/2612.03678v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.03678v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Learns per-image routing across 10 frozen vision and vision-language foundation models including histopathology backbones for biomedical classification.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-02"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.05295",
+      "title": "Non-small cell lung cancer segmentation in computational pathology based on rule-based synthetic training data",
+      "paper_url": "https://arxiv.org/abs/2612.05295v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.05295v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Trains multiclass deep segmentation and multiple-instance learning NSCLC subtyping encoders exclusively on MIRA synthetic histopathology images and validates zero-shot transfer to clinical WSIs.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-03"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.05394",
+      "title": "CellFluent: Unifying Cell Image Understanding and Generation",
+      "paper_url": "https://arxiv.org/abs/2612.05394v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.05394v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Presents CellFluent, a mixture-of-transformers multimodal model unifying cell microscopy visual question answering, spatial localization, and perturbation image synthesis.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-03"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.05599",
+      "title": "Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning",
+      "paper_url": "https://arxiv.org/abs/2612.05599v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.05599v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Introduces STAGER with student-state supervision and GRPO reinforcement learning for interactive multi-scale navigation and diagnostic reasoning on gigapixel pathology slides.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-03"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.05830",
+      "title": "Prediction-to-Pathway Tracing: Explainable Pan-Cancer Classification and Biological Interpretation of Transcriptomic Profiles",
+      "paper_url": "https://arxiv.org/abs/2612.05830v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.05830v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Trains a convolution-and-attention deep neural network across 60,660 genes of TCGA pan-cancer RNA-seq profiles and audits neural feature attributions against expression-matched null controls.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-03"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.06177",
+      "title": "ExCellRep: Explicit Cellular Representations for Biologically Grounded Molecular Prediction from Histology",
+      "paper_url": "https://arxiv.org/abs/2612.06177v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.06177v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes ExCellRep, constructing cellular-graph representations from H&E slides with hierarchical graph neural networks for molecular biomarker prediction.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-03"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.06273",
+      "title": "Freedom to Group: Gaussian Object Representations for Volumetric Instance Segmentation",
+      "paper_url": "https://arxiv.org/abs/2612.06273v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.06273v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Replaces voxel embeddings with differentiable 3D Gaussian object representations trained via slot-style grouping for volumetric nuclear microscopy segmentation against CellposeDINO.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-03"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.06501",
+      "title": "SpatialCell-JEPA: do pathology foundation-model cell embeddings already encode neighborhood context?",
+      "paper_url": "https://arxiv.org/abs/2612.06501v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.06501v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Probes whether pathology foundation-model single-cell H&E embeddings encode spatial neighborhood structure via JEPA latent prediction aligned to Visium HD spatial transcriptomics.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-03"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.06564",
+      "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+      "paper_url": "https://arxiv.org/abs/2612.06564v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.06564v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Evaluates MedGemma against BRYCE integrating modality-specific foundation models including WSI-inferred virtual RNA on TCGA ccRCC and glioblastoma treatment decisions.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-03"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.06605",
+      "title": "CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations",
+      "paper_url": "https://arxiv.org/abs/2612.06605v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.06605v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes CrispyDrug, a neural causal representation learning framework unifying genetic and chemical perturbation prediction in single-cell transcriptomic screens.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-03"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.06695",
+      "title": "Conflict-Aware Neuro-Symbolic Fusion for Interpretable Multi-Omics Cancer Prognosis",
+      "paper_url": "https://arxiv.org/abs/2612.06695v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.06695v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Develops a neuro-symbolic multimodal fusion architecture over histopathology, genomic, and clinical embeddings for interpretable cancer survival prognosis.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-04"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.07070",
+      "title": "Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology",
+      "paper_url": "https://arxiv.org/abs/2612.07070v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.07070v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes HeteroST, combining heterogeneous graph neural networks and Masked Gene Modeling to predict spatial transcriptomics from H&E histology with uncertainty quantification.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-04"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.07604",
+      "title": "Language-driven quantification of tumor-infiltrating lymphocytes in breast cancer whole-slide images",
+      "paper_url": "https://arxiv.org/abs/2612.07604v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.07604v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Quantifies breast cancer tumor-infiltrating lymphocytes across 1,140 whole-slide images using vision-language model patch prompting.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-04"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.07869",
+      "title": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+      "paper_url": "https://arxiv.org/abs/2612.07869v1",
+      "verification_sources": [
+        "https://arxiv.org/abs/2612.07869v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Trains PathoVERA via perception-centered supervised fine-tuning and reinforcement learning to ground pathology vision-language reasoning in slide visual evidence.",
+      "venue": "arXiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-04"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.04.771352",
+      "title": "How the ground truth is defined decides the verdict on a cell-perturbation foundation model",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771352v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.04.771352v1"
+      ],
+      "action": "add_preprint",
+      "relation": "supporting_resource",
+      "reason": "Audits the CellGemma single-cell perturbation foundation model across genetic and chemical perturbation definitions, quantifying gene-threshold sensitivity and input-echo signal.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-05"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.770868",
+      "title": "scAI Scientist: A Verification-Gated AI Scientist for Autonomous Rare Cell State Discovery in Single-Cell Biology",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770868v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.03.770868v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Builds scAI Scientist, a verification-gated multi-backend LLM scientific discovery agent evaluated across 20 disease single-cell RNA-seq contexts including oncology.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-05"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.04.771369",
+      "title": "Flow matching-based transcript assignment with EBB&Flow",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771369v1",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.04.771369v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Proposes EBB&Flow, a self-supervised flow matching neural transport model for imaging-based spatial transcriptomics transcript-to-cell assignment across 13 datasets and 5 platforms.",
+      "venue": "bioRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-05"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.12.03.26369629",
+      "title": "Automating Gastric Cancer Registry Construction Using a Structured Large Language Model Pipeline: A Study of Korean-English Code-Mixed Pathology Reports",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369629v1",
+      "verification_sources": [
+        "https://www.medrxiv.org/content/10.64898/2026.12.03.26369629v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Evaluates structured large language model pipelines (including EXAONE) on 600 patients' Korean-English code-mixed gastric cancer pathology reports across 39 registry fields.",
+      "venue": "medRxiv",
+      "publication_year": 2026,
+      "first_posted": "2026-12-05"
+    },
+    {
+      "source": "research_square",
+      "id": "10.21203/rs.3.rs-10057071/v1",
+      "title": "MAGNet: A Motif-Aware Attention-driven Graph Tensor Learning Network for Colorectal Histopathological Tissue Analysis",
+      "paper_url": "https://www.researchsquare.com/article/rs-10057071/v1",
+      "verification_sources": [
+        "https://www.researchsquare.com/article/rs-10057071/v1"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Develops MAGNet, a motif-aware attention-driven graph tensor neural network classifying H&E colorectal histopathology tissues via region adjacency and tensor product graphs.",
+      "venue": "Research Square",
+      "publication_year": 2026,
+      "first_posted": "2026-12-03"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.1101/2025.09.22.677729",
+      "title": "Representation learning of single-cell time series with deep variational autoencoders",
+      "paper_url": "https://www.biorxiv.org/content/10.1101/2025.09.22.677729v2",
+      "verification_sources": [
+        "https://www.biorxiv.org/content/10.1101/2025.09.22.677729v2"
+      ],
+      "action": "add_preprint",
+      "relation": "research",
+      "reason": "Trains deep variational autoencoders on single-cell microscopy time-series trajectories to predict drug perturbation responses and generalize across external labs.",
+      "venue": "bioRxiv",
+      "publication_year": 2025,
+      "first_posted": "2025-09-22"
+    },
+    {
+      "source": "arxiv",
+      "id": "2608.22690",
+      "title": "MorphoCLIP: Text-Supervised Contrastive Learning for Perturbation Matching in Cell Painting Images",
+      "paper_url": "https://arxiv.org/abs/2608.22690v2",
+      "action": "exclude_withdrawn",
+      "reason": "Official arXiv v2 notice states paper was withdrawn by authors; recorded in data/withdrawn-preprints.json."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.05.14.26353271",
+      "title": "WITHDRAWN: Predicting Distant Melanoma Metastasis at Diagnosis Using Machine Learning",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.05.14.26353271v2",
+      "action": "exclude_withdrawn",
+      "reason": "Official medRxiv v2 WITHDRAWN record (published as 10.1016/j.jid.2026.10.034); recorded in data/withdrawn-preprints.json."
+    },
+    {
+      "source": "preprints.org",
+      "id": "10.20944/preprints202612.0326.v1",
+      "title": "Quality-Aware Augmentation for Computational Pathology: Synthesizing Realistic Histological Artifacts with Diffusion and Physics-Based Models",
+      "paper_url": "https://doi.org/10.20944/preprints202612.0326.v1",
+      "action": "duplicate_existing",
+      "reason": "Identical 7 authors and Destroy Me diffusion-physics artifact framework as existing papers/2026.md entry arXiv:2608.27516."
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.05651",
+      "title": "Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology",
+      "paper_url": "https://arxiv.org/abs/2612.05651v1",
+      "formal_doi": "10.5445/IR/1000198476",
+      "action": "pending_conference_identity",
+      "reason": "Formally published in KITopen / Proc. 36. Workshop Computational Intelligence (2026-10-27), outside config/journal-policy.json conferences allowlist."
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.04139",
+      "title": "Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction",
+      "action": "pending_method",
+      "reason": "Uses retrieval and rescaling with a closed-form reduced-rank operator and a 'decoder' without confirming neural architecture in the abstract."
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.24.26368523",
+      "title": "The cellular neighbourhoods of adult gliomas and their clinical associations",
+      "action": "pending_method",
+      "reason": "Adult glioma spatial atlas mentions 'AI-powered histopathology' without specifying bespoke deep learning research or a public AI benchmark."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.04.30.720820",
+      "title": "Clonal embeddings allow exploratory analysis of lineage-resolved single-cell data",
+      "action": "pending_method",
+      "reason": "clone2vec learns clone embeddings from scRNA-seq manifolds; abstract/headless fetch did not confirm whether architecture is neural vs skip-gram/matrix factorization."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770895",
+      "title": "PointillViz: an extensible workbench for dynamic exploration and AI-enhanced analysis of spatial omics data",
+      "action": "pending_method",
+      "reason": "Spatial omics visualization workbench with in-app AI agent support; full-text methods needed to verify substantive AI/DL research vs GUI tooling."
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.771076",
+      "title": "Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction",
+      "action": "pending_method",
+      "reason": "Audits Perturb-seq virtual-cell transfer baselines; headless full text unavailable to confirm evaluated neural foundation model architectures."
+    }
+  ]
+}

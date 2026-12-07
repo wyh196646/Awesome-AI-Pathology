@@ -12,7 +12,7 @@
       "last_successful_until": "2026-11-01"
     }
   },
-  "last_audit": "docs/updates/2026-12-05.json",
+  "last_audit": "docs/updates/2026-12-08.json",
   "pending_publication_checks": [
     {
       "arxiv_id": "2610.07694",
@@ -20,7 +20,7 @@
       "current_year": 2026,
       "publisher_url": "https://ieeexplore.ieee.org/document/11735099/",
       "reason": "2026 TPAMI DOI verified; volume/issue pending. Recheck publisher assignment.",
-      "last_checked": "2026-12-05"
+      "last_checked": "2026-12-08"
     }
   ],
   "pending_metadata_checks": [
@@ -500,6 +500,46 @@
       "action": "pending_method",
       "reason": "Seq2Pheno links RNA-seq to histology/IHC phenotypes with an AI/ML tool; abstract does not specify whether a deep-learning architecture is used.",
       "last_checked": "2026-12-05"
+    },
+    {
+      "id": "2612.04139",
+      "source": "arxiv",
+      "title": "Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction",
+      "action": "pending_method",
+      "reason": "Uses retrieval and rescaling with a closed-form reduced-rank operator and a 'decoder' without confirming neural architecture in the abstract.",
+      "last_checked": "2026-12-08"
+    },
+    {
+      "id": "10.64898/2026.11.24.26368523",
+      "source": "medrxiv",
+      "title": "The cellular neighbourhoods of adult gliomas and their clinical associations",
+      "action": "pending_method",
+      "reason": "Adult glioma spatial atlas mentions 'AI-powered histopathology' without specifying bespoke deep learning research or a public AI benchmark.",
+      "last_checked": "2026-12-08"
+    },
+    {
+      "id": "10.64898/2026.04.30.720820",
+      "source": "biorxiv",
+      "title": "Clonal embeddings allow exploratory analysis of lineage-resolved single-cell data",
+      "action": "pending_method",
+      "reason": "clone2vec learns clone embeddings from scRNA-seq manifolds; abstract/headless fetch did not confirm whether architecture is neural vs skip-gram/matrix factorization.",
+      "last_checked": "2026-12-08"
+    },
+    {
+      "id": "10.64898/2026.12.02.770895",
+      "source": "biorxiv",
+      "title": "PointillViz: an extensible workbench for dynamic exploration and AI-enhanced analysis of spatial omics data",
+      "action": "pending_method",
+      "reason": "Spatial omics visualization workbench with in-app AI agent support; full-text methods needed to verify substantive AI/DL research vs GUI tooling.",
+      "last_checked": "2026-12-08"
+    },
+    {
+      "id": "10.64898/2026.12.03.771076",
+      "source": "biorxiv",
+      "title": "Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction",
+      "action": "pending_method",
+      "reason": "Audits Perturb-seq virtual-cell transfer baselines; headless full text unavailable to confirm evaluated neural foundation model architectures.",
+      "last_checked": "2026-12-08"
     }
   ],
   "pending_acceptance_checks": [
@@ -546,8 +586,8 @@
   ],
   "pending_recall_review": {
     "scope_revision": "2026-11-02",
-    "retrieval_cutoff_utc": "2026-12-03",
-    "pending_item_level_review": 3476,
+    "retrieval_cutoff_utc": "2026-12-06",
+    "pending_item_level_review": 3527,
     "files": [
       "docs/updates/2026-11-30-pending-01.json",
       "docs/updates/2026-11-30-pending-02.json",
@@ -563,13 +603,14 @@
       "docs/updates/2026-11-30-pending-12.json",
       "docs/updates/2026-11-30-pending-13.json",
       "docs/updates/2026-11-30-pending-14.json",
-      "docs/updates/2026-12-05-pending.json"
+      "docs/updates/2026-12-05-pending.json",
+      "docs/updates/2026-12-08-pending.json"
     ],
-    "arxiv_revision_coverage": "atom_http_429_official_html_2_batches_supplement_partial_review",
+    "arxiv_revision_coverage": "atom_api_2026-11-22_to_2026-12-06_plus_dec2026_plain_search_partial_review",
     "checkpoint_rule": "Recover pending records and complete the relevant source interval review before advancing that source checkpoint.",
-    "latest_batch": "docs/updates/2026-12-05.json",
-    "pending_total": 3712,
-    "biorxiv_interval_coverage": "complete_373_pages_2026-10-18_to_2026-12-03_review_pending"
+    "latest_batch": "docs/updates/2026-12-08.json",
+    "pending_total": 3763,
+    "biorxiv_interval_coverage": "complete_1244_records_2026-12-01_to_2026-12-06_delta_reviewed"
   },
   "pending_conference_checks": [
     {
@@ -587,16 +628,27 @@
       "paper_url": "https://arxiv.org/abs/2610.22756v1",
       "reason": "Author claims workshop acceptance; await independent official proceedings/program confirmation.",
       "last_checked": "2026-11-07"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.05651",
+      "title": "Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology",
+      "paper_url": "https://arxiv.org/abs/2612.05651v1",
+      "formal_doi": "10.5445/IR/1000198476",
+      "jref": "Proc. 36. Workshop Computational Intelligence, Berlin (2026) 51-77",
+      "action": "pending_conference_identity",
+      "reason": "Formally published in KITopen / 36. Workshop Computational Intelligence (2026-10-27), which is outside the config/journal-policy.json conference allowlist; held pending policy verification.",
+      "last_checked": "2026-12-08"
     }
   ],
   "additional_sources": {
     "europepmc_preprints": {
       "last_successful_until": null,
       "bootstrap_since": "2023-01-01",
-      "last_retrieval_until": "2026-12-03",
+      "last_retrieval_until": "2026-12-06",
       "retrieval_status": "complete",
       "review_status": "partial",
-      "pending_index_candidates": 27012,
+      "pending_index_candidates": 27092,
       "pending_files": [
         "docs/updates/2026-11-30-additional-queue-01.json",
         "docs/updates/2026-11-30-additional-queue-02.json",
@@ -606,11 +658,11 @@
         "docs/updates/2026-11-30-additional-queue-06.json"
       ],
       "pending_external_records": "docs/updates/2026-11-30-external-pending.json",
-      "official_domain_leads": "docs/updates/2026-12-05-queries.json",
+      "official_domain_leads": "docs/updates/2026-12-08-queries.json",
       "checkpoint_rule": "Finish source review and publish before advancing. Retrieve recent updates independently while preserving the historical queue.",
       "pending_manifest_format": "consolidated_snapshot",
       "pending_snapshot_date": "2026-11-30",
-      "latest_delta": "docs/updates/2026-12-05-additional-pending.json"
+      "latest_delta": "docs/updates/2026-12-08-additional-pending.json"
     }
   }
 }

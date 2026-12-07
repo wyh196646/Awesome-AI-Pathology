@@ -1,13 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-12-08",
   "purpose": "Prevent confirmed withdrawn manuscripts returning as new admissions. Candidate flags retain visibility; primary-source restoration requires explicit registry reconciliation.",
   "identifiers": [
     "arxiv:2506.09661",
-    "doi:10.48550/arxiv.2506.09661"
+    "doi:10.48550/arxiv.2506.09661",
+    "arxiv:2608.22690",
+    "doi:10.48550/arxiv.2608.22690",
+    "doi:10.64898/2026.05.14.26353271"
   ],
   "title_sha256": [
-    "6aa24062bde3bb0f352311978cd36e016f9ec0e608b4674777889c4ccce0f223"
+    "6aa24062bde3bb0f352311978cd36e016f9ec0e608b4674777889c4ccce0f223",
+    "70b86a9402eb8cf6719e46e02f06f4cdca8340615d74e9b371ec98d80da87d71",
+    "c26313db4ec40af7ad64e96e70fdad804d32bb28d275ce81269fd346fa5c18fd",
+    "ba389d7175a9bb6568c5d8257fe5c216e6ad6418e0c88bc6f731edf1f6b181db"
   ],
   "records": [
     {
@@ -19,6 +25,26 @@
       "source_url": "https://arxiv.org/abs/2506.09661",
       "archive": "docs/updates/2026-11-23-publication-evidence.json",
       "reason": "Official v2 withdrawal notice; authors report script bugs causing materially different metrics."
+    },
+    {
+      "id": "2608.22690",
+      "title": "MorphoCLIP: Text-Supervised Contrastive Learning for Perturbation Matching in Cell Painting Images",
+      "confirmed_withdrawn_version": 2,
+      "withdrawn_on": "2026-11-30",
+      "verified_on": "2026-12-08",
+      "source_url": "https://arxiv.org/abs/2608.22690v2",
+      "archive": "docs/updates/2026-12-08-decisions.json",
+      "reason": "Official arXiv v2 withdrawal notice ('Withdrawn by the authors to allow all contributors to review the work and to correct the author list')."
+    },
+    {
+      "id": "10.64898/2026.05.14.26353271",
+      "title": "Predicting Distant Melanoma Metastasis at Diagnosis Using Machine Learning",
+      "confirmed_withdrawn_version": 2,
+      "withdrawn_on": "2026-11-23",
+      "verified_on": "2026-12-08",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.05.14.26353271v2",
+      "archive": "docs/updates/2026-12-08-decisions.json",
+      "reason": "Official medRxiv v2 WITHDRAWN record (published as 10.1016/j.jid.2026.10.034)."
     }
   ]
 }

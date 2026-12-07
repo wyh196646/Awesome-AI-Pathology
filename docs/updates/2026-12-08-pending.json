@@ -1,0 +1,466 @@
+{
+  "date": "2026-12-08",
+  "cutoff_utc": "2026-12-06",
+  "count": 51,
+  "pending": [
+    {
+      "source": "arxiv",
+      "id": "2612.05585",
+      "version": 1,
+      "updated": "2026-12-03",
+      "first_posted": "2026-12-03",
+      "title": "Radiomics Fusion with LingBot-Vision for Clear Cell Renal Carcinoma Classification",
+      "paper_url": "https://arxiv.org/abs/2612.05585"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.05576",
+      "version": 1,
+      "updated": "2026-12-03",
+      "first_posted": "2026-12-03",
+      "title": "Gated Fusion of DINOv3 and Radiomics for Clear Cell Renal Carcinoma Classification",
+      "paper_url": "https://arxiv.org/abs/2612.05576"
+    },
+    {
+      "source": "arxiv",
+      "id": "2603.20349",
+      "version": 2,
+      "updated": "2026-11-30",
+      "first_posted": "2026-03-20",
+      "title": "Prediction intervals for overdispersed multinomial data with application to historical controls",
+      "paper_url": "https://arxiv.org/abs/2603.20349"
+    },
+    {
+      "source": "arxiv",
+      "id": "2412.01285",
+      "version": 2,
+      "updated": "2026-11-22",
+      "first_posted": "2024-12-02",
+      "title": "Self organisation of invasive breast cancer driven by the interplay of active and passive nematic dynamics",
+      "paper_url": "https://arxiv.org/abs/2412.01285"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.05687",
+      "version": 1,
+      "updated": "2026-12-03",
+      "first_posted": "2026-12-03",
+      "title": "Search Pathology Diagnosis for Automated Discovery",
+      "paper_url": "https://arxiv.org/abs/2612.05687"
+    },
+    {
+      "source": "arxiv",
+      "id": "2505.04586",
+      "version": 3,
+      "updated": "2026-12-02",
+      "first_posted": "2025-05-07",
+      "title": "Active Sampling for MRI-based Sequential Decision Making",
+      "paper_url": "https://arxiv.org/abs/2505.04586"
+    },
+    {
+      "source": "arxiv",
+      "id": "2609.12455",
+      "version": 2,
+      "updated": "2026-11-29",
+      "first_posted": "2026-09-11",
+      "title": "SAGE-Loop: Reliable Closed-Loop LLM-Driven AutoML with Trial-and-Correction and Adaptive Ensembling",
+      "paper_url": "https://arxiv.org/abs/2609.12455"
+    },
+    {
+      "source": "arxiv",
+      "id": "2512.02081",
+      "version": 2,
+      "updated": "2026-11-27",
+      "first_posted": "2025-12-01",
+      "title": "From Betti Numbers to Persistence Diagrams: A Hybrid Quantum Algorithm for Topological Data Analysis",
+      "paper_url": "https://arxiv.org/abs/2512.02081"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.37548",
+      "version": 1,
+      "updated": "2026-11-27",
+      "first_posted": "2026-11-27",
+      "title": "Disentangling Policy Design in Task-Driven MRI Acquisition",
+      "paper_url": "https://arxiv.org/abs/2611.37548"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.37448",
+      "version": 1,
+      "updated": "2026-11-27",
+      "first_posted": "2026-11-27",
+      "title": "PHANTESA: Projection Harmonizes Anatomical Non-paired Trajectories, Enforcing Subject-specific Alignment for Synthesizing Missing Scans from Brain MRI",
+      "paper_url": "https://arxiv.org/abs/2611.37448"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.37000",
+      "version": 1,
+      "updated": "2026-11-27",
+      "first_posted": "2026-11-27",
+      "title": "Fake-X-RayVerse: Detecting Subtle Anomalies and Fine-Grained Deepfakes in Medical Radiographs",
+      "paper_url": "https://arxiv.org/abs/2611.37000"
+    },
+    {
+      "source": "arxiv",
+      "id": "2607.19631",
+      "version": 2,
+      "updated": "2026-11-26",
+      "first_posted": "2026-07-21",
+      "title": "svMultiPhysics: a finite element-based solver for cardiovascular simulations",
+      "paper_url": "https://arxiv.org/abs/2607.19631"
+    },
+    {
+      "source": "arxiv",
+      "id": "2609.32878",
+      "version": 2,
+      "updated": "2026-11-26",
+      "first_posted": "2026-09-26",
+      "title": "Charged regular AdS$_3$ black holes in a scalar-vector-tensor theory coupled to Born-Infeld electrodynamics",
+      "paper_url": "https://arxiv.org/abs/2609.32878"
+    },
+    {
+      "source": "arxiv",
+      "id": "2607.22931",
+      "version": 3,
+      "updated": "2026-11-25",
+      "first_posted": "2026-07-24",
+      "title": "Spectral-Aware Analytic Class-Incremental Learning for Long-Tailed Distributions",
+      "paper_url": "https://arxiv.org/abs/2607.22931"
+    },
+    {
+      "source": "arxiv",
+      "id": "2405.09707",
+      "version": 2,
+      "updated": "2026-11-25",
+      "first_posted": "2024-05-15",
+      "title": "Point2SSM++: Self-Supervised Learning of Anatomical Shape Models from Point Clouds",
+      "paper_url": "https://arxiv.org/abs/2405.09707"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.33671",
+      "version": 1,
+      "updated": "2026-11-25",
+      "first_posted": "2026-11-25",
+      "title": "Look at What Matters: Learning Lesion Prototypes from Severity Labels for Domain-Generalized Diabetic Retinopathy Grading",
+      "paper_url": "https://arxiv.org/abs/2611.33671"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.33094",
+      "version": 1,
+      "updated": "2026-11-24",
+      "first_posted": "2026-11-24",
+      "title": "Bayesian Learning of Spatially Heterogeneous Causal Structure in Spatial Transcriptomics",
+      "paper_url": "https://arxiv.org/abs/2611.33094"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.27585",
+      "version": 2,
+      "updated": "2026-11-23",
+      "first_posted": "2026-11-20",
+      "title": "Leakage-Free Is Not Confounder-Free: What a Patient-Level Split Cannot Certify About a Medical Imaging Benchmark",
+      "paper_url": "https://arxiv.org/abs/2611.27585"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.29955",
+      "version": 1,
+      "updated": "2026-11-23",
+      "first_posted": "2026-11-23",
+      "title": "When Should We Trust Medical Image Models? Evaluating Confidence Reliability under Cross-Dataset Shift",
+      "paper_url": "https://arxiv.org/abs/2611.29955"
+    },
+    {
+      "source": "arxiv",
+      "id": "2606.16515",
+      "version": 2,
+      "updated": "2026-11-22",
+      "first_posted": "2026-06-15",
+      "title": "Direction-Conditioned Policies via Compositional Subgoal Scoring for Online Goal-Conditioned Reinforcement Learning",
+      "paper_url": "https://arxiv.org/abs/2606.16515"
+    },
+    {
+      "source": "arxiv",
+      "id": "2605.02735",
+      "version": 2,
+      "updated": "2026-11-22",
+      "first_posted": "2026-05-04",
+      "title": "Visual Latents Know More Than They Say: Unsilencing Latent Reasoning in MLLMs",
+      "paper_url": "https://arxiv.org/abs/2605.02735"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.37884",
+      "version": 1,
+      "updated": "2026-11-27",
+      "first_posted": "2026-11-27",
+      "title": "Exploring the Potential of Multi-objective Optimization for Single-task Model Learning",
+      "paper_url": "https://arxiv.org/abs/2611.37884"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.36490",
+      "version": 1,
+      "updated": "2026-11-26",
+      "first_posted": "2026-11-26",
+      "title": "Separating Cell--Cell Interactions from Tissue Composition: An Identification Floor and Honest Cross-Fitted Tests",
+      "paper_url": "https://arxiv.org/abs/2611.36490"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.31132",
+      "version": 1,
+      "updated": "2026-11-23",
+      "first_posted": "2026-11-23",
+      "title": "Genome-to-Image Translation: Reconstructing Escherichia coli Morphology from Genomic Sequences",
+      "paper_url": "https://arxiv.org/abs/2611.31132"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.31957",
+      "version": 1,
+      "updated": "2026-11-24",
+      "first_posted": "2026-11-24",
+      "title": "Noncontact Chemical and Morphological Profiling in Liquid via Fiber-Based Micro-FTIR",
+      "paper_url": "https://arxiv.org/abs/2611.31957"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.31108",
+      "version": 1,
+      "updated": "2026-11-23",
+      "first_posted": "2026-11-23",
+      "title": "CASPER: Discovering Spatially Resolved Causal Cell-Cell Communications",
+      "paper_url": "https://arxiv.org/abs/2611.31108"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.02243",
+      "version": 1,
+      "updated": "2026-12-01",
+      "first_posted": "2026-12-01",
+      "title": "What and Where: Side-Decoupled Language-Image Pre-Training",
+      "paper_url": "https://arxiv.org/abs/2612.02243"
+    },
+    {
+      "source": "arxiv",
+      "id": "2512.23348",
+      "version": 5,
+      "updated": "2026-12-02",
+      "first_posted": "2025-12-29",
+      "title": "Finite Topological Space Filtrations: A Topological Framework for Data Analysis",
+      "paper_url": "https://arxiv.org/abs/2512.23348"
+    },
+    {
+      "source": "arxiv",
+      "id": "2604.23917",
+      "version": 2,
+      "updated": "2026-11-30",
+      "first_posted": "2026-04-27",
+      "title": "MR-CCC: Bayesian Mendelian Randomization for Causal Cell--Cell Communication",
+      "paper_url": "https://arxiv.org/abs/2604.23917"
+    },
+    {
+      "source": "arxiv",
+      "id": "2602.22536",
+      "version": 2,
+      "updated": "2026-11-30",
+      "first_posted": "2026-02-26",
+      "title": "Persistent Nonnegative Matrix Factorization via Multi-Scale Graph Regularization",
+      "paper_url": "https://arxiv.org/abs/2602.22536"
+    },
+    {
+      "source": "arxiv",
+      "id": "2606.14592",
+      "version": 2,
+      "updated": "2026-11-30",
+      "first_posted": "2026-06-12",
+      "title": "Cluster LOCO: Feature Importance For Interpreting Clusters",
+      "paper_url": "https://arxiv.org/abs/2606.14592"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.40391",
+      "version": 1,
+      "updated": "2026-11-30",
+      "first_posted": "2026-11-30",
+      "title": "Ovarian cancer dissemination reveals a convergent immune ecosystem",
+      "paper_url": "https://arxiv.org/abs/2611.40391"
+    },
+    {
+      "source": "arxiv",
+      "id": "2601.02640",
+      "version": 2,
+      "updated": "2026-11-29",
+      "first_posted": "2026-01-06",
+      "title": "Bayesian Multiple Multivariate Distribution-Distribution Regression",
+      "paper_url": "https://arxiv.org/abs/2601.02640"
+    },
+    {
+      "source": "arxiv",
+      "id": "2606.00568",
+      "version": 3,
+      "updated": "2026-11-29",
+      "first_posted": "2026-05-30",
+      "title": "On the Recoverability of Causal Relations from Bulk Gene Expression Data",
+      "paper_url": "https://arxiv.org/abs/2606.00568"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.37414",
+      "version": 1,
+      "updated": "2026-11-27",
+      "first_posted": "2026-11-27",
+      "title": "Transferring Dense Response Contrasts to Distinguish Unseen Perturbations",
+      "paper_url": "https://arxiv.org/abs/2611.37414"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.36792",
+      "version": 1,
+      "updated": "2026-11-27",
+      "first_posted": "2026-11-27",
+      "title": "Distributional Graphical Models",
+      "paper_url": "https://arxiv.org/abs/2611.36792"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.36788",
+      "version": 1,
+      "updated": "2026-11-27",
+      "first_posted": "2026-11-27",
+      "title": "Sparse Multivariate Distribution-to-Distribution Regression via Dependent Mixtures -- A Bayesian Semiparametric Approach",
+      "paper_url": "https://arxiv.org/abs/2611.36788"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.36673",
+      "version": 1,
+      "updated": "2026-11-26",
+      "first_posted": "2026-11-26",
+      "title": "When Matching Observables Conceal Different Nonlinear Dynamics",
+      "paper_url": "https://arxiv.org/abs/2611.36673"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.34166",
+      "version": 1,
+      "updated": "2026-11-25",
+      "first_posted": "2026-11-25",
+      "title": "Cell-Type-Specific Expression Is Hard to Predict from Bulk, but It Is Still Useful",
+      "paper_url": "https://arxiv.org/abs/2611.34166"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.33714",
+      "version": 1,
+      "updated": "2026-11-25",
+      "first_posted": "2026-11-25",
+      "title": "Bayesian Latent Functional Mediation Analysis with Application to Population-Scale Single-Cell Data",
+      "paper_url": "https://arxiv.org/abs/2611.33714"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.32402",
+      "version": 1,
+      "updated": "2026-11-24",
+      "first_posted": "2026-11-24",
+      "title": "Optimal Transport Meets t-SNE: Integrated Visualization without Batch Effects in OT-tSNE",
+      "paper_url": "https://arxiv.org/abs/2611.32402"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.33225",
+      "version": 1,
+      "updated": "2026-11-24",
+      "first_posted": "2026-11-24",
+      "title": "A Causal Energy Prior for Learning Directed Acyclic Graphs",
+      "paper_url": "https://arxiv.org/abs/2611.33225"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.31985",
+      "version": 1,
+      "updated": "2026-11-24",
+      "first_posted": "2026-11-24",
+      "title": "Spontaneous Synchronization in Cellular Circadian Clocks",
+      "paper_url": "https://arxiv.org/abs/2611.31985"
+    },
+    {
+      "source": "arxiv",
+      "id": "2601.02656",
+      "version": 2,
+      "updated": "2026-11-23",
+      "first_posted": "2026-01-06",
+      "title": "Statistical Inference for Fuzzy Clustering",
+      "paper_url": "https://arxiv.org/abs/2601.02656"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.31227",
+      "version": 1,
+      "updated": "2026-11-23",
+      "first_posted": "2026-11-23",
+      "title": "How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling",
+      "paper_url": "https://arxiv.org/abs/2611.31227"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.05256",
+      "version": 1,
+      "updated": "2026-12-03",
+      "first_posted": "2026-12-03",
+      "title": "Mediator kinase-module and SAGA core subunits reverse transcriptional control across human T cell states",
+      "paper_url": "https://arxiv.org/abs/2612.05256"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.35498",
+      "version": 1,
+      "updated": "2026-11-26",
+      "first_posted": "2026-11-26",
+      "title": "Sequential Cross Mapping for Dynamical Causal Inference and Critical Early Warning",
+      "paper_url": "https://arxiv.org/abs/2611.35498"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.33923",
+      "version": 1,
+      "updated": "2026-11-25",
+      "first_posted": "2026-11-25",
+      "title": "Wasserstein-Fisher-Rao Reconstruction of Discrete space Population Dynamics",
+      "paper_url": "https://arxiv.org/abs/2611.33923"
+    },
+    {
+      "source": "arxiv",
+      "id": "2607.16188",
+      "version": 2,
+      "updated": "2026-11-25",
+      "first_posted": "2026-07-17",
+      "title": "Optimal control of symmetry-breaking dynamics near criticality",
+      "paper_url": "https://arxiv.org/abs/2607.16188"
+    },
+    {
+      "source": "arxiv",
+      "id": "2604.11824",
+      "version": 3,
+      "updated": "2026-11-24",
+      "first_posted": "2026-04-11",
+      "title": "Patterns in Individual Blood Count Trajectories in the UK Biobank Characterise Disease-Specific Signatures and May Anticipate Pan-Cancer Risk",
+      "paper_url": "https://arxiv.org/abs/2604.11824"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.35935",
+      "version": 1,
+      "updated": "2026-11-26",
+      "first_posted": "2026-11-26",
+      "title": "The Biophysics of Cancer-Microbe Interfaces: Current Understanding and Open Frontiers",
+      "paper_url": "https://arxiv.org/abs/2611.35935"
+    }
+  ]
+}

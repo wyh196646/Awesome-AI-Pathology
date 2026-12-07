@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-08",
+  "cutoff_utc": "2026-12-06",
+  "primary_collectors": {
+    "arxiv_atom": {
+      "status": "complete",
+      "since": "2026-11-22",
+      "until": "2026-12-06",
+      "retrieved_unique": 841,
+      "candidates": 155,
+      "new_unflagged": 99,
+      "existing_matches": 56
+    },
+    "arxiv_html_date_range": {
+      "status": "index_lag_zero_hits",
+      "since": "2026-12-03",
+      "until": "2026-12-07",
+      "batches": [
+        "pathology",
+        "spatial_omics",
+        "single_cell"
+      ],
+      "retrieved_unique": 0,
+      "note": "Official arXiv advanced date_range index lagged behind recent December 2026 submissions."
+    },
+    "arxiv_html_plain_dec2026": {
+      "status": "complete",
+      "queries": [
+        "pathology",
+        "histopathology",
+        "spatial_transcriptomics",
+        "histological",
+        "cytology",
+        "wsi",
+        "mil",
+        "virtual_staining",
+        "tme",
+        "spatial_omics",
+        "cell_seg",
+        "nuclei",
+        "scrna",
+        "single_cell"
+      ],
+      "dec2026_hits": 95
+    },
+    "biorxiv": {
+      "status": "complete",
+      "since": "2026-12-01",
+      "until": "2026-12-06",
+      "retrieved_unique": 1244,
+      "candidates": 223,
+      "note": "Initial 15-day run (2026-11-22..2026-12-06, 3,309 total) reached cursor 1230/3309 slowly and was replaced by a complete 6-day overlap delta (2026-12-01..2026-12-06) overlapping PR #26's 2026-12-03 cutoff."
+    },
+    "medrxiv": {
+      "status": "complete",
+      "since": "2026-11-22",
+      "until": "2026-12-06",
+      "retrieved_unique": 844,
+      "candidates": 76
+    }
+  },
+  "additional_collectors": {
+    "europepmc_preprints": {
+      "status": "complete",
+      "since": "2026-11-19",
+      "until": "2026-12-06",
+      "date_field": "updated",
+      "retrieved_unique": 1703,
+      "candidates": 1192,
+      "errors": [],
+      "coverage": "Indexed preprints matching recorded title/abstract queries across Research Square, Preprints.org, BioHackrXiv, etc."
+    },
+    "research_square_checks": [
+      {
+        "doi": "10.21203/rs.3.rs-10057071/v1",
+        "source_url": "https://www.researchsquare.com/article/rs-10057071/v1",
+        "title": "MAGNet: A Motif-Aware Attention-driven Graph Tensor Learning Network for Colorectal Histopathological Tissue Analysis",
+        "first_posted": "2026-12-03",
+        "formal_doi": null,
+        "accepted_without_formal_link": false,
+        "status": "preprint_no_formal_link",
+        "submission_journal": "Scientific Reports"
+      }
+    ]
+  },
+  "sentinels": {
+    "Fuji_10.21203/rs.3.rs-9949149/v1": {
+      "doi": "10.21203/rs.3.rs-9949149/v1",
+      "source_url": "https://www.researchsquare.com/article/rs-9949149/v1",
+      "title": "Genome-scale molecular profiling from routine histopathology with a multimodal pathology foundation model",
+      "first_posted": "2026-08-06",
+      "formal_doi": null,
+      "accepted_without_formal_link": false,
+      "status": "preprint_no_formal_link"
+    },
+    "TPAMI_10.1109/TPAMI.2026.3743436": {
+      "doi": "10.1109/TPAMI.2026.3743436",
+      "source": "https://api.crossref.org/works/10.1109/TPAMI.2026.3743436",
+      "result": "volume=null, issue=null (2026 Early Access unchanged)"
+    }
+  },
+  "official_domain_cross_checks": [
+    {
+      "domain": "researchsquare.com",
+      "query": "pathology foundation model / computational pathology 2026",
+      "status": "checked_no_new_dec_hit"
+    },
+    {
+      "domain": "papers.ssrn.com",
+      "query": "pathology histopathology deep learning foundation model 2026",
+      "status": "checked_no_new_dec_hit"
+    },
+    {
+      "domain": "preprints.org",
+      "query": "pathology histopathology deep learning foundation model 2026",
+      "status": "search_summary_error_covered_by_europepmc"
+    },
+    {
+      "domain": "techrxiv.org",
+      "query": "pathology histopathology deep learning foundation model 2026",
+      "status": "checked_3_hits_not_indexed_dec2026"
+    },
+    {
+      "domain": "osf.io",
+      "query": "pathology histopathology deep learning preprint 2026",
+      "status": "checked_non_paper_projects_only"
+    }
+  ]
+}
