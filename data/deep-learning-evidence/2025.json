@@ -14390,6 +14390,22 @@
       "scope_rationale": "TissueLab evaluates an agent that selects neural image analysis tools on histology and spatial omics and learns from pathologist feedback.",
       "evidence_basis": "Primary paper abstract",
       "source_url": "https://arxiv.org/abs/2509.20279"
+    },
+    {
+      "title": "Representation learning of single-cell time series with deep variational autoencoders",
+      "title_sha256": "0eaa41bce2021a913aee5013b8cd6fa11cabaf2cc9d8a4472473b7ea67d3e093",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.1101/2025.09.22.677729v2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "variational autoencoder",
+        "representation learning",
+        "single-cell microscopy"
+      ],
+      "scope_rationale": "Trains deep variational autoencoders on single-cell microscopy time-series trajectories to predict drug perturbation responses and generalize across external labs.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.1101/2025.09.22.677729v2"
     }
   ]
 }
