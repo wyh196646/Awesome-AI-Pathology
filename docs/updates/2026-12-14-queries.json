@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-14",
+  "cutoff_utc": "2026-12-13",
+  "primary_collectors": {
+    "medrxiv": {
+      "status": "complete",
+      "since": "2026-10-18",
+      "until": "2026-12-13",
+      "retrieved_unique": 3293,
+      "candidates": 320,
+      "delta_reviewed_since_2026_12_07": 41,
+      "command": "py scripts/search_preprints.py --sources medrxiv --until 2026-12-13 --cache-dir .cache/preprint-api/2026-12-13-medrxiv --output .cache/preprint-candidates-medrxiv-2026-12-13.json"
+    },
+    "biorxiv_full_window": {
+      "status": "partial_pagination_total_changed",
+      "since": "2026-10-18",
+      "until": "2026-12-13",
+      "retrieved_unique": 5724,
+      "candidates": 1025,
+      "error": "ValueError: biorxiv: pagination total changed from 13260 to 13261; interval completeness is unknown, next retry refreshes the interval",
+      "partial_candidates_preserved": true
+    },
+    "biorxiv_overlap_dec01_13": {
+      "status": "partial_pagination_total_changed",
+      "since": "2026-12-01",
+      "until": "2026-12-13",
+      "retrieved_unique": 1252,
+      "candidates": 224,
+      "error": "ValueError: biorxiv: pagination total changed from 3066 to 3067; interval completeness is unknown, next retry refreshes the interval",
+      "partial_candidates_preserved": true
+    },
+    "biorxiv_overlap_dec05_13": {
+      "status": "partial_pagination_total_changed",
+      "since": "2026-12-05",
+      "until": "2026-12-13",
+      "retrieved_unique": 887,
+      "candidates": 174,
+      "error": "ValueError: biorxiv: pagination total changed from 1927 to 1928; interval completeness is unknown, next retry refreshes the interval",
+      "partial_candidates_preserved": true
+    },
+    "biorxiv_delta_chunks_complete": {
+      "status": "complete",
+      "since": "2026-12-07",
+      "until": "2026-12-13",
+      "chunks": [
+        {
+          "since": "2026-12-07",
+          "until": "2026-12-08",
+          "retrieved_unique": 578,
+          "candidates": 108
+        },
+        {
+          "since": "2026-12-09",
+          "until": "2026-12-11",
+          "retrieved_unique": 948,
+          "candidates": 178
+        },
+        {
+          "since": "2026-12-12",
+          "until": "2026-12-13",
+          "retrieved_unique": 249,
+          "candidates": 58
+        }
+      ],
+      "total_retrieved_unique": 1775,
+      "dedup_candidates_reviewed": 334
+    },
+    "biorxiv_pathology_category": {
+      "status": "complete",
+      "since": "2026-10-18",
+      "until": "2026-12-13",
+      "category": "pathology",
+      "retrieved_unique": 90,
+      "candidates": 90
+    },
+    "arxiv_atom": {
+      "status": "failed_http_502",
+      "since": "2026-10-18",
+      "until": "2026-12-13",
+      "retrieved_unique": 0,
+      "candidates": 0,
+      "error": "HTTPError: HTTP Error 502: Bad Gateway (retried twice)",
+      "checkpoint_advanced": false
+    },
+    "arxiv_html_pathology": {
+      "status": "complete",
+      "mode": "official_HTML_original_announcement_supplement",
+      "since": "2026-10-18",
+      "until": "2026-12-13",
+      "terms": [
+        "pathology",
+        "histopathology",
+        "histology",
+        "pathologist",
+        "whole slide",
+        "cytology"
+      ],
+      "retrieved_unique": 401,
+      "candidates": 273,
+      "limitation": "arXiv advanced HTML date_range index lags recent December submissions and does not cover old-paper revisions without updated-date Atom API."
+    },
+    "arxiv_html_spatial": {
+      "status": "complete",
+      "mode": "official_HTML_original_announcement_supplement",
+      "since": "2026-10-18",
+      "until": "2026-12-13",
+      "terms": [
+        "spatial transcriptomics",
+        "spatial omics",
+        "single-cell",
+        "tumor microenvironment",
+        "virtual staining",
+        "cell segmentation"
+      ],
+      "retrieved_unique": 610,
+      "candidates": 169,
+      "limitation": "arXiv advanced HTML date_range index lags recent December submissions and does not cover old-paper revisions without updated-date Atom API."
+    },
+    "arxiv_html_plain_dec2026": {
+      "status": "complete",
+      "mode": "official_search_order_minus_announced_date_first",
+      "queries": [
+        {
+          "query": "pathology",
+          "url": "https://arxiv.org/search/?query=pathology&searchtype=all&abstracts=show&order=-announced_date_first&size=200",
+          "page_rows": 200,
+          "dec_2612_hits": 79
+        },
+        {
+          "query": "histopathology",
+          "url": "https://arxiv.org/search/?query=histopathology&searchtype=all&abstracts=show&order=-announced_date_first&size=200",
+          "page_rows": 200,
+          "dec_2612_hits": 17
+        },
+        {
+          "query": "spatial transcriptomics",
+          "url": "https://arxiv.org/search/?query=spatial+transcriptomics&searchtype=all&abstracts=show&order=-announced_date_first&size=200",
+          "page_rows": 200,
+          "dec_2612_hits": 9
+        },
+        {
+          "query": "histological",
+          "url": "https://arxiv.org/search/?query=histological&searchtype=all&abstracts=show&order=-announced_date_first&size=200",
+          "page_rows": 200,
+          "dec_2612_hits": 11
+        },
+        {
+          "query": "cytology",
+          "url": "https://arxiv.org/search/?query=cytology&searchtype=all&abstracts=show&order=-announced_date_first&size=200",
+          "page_rows": 130,
+          "dec_2612_hits": 2
+        },
+        {
+          "query": "wsi",
+          "url": "https://arxiv.org/search/?query=wsi&searchtype=all&abstracts=show&order=-announced_date_first&size=200",
+          "page_rows": 200,
+          "dec_2612_hits": 8
+        },
+        {
+          "query": "mil",
+          "url": "https://arxiv.org/search/?query=mil&searchtype=all&abstracts=show&order=-announced_date_first&size=200",
+          "page_rows": 200,
+          "dec_2612_hits": 2
+        },
+        {
+          "query": "virtual staining",
+          "url": "https://arxiv.org/search/?query=virtual+staining&searchtype=all&abstracts=show&order=-announced_date_first&size=200",
+          "page_rows": 135,
+          "dec_2612_hits": 1
+        },
+        {
+          "query": "tme",
+          "url": "https://arxiv.org/search/?query=tme&searchtype=all&abstracts=show&order=-announced_date_first&size=200",
+          "page_rows": 122,
+          "dec_2612_hits": 1
+        },
+        {
+          "query": "spatial omics",
+          "url": "https://arxiv.org/search/?query=spatial+omics&searchtype=all&abstracts=show&order=-announced_date_first&size=200",
+          "page_rows": 96,
+          "dec_2612_hits": 2
+        },
+        {
+          "query": "cell segmentation",
+          "url": "https://arxiv.org/search/?query=cell+segmentation&searchtype=all&abstracts=show&order=-announced_date_first&size=200",
+          "page_rows": 200,
+          "dec_2612_hits": 23
+        },
+        {
+          "query": "nuclei",
+          "url": "https://arxiv.org/search/?query=nuclei&searchtype=all&abstracts=show&order=-announced_date_first&size=200",
+          "page_rows": 200,
+          "dec_2612_hits": 75
+        },
+        {
+          "query": "scrna",
+          "url": "https://arxiv.org/search/?query=scrna&searchtype=all&abstracts=show&order=-announced_date_first&size=200",
+          "page_rows": 200,
+          "dec_2612_hits": 0
+        },
+        {
+          "query": "single cell",
+          "url": "https://arxiv.org/search/?query=single+cell&searchtype=all&abstracts=show&order=-announced_date_first&size=200",
+          "page_rows": 200,
+          "dec_2612_hits": 128
+        }
+      ],
+      "dec_2612_unique": 309,
+      "candidates_count": 90,
+      "merged_abs_verified": 46
+    }
+  },
+  "additional_collectors": {
+    "europepmc_preprints": {
+      "status": "complete",
+      "since": "2026-11-22",
+      "until": "2026-12-13",
+      "date_field": "updated",
+      "retrieved_unique": 1894,
+      "candidates": 1328,
+      "errors": [],
+      "unseen_dec03_to_13_reviewed": 200,
+      "coverage": "Indexed preprints matching recorded title/abstract queries across Research Square, Preprints.org, F1000Res, etc. Original server lag remains distinct."
+    },
+    "research_square_checks": {
+      "pending_and_sentinel_rechecks": [
+        {
+          "doi": "10.21203/rs.3.rs-9949149/v1",
+          "source_url": "https://www.researchsquare.com/article/rs-9949149/v1",
+          "title": "Genome-scale molecular profiling from routine histopathology with a multimodal pathology foundation model",
+          "first_posted": "2026-08-06",
+          "formal_doi": null,
+          "accepted_without_formal_link": false,
+          "status": "preprint_no_formal_link",
+          "submission_journal": "Nature Portfolio"
+        },
+        {
+          "doi": "10.21203/rs.3.rs-5985837/v1",
+          "source_url": "https://www.researchsquare.com/article/rs-5985837/v1",
+          "title": "Closing the Automation Gap: Robust AI for Dual-Stain Cervical Cancer\nScreening Triage",
+          "first_posted": "2025-03-04",
+          "formal_doi": null,
+          "accepted_without_formal_link": false,
+          "status": "preprint_no_formal_link",
+          "submission_journal": "Nature Portfolio"
+        },
+        {
+          "doi": "10.21203/rs.3.rs-11313159/v1",
+          "source_url": "https://www.researchsquare.com/article/rs-11313159/v1",
+          "title": "SCMG: A Multi-Omics and Stage-Resolved Single-Cell Framework for Cancer Driver Gene Prioritization",
+          "first_posted": "2026-10-30",
+          "formal_doi": null,
+          "accepted_without_formal_link": false,
+          "status": "preprint_no_formal_link",
+          "submission_journal": "Research Square"
+        },
+        {
+          "doi": "10.21203/rs.3.rs-6314842/v1",
+          "source_url": "https://www.researchsquare.com/article/rs-6314842/v1",
+          "title": "A Spatial Multi-Omic Framework Identifies Gliomas Permissive to TIL Expansion",
+          "first_posted": "2025-04-25",
+          "formal_doi": null,
+          "accepted_without_formal_link": false,
+          "status": "preprint_no_formal_link",
+          "submission_journal": "Research Square"
+        },
+        {
+          "doi": "10.21203/rs.3.rs-11493293/v1",
+          "source_url": "https://www.researchsquare.com/article/rs-11493293/v1",
+          "title": "A reproducible computational pipeline integrating network toxicology, nested machine learning, single-cell transcriptomics and molecular docking nominates cytoskeletal and BMP genes (ACTA2, BMP4, FLNA, FLNB) as bisphenol A–responsive markers of meningioma tissue",
+          "first_posted": "2026-11-11",
+          "formal_doi": null,
+          "accepted_without_formal_link": false,
+          "status": "preprint_no_formal_link",
+          "submission_journal": "BMC Bioinformatics"
+        },
+        {
+          "doi": "10.21203/rs.3.rs-11460878/v1",
+          "source_url": "https://www.researchsquare.com/article/rs-11460878/v1",
+          "title": "Matched cerebrospinal fluid and bone marrow single cell transcriptomics highlights the CXCR4-CXCL12 axis in ALL CNS disease",
+          "first_posted": "2026-11-06",
+          "formal_doi": null,
+          "accepted_without_formal_link": false,
+          "status": "preprint_no_formal_link",
+          "submission_journal": "Leukemia"
+        },
+        {
+          "doi": "10.21203/rs.3.rs-11529336/v1",
+          "source_url": "https://www.researchsquare.com/article/rs-11529336/v1",
+          "title": "Multi-omics DNA and Protein Characterization in CAR T Cell Therapy",
+          "first_posted": "2026-11-13",
+          "formal_doi": null,
+          "accepted_without_formal_link": false,
+          "status": "preprint_no_formal_link",
+          "submission_journal": "Journal of Translational Medicine"
+        },
+        {
+          "doi": "10.21203/rs.3.rs-6167948/v1",
+          "source_url": "https://www.researchsquare.com/article/rs-6167948/v1",
+          "title": "XpressO: An explanatory deep learning pipeline for the prediction and visualization of gene expression heterogeneity in breast tumors",
+          "first_posted": "2025-06-05",
+          "formal_doi": null,
+          "accepted_without_formal_link": false,
+          "status": "preprint_no_formal_link",
+          "submission_journal": "Research Square"
+        },
+        {
+          "doi": "10.21203/rs.3.rs-11356792/v1",
+          "source_url": "https://www.researchsquare.com/article/rs-11356792/v1",
+          "title": "XevaDB enables AI-driven longitudinal pharmacogenomic modeling in patient-derived xenografts",
+          "first_posted": "2026-11-19",
+          "formal_doi": null,
+          "accepted_without_formal_link": false,
+          "status": "preprint_no_formal_link",
+          "submission_journal": "Nature Portfolio"
+        },
+        {
+          "doi": "10.21203/rs.3.rs-11119348/v1",
+          "source_url": "https://www.researchsquare.com/article/rs-11119348/v1",
+          "title": "Reference-cell design shapes model evaluation in single-cell perturbation prediction",
+          "first_posted": "2026-09-23",
+          "formal_doi": null,
+          "accepted_without_formal_link": false,
+          "status": "preprint_no_formal_link",
+          "submission_journal": "Nature Portfolio"
+        }
+      ],
+      "new_candidate_checks": [
+        {
+          "doi": "10.21203/rs.3.rs-11787795/v1",
+          "source_url": "https://www.researchsquare.com/article/rs-11787795/v1",
+          "title": "Digital Image Analysis of Spinal Cord Pathology in Experimental Autoimmune Encephalomyelitis Animal Model: Utilizing Deep Convolutional Neural Networks",
+          "first_posted": "2026-12-08",
+          "formal_doi": null,
+          "accepted_without_formal_link": false,
+          "status": "preprint_no_formal_link",
+          "submission_journal": "BMC Neuroscience"
+        },
+        {
+          "doi": "10.21203/rs.3.rs-11728233/v1",
+          "source_url": "https://www.researchsquare.com/article/rs-11728233/v1",
+          "title": "BioMeme: biological response memory for virtual cells",
+          "first_posted": "2026-12-09",
+          "formal_doi": null,
+          "accepted_without_formal_link": false,
+          "status": "preprint_no_formal_link",
+          "submission_journal": "Research Square"
+        },
+        {
+          "doi": "10.21203/rs.3.rs-11843560/v1",
+          "source_url": "https://www.researchsquare.com/article/rs-11843560/v1",
+          "title": "SSW-Seg: State-Space Structural Enhancement and Wavelet Multi-Scale Fusion for Medical Image Segmentation",
+          "first_posted": "2026-12-10",
+          "formal_doi": null,
+          "accepted_without_formal_link": false,
+          "status": "preprint_no_formal_link",
+          "submission_journal": "Signal, Image and Video Processing"
+        },
+        {
+          "doi": "10.21203/rs.3.rs-11985572/v1",
+          "source_url": "https://www.researchsquare.com/article/rs-11985572/v1",
+          "title": "Comparative Evaluation of Transfer Learning Features for Colorectal Polyp Classification",
+          "first_posted": "2026-12-10",
+          "formal_doi": null,
+          "accepted_without_formal_link": false,
+          "status": "preprint_no_formal_link",
+          "submission_journal": "Signal, Image and Video Processing"
+        },
+        {
+          "doi": "10.21203/rs.3.rs-12075653/v1",
+          "source_url": "https://www.researchsquare.com/article/rs-12075653/v1",
+          "title": "An AI-for-AI system for multimodal biomedical research",
+          "first_posted": "2026-12-11",
+          "formal_doi": null,
+          "accepted_without_formal_link": false,
+          "status": "preprint_no_formal_link",
+          "submission_journal": "Research Square"
+        }
+      ]
+    }
+  },
+  "sentinels": {
+    "PathCowork_arXiv_2610.39441v1": {
+      "status": "present_in_papers_2026_md",
+      "source_url": "https://arxiv.org/abs/2610.39441v1"
+    },
+    "Fuji_10.21203/rs.3.rs-9949149/v1": {
+      "doi": "10.21203/rs.3.rs-9949149/v1",
+      "source_url": "https://www.researchsquare.com/article/rs-9949149/v1",
+      "first_posted": "2026-08-06",
+      "formal_doi": null,
+      "status": "preprint_no_formal_link"
+    },
+    "BRIGHT_SSRN_6506743": {
+      "doi": "10.2139/ssrn.6506743",
+      "crossref_type": "posted-content",
+      "dedup_status": "linked_to_arxiv_2603.03030_in_papers_2026_md"
+    },
+    "TPAMI_10.1109/TPAMI.2026.3743436": {
+      "doi": "10.1109/TPAMI.2026.3743436",
+      "source": "https://api.crossref.org/works/10.1109/TPAMI.2026.3743436",
+      "result": "volume=null, issue=null (Early Access unchanged)"
+    }
+  },
+  "official_domain_cross_checks": [
+    {
+      "domain": "researchsquare.com",
+      "query": "site:researchsquare.com \"pathology\" OR \"histopathology\" OR \"whole slide\" OR \"spatial transcriptomics\" 2026",
+      "status": "checked_covered_via_europepmc_and_direct_checks",
+      "coverage_boundary": "Search engine indexing lags by several days; primary checks executed directly via --check-research-square."
+    },
+    {
+      "domain": "papers.ssrn.com",
+      "query": "site:papers.ssrn.com \"pathology\" OR \"histopathology\" OR \"whole-slide\" OR \"spatial transcriptomics\" 2026",
+      "status": "checked_no_new_dec_hit",
+      "coverage_boundary": "Web index coverage incomplete for recent Dec 2026 SSRN postings; pending SSRN DOIs 5336840 and 6506743 verified via Crossref."
+    },
+    {
+      "domain": "preprints.org",
+      "query": "site:preprints.org \"pathology\" OR \"histopathology\" OR \"spatial transcriptomics\" OR \"CellGemma\" 2026",
+      "status": "checked_covered_via_europepmc",
+      "coverage_boundary": "Search results cross-checked; full Dec hits retrieved via Europe PMC."
+    },
+    {
+      "domain": "authorea.com",
+      "query": "site:authorea.com \"pathology\" OR \"histopathology\" OR \"spatial transcriptomics\" 2026",
+      "status": "checked_no_new_dec_hit",
+      "coverage_boundary": "Web index partial coverage only."
+    },
+    {
+      "domain": "techrxiv.org",
+      "query": "site:techrxiv.org \"pathology\" OR \"histopathology\" OR \"whole-slide\" 2026",
+      "status": "closed_during_platform_migration",
+      "coverage_boundary": "TechRxiv closed new submissions during platform migration; no new Dec 2026 hits."
+    },
+    {
+      "domain": "osf.io",
+      "query": "site:osf.io/preprints \"pathology\" OR \"histopathology\" OR \"whole-slide\" 2026",
+      "status": "checked_non_paper_or_no_new_dec_hit",
+      "coverage_boundary": "Project/dataset OSF pages excluded per policy."
+    },
+    {
+      "domain": "scienceopen.com",
+      "query": "site:scienceopen.com \"pathology\" \"deep learning\" preprint 2026",
+      "status": "checked_no_new_dec_hit",
+      "coverage_boundary": "Web index partial coverage only."
+    }
+  ]
+}

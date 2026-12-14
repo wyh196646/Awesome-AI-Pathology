@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-14",
+  "cutoff_utc": "2026-12-13",
+  "baseline_commit": "3a84fd165549b5e36be9cd8bfced2eb0604c47d6",
+  "baseline_entries": 4390,
+  "additions": 65,
+  "preprint_additions": 65,
+  "formal_journal_additions": 0,
+  "formal_conference_additions": 0,
+  "formal_migrations": 4,
+  "revision_updates": 8,
+  "corrections": 0,
+  "withdrawals_removed": 0,
+  "withdrawals_recorded": 0,
+  "total_entries": 4455,
+  "reviewed_records": 671,
+  "review_actions": {
+    "formal_promotion": 4,
+    "revision_update": 8,
+    "add_preprint": 65,
+    "pending_method": 2,
+    "exclude_withdrawn": 1,
+    "exclude_scope": 591
+  },
+  "by_venue": {
+    "arXiv": 28,
+    "bioRxiv": 29,
+    "medRxiv": 2,
+    "Research Square": 4,
+    "Preprints.org": 2
+  },
+  "by_year": {
+    "2026": 64,
+    "2025": 1
+  },
+  "core_pending_delta": 167,
+  "core_pending": 3930,
+  "additional_index_pending_delta": 118,
+  "additional_index_pending": 27210,
+  "retrieval_cursor_advanced": {
+    "europepmc_preprints": "2026-12-13"
+  },
+  "successful_checkpoints_advanced": false,
+  "source_status": {
+    "arxiv": "atom_api_502_failed_html_2batch_plus_dec2026_plain_search_reviewed",
+    "biorxiv": "chunked_complete_2026-12-07_to_12-13_delta_reviewed_plus_pathology_category_full_window_partial_drift",
+    "medrxiv": "complete_API_interval_2026-10-18_to_12-13_dec07_to_13_delta_reviewed",
+    "europepmc_preprints": "complete_updated_2026-11-22_to_12-13_dec03_to_13_reviewed_partial_backlog"
+  },
+  "query_file": "docs/updates/2026-12-14-queries.json",
+  "decision_file": "docs/updates/2026-12-14-decisions.json",
+  "pending_files": {
+    "core_delta": "docs/updates/2026-12-14-pending.json",
+    "additional_delta": "docs/updates/2026-12-14-additional-pending.json"
+  }
+}

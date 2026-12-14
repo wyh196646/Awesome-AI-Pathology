@@ -7219,7 +7219,8 @@
       "title": "Spectral Flow Matching: Stabilizing Stochastic GFlowNets via Frequency-Domain Regularization",
       "title_sha256": "27c44dfa897f9de670b9b8729b484f0d50386fec4d199eb98c9384fab548900b",
       "paper_urls": [
-        "https://openreview.net/forum?id=QQRCqb2PDj"
+        "https://openreview.net/forum?id=QQRCqb2PDj",
+        "https://arxiv.org/abs/2612.11033v1"
       ],
       "relation": "research",
       "method_terms": [
@@ -10749,6 +10750,8 @@
       "title": "K-CLUE: A Segmentation-to-Clustering Framework for Ki67 Cell Typing",
       "title_sha256": "acd86f351d7497b21af64ddc3334f3102af16709119bd3c36db919ede6558da0",
       "paper_urls": [
+        "https://bmvc-bdmedvis.github.io/#program",
+        "https://arxiv.org/abs/2610.32493v3",
         "https://arxiv.org/abs/2610.32493v2"
       ],
       "relation": "research",
@@ -14816,7 +14819,8 @@
       "title": "Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification",
       "title_sha256": "d0ae4cf6acfa74a0b3244b73cdebf1ee30a49539990aec5fe7d07e934b0eb178",
       "paper_urls": [
-        "https://arxiv.org/abs/2604.07298"
+        "https://arxiv.org/abs/2604.07298",
+        "https://arxiv.org/abs/2612.18876v1"
       ],
       "relation": "research",
       "method_terms": [],
@@ -17953,16 +17957,17 @@
       "source_url": "https://arxiv.org/pdf/2610.22921"
     },
     {
-      "title": "Image Priors for Single-Shot Coded Diffraction Phase Retrieval",
-      "title_sha256": "017c3a63c187c0ae039b31987bc42d80e9dea157d58f04a1a64f749095e2399f",
+      "title": "Single-Shot Coded Diffraction Phase Retrieval",
+      "title_sha256": "15a5ff7399f7ee70532b039155e70ca8f653fc2de706cba21c8934dd8e6f6e29",
       "paper_urls": [
+        "https://arxiv.org/abs/2610.17064v2",
         "https://arxiv.org/abs/2610.17064v1"
       ],
       "relation": "research",
       "method_terms": [],
       "scope_rationale": "Scientific review identifies a substantive neural/generative/agentic model, study of learned pathology features or deep-model behavior, or a directly supporting dataset/benchmark/tool. Classical calibration, selection or statistical components do not remove its direct deep-model research role.",
       "evidence_basis": "item_level_context_review",
-      "source_url": "https://arxiv.org/pdf/2610.17064"
+      "source_url": "https://arxiv.org/abs/2610.17064v2"
     },
     {
       "title": "HistoTx: Early fusion of H&E images and spatial transcriptomics at varying spatial transcriptomics resolution with self-supervised learning",
@@ -20628,6 +20633,7 @@
       "title": "TxCyto: A machine learning framework for estimating cytokine activity from whole transcriptome",
       "title_sha256": "f3cddd38b3f3eab74ddfcc25060f8f901f8f1d495e37b1341b35fe5cb0aac0a5",
       "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.09.28.754405v2",
         "https://www.biorxiv.org/content/10.64898/2026.09.28.754405v1"
       ],
       "relation": "research",
@@ -21710,6 +21716,7 @@
       "title": "LUCID: Lipid-featured Urine Cytology with Intelligent Detection for Non-Invasive Early Diagnosis of Bladder Cancer",
       "title_sha256": "3e1d788f072f5690da23199f874c142b915fb774ec03b60987974b6e9daa3992",
       "paper_urls": [
+        "https://www.medrxiv.org/content/10.64898/2026.10.14.26365504v2",
         "https://www.medrxiv.org/content/10.64898/2026.10.14.26365504v1"
       ],
       "relation": "research",
@@ -24526,6 +24533,8 @@
       "title": "MUSS: A Multi-scale and Sequence-based Model for Single-cell Gene Regulation",
       "title_sha256": "9b5d918b284a9c00cb083871766077135106abb67faa74b7be76be291a954f44",
       "paper_urls": [
+        "https://neurips.cc/virtual/2026/poster/150251",
+        "https://arxiv.org/abs/2611.08086v2",
         "https://arxiv.org/abs/2611.08086v1"
       ],
       "relation": "research",
@@ -24633,15 +24642,16 @@
       "source_url": "https://arxiv.org/abs/2611.18756v1"
     },
     {
-      "title": "Where slide-level foundation-model classifiers fail on atypical breast lesions",
-      "title_sha256": "f34cc61d300509c2c3ec174f800489640ce305174f4d626902b6b6a5ac476b79",
+      "title": "The atypia dilemma: where attention-based classifiers on pathology foundation models fail on atypical breast lesions",
+      "title_sha256": "3df8b9d122636514fbd6ef2a114728bd539f03d7a21f3a20b1f13820458191c6",
       "paper_urls": [
+        "https://arxiv.org/abs/2611.19630v2",
         "https://arxiv.org/abs/2611.19630v1"
       ],
       "relation": "research",
       "scope_rationale": "Four pathology foundation-model classifiers are audited on atypical breast lesions and lesion-level training.",
       "evidence_basis": "full retrieved abstract",
-      "source_url": "https://arxiv.org/abs/2611.19630v1"
+      "source_url": "https://arxiv.org/abs/2611.19630v2"
     },
     {
       "title": "OCCAM: Improved Single-Cell Representation Learning and Perturbation Effect Prediction",
@@ -24857,6 +24867,7 @@
       "title": "ARIPA: Agentic Reasoning for Image-based Pathology Analysis",
       "title_sha256": "b5a8ea4728cbff68583aeb38cba40eb361f7a414fd0247ac76bbcf267f8fc4cc",
       "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.16.767159v2",
         "https://www.biorxiv.org/content/10.64898/2026.11.16.767159v1"
       ],
       "relation": "research",
@@ -25258,6 +25269,7 @@
       "title": "PathStream: Towards Streaming Diagnostic Copilots for Whole-Slide Pathology",
       "title_sha256": "744b2b49f53c0be6f885acc3c82ccf089d4563c21c2f3e175fbe4a47bdea8e53",
       "paper_urls": [
+        "https://arxiv.org/abs/2611.30167v2",
         "https://arxiv.org/abs/2611.30167v1"
       ],
       "relation": "research",
@@ -27216,6 +27228,7 @@
       "title": "Does Cross-Panel Pretraining Transfer Under Marker Heterogeneity? A Large-Scale Empirical Study in Clinical Flow Cytometry",
       "title_sha256": "67ee770181d2fc10d2b0ed7c9bc610841bbb58ced361a4d901f01e9aca4f3401",
       "paper_urls": [
+        "https://neurips.cc/virtual/2026/poster/153804",
         "https://arxiv.org/abs/2612.01058v1"
       ],
       "relation": "research",
@@ -27248,6 +27261,7 @@
       "title": "Evaluating and Improving Concept Prediction Models for Histopathological Discovery",
       "title_sha256": "a8b30da5c40ba2c8c1d0bb21ff8ea4bf0cbed9620feb6e1c8c50736418dc1bc1",
       "paper_urls": [
+        "https://neurips.cc/virtual/2026/workshop/160450",
         "https://arxiv.org/abs/2612.02224v1"
       ],
       "relation": "supporting_resource",
@@ -27595,6 +27609,1031 @@
       "scope_rationale": "Develops MAGNet, a motif-aware attention-driven graph tensor neural network classifying H&E colorectal histopathology tissues via region adjacency and tensor product graphs.",
       "evidence_basis": "Primary paper abstract",
       "source_url": "https://www.researchsquare.com/article/rs-10057071/v1"
+    },
+    {
+      "title": "Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction",
+      "title_sha256": "45c70b8280bceedbeaa0229331eb88433390207fcaf56e504161c5ded0f72d17",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.04139v2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "conditional flow matching",
+        "neural velocity field",
+        "hyper-LoRA"
+      ],
+      "scope_rationale": "Full text Section 4.2.3 confirms an MLP velocity network with rank-8 hyper-LoRA conditioning trained with optimal-transport conditional flow matching for single-cell perturbation prediction.",
+      "evidence_basis": "Primary paper full text (HTML)",
+      "source_url": "https://arxiv.org/abs/2612.04139v2"
+    },
+    {
+      "title": "DNA Methylation-Component Regression for Tumor Lineage Classification from H&E Whole-Slide Images",
+      "title_sha256": "4f0220ac087d257d7f04acd1ad97974a56f46910f595513e43dd9d5393c2c31a",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.08239v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiple instance learning",
+        "pathology foundation model",
+        "cross-modal regression"
+      ],
+      "scope_rationale": "Uses pathology foundation-model patch features and an MIL regression model to predict DNA methylation components from H&E WSIs for tumor lineage classification.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.08239v1"
+    },
+    {
+      "title": "TME-Context: Biologically Grounded Tumor Microenvironment Conditioning for Few-Shot Whole-Slide Image Classification",
+      "title_sha256": "989e7490e117f209efb33c34eac73f1cbd9fff643341132a75ceea9bf0a69ce6",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.08269v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiple instance learning",
+        "vision-language model",
+        "pathology foundation model"
+      ],
+      "scope_rationale": "Conditions few-shot WSI MIL classifiers with tumor microenvironment cellular context over pathology foundation-model embeddings.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.08269v1"
+    },
+    {
+      "title": "Outcome-Guided Contrastive Learning for Survival Prediction from Histopathology Images",
+      "title_sha256": "0db14692d4af69c5eb3ef42c7b7c1c3503716a4fdd38e83131070654df128788",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.08446v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "contrastive learning",
+        "multiple instance learning",
+        "survival neural network"
+      ],
+      "scope_rationale": "Proposes outcome-guided contrastive representation learning on WSI patch embeddings to improve histopathology survival prediction.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.08446v1"
+    },
+    {
+      "title": "Accuracy on imbalanced whole-slide image benchmarks overstates the diagnostic ability of pathology vision-language models",
+      "title_sha256": "a36ceb717da563dbb52d4d70c7de07104cb52614c9bd30b4492e016b609f8eb0",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.08448v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "vision-language model",
+        "pathology VLM evaluation",
+        "benchmark audit"
+      ],
+      "scope_rationale": "Systematically evaluates pathology vision-language models on class-imbalanced WSI benchmarks and demonstrates calibration/metric inflation issues.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.08448v1"
+    },
+    {
+      "title": "Stain and shift monitoring in digital pathology AI: can a monitor tell when changes harm diagnostic accuracy? A pre-registered five-hospital study",
+      "title_sha256": "38f01de5269687f357be7056e3a168ca081d3f00ece98a5a736d2882cf007a7f",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.08458v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "shift monitoring",
+        "deep learning deployment",
+        "pathology foundation model"
+      ],
+      "scope_rationale": "Pre-registered five-hospital benchmark auditing whether shift monitors detect accuracy drops in deployed deep learning pathology classifiers.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.08458v1"
+    },
+    {
+      "title": "A Unified Foundation Model for Quantitative Tumor Profiling and Interpretable Biomarker Discovery",
+      "title_sha256": "965e17c56bb43d30d3a8f4d455bda03bb0ff9ec40234a99d7627f387ca73d043",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.08829v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "histopathology",
+        "interpretable representation learning"
+      ],
+      "scope_rationale": "Introduces PathMarker, a unified pathology foundation model for quantitative tumor profiling and interpretable biomarker discovery from WSIs.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.08829v1"
+    },
+    {
+      "title": "BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine",
+      "title_sha256": "cd68ea3bf2ee82ba9dd00ff9e25a4eded70fbb5087d7ec740a78b9a4389e9358",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.10515v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "LLM agent",
+        "reinforcement learning",
+        "multimodal pathology"
+      ],
+      "scope_rationale": "Develops an RL-trained biomedical LLM discovery agent integrating longitudinal patient trajectories with H&E WSI foundation-model features (GigaTIME).",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.10515v1"
+    },
+    {
+      "title": "Do Pathology Foundation Models Survive the Smartphone? A Paired Evaluation of Nine Encoders on Microscope-Eyepiece Photographs",
+      "title_sha256": "0287eaf40c0d37e1ed05ea652e516b61f0e7cb7564e72406ac4155836bb1b00c",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.10541v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "pathology foundation model",
+        "robustness benchmark",
+        "vision encoder"
+      ],
+      "scope_rationale": "Evaluates nine pretrained pathology foundation models on paired microscope-eyepiece smartphone photographs vs scanned WSI patches.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.10541v1"
+    },
+    {
+      "title": "PRESS: Pooled Regional Gene Expression for Nuclear Instance Segmentation and Subtyping in H&E Images",
+      "title_sha256": "818224adfdfe699ce38d2e7aed54bdd5099d570c47c61b32a2e521476653445e",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.10692v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "neural segmentation",
+        "multimodal integration",
+        "nuclei classification"
+      ],
+      "scope_rationale": "Proposes a deep learning framework coupling pooled spatial gene expression with H&E histology for nuclear instance segmentation and cell subtyping.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.10692v1"
+    },
+    {
+      "title": "Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA",
+      "title_sha256": "f314f20360e0c24e04f61c9a38da085c90edab888cbfab7ea069655ca7dea234",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.11642v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "pathology foundation model",
+        "neural survival modeling",
+        "pan-cancer histology"
+      ],
+      "scope_rationale": "Full text confirms HETA builds on an Atlas pathology foundation model to standardize pan-cancer prognostic H&E digital biomarkers across TCGA.",
+      "evidence_basis": "Primary paper full text (HTML)",
+      "source_url": "https://arxiv.org/abs/2612.11642v1"
+    },
+    {
+      "title": "BC100-MultiSet: A Dataset and Multi-Task Framework for H&E-based Breast Cancer Biomarker Prediction with Nuclear Maps for Morphological Interpretation",
+      "title_sha256": "07c33cf83025984c88a864a3a96be3ae4d97af143fe3f7688cfe7ee2111814f7",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.11823v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "multi-task deep learning",
+        "nuclei segmentation",
+        "pathology dataset"
+      ],
+      "scope_rationale": "Releases the BC100-MultiSet benchmark and HoVer-NeXt-BCmtl multi-task deep network jointly predicting breast cancer biomarkers and nuclear maps.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.11823v1"
+    },
+    {
+      "title": "Laminar: Querying Biology at Any Scale with Tissue Embedding Fields",
+      "title_sha256": "2c5d665710d287f6bc07401da13d04c004334036c75034eb0fa01fdd4931f5b2",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.12003v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "implicit neural field",
+        "foundation model",
+        "histopathology"
+      ],
+      "scope_rationale": "Learns continuous multi-scale neural tissue embedding fields (Laminar) to query histopathology slides and cellular niches at arbitrary resolution.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.12003v1"
+    },
+    {
+      "title": "A Small-Model Approach to Zero-Shot Perturbation Response Prediction",
+      "title_sha256": "c71fd568f2b6e32a5bdf515000d0e863f87682b3534de55e44396185becf6fde",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.12026v2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "neural network",
+        "single-cell perturbation",
+        "zero-shot representation"
+      ],
+      "scope_rationale": "Proposes a compact neural architecture for zero-shot single-cell transcriptional perturbation response prediction benchmarked against large single-cell foundation models.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.12026v2"
+    },
+    {
+      "title": "CrossWave enables reduced-sensing microscopy through cross-wavelength knowledge distillation",
+      "title_sha256": "9b4a8f82e6e1f359e5b302ac6d046fbfc610dc53dff3730d64dc89e59ff53640",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.12060v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "knowledge distillation",
+        "virtual staining",
+        "neural network"
+      ],
+      "scope_rationale": "Applies cross-wavelength deep knowledge distillation for reduced-sensing microscopy, including virtual DAPI-to-H&E staining.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.12060v1"
+    },
+    {
+      "title": "TopoPath-Zero: Topology-Constrained Multi-Vision-Language Reasoning for Label-Free Histopathology Tissue Segmentation",
+      "title_sha256": "45d2cecfcd433cd7e9831b59becbd5287ecad174f0191d54327089526eebf2a1",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.12627v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "vision-language model",
+        "zero-shot segmentation",
+        "histopathology"
+      ],
+      "scope_rationale": "Combines multiple vision-language models with topological constraints for label-free histopathology tissue segmentation.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.12627v1"
+    },
+    {
+      "title": "A Differentiable Polar Histogram Front End for Ultra-Lightweight Medical Image Classification",
+      "title_sha256": "b3e32c181d0a4338c346625a24ab48cb9737c541d92876dedcdfc0b1932f50d0",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.12899v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "differentiable neural layer",
+        "convolutional neural network",
+        "histopathology"
+      ],
+      "scope_rationale": "Introduces a differentiable polar histogram neural front end evaluated on histopathology, cytology, and MedMNIST+ datasets.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.12899v1"
+    },
+    {
+      "title": "PathClick: Segmenting Every Instance in Pathology Images by Learning Where to Click",
+      "title_sha256": "345a4050153e4f37fc208ae70e58216ae6d56aed8318dbbda425a137cb717517",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.14557v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "interactive segmentation neural network",
+        "pathology foundation model",
+        "instance segmentation"
+      ],
+      "scope_rationale": "Learns a neural click-proposal policy with interactive pathology segmentation backbones to segment cellular and glandular instances across histopathology images.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.14557v1"
+    },
+    {
+      "title": "PathoAlign: Pathology-Adapted Dense Correspondence for Gigapixel Whole-Slide Image Registration",
+      "title_sha256": "3093353b3b4cc0999df3af76988a07c1882b76fa0986750f92b80215b0b5e1cf",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.14605v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep dense correspondence",
+        "vision foundation model",
+        "WSI registration"
+      ],
+      "scope_rationale": "Adapts deep dense-feature correspondence networks for cross-stain gigapixel whole-slide image registration in pathology.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.14605v1"
+    },
+    {
+      "title": "CHORD: Class-Aware Cohort Alignment for Out-of-Distribution Detection in Digital Pathology",
+      "title_sha256": "fbde7035b8dacfc325f8a5af6b13d1dabe8426c67d982732154a9318bb44f9dc",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.15104v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "out-of-distribution detection",
+        "deep representation learning",
+        "digital pathology"
+      ],
+      "scope_rationale": "Proposes class-aware cohort representation alignment over deep pathology embeddings to improve OOD detection on histopathology cohorts.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.15104v1"
+    },
+    {
+      "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
+      "title_sha256": "7c24b925cdf419fba2bd3708b45fc139ff8e89214ca3ac52b864bed8354994d9",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.15465v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "unsupervised domain adaptation",
+        "deep neural classifier",
+        "histopathology"
+      ],
+      "scope_rationale": "Develops an unsupervised domain adaptation neural framework (CellUDA) for cross-domain cell classification in histopathology images.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.15465v1"
+    },
+    {
+      "title": "PerturbScope: A Teacher-Audited Multi-Agent System for Single-Cell Perturbation Prediction",
+      "title_sha256": "9c4dacce2c7fa9bdfebbd2475bb8fcd3bcd99541c22808f449fadd0de8ee2ac2",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.15571v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multi-agent LLM system",
+        "single-cell perturbation",
+        "foundation model"
+      ],
+      "scope_rationale": "Builds a teacher-audited multi-agent LLM framework for single-cell perturbation response prediction and biological mechanism synthesis.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.15571v1"
+    },
+    {
+      "title": "Quantitative neuropathologic lesion measures enable identification of subgroups with frontal- or occipital-biased neurofibrillary tangle distributions and candidate genetic modifiers in Alzheimer's disease",
+      "title_sha256": "c75dce3dc08cfa584e074fff78da7377b5982c49eee5319f43b48a22649f1144",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.15587v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "variational inference MLP",
+        "neural trajectory network",
+        "digital neuropathology WSI"
+      ],
+      "scope_rationale": "Full text Section 4 confirms CONTINUUM uses a 2-layer ELU MLP variational trajectory network over ScanScope WSI neurofibrillary tangle quantifications.",
+      "evidence_basis": "Primary paper full text (HTML)",
+      "source_url": "https://arxiv.org/abs/2612.15587v1"
+    },
+    {
+      "title": "Sepia: A Public Framework for Evaluating Pathology Foundation Models on Immunohistochemistry",
+      "title_sha256": "0edac49adf1e15b85ed86c7c36354ce33ac65fda67f2c52c4e00052bbfcc17e3",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.16520v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "pathology foundation model",
+        "IHC benchmark",
+        "evaluation framework"
+      ],
+      "scope_rationale": "Provides a public evaluation suite benchmarking pathology foundation models on clinical immunohistochemistry tasks.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.16520v1"
+    },
+    {
+      "title": "OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks",
+      "title_sha256": "d1e08819accbc810facb434017c7bb440ddaddd4c7a661b79fa16283c8afd3ba",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.16976v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "multimodal LLM",
+        "pathology VLM benchmark",
+        "visual question answering"
+      ],
+      "scope_rationale": "Establishes a comprehensive multimodal LLM benchmark spanning histopathology, cytology, gross pathology, and clinical tasks.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.16976v1"
+    },
+    {
+      "title": "Detecting Lymph Node Metastasis in Micro-CT: Radiomic vs. Foundation-model Representations",
+      "title_sha256": "878a8cec53293f12227001b7394880e9bf22e92887da23e5b4d442f0dfe14c2f",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.17503v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "pathology foundation model",
+        "cross-modal label transfer",
+        "H&E registration"
+      ],
+      "scope_rationale": "Benchmarks 22 deep foundation models including pathology FMs (UNI2, Virchow2, CONCH, H-optimus-0, Phikon-v2, Prov-GigaPath) with H&E segmentation label transfer for micro-CT lymph node metastasis detection.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.17503v1"
+    },
+    {
+      "title": "Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence",
+      "title_sha256": "e50744a82b162e42fe5ad80819dd0614cffa196ac96087c28cd77f82d5bf2985",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.17861v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning",
+        "causal representation",
+        "single-cell perturbation review"
+      ],
+      "scope_rationale": "Comprehensive methodological review explicitly covering deep learning and causal inference for single-cell Perturb-seq and cellular perturbation response modeling (Section 4.2).",
+      "evidence_basis": "Primary paper full text (HTML)",
+      "source_url": "https://arxiv.org/abs/2612.17861v1"
+    },
+    {
+      "title": "UFST: Uncertainty-Guided View Fusion via Evidential Routing for Spatial Domain Identification",
+      "title_sha256": "bb61ed4a26d9560b23d8eb4b3f859bc2228f430d80eddeecb573a677ce51d6bc",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.18600v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph neural network",
+        "evidential deep learning",
+        "spatial transcriptomics"
+      ],
+      "scope_rationale": "Proposes an evidential multi-view graph neural network with uncertainty-guided routing for spatial transcriptomics domain identification.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://arxiv.org/abs/2612.18600v1"
+    },
+    {
+      "title": "Negative association between nodular stromal fibrosis and large lipid droplets in human choroid plexus epithelial cells",
+      "title_sha256": "73d3f3689796a9e56df1aab496c0553db851dd2707fa72c376f6eba5cbab76bc",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.12.766290v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning WSI segmentation",
+        "computational pathology",
+        "histopathology"
+      ],
+      "scope_rationale": "Trains deep learning WSI models to quantify nodular stromal fibrosis stages and epithelial cell lipid droplets across 204 H&E human choroid plexus specimens.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766290v1"
+    },
+    {
+      "title": "Using deep learning and image translation to ferret out glomerular pathology in Ebola virus disease.",
+      "title_sha256": "41a739fb32cec52c1b0a2c68435598b75c5b8e61b3c7e23b650db7088f4eacda",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.04.771315v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning classifier",
+        "CycleGAN image translation",
+        "tiled CAM"
+      ],
+      "scope_rationale": "Trains deep CNN classifiers with high-resolution tiled CAM and a CycleGAN image-translation model on PAS-stained kidney histopathology to localize Ebola glomerular pathology.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771315v1"
+    },
+    {
+      "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+      "title_sha256": "aa71f9cbf7576aa2b1c911c6cf4730484b5fa4dc51e80b8c0c1cf2cd13a522fc",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.02.770332v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "autoregressive language model",
+        "single-cell foundation model",
+        "perturbation prediction"
+      ],
+      "scope_rationale": "Introduces CellGemma, an autoregressive transformer foundation model trained on >564M single-cell profiles to predict transcriptional responses across genetic, chemical, and cytokine perturbations.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770332v1"
+    },
+    {
+      "title": "Multimodal Learning for Survival Prediction in Lung Adenocarcinoma",
+      "title_sha256": "d38a3d75367a7e55472ffcb80ccecfb5783363e1fea3d60ec6e756c362b8580d",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.03.771179v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multimodal deep learning",
+        "WSI neural encoder",
+        "integrated gradients"
+      ],
+      "scope_rationale": "Develops multimodal deep learning encoders integrating H&E whole-slide images and RNA-seq with custom survival objectives and integrated-gradients pathway attribution in LUAD.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771179v1"
+    },
+    {
+      "title": "Looped vision transformers retain more of a pathology foundation model per parameter",
+      "title_sha256": "f8edea12152a97b0c6bd1e4b3b570b1bbe3f373f9bb523e3197d8dc46450a20c",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.03.771197v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "looped vision transformer",
+        "knowledge distillation",
+        "pathology foundation model"
+      ],
+      "scope_rationale": "Distills pathology foundation models (UNI2-h, Prov-GigaPath) into weight-tied looped ViT students on TCGA WSIs, showing higher representation fidelity per parameter.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771197v1"
+    },
+    {
+      "title": "Accessible deep learning models for cellular image analysis",
+      "title_sha256": "8d3055d87dc2b4c32bbd5ededf03f1e4b358c27f0e711edd51f29b7c8d776ad1",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.03.771102v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning",
+        "PyTorch cellular segmentation",
+        "Mesmer Caliban Polaris"
+      ],
+      "scope_rationale": "Provides cross-platform PyTorch implementations and weights for the DeepCell deep learning cellular/nuclear segmentation and tracking suite (Mesmer, Caliban, Polaris).",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771102v1"
+    },
+    {
+      "title": "A genome-scale siRNA perturbation atlas mapped by HiMAP-seq",
+      "title_sha256": "f11aac3fb50354765ba2bad2363bd432492a5f4c9ad382b72cadaa55adbfd128",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.07.771289v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "perturbation atlas",
+        "virtual cell benchmark",
+        "deep learning resource"
+      ],
+      "scope_rationale": "Releases the genome-scale HiGPA perturbation atlas explicitly designed and evaluated as a dense benchmark and training resource for AI virtual cell neural models.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771289v1"
+    },
+    {
+      "title": "Systematic Benchmarking of Sequencing-based Spatial Transcriptomics Workflows",
+      "title_sha256": "49b3fa8c80ee7fe201e078d8def358a0b790094d82df84b9d99bde75e993771a",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.08.772123v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "spatial transcriptomics benchmark",
+        "graph neural network SpaGCN",
+        "spatial domain evaluation"
+      ],
+      "scope_rationale": "Presents SpaBench benchmarking 400 sequencing-based spatial transcriptomics workflows including deep learning graph methods such as SpaGCN across 12 ground-truth datasets.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772123v1"
+    },
+    {
+      "title": "Out-of-distribution audit and post-hoc calibration of the CellGemma single-cell foundation model",
+      "title_sha256": "b9fa63d1fe05285a728ebe7cfbdde5f771102d8c3c72e6694a4028f5df41a4f2",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.06.771668v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "single-cell foundation model",
+        "OOD audit",
+        "post-hoc calibration"
+      ],
+      "scope_rationale": "Audits Google DeepMind's CellGemma two-stage single-cell foundation model across 225,517 cells and introduces a zero-leakage post-hoc calibration pipeline.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771668v1"
+    },
+    {
+      "title": "GenomeSafeBench: Membership-Inference Auditing of Synthetic Single-Cell Expression Data",
+      "title_sha256": "73ba37cd3ad47fc95e1a87878be8d386a188458239cbf3e92c24babe3e0ec6a4",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.06.771744v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "GAN",
+        "VAE",
+        "diffusion model",
+        "autoregressive transformer"
+      ],
+      "scope_rationale": "Benchmarks privacy leakage of synthetic single-cell RNA-seq generative models across four deep generator families (GAN, VAE, diffusion, Transformer) with 736 runs.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771744v1"
+    },
+    {
+      "title": "Annotation accuracy and differentiation order dissociate in fine-tuned single-cell foundation models",
+      "title_sha256": "d9c98e5df853a3a731fbcdc8b141647cae5e02166a666e0170fc1d2425c4439a",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.07.772107v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "single-cell foundation model",
+        "Geneformer scGPT CellPLM",
+        "LoRA ordinal head"
+      ],
+      "scope_rationale": "Audits fine-tuned Geneformer, scGPT, and CellPLM foundation models on donor-disjoint single-cell epithelial differentiation and proposes an ordinal LoRA objective.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772107v1"
+    },
+    {
+      "title": "Evaluating human-trained virtual CD3 immunohistochemistry in feline intestinal biopsies and canine lymphoma",
+      "title_sha256": "d4892e498c5d7ec63db02e4e315d81f5e77c079c5dd9806823de4ea65833062d",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.08.772306v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "generative virtual staining",
+        "H&E-to-IHC generator",
+        "cross-species validation"
+      ],
+      "scope_rationale": "Trains 20 deep H&E-to-CD3 generative virtual staining models on human tissue and evaluates cross-species validation and model selection in veterinary biopsies.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772306v1"
+    },
+    {
+      "title": "Mapping Organelle Remodeling Dynamics during Viral Infections",
+      "title_sha256": "723b25668b8409cefcfb300d170b77119f44f093f21aa594c6feb90d711ec7c6",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.06.771648v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "representation learning",
+        "quantitative phase imaging"
+      ],
+      "scope_rationale": "Introduces the Infectomics Imaging Atlas and DynaCell deep learning framework for live-cell organelle phenotyping and label-free phase-to-fluorescence prediction.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771648v1"
+    },
+    {
+      "title": "SPICE: A Contrastive Embedding Framework for Patch-Wise Segmentation of Growth Plate Histology",
+      "title_sha256": "611e10e139175a1bb7a94def04ba66b5a7aa921f856f2cc981d96287a8554fdf",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.06.771734v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "contrastive embedding network",
+        "histology segmentation",
+        "stain adaptation"
+      ],
+      "scope_rationale": "Learns a stain-adaptive contrastive neural embedding space (SPICE) for patch-wise segmentation of growth-plate histology regions.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771734v1"
+    },
+    {
+      "title": "Prior, not prediction: what a cell-perturbation foundation model returns for cadmium",
+      "title_sha256": "8d2af997b6076e4f397765fd1d7db29b3bcfa3159b5e182eb0a3195d5925c1e3",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.07.771870v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "single-cell foundation model",
+        "CellGemma audit",
+        "perturbation evaluation"
+      ],
+      "scope_rationale": "Systematically audits the chemical perturbation arm of the CellGemma single-cell foundation model and decoder sensitivity on cadmium transcriptomes.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771870v1"
+    },
+    {
+      "title": "Treatment-aware multiscale graph neural networks for trajectory-informed risk propagation in single-cell transcriptomics",
+      "title_sha256": "6380e12abc540beba591ef227051ba63ef6a7a25866b37b39cbc3794ba616a11",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.08.772281v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiscale graph neural network",
+        "single-cell transcriptomics",
+        "trajectory learning"
+      ],
+      "scope_rationale": "Develops TrajRisk, a multiscale graph neural network over directed single-cell transition graphs for injury-recovery trajectory scoring.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772281v1"
+    },
+    {
+      "title": "HERO-ST: structure-conditioned spatial propagation for histology-based prediction of spatial gene expression",
+      "title_sha256": "21529c1b432cfedd58eaee0602fde8e8dedc4823d5d5fab4b6dad82c6f451ba2",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.08.772224v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "histopathology encoder",
+        "residual graph neural propagation",
+        "knowledge distillation"
+      ],
+      "scope_rationale": "Combines deep histopathology encoders with structure-conditioned residual graph propagation and a privileged expression teacher to predict spatial gene expression from H&E.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772224v1"
+    },
+    {
+      "title": "time-ordVAE: improved temporal ordering of cells from single-cell gene expression time course data",
+      "title_sha256": "dbfa67a121e92717b022685a65dac6b80473ecc712e13e21b7acbeff04191baa",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.08.772290v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "variational autoencoder",
+        "ordinal representation learning",
+        "scRNA-seq"
+      ],
+      "scope_rationale": "Combines ordinal temporal supervision with a variational autoencoder (time-ordVAE) to recover continuous cellular time from scRNA-seq time courses.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772290v1"
+    },
+    {
+      "title": "TopGAE: A topology-informed regulatory influence-weighted graph autoencoder for gene regulatory network reconstruction from single-cell transcriptomics",
+      "title_sha256": "f72f2d752c830178793fe6af1a18bc162b3c9f8f9199e0ef80456ef5d92920e6",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.07.771964v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph autoencoder",
+        "directed link prediction",
+        "scRNA-seq"
+      ],
+      "scope_rationale": "Proposes a topology-informed directed graph autoencoder (TopGAE) with asymmetric TF/gene embeddings for single-cell gene regulatory network inference.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771964v1"
+    },
+    {
+      "title": "Reconstructing 3D Spatial Omics at Single-Cell Resolution",
+      "title_sha256": "2d3ac423e40e273183ab266a28e3ea00581756f974a7699c21b19b98a82b38a8",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.04.28.721395v3"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "optimal transport flow matching",
+        "neural ODE",
+        "3D spatial omics"
+      ],
+      "scope_rationale": "Introduces DeepSpatial, a continuous-time optimal transport flow matching neural framework reconstructing 3D spatial transcriptomics and imaging mass cytometry volumes.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.28.721395v3"
+    },
+    {
+      "title": "RescueNet: A Forward-Consistent Single-Cell Framework for Alzheimers Disease Drug Repurposing",
+      "title_sha256": "56192cf7a7419acdb01d207bd64560c878c82b75cb2f45e78a3824a1629ca344",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.04.771423v2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "single-cell foundation model",
+        "Geneformer V2",
+        "neural ensemble"
+      ],
+      "scope_rationale": "Combines Geneformer V2 embeddings with a forward-consistent 12-neural-network ensemble and perturbation translation for single-cell neuropathology drug repurposing.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771423v2"
+    },
+    {
+      "title": "LeukoFlux: Zero-Shot Perturbation Modeling for Drug Sensitivity and CAR-T Priming in AML",
+      "title_sha256": "89f2bb9aa28aea9a12967c3bad75f2b2ca203079d236a1ab6a6424aa110d8006",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.09.772087v2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "single-cell foundation model",
+        "CellGemma-E4B",
+        "expression decoder"
+      ],
+      "scope_rationale": "Adapts CellGemma-E4B with a calibrated continuous expression decoder (LeukoFlux) for zero-shot AML single-cell perturbation modeling and CAR-T priming.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772087v2"
+    },
+    {
+      "title": "Genetic Ancestry Annotation of Single Cell Atlases Identifies Underrepresented Populations",
+      "title_sha256": "8f41eb746aa060318aa282ccd0bf8243dba4b8861a3aab88b81570f461eabc95",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.08.772156v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "single-cell foundation model audit",
+        "scGPT scVI",
+        "single-cell atlas"
+      ],
+      "scope_rationale": "Establishes an atlas-scale benchmark of genetic ancestry across 57M cells and directly audits single-cell foundation models (scGPT, scVI) for ancestral misclassification.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772156v1"
+    },
+    {
+      "title": "Sustained human-AI collaboration on complex biomedical research projects with BioGPT",
+      "title_sha256": "6848e27a43de5adc054191544ee8120b13d456d2a8a17575fff0dc706966f3f3",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.05.771581v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "AI agent workspace",
+        "single-cell RNA-seq",
+        "CODEX spatial proteomics"
+      ],
+      "scope_rationale": "Builds an LLM-agent biomedical research workspace (BioGPT) evaluated on bladder cancer scRNA-seq and CODEX workflows and BixBench benchmarks.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771581v1"
+    },
+    {
+      "title": "Single-cell perturbation and outcome prediction in CAR-T therapy with CAR-CellGemma",
+      "title_sha256": "b6451f08ac9b64a94a0d2448f4f9d85e7b03fbf67bf96e832b9e347aca455bd1",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.09.772501v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "single-cell foundation model",
+        "LoRA FiLM adaptation",
+        "CellGemma-E4B"
+      ],
+      "scope_rationale": "Fine-tunes CellGemma-E4B with LoRA and bounded FiLM modulation on 5.55M cells across 49 CAR-T scRNA-seq cohorts for zero-shot perturbation and clinical outcome prediction.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772501v1"
+    },
+    {
+      "title": "Three-Dimensional Microanatomical Reconstruction of the Human Inner Ear Using Deep-Learning Segmentation: Application of CODA to Sensorineural Hearing Loss in Otosclerosis",
+      "title_sha256": "9b37c32de9aeba4b17c021d2121ac8fe7f69624ab019e9c6ce28cfee616ced20",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.08.771793v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "U-Net deep learning segmentation",
+        "3D histological reconstruction",
+        "CODA"
+      ],
+      "scope_rationale": "Adapts deep U-Net histology segmentation and serial-section registration (CODA/CODAvision) to reconstruct 3D human temporal bone otosclerosis lesions.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771793v1"
+    },
+    {
+      "title": "GramMorph, a Hybrid Convolutional-Transformer Model for Gram Stain Classification of Positive Blood Cultures",
+      "title_sha256": "fe5462d087108761bf1dc908f3e9634927777a4f668f23ef45fab1d7c8dc15e5",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.11.773165v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "hybrid CNN-ViT",
+        "ConvNeXt",
+        "UNI pathology foundation model"
+      ],
+      "scope_rationale": "Fuses ConvNeXt CNN and pathology-pretrained UNI Vision Transformer features in GramMorph for Gram-stain microscopy classification across 10,995 clinical blood culture images.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773165v1"
+    },
+    {
+      "title": "Devo: A spatiotemporal world model of cell state across development and disease",
+      "title_sha256": "be64c0ec36b2ad9df8c24cf4dda6318293e99593755b46d16a8c947fa3b7b8c0",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.13.773672v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "conditional flow matching",
+        "generative world model",
+        "single-cell spatial"
+      ],
+      "scope_rationale": "Introduces Devo, a generative conditional flow-matching single-cell world model trained on 1.76M cells to simulate long-horizon developmental, perturbation, and spatial lung-cancer transitions.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773672v1"
+    },
+    {
+      "title": "Generative Large Language Models for Automated Pathology Report Error Detection",
+      "title_sha256": "131fc9e109fe9eb23917f42d8fae22cdc71a63c9ead0898fd24c514c2170387d",
+      "paper_urls": [
+        "https://www.medrxiv.org/content/10.64898/2026.12.04.26369682v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "large language model",
+        "fine-tuning",
+        "pathology report NLP"
+      ],
+      "scope_rationale": "Evaluates and fine-tunes open-weight generative LLMs (Qwen, Gemma, Mistral, MedGemma) vs BiomedBERT on 1,322 pathology report pairs for automated error detection.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369682v1"
+    },
+    {
+      "title": "Pretrained AI cell mapping in gastric intestinal metaplasia",
+      "title_sha256": "d2dce32f12dd67e9ffaa4ec2f4a9ae76426d90eced8a2440e165aef448e297b3",
+      "paper_urls": [
+        "https://www.medrxiv.org/content/10.64898/2026.12.10.26370180v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "pathology foundation model",
+        "CellViT++ STPath GigaTIME",
+        "H&E WSI benchmark"
+      ],
+      "scope_rationale": "Benchmarks pretrained pathology cell/spatial/proteomic AI models (CellViT++, STPath, GigaTIME) against blinded pathologist audits across 27 gastric intestinal metaplasia H&E WSIs.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370180v1"
+    },
+    {
+      "title": "Digital Image Analysis of Spinal Cord Pathology in Experimental Autoimmune Encephalomyelitis Animal Model: Utilizing Deep Convolutional Neural Networks",
+      "title_sha256": "e963af3edf7d50301b593e77a496d904108848db968ab412992e79fef6231a4d",
+      "paper_urls": [
+        "https://www.researchsquare.com/article/rs-11787795/v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep convolutional neural network",
+        "histopathology quantification",
+        "digital pathology"
+      ],
+      "scope_rationale": "Develops and evaluates deep CNN image analysis pipelines for automated histopathological scoring and quantification of spinal cord EAE pathology.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.researchsquare.com/article/rs-11787795/v1"
+    },
+    {
+      "title": "SSW-Seg: State-Space Structural Enhancement and Wavelet Multi-Scale Fusion for Medical Image Segmentation",
+      "title_sha256": "48c4372b7bdd4bf0f4cd056f07e5052d4a536dfa757b73149db061ab2593e6c3",
+      "paper_urls": [
+        "https://www.researchsquare.com/article/rs-11843560/v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "state-space neural network",
+        "wavelet multi-scale fusion",
+        "gland segmentation"
+      ],
+      "scope_rationale": "Proposes a state-space + wavelet neural segmentation architecture explicitly evaluated on GlaS colon histopathology gland segmentation alongside medical benchmarks.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.researchsquare.com/article/rs-11843560/v1"
+    },
+    {
+      "title": "Comparative Evaluation of Transfer Learning Features for Colorectal Polyp Classification",
+      "title_sha256": "de035a399e4fc692e41557704d41e7af1c7c15062e3b50abf1979c11ddb97cb8",
+      "paper_urls": [
+        "https://www.researchsquare.com/article/rs-11985572/v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "convolutional neural network",
+        "transfer learning benchmark",
+        "colorectal histopathology"
+      ],
+      "scope_rationale": "Systematically benchmarks transfer-learned features from five deep CNN backbones on the MHIST colorectal polyp histopathology classification benchmark.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.researchsquare.com/article/rs-11985572/v1"
+    },
+    {
+      "title": "An AI-for-AI system for multimodal biomedical research",
+      "title_sha256": "2e029ce5404170a33f5ba663468557dbb5fdabfa8183dc849bbadc6a1c3ba0bb",
+      "paper_urls": [
+        "https://www.researchsquare.com/article/rs-12075653/v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "autonomous LLM agent",
+        "multimodal deep learning",
+        "TCGA WSI"
+      ],
+      "scope_rationale": "Full text confirms MM-Scientist is an autonomous self-evolving AI-for-AI LLM agent system constructing multimodal deep models evaluated extensively on TCGA histopathology WSIs and molecular profiles.",
+      "evidence_basis": "Primary paper full text (PDF)",
+      "source_url": "https://www.researchsquare.com/article/rs-12075653/v1"
+    },
+    {
+      "title": "Towards Causal CellGemma: Learning What to Measure, Not Just What to Predict in Virtual Cell Models",
+      "title_sha256": "baaab8b5877dab9a24b485619389802ac1a5378cd56d5b8f5f18c947a677c3f9",
+      "paper_urls": [
+        "https://doi.org/10.20944/preprints202612.0864.v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "single-cell foundation model",
+        "neural imputation calibration",
+        "causal acquisition"
+      ],
+      "scope_rationale": "Extends virtual cell foundation models (CellGemma) with causal information-directed acquisition and a differentiable causal-bound calibration layer on perturbation screens.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://doi.org/10.20944/preprints202612.0864.v1"
+    },
+    {
+      "title": "An Empirical Energy Landscape of Acute Myeloid Leukemia: Cell-State Biophysics and Drug Action as Landscape Perturbation",
+      "title_sha256": "cac5af9544679bff4d129131d955fcf0db18cef8da07e45e7a7525acbbcff5ad",
+      "paper_urls": [
+        "https://doi.org/10.20944/preprints202612.1206.v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "scVI",
+        "score-based neural network",
+        "Langevin generative simulation"
+      ],
+      "scope_rationale": "Integrates 38,193 AML single-cell transcriptomes into scVI space and trains a score-based neural energy network with Langevin generative sampling to map drug-perturbation landscapes.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://doi.org/10.20944/preprints202612.1206.v1"
     }
   ]
 }

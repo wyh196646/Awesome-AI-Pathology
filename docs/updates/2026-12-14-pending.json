@@ -1,0 +1,1510 @@
+{
+  "date": "2026-12-14",
+  "cutoff_utc": "2026-12-13",
+  "count": 167,
+  "pending": [
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.10.19.26365915",
+      "version": 2,
+      "updated": "2026-11-04",
+      "first_posted": "2026-11-04",
+      "title": "Multi-omics reveals selective metabolic remodelling with trace element supplementation in chronic kidney disease",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.10.19.26365915v2"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.10.21.26366156",
+      "version": 1,
+      "updated": "2026-10-24",
+      "first_posted": "2026-10-24",
+      "title": "Fine-tuned Medical Vision-Language Model (MedGemma 1.5 4B) with and without Structured Radiologist Descriptors versus EU-TIRADS for Malignancy Risk Stratification of Thyroid Nodules at Ultrasound: A Tunisian Multicenter Diagnostic Accuracy Study",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.10.21.26366156v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.01.16.26344104",
+      "version": 2,
+      "updated": "2026-11-02",
+      "first_posted": "2026-11-02",
+      "title": "Integrative Multi-Omics Analysis of Molecular Associations and Biological Pathways Underlying Neurodevelopmental Conditions in a Twin Cohort",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.01.16.26344104v2"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.10.29.26366672",
+      "version": 1,
+      "updated": "2026-11-02",
+      "first_posted": "2026-11-02",
+      "title": "Twenty-Hour Hypothermic Oxygenated Perfusion Preserves Myocardial Viability and Bioenergetics with No Primary Graft Dysfunction After Porcine Heart Transplantation",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.10.29.26366672v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.10.31.26366908",
+      "version": 2,
+      "updated": "2026-11-04",
+      "first_posted": "2026-11-04",
+      "title": "Alzheimers disease and psychiatric polygenic risk are disease-specific and independent of plasma biomarkers in a real-world young-onset dementia cohort.",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.10.31.26366908v2"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.02.26366506",
+      "version": 1,
+      "updated": "2026-11-03",
+      "first_posted": "2026-11-03",
+      "title": "Variant Classification of a Non-Protein Coding Gene: ACMG/AMP Specifications for RMRP from the Clinical Genome Resource Severe Combined Immunodeficiency Disease Variant Curation Expert Panel",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.02.26366506v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.02.26367109",
+      "version": 1,
+      "updated": "2026-11-03",
+      "first_posted": "2026-11-03",
+      "title": "AI-Based MRI Radiomics for Preoperative Detection of Tumor Deposits in Rectal Cancer: A Bivariate Diagnostic Accuracy Meta-analysis",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.02.26367109v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.02.26367119",
+      "version": 1,
+      "updated": "2026-11-03",
+      "first_posted": "2026-11-03",
+      "title": "Validation of CSF αSyn-SAA in an autopsy cohort with whole-body assessment of Lewy pathology",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.02.26367119v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.03.26367166",
+      "version": 1,
+      "updated": "2026-11-04",
+      "first_posted": "2026-11-04",
+      "title": "Biomarkers of ageing and lung function trajectory: a multi-omics study in a UK birth cohort",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.03.26367166v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.03.26367187",
+      "version": 1,
+      "updated": "2026-11-05",
+      "first_posted": "2026-11-05",
+      "title": "Memory Self-Awareness Phenotypes are Associated with Alzheimers Disease Biomarker Burden and Clinical Progression in Amnestic Mild Cognitive Impairment",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.03.26367187v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.02.17.26346474",
+      "version": 2,
+      "updated": "2026-11-06",
+      "first_posted": "2026-11-06",
+      "title": "Repeated histological diagnoses and kidney graft failure: an observational cohort study",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.02.17.26346474v2"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.05.26367270",
+      "version": 1,
+      "updated": "2026-11-06",
+      "first_posted": "2026-11-06",
+      "title": "Disability-relevant demyelination in multiple sclerosis: five-year evolution following diagnosis",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.05.26367270v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.04.26367313",
+      "version": 1,
+      "updated": "2026-11-06",
+      "first_posted": "2026-11-06",
+      "title": "Optimizing Lumipulse plasma pTau217/Aβ42 ratio cutpoints in an Asian cohort with high cerebrovascular disease burden",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.04.26367313v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.05.26367360",
+      "version": 1,
+      "updated": "2026-11-06",
+      "first_posted": "2026-11-06",
+      "title": "Clonal Hematopoiesis and Incident Solid Cancers Resolved by Histologic Subtype: A Prospective Cohort Study",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.05.26367360v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.04.26367308",
+      "version": 1,
+      "updated": "2026-11-06",
+      "first_posted": "2026-11-06",
+      "title": "The Complex Interplay Between Cancer and the Lung Microbiome",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.04.26367308v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.05.26367368",
+      "version": 1,
+      "updated": "2026-11-06",
+      "first_posted": "2026-11-06",
+      "title": "Challenges and Health Disparities in Prostate Cancer: Healthcare Access as a Driver of Inequities in a Rural Hospital Network",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.05.26367368v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.05.18.26353208",
+      "version": 2,
+      "updated": "2026-11-08",
+      "first_posted": "2026-11-08",
+      "title": "CNS-selective plasma p-tau217 accurately captures Alzheimer's disease pathology and progression",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.05.18.26353208v2"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.16.26367991",
+      "version": 1,
+      "updated": "2026-11-17",
+      "first_posted": "2026-11-17",
+      "title": "ZNF683-positive tissue-resident memory T cells organize treatment-refractory niches with targetable circuits in inclusion body myositis",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26367991v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.18.26368395",
+      "version": 1,
+      "updated": "2026-11-20",
+      "first_posted": "2026-11-20",
+      "title": "Beyond Consensus: Human Ground Truth, Expert Disagreement, and Clinical Relevance in Pathology AI",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.18.26368395v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.26.26369027",
+      "version": 1,
+      "updated": "2026-11-29",
+      "first_posted": "2026-11-29",
+      "title": "Single-cell-level spatial transcriptomics identifies erythropoietin-expressing fibroblasts and their tissue niche in human kidney disease",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369027v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.11.26.26369054",
+      "version": 1,
+      "updated": "2026-11-29",
+      "first_posted": "2026-11-29",
+      "title": "A Population-Based Multi-Omics Resource for Stage I/II Melanoma Reveals Prognostic Biomarkers but Challenges Their Clinical Utility Beyond Staging",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369054v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.12.02.26367983",
+      "version": 1,
+      "updated": "2026-12-02",
+      "first_posted": "2026-12-02",
+      "title": "Troponin Elevations as Predictors of CMR-Detected Myocardial Remodeling in Patients with Muscular Dystrophies: Unveiling Sex Differences",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26367983v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.1101/2025.09.07.25335167",
+      "version": 2,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Single-cell RNA sequencing identifies subtypes of cancer-associated fibroblasts in early and late stages of mycosis fungoides.",
+      "paper_url": "https://www.medrxiv.org/content/10.1101/2025.09.07.25335167v2"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.12.03.26369594",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Amyloid PET Status Defined by Clinical Read versus Centiloid Quantitation: Discordance as an Indicator of Emergent Pathology",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369594v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.12.03.26369615",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "From Single-Cell Transcriptome to Secreted Protein: A Multi-Platform Evaluation of VEGF-A as a Diagnostic Analyte and as a Therapeutic Target in Pancreatic Neoplasia",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369615v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.12.03.26369315",
+      "version": 2,
+      "updated": "2026-12-06",
+      "first_posted": "2026-12-06",
+      "title": "Accelerated biological ageing precedes epilepsy: a multi-omics cohort study in UK Biobank and All of Us",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369315v2"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.12.02.26368730",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Spatiotemporal reorganization of the non-tumoral microenvironment is linked to steatotic liver disease-related hepatocellular carcinoma",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26368730v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.12.03.26369486",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Quantitative ADC within high-suspicion PI-RADS lesions: differences between PI-RADS 4 and 5 categories - a retrospective single-center study",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369486v1"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.02.25.26344759",
+      "version": 3,
+      "updated": "2026-12-06",
+      "first_posted": "2026-12-06",
+      "title": "Holder-Optimized Elastography Reveals Subcutaneous High-Velocity Areas Closely Corresponding to the Distribution of Lymphatic Vessels in Breast Cancer-Related Lymphedema",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.02.25.26344759v3"
+    },
+    {
+      "source": "medrxiv",
+      "id": "10.64898/2026.12.04.26369680",
+      "version": 1,
+      "updated": "2026-12-06",
+      "first_posted": "2026-12-06",
+      "title": "Towards an integrated clinical and implementation logic model of Mini-KIDS for early childhood stuttering: A multiphase mixed-methods study protocol",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369680v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.10.19.760129",
+      "version": 1,
+      "updated": "2026-10-20",
+      "first_posted": "2026-10-20",
+      "title": "StoichRNA: A Scalable Framework to Map and Optimize Combinatorial RNA Systems at Single-Cell Resolution",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.10.19.760129v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.10.20.760463",
+      "version": 2,
+      "updated": "2026-11-01",
+      "first_posted": "2026-11-01",
+      "title": "Differential Survival of Retinal Ganglion Cell Types Following Branch Retinal Vein Occlusion",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.10.20.760463v2"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.10.21.760611",
+      "version": 1,
+      "updated": "2026-10-22",
+      "first_posted": "2026-10-22",
+      "title": "A scalable in vitro cell competition model identifies preleukemic super competitor clones",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.10.21.760611v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.10.19.758223",
+      "version": 1,
+      "updated": "2026-10-24",
+      "first_posted": "2026-10-24",
+      "title": "An open-source, 3D-printable droplet microfluidics platform with strobe-enhanced microscopy",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.10.19.758223v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.10.31.763279",
+      "version": 1,
+      "updated": "2026-11-02",
+      "first_posted": "2026-11-02",
+      "title": "Revamped transposon-induced hepatocellular carcinoma model reveals deep similarities of cancer-driver landscapes across mice and humans",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.10.31.763279v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.08.25.746864",
+      "version": 2,
+      "updated": "2026-11-02",
+      "first_posted": "2026-11-02",
+      "title": "Cell-state-dependent responses to PLK1 inhibition reveal a non-canonical microtubule-endolysosomal vulnerability in quiescent leukemia stem cells",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.08.25.746864v2"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.10.31.763276",
+      "version": 1,
+      "updated": "2026-11-02",
+      "first_posted": "2026-11-02",
+      "title": "Prefrontal cortex transcriptomes distinguish Alzheimers disease from asymptomatic amyloid pathology, neuropeptide loss, immune-complement activation and glial remodelling",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.10.31.763276v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.10.30.763262",
+      "version": 1,
+      "updated": "2026-11-02",
+      "first_posted": "2026-11-02",
+      "title": "Divergent Pontine and Cerebellar Pathology in Preterm Infants With Necrotizing Enterocolitis",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.10.30.763262v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.10.31.763307",
+      "version": 1,
+      "updated": "2026-11-03",
+      "first_posted": "2026-11-03",
+      "title": "ORTHOTOPIC TUMOUR INDUCTION PROTOCOL SHAPES TUMOUR MICROENVIRONMENT",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.10.31.763307v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.02.763436",
+      "version": 1,
+      "updated": "2026-11-03",
+      "first_posted": "2026-11-03",
+      "title": "ANABOLIC FAILURE, NOT CATABOLIC ACTIVATION, UNDERLIES GLYCOGEN DEPLETION IN CERVICAL CARCINOGENESIS: A MULTI-COHORT TRANSCRIPTOMIC ANALYSIS",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.02.763436v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.10.27.761178",
+      "version": 1,
+      "updated": "2026-11-03",
+      "first_posted": "2026-11-03",
+      "title": "Multimodal characterization of putative pan-inhibitory viral constructs in macaque monkeys",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.10.27.761178v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.10.30.762534",
+      "version": 1,
+      "updated": "2026-11-03",
+      "first_posted": "2026-11-03",
+      "title": "Brain mitovesicles undergo stage-specific remodelling during the progression of amyloid-β pathology",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.10.30.762534v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.03.764025",
+      "version": 1,
+      "updated": "2026-11-04",
+      "first_posted": "2026-11-04",
+      "title": "FGF signaling induces disease-associated oligodendrocyte states and drives myelin pathology",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.03.764025v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.03.760123",
+      "version": 1,
+      "updated": "2026-11-04",
+      "first_posted": "2026-11-04",
+      "title": "Podoplanin shapes epidermal morphogenesis and coordinates stem cell and epidermal-dermal responses during inflammatory remodelling",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.03.760123v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.03.764039",
+      "version": 1,
+      "updated": "2026-11-04",
+      "first_posted": "2026-11-04",
+      "title": "High-throughput, single-cell-encoded colony imaging reveals infection-linked heterogeneity",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.03.764039v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.04.764191",
+      "version": 1,
+      "updated": "2026-11-04",
+      "first_posted": "2026-11-04",
+      "title": "Cross-cancer knowledge transfer for lymph node metastasis prediction: Applicability of an axillary lymph node-based deep learning model",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764191v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.04.764111",
+      "version": 1,
+      "updated": "2026-11-05",
+      "first_posted": "2026-11-05",
+      "title": "ClearGel: a thermoresponsive hydrogel for chronic, near-millimeter two-photon imaging through the intact skull",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764111v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.05.764737",
+      "version": 1,
+      "updated": "2026-11-06",
+      "first_posted": "2026-11-06",
+      "title": "Integrative Multiomics Analysis of the Angiogenesis-EMT Interface in Head and Neck Squamous Cell Carcinoma",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.05.764737v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.05.764664",
+      "version": 1,
+      "updated": "2026-11-06",
+      "first_posted": "2026-11-06",
+      "title": "Human organoid screen links transient translational modulation to progenitor progression in corticogenesis",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.05.764664v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.05.764669",
+      "version": 1,
+      "updated": "2026-11-06",
+      "first_posted": "2026-11-06",
+      "title": "Network analysis of mouse brain proteomes resolves molecular and cellular endophenotypes of aging and Aβ pathology",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.05.764669v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.06.764938",
+      "version": 1,
+      "updated": "2026-11-07",
+      "first_posted": "2026-11-07",
+      "title": "Dual kinase inhibition provides early clues to restoration of neuroimmune homeostasis in an AAV-haSyn model of Parkinsons disease",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.06.764938v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.05.764291",
+      "version": 1,
+      "updated": "2026-11-07",
+      "first_posted": "2026-11-07",
+      "title": "Sequential pathways preserve kinetochore integrity in meiosis",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.05.764291v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.1101/2025.10.30.685684",
+      "version": 2,
+      "updated": "2026-11-09",
+      "first_posted": "2026-11-09",
+      "title": "COTree: A Statistical Framework for Deciphering Cell-Resolved Multi-Omics Trajectories",
+      "paper_url": "https://www.biorxiv.org/content/10.1101/2025.10.30.685684v2"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.07.04.736179",
+      "version": 3,
+      "updated": "2026-11-11",
+      "first_posted": "2026-11-11",
+      "title": "Toward pathology-guided illumination optimization for neuromodulation with a foundation-model-encoded light transport surrogate",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.07.04.736179v3"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.01.770704",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Molecularly targeted fluorescent probes for IDH1-mutant glioma imaging",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770704v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770736",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Cell morphology predicts sensitivity to apoptosis following RAS inhibition in pancreatic cancer cells",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770736v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.01.770052",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Two Histories in One Herd: Bone Histology Reveals Recent Reassembly of a Dinosaur Group",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770052v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770671",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "CassavaLLM 1.0: a large language model for cassava biological research and genomic breeding",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770671v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770834",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Pleiotropic coupling governs evolutionary retention across the human dark genome",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770834v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.771044",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "AlphaGenome 2 predicts the direction, but rarely the presence, of allelic regulatory effects at neurodegenerative risk loci: a pre-specified evaluation",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771044v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770774",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "The melanoma IFNγ gene expression profile maps to a four-cell niche maintained by B cells at the intratumoural melanoma-stroma interface",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770774v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.770939",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Znf683 links innate-like T cell differentiation to immune surveillance against liver metastasis",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770939v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.771110",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "A three-dimensional organizational framework for sensory neuron identity and microenvironment in the mouse trigeminal ganglion",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771110v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.770486",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Chemical fixation enables single-cell proteomics of infectious virus-containing samples",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770486v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770873",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "ROBO1 surface expression identifies and enriches Wnt⁺ adipocyte precursors",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770873v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.771032",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "RNase κ-dependent piRNA biogenesis connects transposable element regulation to EMT during neural crest to melanocyte progression",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771032v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.770937",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Platelet multiomics defines a RUNX1 dysfunction signature that informs variant interpretation in familial platelet disorder",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770937v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770893",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "A biomechanical model of the human appendix during acute appendicitis",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770893v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.771131",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Multi-omics integration reveals a hepatic Fgf21-glucose-lipid axis linking HMGCR inhibition to mitochondrial dysfunction and statin-related side effects",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771131v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.771100",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "TileSig enables rapid atlas-scale heatmap visualization of multi-omics data",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771100v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.770744",
+      "version": 2,
+      "updated": "2026-12-06",
+      "first_posted": "2026-12-06",
+      "title": "PANCprofiler: a transcriptional framework for resolving tumour-cell heterogeneity and therapeutic vulnerabilities in pancreatic cancer",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770744v2"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770722",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Macrophage targeting in meningioma: tumor-associated immune niche determines differential sensitivity to CSF1R blockade",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770722v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.771101",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "MANGO: Mapping Multi-cell-type Multi-scale Spatial Relationships in Spatially Resolved Omics",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771101v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.771139",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Tibiofemoral Joint Angle Measurement as a Novel Method to Assess Radiation-Induced Skin Fibrosis Severity in C3H/HeJ Mice",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771139v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.770233",
+      "version": 2,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Apoptotic Caspases Limit Drug-Induced Inflammatory Response in Small Cell Lung Cancer",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770233v2"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.01.770369",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "An integrated single-cell atlas resolves malignant and stromal subtype heterogeneity in pancreatic ductal adenocarcinoma",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770369v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.771104",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Spatially resolved host and microbial RNA profiling in FFPE tissues",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771104v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.04.771085",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Age and sex shape the cellular and molecular architecture of human antiviral immunity",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771085v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.07.09.737453",
+      "version": 2,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "p53 stress memory reshapes JAK/STAT1 antiviral signalling and apoptotic routing: model-based predictions",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.07.09.737453v2"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.10.02.756271",
+      "version": 2,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Automated High-Throughput Microfluidic Platform for Cell Pairing and Chemical Fusion",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.10.02.756271v2"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.04.06.716748",
+      "version": 2,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Integration of iPSC-derived microglia into human midbrain organoids to model microglial biology and neuroinflammatory signaling",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.04.06.716748v2"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.09.27.754807",
+      "version": 2,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Ciliary regulation of melanogenesis unveils moonlighting roles for Joubert Syndrome proteins",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.09.27.754807v2"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.05.20.726559",
+      "version": 2,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "A targetable opioid/cancer associated fibroblast axis drives extracellular matrix remodeling in pancreatic cancer",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.05.20.726559v2"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.1101/2023.05.17.541057",
+      "version": 9,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Resilience of A Learned Motor Behavior After Chronic Disruption of Inhibitory Circuits",
+      "paper_url": "https://www.biorxiv.org/content/10.1101/2023.05.17.541057v9"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.01.770272",
+      "version": 1,
+      "updated": "2026-12-04",
+      "first_posted": "2026-12-04",
+      "title": "Ligand-receptor analysis reveals putative nerve-derived signals supporting axolotl limb regeneration",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770272v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.1101/2025.09.28.678708",
+      "version": 4,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Extreme conservation and rare evolutionary deviations in mammalian NOTCH3 inform the interpretation of CADASIL pathogenicity",
+      "paper_url": "https://www.biorxiv.org/content/10.1101/2025.09.28.678708v4"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.1101/2023.05.29.542713",
+      "version": 4,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Ripply1 and Gsc collectively suppress anterior endoderm differentiation from prechordal plate progenitors",
+      "paper_url": "https://www.biorxiv.org/content/10.1101/2023.05.29.542713v4"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.04.771404",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Deep Modeling of Regulating Effects of Small Molecules on Spermatogenesis-Associated Genes",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771404v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.771028",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Combating Nephrotoxicity: Blocking Cisplatin-Induced Pathological Endocycling in Proximal Tubular Epithelial Cells via Cell Cycle Mapping",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771028v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.04.771335",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Epigenetic heterogeneity sown in embryogenesis can seed cancerdecades later",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771335v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.04.771166",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "nf-core/stampseq: a Nextflow pipeline for STAMP analysis",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771166v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.768729",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Hyper-CITE: a probe-augmented GEM-X Flex single-cell assay for joint transcriptome, protein, sample hashing, and HLA donor identity profiling",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.768729v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.771269",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "spDecon: a simple, unified model for spatial omics deconvolution",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771269v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.01.769934",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Pan-cancer single-cell atlas defines cellular modules and exhausted CD8⁺ T-cell coupling in tumour microenvironments",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.769934v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.770509",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Platform-agnostic comprehensive cancer genome analysis with integrated open-source tools using oncoanalyser",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770509v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.01.770538",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Co-transplanting murine neutrophil progenitors attenuates neutropenia following hematopoietic stem cell transplantation",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770538v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.04.771447",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Antiviral T Cell-Targeted Immunotherapy for the Treatment of Long COVID",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771447v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.02.770854",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Lineage tracing reveals sustained growth arrest and therapy resistance of post-hypoxia GBM cells via KDM3A mediated H3K9me2 remodeling",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770854v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.04.771248",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "A Longitudinal Comparison of Human iPSC-derived Motor Neurons Against Embryonic and Fetal Neurogenesis Reveals Uneven Transcriptomic Fidelity",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771248v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.04.771360",
+      "version": 1,
+      "updated": "2026-12-05",
+      "first_posted": "2026-12-05",
+      "title": "Role of Kdm6a in the regulation of adult cardiomyocyte function and transcriptional landscape",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771360v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.01.770501",
+      "version": 1,
+      "updated": "2026-12-06",
+      "first_posted": "2026-12-06",
+      "title": "Hyaluronan accelerates hIAPP aggregation but limits its cytotoxicity in cell-based systems",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770501v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.01.770458",
+      "version": 1,
+      "updated": "2026-12-06",
+      "first_posted": "2026-12-06",
+      "title": "Fetal-like Cell-Surface Signatures in Glioblastoma-Associated Myeloid Lineages Reveal Novel Candidate Targets for Precision Therapeutics",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770458v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.09.22.753490",
+      "version": 3,
+      "updated": "2026-12-06",
+      "first_posted": "2026-12-06",
+      "title": "Beyond trajectory fit: auditing structure and intervention responses in white-box trans-omics ODE models",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.09.22.753490v3"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.12.03.770520",
+      "version": 1,
+      "updated": "2026-12-06",
+      "first_posted": "2026-12-06",
+      "title": "Physiological lipid peroxidation drives epidermal differentiation and links cornification to ferroptosis",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770520v1"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.1101/2025.11.03.686374",
+      "version": 3,
+      "updated": "2026-12-06",
+      "first_posted": "2026-12-06",
+      "title": "scFPC-DE: Differential Expression Analysis Along Single Cell Trajectories via Functional Principal Component Analysis",
+      "paper_url": "https://www.biorxiv.org/content/10.1101/2025.11.03.686374v3"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.1101/2024.11.20.622725",
+      "version": 3,
+      "updated": "2026-12-06",
+      "first_posted": "2026-12-06",
+      "title": "Single-cell spatial mapping reveals alteration of tissue microenvironment during early colorectal cancer",
+      "paper_url": "https://www.biorxiv.org/content/10.1101/2024.11.20.622725v3"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.07.06.736880",
+      "version": 2,
+      "updated": "2026-12-06",
+      "first_posted": "2026-12-06",
+      "title": "Atypical lipopolysaccharide from Akkermansia muciniphila induces host miR-21 to drive Th17 neuroinflammation and blood-brain barrier disruption",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.07.06.736880v2"
+    },
+    {
+      "source": "biorxiv",
+      "id": "10.64898/2026.11.25.769363",
+      "version": 1,
+      "updated": "2026-11-28",
+      "first_posted": "2026-11-28",
+      "title": "Time-resolved single-cell analysis of liver fibrosis resolution reveals a recovery-associated hepatic stellate cell state with prominent intercellular signaling",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769363v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.00056",
+      "version": 1,
+      "updated": "2026-10-12",
+      "first_posted": null,
+      "title": "SemaNorm: Stain Normalization via Semantic and Morphology Alignment for Robust Cross-Hospital Computational Pathology",
+      "paper_url": "https://arxiv.org/abs/2611.00056v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.41494",
+      "version": 1,
+      "updated": "2026-10-30",
+      "first_posted": null,
+      "title": "VariaFlow: Uncertainty-Aware Flow Matching for Unsupervised Anomaly Detection",
+      "paper_url": "https://arxiv.org/abs/2610.41494v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.40722",
+      "version": 1,
+      "updated": "2026-10-29",
+      "first_posted": null,
+      "title": "LAPIS: Clinically Constrained Patient-Identity Residual Learning for Chest X-Ray Anonymization",
+      "paper_url": "https://arxiv.org/abs/2610.40722v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.40705",
+      "version": 1,
+      "updated": "2026-10-28",
+      "first_posted": null,
+      "title": "DiffUltra: Task-Guided Pathology Synthesis for Large-Scale Real-World Lung Ultrasound Data",
+      "paper_url": "https://arxiv.org/abs/2610.40705v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.40662",
+      "version": 1,
+      "updated": "2026-10-09",
+      "first_posted": null,
+      "title": "A small HER2 reader for routine H&E slides: real-world deployment",
+      "paper_url": "https://arxiv.org/abs/2610.40662v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.37213",
+      "version": 1,
+      "updated": "2026-10-27",
+      "first_posted": null,
+      "title": "Retrospective macromolecular pool fraction mapping from conventional clinical MRI: a physics-guided self-supervised deep learning framework",
+      "paper_url": "https://arxiv.org/abs/2610.37213v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.36166",
+      "version": 2,
+      "updated": "2026-11-06",
+      "first_posted": null,
+      "title": "The Symbiosis of Vainshtein and Chameleon Screening",
+      "paper_url": "https://arxiv.org/abs/2610.36166v2"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.35960",
+      "version": 1,
+      "updated": "2026-10-25",
+      "first_posted": null,
+      "title": "From Slices to Volumes: Comparing 2D, 2.5D, and 3D Residual Networks for Pulmonary Nodule Malignancy-Risk Classification",
+      "paper_url": "https://arxiv.org/abs/2610.35960v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.33420",
+      "version": 1,
+      "updated": "2026-10-23",
+      "first_posted": null,
+      "title": "An Empirical Study of Reinforcement Learning Scaling Laws",
+      "paper_url": "https://arxiv.org/abs/2610.33420v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.33143",
+      "version": 2,
+      "updated": "2026-11-08",
+      "first_posted": null,
+      "title": "Learning Pathology-Sensitive Representations for Unsupervised Retinal OCT Anomaly Detection",
+      "paper_url": "https://arxiv.org/abs/2610.33143v2"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.32616",
+      "version": 1,
+      "updated": "2026-10-23",
+      "first_posted": null,
+      "title": "From archive to resource: bringing legacy data back to life at scale with large language models",
+      "paper_url": "https://arxiv.org/abs/2610.32616v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.31962",
+      "version": 1,
+      "updated": "2026-10-22",
+      "first_posted": null,
+      "title": "Practical Complete Tracking Through Gimbaled Unidirectional Actuation with Application to Multirotor UAVs",
+      "paper_url": "https://arxiv.org/abs/2610.31962v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.31816",
+      "version": 1,
+      "updated": "2026-10-22",
+      "first_posted": null,
+      "title": "TAPESTRY: an interactive resource for exploring tumor-enriched splice junctions in pediatric brain tumors",
+      "paper_url": "https://arxiv.org/abs/2610.31816v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.31205",
+      "version": 1,
+      "updated": "2026-10-22",
+      "first_posted": null,
+      "title": "A Visual Grounding Benchmark for Retinal OCT with Multimodal Large Language Models",
+      "paper_url": "https://arxiv.org/abs/2610.31205v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.30644",
+      "version": 1,
+      "updated": "2026-10-21",
+      "first_posted": null,
+      "title": "Speculative Acceptance Does Not Decay with Position: A Full-Length Diagnostic on Long Chain-of-Thought with Independent Drafts",
+      "paper_url": "https://arxiv.org/abs/2610.30644v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.29616",
+      "version": 1,
+      "updated": "2026-10-21",
+      "first_posted": null,
+      "title": "An interpretable deep learning method for early hepatocellular carcinoma diagnosis on multiphase CT",
+      "paper_url": "https://arxiv.org/abs/2610.29616v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.29322",
+      "version": 2,
+      "updated": "2026-10-21",
+      "first_posted": null,
+      "title": "OpenMAP-HIE: Pathology Informed Score-based Diffusion Model for Unsupervised Neonatal Hypoxic-Ischemic Encephalopathy Lesion Segmentation",
+      "paper_url": "https://arxiv.org/abs/2610.29322v2"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.29042",
+      "version": 1,
+      "updated": "2026-10-20",
+      "first_posted": null,
+      "title": "Vagus nerve stimulation strengthens beta- and gamma-rate auditory steady-state responses in rat cortex",
+      "paper_url": "https://arxiv.org/abs/2610.29042v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.28319",
+      "version": 1,
+      "updated": "2026-10-20",
+      "first_posted": null,
+      "title": "Causality violation in the holographic approach to N=4 SYM theory at finite 't Hooft coupling",
+      "paper_url": "https://arxiv.org/abs/2610.28319v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.27562",
+      "version": 1,
+      "updated": "2026-10-19",
+      "first_posted": null,
+      "title": "Velocity Optimization via Thermal Imaging Enhances Autonomous Tumor Resection",
+      "paper_url": "https://arxiv.org/abs/2610.27562v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.26292",
+      "version": 1,
+      "updated": "2026-10-19",
+      "first_posted": null,
+      "title": "Localization Gains from Explanation Regularization Should Not Be Interpreted as Faithfulness Gains.",
+      "paper_url": "https://arxiv.org/abs/2610.26292v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.26271",
+      "version": 1,
+      "updated": "2026-10-19",
+      "first_posted": null,
+      "title": "TIM: Temporal Decoupling with Iterative Mutual-Refinement Model for Longitudinal Radiology Report Generation",
+      "paper_url": "https://arxiv.org/abs/2610.26271v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.26255",
+      "version": 2,
+      "updated": "2026-10-21",
+      "first_posted": null,
+      "title": "XGLASS: X-Ray, Gaze and Language Assisted Slice Sequencing for CT Volumes",
+      "paper_url": "https://arxiv.org/abs/2610.26255v2"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.23902",
+      "version": 1,
+      "updated": "2026-09-29",
+      "first_posted": null,
+      "title": "Rethinking weakly supervised localization on chest radiographs: position nulls, protocol dependence, and PACE",
+      "paper_url": "https://arxiv.org/abs/2610.23902v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.23322",
+      "version": 1,
+      "updated": "2026-10-16",
+      "first_posted": null,
+      "title": "The Loss or the Architecture? What Matters in Survival Analysis with Competing Risks",
+      "paper_url": "https://arxiv.org/abs/2610.23322v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.22826",
+      "version": 1,
+      "updated": "2026-10-15",
+      "first_posted": null,
+      "title": "PAC-KD: Pathology-Aware Compositional Knowledge Distillation for Respiratory Sound Classification",
+      "paper_url": "https://arxiv.org/abs/2610.22826v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.21794",
+      "version": 1,
+      "updated": "2026-10-15",
+      "first_posted": null,
+      "title": "MedPAO-VL: Interpretable and Protocol-Compliant Agent for Structured Radiology Report Generation",
+      "paper_url": "https://arxiv.org/abs/2610.21794v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.21638",
+      "version": 1,
+      "updated": "2026-10-15",
+      "first_posted": null,
+      "title": "Spurious Attention Heads in Vision Transformers: Mechanistic Identification of Annotation-Driven Bias in Medical Chest X-Ray Analysis",
+      "paper_url": "https://arxiv.org/abs/2610.21638v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.19153",
+      "version": 1,
+      "updated": "2026-10-13",
+      "first_posted": null,
+      "title": "Simulating Alzheimer's amyloid-like pathology on a fly central nervous system connectome",
+      "paper_url": "https://arxiv.org/abs/2610.19153v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.18728",
+      "version": 1,
+      "updated": "2026-10-13",
+      "first_posted": null,
+      "title": "Direct correlation of intravoxel incoherent motion imaging based on implicit neural representations and histopathology in pediatric Wilms tumors: can it differentiate between subtypes?",
+      "paper_url": "https://arxiv.org/abs/2610.18728v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.18243",
+      "version": 1,
+      "updated": "2026-10-13",
+      "first_posted": null,
+      "title": "LiFUSE: Frequency-Spatial Unified Self-Supervised Pretraining for Liver Disease Analysis on Non-contrast CT",
+      "paper_url": "https://arxiv.org/abs/2610.18243v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.13338",
+      "version": 1,
+      "updated": "2026-10-09",
+      "first_posted": null,
+      "title": "VideoAWR: Reinforcing Video Flow Models with Decoupled-Timestep Advantage-Weighted Rectification",
+      "paper_url": "https://arxiv.org/abs/2610.13338v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.13237",
+      "version": 1,
+      "updated": "2026-10-09",
+      "first_posted": null,
+      "title": "The Predictability Bias of Joint-Embedding Predictive Learning in Medical Imaging",
+      "paper_url": "https://arxiv.org/abs/2610.13237v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.11394",
+      "version": 1,
+      "updated": "2026-10-08",
+      "first_posted": null,
+      "title": "CoPoE: Multimodal Fusion via Decomposable Disease-Coordinate Product-of-Experts for Missing-Modality Alzheimer's Diagnosis",
+      "paper_url": "https://arxiv.org/abs/2610.11394v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.11317",
+      "version": 1,
+      "updated": "2026-10-08",
+      "first_posted": null,
+      "title": "DivMoE: Fine-Grained MoE Upcycling via Cross-Domain Expert Composition",
+      "paper_url": "https://arxiv.org/abs/2610.11317v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.10837",
+      "version": 1,
+      "updated": "2026-10-07",
+      "first_posted": null,
+      "title": "When surjectivity demands pathology",
+      "paper_url": "https://arxiv.org/abs/2610.10837v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.09677",
+      "version": 1,
+      "updated": "2026-10-07",
+      "first_posted": null,
+      "title": "A Multi-Source Ultrasound Benchmark Revealing the Limits of Contemporary Self-Supervised Anomaly Detection Methods",
+      "paper_url": "https://arxiv.org/abs/2610.09677v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.09643",
+      "version": 1,
+      "updated": "2026-10-07",
+      "first_posted": null,
+      "title": "CircuitATLAS: Agentic reasoning over a systems neuroscience knowledge graph for target discovery in circuitopathies",
+      "paper_url": "https://arxiv.org/abs/2610.09643v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.09397",
+      "version": 1,
+      "updated": "2026-10-06",
+      "first_posted": null,
+      "title": "One Frame, Full Heartbeat: ECG-Free Cardiac Cine MRI Synthesis via Phase-Conditioned Flow Matching",
+      "paper_url": "https://arxiv.org/abs/2610.09397v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.09185",
+      "version": 1,
+      "updated": "2026-10-06",
+      "first_posted": null,
+      "title": "One Frame, Full Heartbeat: ECG-Free 4D Cardiac Cine MRI Synthesis via Radial-Decomposed Flow Matching",
+      "paper_url": "https://arxiv.org/abs/2610.09185v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.09179",
+      "version": 1,
+      "updated": "2026-10-06",
+      "first_posted": null,
+      "title": "LayerRoPE: Dynamic Depth-wise Magnitude & Angular Superposition",
+      "paper_url": "https://arxiv.org/abs/2610.09179v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.08849",
+      "version": 1,
+      "updated": "2026-10-02",
+      "first_posted": null,
+      "title": "Abdominal Ultrasound Simulation from Semantic Labels using Paired Label-to-Physics-Based Image Translation",
+      "paper_url": "https://arxiv.org/abs/2610.08849v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.08482",
+      "version": 2,
+      "updated": "2026-10-06",
+      "first_posted": null,
+      "title": "Knee3DVLM: Dual-Sequence Full-Volume Vision-Language Modeling for Comprehensive Knee MRI Assessment",
+      "paper_url": "https://arxiv.org/abs/2610.08482v2"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.06502",
+      "version": 1,
+      "updated": "2026-10-05",
+      "first_posted": null,
+      "title": "NeuroCBIR: A Fast and Accurate Image Retrieval System for Whole-Brain and Region-Specific MRI",
+      "paper_url": "https://arxiv.org/abs/2610.06502v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.06398",
+      "version": 1,
+      "updated": "2026-10-05",
+      "first_posted": null,
+      "title": "A new MRI-based feature for quantifying the Diffuse Low-Grade Glioma brain infiltration and discriminating patterns of patients",
+      "paper_url": "https://arxiv.org/abs/2610.06398v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.05736",
+      "version": 1,
+      "updated": "2026-10-04",
+      "first_posted": null,
+      "title": "Pathological viscosity solutions of Hamilton--Jacobi equations",
+      "paper_url": "https://arxiv.org/abs/2610.05736v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.03352",
+      "version": 1,
+      "updated": "2026-10-02",
+      "first_posted": null,
+      "title": "Augmenting Large Audio Language Models with Low-Level Acoustic Features for Dysarthric Speech Detection",
+      "paper_url": "https://arxiv.org/abs/2610.03352v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.02263",
+      "version": 1,
+      "updated": "2026-09-30",
+      "first_posted": null,
+      "title": "ZAGNet: Zone-Aware Graph Aggregation Network for Patient-Level Lung Ultrasound Diagnosis",
+      "paper_url": "https://arxiv.org/abs/2610.02263v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.02056",
+      "version": 1,
+      "updated": "2026-10-01",
+      "first_posted": null,
+      "title": "Local Consistency Does Not Guarantee Global Conservation: Auditing Zero-Shot Composition of Airway Flow Operators",
+      "paper_url": "https://arxiv.org/abs/2610.02056v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.40040",
+      "version": 1,
+      "updated": "2026-11-29",
+      "first_posted": null,
+      "title": "Do single-cell foundation models need 512 dimensions for one number?",
+      "paper_url": "https://arxiv.org/abs/2611.40040v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.41107",
+      "version": 1,
+      "updated": "2026-10-29",
+      "first_posted": null,
+      "title": "Differential rank preservation manifold learning",
+      "paper_url": "https://arxiv.org/abs/2610.41107v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.33000",
+      "version": 1,
+      "updated": "2026-10-06",
+      "first_posted": null,
+      "title": "Canonical residual physics-informed neural networks and algorithmic perturbation landscapes map cell-fate transitions in longitudinal H3K27M glioma",
+      "paper_url": "https://arxiv.org/abs/2610.33000v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.23898",
+      "version": 1,
+      "updated": "2026-09-28",
+      "first_posted": null,
+      "title": "RhinoNet: Unsupervised Learning for Phenoscaping and Generation of High Dimensional Point Clouds",
+      "paper_url": "https://arxiv.org/abs/2610.23898v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.18936",
+      "version": 1,
+      "updated": "2026-10-13",
+      "first_posted": null,
+      "title": "Modeling the Microenvironmental Dynamics of Adenoid Cystic Carcinoma in Lacrimal Gland with Treatment Intervention",
+      "paper_url": "https://arxiv.org/abs/2610.18936v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.13966",
+      "version": 1,
+      "updated": "2026-09-10",
+      "first_posted": null,
+      "title": "MRFlow: Mechanism-Structured Residual Flow Matching for Virtual Cell Perturbation Prediction",
+      "paper_url": "https://arxiv.org/abs/2610.13966v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.11318",
+      "version": 1,
+      "updated": "2026-10-08",
+      "first_posted": null,
+      "title": "Finsler Flow Matching: Dynamics-Aware Geodesic Interpolation for Single-Snapshot Trajectory Inference",
+      "paper_url": "https://arxiv.org/abs/2610.11318v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.07341",
+      "version": 1,
+      "updated": "2026-10-05",
+      "first_posted": null,
+      "title": "Identifiability of a linear dynamical reaction-diffusion system with directed interactions from the second-order statistics of a single snapshot",
+      "paper_url": "https://arxiv.org/abs/2610.07341v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.05002",
+      "version": 1,
+      "updated": "2026-10-04",
+      "first_posted": null,
+      "title": "Multi-bit Ferroelectric-NAND for High-throughput Massive Database Search",
+      "paper_url": "https://arxiv.org/abs/2610.05002v1"
+    },
+    {
+      "source": "arxiv",
+      "id": "2610.03239",
+      "version": 1,
+      "updated": "2026-10-02",
+      "first_posted": null,
+      "title": "Discontinuous buckling from cytoplasmic mechanics in vertex models of epithelia",
+      "paper_url": "https://arxiv.org/abs/2610.03239v1"
+    }
+  ]
+}

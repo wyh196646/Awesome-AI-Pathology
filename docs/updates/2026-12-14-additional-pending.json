@@ -1,0 +1,1837 @@
+{
+  "date": "2026-12-14",
+  "cutoff_utc": "2026-12-13",
+  "count": 118,
+  "pending": [
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11899724/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Molecular Detection and Prevalence of Human Papillomavirus in Breast Cancer Cases: Evidence from Ghana",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11899724/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "FFPE",
+          "fresh frozen",
+          "formalin-fixed",
+          "paraffin-embedded"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11382231/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "nf-TOSCA: a tumor-only somatic variant calling pipeline for GDC-compatible and reproducible cancer genomics",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11382231/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "FFPE",
+          "fresh frozen",
+          "formalin-fixed",
+          "paraffin-embedded"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-4397345/v1",
+      "venue": "Research Square",
+      "first_posted": "2024-05-30",
+      "updated": null,
+      "title": "M. tuberculosis bacilli in oral biopsies containing granulomatous inflammation with caseous necrosis",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-4397345/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "FFPE",
+          "formalin-fixed",
+          "paraffin-embedded",
+          "immunohistochem*",
+          "pathologist*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11512270/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "SonoVue versus Sonazoid for vascular-phase contrast-enhanced ultrasound assessment of perilesional perfusion in a rat model of hepatic alveolar echinococcosis: a within-animal paired study",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11512270/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*",
+          "H&E",
+          "immunohistochem*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11392666/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Hippocampal Neuropathological Changes in Intracerebral Hemorrhage and Cerebrovascular Disease",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11392666/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "H&E",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11808478/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Keeping pathology AI reliable after deployment: a systematic review and benchmark of shift monitoring, test-time adaptation, continual learning and model merging",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11808478/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "computational pathology",
+          "pathology",
+          "CAMELYON*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11472515/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Tumor burden-anchored grading of preoperative systemic inflammation for postoperative risk stratification in hepatocellular carcinoma: a retrospective cohort study",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11472515/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology report*",
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-10071418/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Castleman Disease- an Enigma for the Surgeons- A Case Report",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-10071418/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "immunohistochem*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11724989/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Angiogenic Response to Hyaluronic Acid or Sodium Chloride Applied on a Collagen Membrane in the Chick Chorioallantoic Membrane Assay: A Comparative In Vivo Study",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11724989/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*",
+          "immunohistochem*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202612.0008.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Aortic Bulb Anatomy and Histology in the Leopard Seal (<em>Hydrurga leptonyx</em>): A Quantitative Postmortem Evaluation and Comparative Review",
+      "paper_url": "https://doi.org/10.20944/preprints202612.0008.v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*",
+          "histomorphometr*",
+          "histology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11747910/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "Intense 18F-FAPI-04 uptake in pneumonia-type pulmonary mucinous adenocarcinoma with coexisting interstitial fibrosis: a case report",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11747910/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histolog*",
+          "histopath*",
+          "histology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11414450/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "Evaluation of Corn Silk Extract Against Dexamethasone-Induced Oxidative Stress in Growing New Zealand White Rabbits: In Vivo and In Silico Approaches",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11414450/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histolog*",
+          "histopath*",
+          "histology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11695210/v3",
+      "venue": "Research Square",
+      "first_posted": "2026-11-12",
+      "updated": null,
+      "title": "A Multiscale Biophysical Reaction-Diffusion Framework Coupling Histological Architecture, Interstitial Transport, and Inflammatory Tension in Solid Tumors: An Exploratory In Silico and Retrospective Multi-Cohort Analysis",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11695210/v3",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histolog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11891066/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "Multiple Synchronous Gastric Adenocarcinomas of the Fundic Gland Type: A Case Report and literature review",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11891066/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*",
+          "immunohistochem*",
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-4707959/v1",
+      "venue": "Research Square",
+      "first_posted": "2024-08-09",
+      "updated": null,
+      "title": "ResSAT: Enhancing Spatial Transcriptomics Prediction from H&E- Stained Histology Images with Interactive Spot Transformer",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-4707959/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*",
+          "hematoxylin",
+          "H&E",
+          "histology"
+        ],
+        "spatial_omics": [
+          "spatial transcriptom*",
+          "spatial gene expression",
+          "Visium",
+          "spatial transcript*"
+        ],
+        "tissue_microenvironment": [
+          "spatially resolved"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-2680912/v1",
+      "venue": "Research Square",
+      "first_posted": "2023-03-15",
+      "updated": null,
+      "title": "A Survey on Deep Learning-based Cervical Cytology Screening: from Cell Identification to Whole Slide Image Analysis",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-2680912/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "cytolog*",
+          "whole-slide",
+          "whole slide",
+          "cytology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202612.0238.v2",
+      "venue": "Preprints.org",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "The Improvement of Intraoperative Mass Spectrometry Decision-Making Support Systems’ Performance by Filtering Misannotated Tumor Samples Using Shapley Values",
+      "paper_url": "https://doi.org/10.20944/preprints202612.0238.v2",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202603.1933.v18",
+      "venue": "Preprints.org",
+      "first_posted": "2026-03-25",
+      "updated": null,
+      "title": "Poisson Contraction Hypothesis for Fascial Planarization: Lessons from Renal Agenesis and a Testable Mechanobiological Model",
+      "paper_url": "https://doi.org/10.20944/preprints202603.1933.v18",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11698320/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Targeting the CD39/CD73–Adenosine Axis with Doxycycline to Promote Anti-Tumor Macrophage and T- Cell Reprogramming in Triple-Negative Breast Cancer",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11698320/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "immunohistochem*"
+        ],
+        "tissue_microenvironment": [
+          "tumor microenvironment"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11838790/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Synergistic Impact of KRAS-G12V and KRAS-LCS6 (rs61764370) Alterations on HNSCC Progression and Distant Metastasis: An In Vivo Study",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11838790/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11589450/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Pulmonary-associated spinal mucormycosis with recurrent thoracic cord compression in diffuse large B-cell lymphoma: a case report",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11589450/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*",
+          "histology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-9935890/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Angiosarcoma Secondary to Chronic Lymphedema: Case Report",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-9935890/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11593726/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Multidimensional phenotype-guided antigen selection for multicomponent vaccine design against Mycoplasma pneumoniae",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11593726/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "pathology",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202612.0163.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "A Multiscale, Evidence-Graded Framework of Immune-Mediated Elimination Failure in High-Grade Serous Ovarian Carcinoma",
+      "paper_url": "https://doi.org/10.20944/preprints202612.0163.v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*",
+          "histology"
+        ],
+        "single_cell": [
+          "cell-state",
+          "cell state"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-5903715/v2",
+      "venue": "Research Square",
+      "first_posted": "2025-02-03",
+      "updated": null,
+      "title": "Polymer-resolved Placental Micro- and Nanoplastics Associate with Preterm Delivery",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-5903715/v2",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.157880.2",
+      "venue": "F1000Res",
+      "first_posted": "2025-01-02",
+      "updated": null,
+      "title": "Case Report: Case Report: A Rare Case of Dentigerous Cyst in 1-year-old Patient.",
+      "paper_url": "https://doi.org/10.12688/f1000research.157880.2",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202612.0104.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Personalized Care in Metabolic Dysfunction Associated Steatotic Liver Disease",
+      "paper_url": "https://doi.org/10.20944/preprints202612.0104.v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11806371/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Necrotizing fasciitis associated with varicella in children: a retrospective case series of 11 patients",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11806371/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11858744/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Histological analysis of the dural wall and bone–dura interface from the transverse to sigmoid sinus using bone-attached specimens",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11858744/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11542020/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Multicompartment Involvement and Coexisting Femoroacetabular Impingement Morphology in Hip Tenosynovial Giant Cell Tumor: A Two-Center Retrospective Cohort Study",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11542020/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202612.0107.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Compartment-Specific Distribution of Tumor-Associated Macrophages, Pro-Inflammatory and Autophagy-Related Markers at the Invasive Front of Colorectal Cancer",
+      "paper_url": "https://doi.org/10.20944/preprints202612.0107.v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "immunohistochem*"
+        ],
+        "tissue_microenvironment": [
+          "tumor microenvironment"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-9595928/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Association Between HIV Viral Load and Cervical Squamous Intraepithelial Lesions Among Hiv-Positive Women on Antiretroviral Therapy in Jos, Nigeria",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-9595928/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "cytolog*",
+          "Pap smear",
+          "cytology",
+          "cytologic*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202612.0002.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Analysis of HPV Genotype Distribution, Viral Load Profiles, and Their Relationship with Cervical Pathology Among Women in the Samarkand Region (2023–2025)",
+      "paper_url": "https://doi.org/10.20944/preprints202612.0002.v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "cytolog*",
+          "pathology",
+          "cytology",
+          "cytologic*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11746705/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "A Survey of Knowledge-Augmented Text-Conditioned Generative Models for Histopathology Image Synthesis",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11746705/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "pathology",
+          "pathologist*",
+          "histopath*"
+        ],
+        "tissue_microenvironment": [
+          "tissue architecture"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11707678/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "Most primary–metastatic transcriptomic differences in public cutaneous melanoma cohorts do not survive adjustment for epidermal admixture",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11707678/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*",
+          "histology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11826210/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "Histology, Not Location, Determines Outcome in Pineal Region Tumors: A 40-Year, 172- Patient Asian Institutional Series",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11826210/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*",
+          "histology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11662752/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "Paired Liver Biopsies Reveal Reduced Detectable Intrahepatic HBV Integration Signals After Five Years of Nucleos(t)ide Analogue Therapy",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11662752/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*",
+          "histology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202611.3061.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "<em>GRAIN SIZE AND WEIGHT 7</em> Controls the Grain Size and Weight by the Gibberellin Pathway in Rice",
+      "paper_url": "https://doi.org/10.20944/preprints202611.3061.v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-10822919/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "FGI-KAN: A Frequency-Guided and Group-Interactive KAN Framework for Efficient Segmentation across Diverse Imaging Modalities",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-10822919/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11693298/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "The Pedigree Is Not the Pathology: Familial Liability, Addiction-Associated Neuroadaptation and Behavioural Dysregulation in Medical Trainees",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11693298/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "pathology",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202611.2980.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2026-11-27",
+      "updated": null,
+      "title": "Chronic Type I Interferon Signaling Promotes <em>Helicobacter</em>-Associated Gastric Carcinogenesis: Functional Evidence for <em>Psmb8 </em>",
+      "paper_url": "https://doi.org/10.20944/preprints202611.2980.v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202611.2972.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2026-11-27",
+      "updated": null,
+      "title": "Differential Roles of hsa-miR-124-3p and hsa-miR-124-5p in Primary Tumors and Peritoneal Metastases of Ovarian Cancer: Associations with Potential Targets",
+      "paper_url": "https://doi.org/10.20944/preprints202611.2972.v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-1368917/v1",
+      "venue": "Research Square",
+      "first_posted": "2022-03-03",
+      "updated": null,
+      "title": "The Role of Notch Signaling in Endometrial Mesenchymal Stromal/Stem-like Cells Maintenance",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-1368917/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "hematoxylin",
+          "immunohistochem*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/wellcomeopenres.17781.2",
+      "venue": "Wellcome Open Res",
+      "first_posted": "2022-04-13",
+      "updated": null,
+      "title": "Intestinal inflammation and increased intestinal permeability in Plasmodium chabaudi AS infected mice",
+      "paper_url": "https://doi.org/10.12688/wellcomeopenres.17781.2",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*",
+          "immunohistochem*",
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.25141.1",
+      "venue": "F1000Res",
+      "first_posted": "2020-08-24",
+      "updated": null,
+      "title": "CRI iAtlas: an interactive portal for immuno-oncology research",
+      "paper_url": "https://doi.org/10.12688/f1000research.25141.1",
+      "matched_topics": {
+        "histology_cytology": [
+          "digital pathology",
+          "pathology image*",
+          "pathology"
+        ],
+        "tissue_microenvironment": [
+          "tumor microenvironment",
+          "tumor immune"
+        ],
+        "cancer_multimodal_omics": [
+          "pancancer"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.32388/jrcrln.2",
+      "venue": "Qeios",
+      "first_posted": "2022-06-27",
+      "updated": null,
+      "title": "Crohn's Disease Presenting As Acute Abdomen: A Case Report",
+      "paper_url": "https://doi.org/10.32388/jrcrln.2",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*",
+          "histology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202109.0166.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2021-09-09",
+      "updated": null,
+      "title": "Biomimetic Octacalcium Phosphate Bone Has Superior Bone Regeneration Ability Than Xenogeneic or Synthetic Bone",
+      "paper_url": "https://doi.org/10.20944/preprints202109.0166.v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*",
+          "histomorphometr*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-1359440/v2",
+      "venue": "Research Square",
+      "first_posted": "2022-02-21",
+      "updated": null,
+      "title": "The effect of propolis on 5-fluorouracil-induced cardiac toxicity in rats",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-1359440/v2",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-148502/v1",
+      "venue": "Research Square",
+      "first_posted": "2021-01-19",
+      "updated": null,
+      "title": "Clinical Endoscopic and Histological Characteristics of Helicobacter Pylori Positive and Negative Armenian Children with Recurrent Abdominal Pain and/or Dyspepsia",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-148502/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histolog*",
+          "histopath*",
+          "histology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.54390.1",
+      "venue": "F1000Res",
+      "first_posted": "2021-07-02",
+      "updated": null,
+      "title": "Pancreatic cancer incidence trends in the United States from 2000-2017: Analysis of Surveillance, Epidemiology and End Results (SEER) database",
+      "paper_url": "https://doi.org/10.12688/f1000research.54390.1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-428529/v1",
+      "venue": "Research Square",
+      "first_posted": "2021-04-21",
+      "updated": null,
+      "title": "VEGF-targeted multispectral optoacoustic tomography and fluorescence molecular imaging in human carotid atherosclerotic plaques",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-428529/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-232896/v1",
+      "venue": "Research Square",
+      "first_posted": "2021-02-24",
+      "updated": null,
+      "title": "ANKIB1 Functions as a Partner of E3 ubiquitin ligase ",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-232896/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "immunohistochem*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-202147/v1",
+      "venue": "Research Square",
+      "first_posted": "2021-02-17",
+      "updated": null,
+      "title": "Interleukin-1 Blockade Attenuates White Matter Inflammation and Oligodendrocyte Loss After Progressive Systematic Lipopolysaccharide Exposure in Near-Term Fetal Sheep",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-202147/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*",
+          "histology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-85983/v1",
+      "venue": "Research Square",
+      "first_posted": "2020-10-07",
+      "updated": null,
+      "title": "Eleutheroside-b and e in Acanthopanax Senticosus has Anti-PRV Activity via an Enhanced Body Immune Response in Vivo",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-85983/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "immunohistochem*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-77437/v1",
+      "venue": "Research Square",
+      "first_posted": "2020-10-01",
+      "updated": null,
+      "title": "Canine Dirofilariasis In Panamá. First Case Report.",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-77437/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/aasopenres.12967.2",
+      "venue": "AAS Open Res",
+      "first_posted": "2019-07-22",
+      "updated": null,
+      "title": "Protective and curative effects of Beta vulgaris on pesticide dimethyl 2,2-dichlorovinyl phosphate-exposed albino rats",
+      "paper_url": "https://doi.org/10.12688/aasopenres.12967.2",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints201805.0337.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2018-05-24",
+      "updated": null,
+      "title": "Effects of Periostracum Cicadae on Cytokines and Apoptosis Regulatory Proteins in IgA Nephropathy Rat Model",
+      "paper_url": "https://doi.org/10.20944/preprints201805.0337.v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "immunohistochem*",
+          "glomerul*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.7287/peerj.preprints.1703v1",
+      "venue": "PeerJ Preprints",
+      "first_posted": "2016-02-03",
+      "updated": null,
+      "title": "Development and validation of a direct real-time PCR assay for  <i>Mycobacterium bovis</i>  and implementation into the United States national surveillance program",
+      "paper_url": "https://doi.org/10.7287/peerj.preprints.1703v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histolog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/wellcomeopenres.11253.2",
+      "venue": "Wellcome Open Res",
+      "first_posted": "2017-04-07",
+      "updated": null,
+      "title": "A genomic atlas of human adrenal and gonad development",
+      "paper_url": "https://doi.org/10.12688/wellcomeopenres.11253.2",
+      "matched_topics": {
+        "histology_cytology": [
+          "immunohistochem*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.9465.1",
+      "venue": "F1000Res",
+      "first_posted": "2016-11-25",
+      "updated": null,
+      "title": "Advances in the management of osteosarcoma",
+      "paper_url": "https://doi.org/10.12688/f1000research.9465.1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.8209.1",
+      "venue": "F1000Res",
+      "first_posted": "2016-05-31",
+      "updated": null,
+      "title": "Recent advances in understanding idiopathic pulmonary fibrosis",
+      "paper_url": "https://doi.org/10.12688/f1000research.8209.1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histopatholog*",
+          "histopath*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.7880.1",
+      "venue": "F1000Res",
+      "first_posted": "2016-04-27",
+      "updated": null,
+      "title": "Is there still a role for thyroid scintigraphy in the workup of a thyroid nodule in the era of fine needle aspiration cytology and molecular testing?",
+      "paper_url": "https://doi.org/10.12688/f1000research.7880.1",
+      "matched_topics": {
+        "histology_cytology": [
+          "cytolog*",
+          "cytology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.3-13.v1",
+      "venue": "F1000Res",
+      "first_posted": "2014-01-16",
+      "updated": null,
+      "title": "Dentin reactions to caries are misinterpreted by histological “gold standards”",
+      "paper_url": "https://doi.org/10.12688/f1000research.3-13.v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "histolog*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11806241/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "A reversible amyloid controls Polycomb complex function in developing embryos",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11806241/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "mitosis",
+          "mitotic"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-732375/v2",
+      "venue": "Research Square",
+      "first_posted": "2021-07-30",
+      "updated": null,
+      "title": "WITHDRAWN: Epigenetic Mechanism of TGF-β1 Promoting Osteogenic Differentiation of Human Bone Marrow Mesenchymal Stem Cells in Osteoarthritis",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-732375/v2",
+      "matched_topics": {
+        "histology_cytology": [
+          "bone marrow"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11460160/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Distinct transcriptomic profiles of myeloid-derived suppressor cells induced by 4T1 tumor growth and cyclophosphamide treatment",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11460160/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "bone marrow"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11842544/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Normalizing abbreviated French clinical diagnoses to ICD-11 in a low-resource setting: corpus construction, difficulty analysis and a lexical baseline",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11842544/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "blood smear"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11666201/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Cancer cell-intrinsic Bmal1 deficiency promotes stemness, immunosuppression, and bone-tropic dissemination in breast cancer",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11666201/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "bone marrow"
+        ],
+        "tissue_microenvironment": [
+          "tumour immune"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11578436/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Secondary Hemophagocytic Lymphohistiocytosis Induced by Typhoid Fever: First Documented Case in Syria and Clinical Insights",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11578436/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "bone marrow"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11774189/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Perspectives on emerging gene and cell therapies for Diamond-Blackfan anaemia syndrome: A qualitative study of patients, caregivers, and clinician-researchers",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11774189/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "bone marrow"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202612.0118.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "MicroRNA-Mediated Neuro-Regulation Induced by Physical Exercise and Its Therapeutic Potential in Alzheimer’s Disease",
+      "paper_url": "https://doi.org/10.20944/preprints202612.0118.v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11790440/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Characterization of the frameshift c.515dupC knock-in mouse model of HSPB8-associated myopathy (MFM13)",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11790440/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202610.2540.v4",
+      "venue": "Preprints.org",
+      "first_posted": "2026-10-26",
+      "updated": null,
+      "title": "Mechanistic Hypothesis on Engineered Maternal Cells and Selective Dosage Compensation in Trisomy 21",
+      "paper_url": "https://doi.org/10.20944/preprints202610.2540.v4",
+      "matched_topics": {
+        "histology_cytology": [
+          "mitotic",
+          "pathology"
+        ],
+        "single_cell": [
+          "single-cell",
+          "single cell",
+          "single-cell foundation model*",
+          "snRNA-seq"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11750255/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Catastrophic Coronary Thrombosis in Missed Kawasaki Disease Requiring Heart Transplantation",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11750255/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11679887/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Population-Level Joint Torque Requirements and Pathological EMG Biomarkers for Evidence-Based Exoskeleton Design",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11679887/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-10953905/v2",
+      "venue": "Research Square",
+      "first_posted": "2026-10-11",
+      "updated": null,
+      "title": "α-Synuclein Seeding Activity in Fixed Antemortem Skin Biopsies From Patients With Synucleinopathies",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-10953905/v2",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202611.3109.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "Lung Ultrasound versus Chest Radiography for Pleural Effusion and Atelectasis in Critically Ill Patients: A Retrospective Agreement Study",
+      "paper_url": "https://doi.org/10.20944/preprints202611.3109.v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11827838/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "SCIN knockdown ameliorates ASD-like behaviors by inhibiting β-catenin nuclear entry and restoring synaptic development in a VPA-induced rat model",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11827838/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/mep.21989.1",
+      "venue": "MedEdPublish",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "WWWHDT: A Structured Method for Reverse Diagnostic Reasoning and Accountable AI Use in Pathology Education",
+      "paper_url": "https://doi.org/10.12688/mep.21989.1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202612.0001.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "The Enigmatic Persistence of Chronic Pain: A Coded Disorder",
+      "paper_url": "https://doi.org/10.20944/preprints202612.0001.v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11685850/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "Comprehensive Preclinical Evaluation of a Capless Self-Amplifying RNA Vaccine against SARS-CoV-2",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11685850/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11706523/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Neurological Improvement and Functional Outcomes After MRI-Confirmed Gross-Total Resection of Cervical Spinal Cord Lesions: A Large Single-Center Cohort Study",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11706523/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11413323/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Paroxysmal atrial fibrillation associated with left atrial compression by a progressive right hilar mass: a case report",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11413323/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11879449/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "KidneyXAI: A Leakage-Free, Explainable Radiomics Pipeline for Multi-Class Kidney CT Pathology Classification and a Grad CAM Deep-Learning Baseline Comparison",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11879449/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11889501/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "Syntaxin-7 and destrin are novel markers for axonal and dendritic growth cones and define binary adaptive neuritic changes in human brain",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11889501/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "glomerul*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-10859295/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "ADAR1 restrains A-form RNA sensing to protect podocytes from pyroptosis",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-10859295/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "glomerul*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/wellcomeopenres.17557.2",
+      "venue": "Wellcome Open Res",
+      "first_posted": "2022-01-28",
+      "updated": null,
+      "title": "Mathematical modelling of activation-induced heterogeneity in TNF, IL6, NOS2, and IL1β expression reveals cell state transitions underpinning macrophage responses to LPS",
+      "paper_url": "https://doi.org/10.12688/wellcomeopenres.17557.2",
+      "matched_topics": {
+        "histology_cytology": [
+          "bone marrow"
+        ],
+        "single_cell": [
+          "single-cell",
+          "single cell",
+          "cell-state",
+          "cell state"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-1538737/v1",
+      "venue": "Research Square",
+      "first_posted": "2022-04-12",
+      "updated": null,
+      "title": "Predicting neurodegenerative disease using pre-pathology gut microbiota composition: a longitudinal study in mice modeling Alzheimer’s disease pathologies",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-1538737/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-732375/v1",
+      "venue": "Research Square",
+      "first_posted": "2021-07-30",
+      "updated": null,
+      "title": "WITHDRAWN: Epigenetic Mechanism of TGF-β1 Promoting Osteogenic Differentiation of Human Bone Marrow Mesenchymal Stem Cells in Osteoarthritis",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-732375/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "bone marrow"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-2033699/v1",
+      "venue": "Research Square",
+      "first_posted": "2022-09-08",
+      "updated": null,
+      "title": "The use of surnames to impute missing ethnicity data in the South African National Cancer Registry database",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-2033699/v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology report*",
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.14068.1",
+      "venue": "F1000Res",
+      "first_posted": "2018-05-01",
+      "updated": null,
+      "title": "Beginning at the ends: telomeres and human disease",
+      "paper_url": "https://doi.org/10.12688/f1000research.14068.1",
+      "matched_topics": {
+        "histology_cytology": [
+          "bone marrow"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.14633.1",
+      "venue": "F1000Res",
+      "first_posted": "2018-12-07",
+      "updated": null,
+      "title": "Systemic instruction of cell-mediated immunity by the intestinal microbiome",
+      "paper_url": "https://doi.org/10.12688/f1000research.14633.1",
+      "matched_topics": {
+        "histology_cytology": [
+          "bone marrow"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.31234/osf.io/qydk8",
+      "venue": "OSF Preprints",
+      "first_posted": "2020-07-16",
+      "updated": null,
+      "title": "A Systematic Framework for Classifying Conversational Entrainment of Speech Behavior",
+      "paper_url": "https://doi.org/10.31234/osf.io/qydk8",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202104.0742.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2021-04-28",
+      "updated": null,
+      "title": "The Emerging role of HDACs: Pathology and Therapeutic targets in Diabetes Mellitus",
+      "paper_url": "https://doi.org/10.20944/preprints202104.0742.v1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ],
+        "single_cell": [
+          "cell fate"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.11024.1",
+      "venue": "F1000Res",
+      "first_posted": "2017-05-12",
+      "updated": null,
+      "title": "The \"enemies within\": regions of the genome that are inherently difficult to replicate",
+      "paper_url": "https://doi.org/10.12688/f1000research.11024.1",
+      "matched_topics": {
+        "histology_cytology": [
+          "mitosis"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/wellcomeopenres.15367.1",
+      "venue": "Wellcome Open Res",
+      "first_posted": "2019-07-23",
+      "updated": null,
+      "title": "Is there an association between cutaneous leishmaniasis and skin cancer? A systematic review",
+      "paper_url": "https://doi.org/10.12688/wellcomeopenres.15367.1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.6298.1",
+      "venue": "F1000Res",
+      "first_posted": "2015-04-20",
+      "updated": null,
+      "title": "Blockade or deletion of transient receptor potential vanilloid 4 (TRPV4) is not protective in a murine model of sepsis",
+      "paper_url": "https://doi.org/10.12688/f1000research.6298.1",
+      "matched_topics": {
+        "histology_cytology": [
+          "pathology"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.6587.2",
+      "venue": "F1000Res",
+      "first_posted": "2015-06-16",
+      "updated": null,
+      "title": "Non-invasive imaging to monitor lupus nephritis and neuropsychiatric systemic lupus erythematosus",
+      "paper_url": "https://doi.org/10.12688/f1000research.6587.2",
+      "matched_topics": {
+        "histology_cytology": [
+          "glomerul*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-4495419/v2",
+      "venue": "Research Square",
+      "first_posted": "2024-06-18",
+      "updated": null,
+      "title": "CoDi: Contrastive distance cell type annotation for spatially resolved transcriptomics",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-4495419/v2",
+      "matched_topics": {
+        "spatial_omics": [
+          "spatial transcriptom*",
+          "Slide-seq",
+          "Stereo-seq",
+          "spatial transcript*"
+        ],
+        "single_cell": [
+          "single-cell",
+          "single cell",
+          "cell type annotation"
+        ],
+        "tissue_microenvironment": [
+          "spatially resolved"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11537267/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Ribosome Biogenesis-Related Biomarkers CUL4A and SDAD1 in Myocardial Infarction: An Integrative Transcriptomic Study",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11537267/v1",
+      "matched_topics": {
+        "single_cell": [
+          "single-cell",
+          "single cell",
+          "scRNA-seq"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11845291/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Direction-split scoring of the triaptosis gene set localises part of its association with Alzheimer's disease to microglia and excitatory neurons",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11845291/v1",
+      "matched_topics": {
+        "single_cell": [
+          "single-cell",
+          "single cell",
+          "single-nucleus",
+          "single nucleus"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-7488427/v2",
+      "venue": "Research Square",
+      "first_posted": "2025-09-04",
+      "updated": null,
+      "title": "Tracing the evolutionary trajectory of CDK4/6 inhibitor resistance in oestrogen receptor positive breast cancer",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-7488427/v2",
+      "matched_topics": {
+        "single_cell": [
+          "single-cell",
+          "single cell"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202611.3131.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "Cell-Type-Specific Neuroimmune and Senescence-Associated Remodeling in Aging Human Skin: A Donor-Aware Cross-Cohort Single-Cell Analysis",
+      "paper_url": "https://doi.org/10.20944/preprints202611.3131.v1",
+      "matched_topics": {
+        "single_cell": [
+          "single-cell",
+          "single cell"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11352573/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "Disulfidptosis and cuproptosis metabolic crosstalk defines a continuous immune microenvironment gradient in colorectal cancer",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11352573/v1",
+      "matched_topics": {
+        "single_cell": [
+          "single-cell",
+          "single cell",
+          "cell profiling"
+        ],
+        "tissue_microenvironment": [
+          "ligand-receptor",
+          "ligand receptor"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11817291/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Lactate Metabolism-Related Molecular Signatures Reveal Prognostic Heterogeneity, Immune Microenvironment Characteristics, and Malignant Cell States in Glioma",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11817291/v1",
+      "matched_topics": {
+        "single_cell": [
+          "single-cell",
+          "single cell"
+        ],
+        "tissue_microenvironment": [
+          "tumor microenvironment"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11719475/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Functional characterization of the candidate gene SoyZH13_08G115200 for hundred-seed weight in soybean",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11719475/v1",
+      "matched_topics": {
+        "single_cell": [
+          "single-cell",
+          "single cell"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11961451/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "Neither network inference nor perturbation transfer predicts the specific effect of a transcription factor knockout",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11961451/v1",
+      "matched_topics": {
+        "single_cell": [
+          "single-cell",
+          "single cell"
+        ],
+        "cancer_multimodal_omics": [
+          "multi-omic*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.21203/rs.3.rs-11762716/v1",
+      "venue": "Research Square",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "Tumor and matched-blood exomes reveal tumor-private extrachromosomal circular DNA in glioblastoma",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11762716/v1",
+      "matched_topics": {
+        "single_cell": [
+          "single-cell",
+          "single cell"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.26073.2",
+      "venue": "F1000Res",
+      "first_posted": "2020-10-22",
+      "updated": null,
+      "title": "An R-based reproducible and user-friendly preprocessing pipeline for CyTOF data",
+      "paper_url": "https://doi.org/10.12688/f1000research.26073.2",
+      "matched_topics": {
+        "single_cell": [
+          "single-cell",
+          "single cell"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.7287/peerj.preprints.554v2",
+      "venue": "PeerJ Preprints",
+      "first_posted": "2014-10-23",
+      "updated": null,
+      "title": "CheckM: assessing the quality of microbial genomes recovered from isolates, single cells, and metagenomes",
+      "paper_url": "https://doi.org/10.7287/peerj.preprints.554v2",
+      "matched_topics": {
+        "single_cell": [
+          "single-cell",
+          "single cell"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202611.3170.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "Current Knowledge and Recent Advances in the Pathogenesis of HPV-Associated Oropharyngeal Squamous Cell Carcinoma: From Biological Mechanisms to Opportunities for Early Detection",
+      "paper_url": "https://doi.org/10.20944/preprints202611.3170.v1",
+      "matched_topics": {
+        "tissue_microenvironment": [
+          "tumour microenvironment"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202612.0186.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2026-12-02",
+      "updated": null,
+      "title": "The Tumor Immune Microenvironment in Prostate, Urothelial and Renal Cancers: How Strong Is the Evidence?",
+      "paper_url": "https://doi.org/10.20944/preprints202612.0186.v1",
+      "matched_topics": {
+        "tissue_microenvironment": [
+          "tumor immune"
+        ],
+        "cancer_multimodal_omics": [
+          "multi-omic*"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.20944/preprints202612.0065.v1",
+      "venue": "Preprints.org",
+      "first_posted": "2026-12-01",
+      "updated": null,
+      "title": "STAT3 in Cross-Bridging Cancer Stemness and Tumor Immunity",
+      "paper_url": "https://doi.org/10.20944/preprints202612.0065.v1",
+      "matched_topics": {
+        "tissue_microenvironment": [
+          "tumor immune"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.1590/scielopreprints.19054",
+      "venue": "SciELO Preprints",
+      "first_posted": "2026-11-30",
+      "updated": null,
+      "title": "Competing Immune Compartments under PD-1 Blockade: A Multi-Compartment Experimental Framework for High-Grade Serous Ovarian Cancer and Rheumatoid Arthritis",
+      "paper_url": "https://doi.org/10.1590/scielopreprints.19054",
+      "matched_topics": {
+        "tissue_microenvironment": [
+          "tumor microenvironment"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.16677.1",
+      "venue": "F1000Res",
+      "first_posted": "2019-02-28",
+      "updated": null,
+      "title": "Recent advances in understanding immune phenotypes of thyroid carcinomas: prognostication and emerging therapies",
+      "paper_url": "https://doi.org/10.12688/f1000research.16677.1",
+      "matched_topics": {
+        "tissue_microenvironment": [
+          "immune landscape",
+          "tumor immune"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.11133.1",
+      "venue": "F1000Res",
+      "first_posted": "2017-07-07",
+      "updated": null,
+      "title": "Recent advances in understanding eosinophil biology",
+      "paper_url": "https://doi.org/10.12688/f1000research.11133.1",
+      "matched_topics": {
+        "tissue_microenvironment": [
+          "cell-cell communication",
+          "cell cell communication"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.14604.1",
+      "venue": "F1000Res",
+      "first_posted": "2018-09-24",
+      "updated": null,
+      "title": "Recent advances in understanding colorectal cancer",
+      "paper_url": "https://doi.org/10.12688/f1000research.14604.1",
+      "matched_topics": {
+        "tissue_microenvironment": [
+          "tumor immune"
+        ]
+      }
+    },
+    {
+      "source": "europepmc_preprints",
+      "id": "10.12688/f1000research.17204.3",
+      "venue": "F1000Res",
+      "first_posted": "2018-12-07",
+      "updated": null,
+      "title": "Pan-cancer repository of validated natural and cryptic mRNA splicing mutations",
+      "paper_url": "https://doi.org/10.12688/f1000research.17204.3",
+      "matched_topics": {
+        "cancer_multimodal_omics": [
+          "pan-cancer"
+        ]
+      }
+    }
+  ]
+}

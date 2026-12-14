@@ -14406,6 +14406,22 @@
       "scope_rationale": "Trains deep variational autoencoders on single-cell microscopy time-series trajectories to predict drug perturbation responses and generalize across external labs.",
       "evidence_basis": "Primary paper abstract",
       "source_url": "https://www.biorxiv.org/content/10.1101/2025.09.22.677729v2"
+    },
+    {
+      "title": "Pseudodynamics+: Reconstructing Population Dynamics from Time-Resolved Single Cell Landscapes with Physics Informed Neural Networks",
+      "title_sha256": "d3fc8db69b485c55ebe438f2518b18a1422ef7287a7b20578fdf7b6b02c9fe7d",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2025.11.30.691399v2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "physics-informed neural network",
+        "population flow modeling",
+        "single-cell trajectories"
+      ],
+      "scope_rationale": "Introduces pseudodynamics+, a physics-informed neural network framework solving high-dimensional cellular population flow PDEs across time-resolved single-cell transcriptomic landscapes.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2025.11.30.691399v2"
     }
   ]
 }
