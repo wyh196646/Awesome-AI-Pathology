@@ -24,7 +24,7 @@ See the [verified journal policy](config/journal-policy.json).
 
 ## Highlights
 
-- 📚 4,455 curated publication entries in computational pathology and tissue omics
+- 📚 4,537 curated publication entries in computational pathology and tissue omics
 - 🧠 Foundation models, WSI analysis, VLMs, agents, and spatial omics
 - 🏛️ Top conferences and journals: CVPR, ICCV, NeurIPS, ICML, ICLR, MICCAI, MIDL, Nature, Cell, Lancet, IEEE TPAMI, IEEE TMI, MedIA
 - 📊 Year-by-year and venue-by-venue paper tracking
@@ -113,15 +113,16 @@ Earlier years remain on this page.
 
 # 2027
 
-**3 publications** · [Browse the complete 2027 list](papers/2027.md)
+**4 publications** · [Browse the complete 2027 list](papers/2027.md)
 
 - [Medical Image Analysis](papers/2027.md#medical-image-analysis) (3)
+- [IEEE Transactions on Pattern Analysis and Machine Intelligence](papers/2027.md#ieee-transactions-on-pattern-analysis-and-machine-intelligence) (1)
 
 ---
 
 # 2026
 
-**2,120 publications** · [Browse the complete 2026 list](papers/2026.md)
+**2,196 publications** · [Browse the complete 2026 list](papers/2026.md)
 
 - [Nature](papers/2026.md#nature) (3)
 - [Nature Medicine](papers/2026.md#nature-medicine) (6)
@@ -131,7 +132,7 @@ Earlier years remain on this page.
 - [Nature Biomedical Engineering](papers/2026.md#nature-biomedical-engineering) (13)
 - [npj Digital Medicine](papers/2026.md#npj-digital-medicine) (28)
 - [The Lancet Digital Health](papers/2026.md#the-lancet-digital-health) (5)
-- [npj Precision Oncology](papers/2026.md#npj-precision-oncology) (25)
+- [npj Precision Oncology](papers/2026.md#npj-precision-oncology) (26)
 - [Cancer Cell](papers/2026.md#cancer-cell) (4)
 - [Cell](papers/2026.md#cell) (4)
 - [Light: Science & Applications](papers/2026.md#light-science--applications) (2)
@@ -148,7 +149,7 @@ Earlier years remain on this page.
 - [Cell Reports Medicine](papers/2026.md#cell-reports-medicine) (2)
 - [Clinical Cancer Research](papers/2026.md#clinical-cancer-research) (6)
 - [Genome Biology](papers/2026.md#genome-biology) (18)
-- [IEEE Transactions on Pattern Analysis and Machine Intelligence](papers/2026.md#ieee-transactions-on-pattern-analysis-and-machine-intelligence) (8)
+- [IEEE Transactions on Pattern Analysis and Machine Intelligence](papers/2026.md#ieee-transactions-on-pattern-analysis-and-machine-intelligence) (7)
 - [JAMA Oncology](papers/2026.md#jama-oncology) (1)
 - [Leukemia](papers/2026.md#leukemia) (2)
 - [The Lancet Oncology](papers/2026.md#the-lancet-oncology) (3)
@@ -189,9 +190,9 @@ Earlier years remain on this page.
 - [ECCV 2026](papers/2026.md#eccv-2026) (20)
 - [IJCAI 2026](papers/2026.md#ijcai-2026) (7)
 - [WACV 2026](papers/2026.md#wacv-2026) (13)
-- [arXiv](papers/2026.md#arxiv) (710)
-- [bioRxiv](papers/2026.md#biorxiv) (332)
-- [medRxiv](papers/2026.md#medrxiv) (93)
+- [arXiv](papers/2026.md#arxiv) (741)
+- [bioRxiv](papers/2026.md#biorxiv) (365)
+- [medRxiv](papers/2026.md#medrxiv) (96)
 - [TechRxiv](papers/2026.md#techrxiv) (1)
 - [BMVC 2026](papers/2026.md#bmvc-2026) (1)
 - [BMVC 2026 Workshops](papers/2026.md#bmvc-2026-workshops) (1)
@@ -202,8 +203,8 @@ Earlier years remain on this page.
 - [CBMS 2026](papers/2026.md#cbms-2026) (1)
 - [ICETCI 2026](papers/2026.md#icetci-2026) (1)
 - [ICIP 2026](papers/2026.md#icip-2026) (1)
-- [Research Square](papers/2026.md#research-square) (75)
-- [Preprints.org](papers/2026.md#preprintsorg) (14)
+- [Research Square](papers/2026.md#research-square) (83)
+- [Preprints.org](papers/2026.md#preprintsorg) (15)
 - [ScienceOpen Preprints](papers/2026.md#scienceopen-preprints) (2)
 - [SSRN](papers/2026.md#ssrn) (5)
 - [Gastroenterology](papers/2026.md#gastroenterology) (2)
@@ -215,7 +216,7 @@ Earlier years remain on this page.
 
 # 2025
 
-**1,033 publications** · [Browse the complete 2025 list](papers/2025.md)
+**1,038 publications** · [Browse the complete 2025 list](papers/2025.md)
 
 - [Nature](papers/2025.md#nature) (4)
 - [Nature Medicine](papers/2025.md#nature-medicine) (3)
@@ -285,7 +286,7 @@ Earlier years remain on this page.
 - [MIDL 2025](papers/2025.md#midl-2025) (13)
 - [ML4H 2025](papers/2025.md#ml4h-2025) (3)
 - [arXiv](papers/2025.md#arxiv) (343)
-- [bioRxiv](papers/2025.md#biorxiv) (16)
+- [bioRxiv](papers/2025.md#biorxiv) (21)
 - [medRxiv](papers/2025.md#medrxiv) (12)
 - [CIKM 2025](papers/2025.md#cikm-2025) (1)
 - [COMPLEX NETWORKS 2025](papers/2025.md#complex-networks-2025) (1)

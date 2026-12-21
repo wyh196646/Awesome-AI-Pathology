@@ -1,0 +1,665 @@
+{
+  "audit": "2026-12-21.json",
+  "screening_summary": {
+    "automated_triage_batches": {
+      "arxiv_atom_2026_10_18_to_12_20": 676,
+      "medrxiv_full_2026_10_18_to_12_20": 358,
+      "biorxiv_delta_2026_12_13_to_12_20_dedup": 363,
+      "rxiv_pathology_category": 133,
+      "europepmc_updated_2026_11_29_to_12_20": 1601
+    },
+    "item_level_abstract_reviewed": 684,
+    "item_level_breakdown": {
+      "arxiv_delta_unmatched": 62,
+      "arxiv_matched_updates": 6,
+      "biorxiv_delta_dedup": 363,
+      "medrxiv_delta": 51,
+      "rxiv_pathology_unique_extra": 2,
+      "europepmc_recent_unseen": 240,
+      "official_domain_and_pending_checks": 15
+    },
+    "full_text_verified_cases": [
+      "763494 (LSAT-EN -> removed)",
+      "755900 (UniMedSeg -> excluded)",
+      "766905v2 (TB granuloma -> excluded)",
+      "26370567v1 (Decidual luminal -> excluded)",
+      "26367994v2 (FlahyRecovery -> excluded)",
+      "774075 (MorEST -> admitted)",
+      "773183 (ECMQuant -> admitted)",
+      "701686v2 (scTREND -> admitted)",
+      "774143 (IsletATAC -> admitted)",
+      "773245 (EPPT -> admitted)",
+      "740433v2 (scPertEval -> admitted)",
+      "772854 (Spatial multi-omics benchmark -> admitted)",
+      "773995 (MRI spatial U-Nets -> admitted)",
+      "rs-11746053 (myofiber spatial -> admitted)",
+      "rs-11728554 (NKceiver -> admitted)",
+      "rs-11576122 (ImmuneTwins -> admitted)"
+    ]
+  },
+  "decisions": [
+    {
+      "action": "formal_promotion",
+      "from": "2026 IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "to": "2027 IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "entry": "- Anchor-driven Multi-modal Multi-scale Expert Selection for Survival Prediction [[paper](https://doi.org/10.1109/TPAMI.2026.3743436)] [[preprint](https://arxiv.org/abs/2610.07694v1)] [[code](https://github.com/taozh2017/AM2ES)] — *Computational tissue analysis*"
+    },
+    {
+      "action": "formal_promotion",
+      "from": "2026 arXiv",
+      "to": "2026 npj Precision Oncology",
+      "entry": "- Deep Learning From Routine Histology Improves Risk Stratification for Biochemical Recurrence in Prostate Cancer [[paper](https://doi.org/10.1038/s41698-026-01751-0)] [[preprint](https://arxiv.org/abs/2603.14187v2)] [[preprint](https://doi.org/10.21203/rs.3.rs-9013424/v1)]"
+    },
+    {
+      "action": "revision_update",
+      "venue": "2025 arXiv",
+      "entry": "- SIGMMA: Hierarchical Graph-Based Multi-Scale Multi-modal Contrastive Alignment of Histopathology Image and Spatial Transcriptome [[paper](https://arxiv.org/abs/2511.15464)] [[preprint](https://www.biorxiv.org/content/10.64898/2026.12.17.774243v1)] [[code](https://github.com/Lotfollahi-lab/SIGMMA)]"
+    },
+    {
+      "action": "revision_update",
+      "venue": "2026 IEEE Transactions on Medical Imaging",
+      "entry": "- Interpretable Multimodal Cancer Prototyping with Whole Slide Images and Incompletely Paired Genomics [[paper](https://doi.org/10.1109/tmi.2026.3739483)] [[preprint](https://arxiv.org/abs/2511.21937v2)]"
+    },
+    {
+      "action": "revision_update",
+      "venue": "2026 arXiv",
+      "entry": "- Selective Prediction Forgetting for Adaptation of Weakly Supervised Localization of Histology Images [[paper](https://arxiv.org/abs/2603.12468v3)] — *Computational tissue analysis*"
+    },
+    {
+      "action": "revision_update",
+      "venue": "2026 arXiv",
+      "entry": "- Towards Spatial Transcriptomics-driven Pathology Foundation Models [[paper](https://arxiv.org/abs/2602.14177)] [[code](https://github.com/mahmoodlab/SEAL)]"
+    },
+    {
+      "action": "revision_update",
+      "venue": "2026 arXiv",
+      "entry": "- Semantic-Aware Subgraph State Space Model for WSI Classification in Histopathology [[paper](https://arxiv.org/abs/2609.03689v2)] [[code](https://github.com/HLSvois/SASG-SSM)] — *Computational pathology; preprint; first posted 2026-09-03*"
+    },
+    {
+      "action": "revision_update",
+      "venue": "2026 arXiv",
+      "entry": "- More Genes, Faster Inference: Efficient Large-Panel Spatial Transcriptomics Prediction from Histology [[paper](https://arxiv.org/abs/2611.17899v2)] — *preprint · first posted 2026-11-13* [[code](https://github.com/ZZhangsm/GeneFlow)]"
+    },
+    {
+      "action": "revision_update",
+      "venue": "2026 arXiv",
+      "entry": "- Attribution-based diagnostics for single-cell foundation models [[paper](https://arxiv.org/abs/2611.02335v3)] — *preprint · first posted 2026-11-02*"
+    },
+    {
+      "action": "revision_update",
+      "venue": "2026 arXiv",
+      "entry": "- MEDALLION: Manifold Embedding Distillation and Attributions for Low-dimensional Latent InterpretatiON [[paper](https://arxiv.org/abs/2611.08767v2)] — *preprint · first posted 2026-11-05*"
+    },
+    {
+      "action": "revision_update",
+      "venue": "2026 bioRxiv",
+      "entry": "- Inferring cascade drivers of VEXAS syndrome by a causal machine learning tool CauNagi [[paper](https://www.biorxiv.org/content/10.64898/2026.09.23.753348v2)] [[code](https://github.com/steamed-stuffed-bun/CauNagi)] — *Single-cell methods*"
+    },
+    {
+      "action": "revision_update",
+      "venue": "2026 bioRxiv",
+      "entry": "- Plate design confounds donor variation and model evaluation in single-cell perturbation screens [[paper](https://www.biorxiv.org/content/10.64898/2026.11.04.764088v2)] — *Single-cell methods; preprint; first posted 2026-11-06*"
+    },
+    {
+      "action": "revision_update",
+      "venue": "2026 bioRxiv",
+      "entry": "- Agentic AI enables cell segmentation-free cell-type inference and cell-type-guided cell segmentation in spatial transcriptomics [[paper](https://www.biorxiv.org/content/10.64898/2026.11.05.764509v2)] — *Spatial omics; preprint; first posted 2026-11-06*"
+    },
+    {
+      "action": "revision_update",
+      "venue": "2026 bioRxiv",
+      "entry": "- Automated Virtual Pathology Panels for Machine Learning-Assisted Interpretation of Mass Spectrometry Imaging [[paper](https://www.biorxiv.org/content/10.64898/2026.07.26.740867v3)] — *Computational pathology*"
+    },
+    {
+      "action": "revision_update",
+      "venue": "2026 bioRxiv",
+      "entry": "- Mechanistic out-of-distribution audit of static-prior anchoring and post-hoc calibration in CellGemma [[paper](https://www.biorxiv.org/content/10.64898/2026.12.06.771668v2)] — *preprint · first posted 2026-12-08*"
+    },
+    {
+      "action": "remove_scope_exclusion",
+      "venue": "2026 bioRxiv",
+      "entry": "- Layer-Weighted Source-Anchored Transfer Learning for Multi-Omics Survival Prediction and Risk Stratification in Younger Breast Cancer Patients [[paper](https://www.biorxiv.org/content/10.64898/2026.11.01.763494v2)] — *Computational pathology; preprint; first posted 2026-11-04*",
+      "reason": "Full-text PDF verification confirmed pure Elastic Net / penalized Cox regression without neural networks."
+    },
+    {
+      "action": "add_preprint",
+      "year": 2025,
+      "venue": "bioRxiv",
+      "entry": "- Segger: Fast and accurate cell segmentation of imaging-based spatial transcriptomics data [[paper](https://www.biorxiv.org/content/10.1101/2025.03.14.643160v3)] [[code](https://github.com/dpeerlab/Segger)] — *preprint · first posted 2025-03-16*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2025,
+      "venue": "bioRxiv",
+      "entry": "- LivecellX: Corrective Deep Learning for Object-Oriented Single-Cell Analysis in Live-Cell Imaging [[paper](https://www.biorxiv.org/content/10.1101/2025.02.23.639532v4)] — *preprint · first posted 2025-02-27*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2025,
+      "venue": "bioRxiv",
+      "entry": "- Hidden sampling biases inflate performance in gene regulatory network inference [[paper](https://www.biorxiv.org/content/10.64898/2025.12.19.695616v3)] — *preprint · first posted 2025-12-23*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2025,
+      "venue": "bioRxiv",
+      "entry": "- Using multi-agent reinforcement learning to infer virtual cell models representing cell dynamics and interactions with CellTRIP [[paper](https://www.biorxiv.org/content/10.1101/2025.11.21.689815v2)] — *preprint · first posted 2025-11-24*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2025,
+      "venue": "bioRxiv",
+      "entry": "- Discovering nonlinear interaction networks from single-cell gene expression [[paper](https://www.biorxiv.org/content/10.1101/2025.09.28.678927v2)] — *preprint · first posted 2025-09-29*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- PathDense: Dense Morphological Representation Learning for Histopathology Foundation Models [[paper](https://arxiv.org/abs/2612.30310v1)] — *preprint · first posted 2026-12-18*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- ProtoTTA: Explainable Test-Time Adaptation via Prototype Guidance [[paper](https://arxiv.org/abs/2604.15494v2)] [[code](https://github.com/DeepRCL/ProtoTTA)] — *preprint · first posted 2026-04-16*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- TRIPLET: Interactive Cross-scale Reasoning for Pathology Diagnosis [[paper](https://arxiv.org/abs/2612.28680v1)] — *preprint · first posted 2026-12-17*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Point Taken, Nuclei Missed: Evaluating Vision-Language Models for Ki67-Stained Nucleus Detection [[paper](https://arxiv.org/abs/2612.28369v1)] — *preprint · first posted 2026-12-17*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Teach What the Student Can Execute: Executable Privileged Distillation for Multi-Turn Whole-Slide Agents [[paper](https://arxiv.org/abs/2612.28253v1)] [[code](https://github.com/shipinboluo/EPD)] — *preprint · first posted 2026-12-17*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Automated Nucleus-Level Quality Control of Cellpose Segmentations in H&E Oral Cancer Tissue [[paper](https://arxiv.org/abs/2612.27563v1)] [[code](https://github.com/ksong45/nucleus-qc)] — *preprint · first posted 2026-12-16*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- A Self-Supervised Foundation Model for Cellular Morphology in Computational Pathology [[paper](https://arxiv.org/abs/2612.26689v1)] — *preprint · first posted 2026-12-16*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- HistoRefiner: Environment Reasoning on Cross-Patch Tissue Structures for Histopathology Segmentation Refinement [[paper](https://arxiv.org/abs/2612.25778v1)] — *preprint · first posted 2026-12-16*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- ASUKA: Aligned Semantics and Unified Karyology Architecture for Pathology-Grounded Coarse-to-Fine Nuclei Instance Segmentation [[paper](https://arxiv.org/abs/2612.25777v1)] — *preprint · first posted 2026-12-16*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Detect and Mask: A Model-Agnostic Pipeline for Artifact Robustness in H&E Whole-Slide Images [[paper](https://arxiv.org/abs/2612.25650v1)] [[code](https://github.com/joaodsmarques/DetectAndMaskArtifacts)] [[dataset](https://zenodo.org/records/25060474)] — *preprint · first posted 2026-12-15*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Do Words Outweigh Visual Evidence? Probing Inside Pathology VLMs [[paper](https://arxiv.org/abs/2612.25499v1)] — *preprint · first posted 2026-12-15*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Beyond Spatial Smoothing: Aligning Transcriptomic Heterogeneity for Gene Expression Prediction from Histopathology [[paper](https://arxiv.org/abs/2612.23156v1)] [[code](https://github.com/MAGIC-AI4Med/FRECKLE)] — *preprint · first posted 2026-12-14*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Parameter-Efficient Adaptation of SAM-3 for Renal Tubule Segmentation: Cross-Species Generalization and Instance-Level Comparison with nnU-Net [[paper](https://arxiv.org/abs/2612.22134v1)] — *preprint · first posted 2026-12-14*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Beyond Pixels: Hierarchical Prototype Reasoning for Efficient Few-Shot Whole-Slide Segmentation [[paper](https://arxiv.org/abs/2612.28313v1)] — *preprint · first posted 2026-12-17*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Hierarchical Cross-Modal Distillation for Cancer Survival Prediction from Whole Slide Images [[paper](https://arxiv.org/abs/2612.26724v1)] — *preprint · first posted 2026-12-16*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Thinking with Whole Slide Images: Learning to Reason through Interactive Exploration [[paper](https://arxiv.org/abs/2612.24837v1)] — *preprint · first posted 2026-12-15*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Agentic-J: An AI Agent for Biological Microscopy Image Analysis [[paper](https://arxiv.org/abs/2606.02080v2)] [[website](https://mmv-lab.github.io/Agentic-J/)] — *preprint · first posted 2026-06-01*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- IHCBench: A Benchmark of Immunohistochemistry Reading, Scoring and Panel Reasoning for Generative Vision-Language Models [[paper](https://arxiv.org/abs/2612.23946v1)] [[code](https://github.com/Wenchuan-Zhang/IHCBench)] — *preprint · first posted 2026-12-15*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers? [[paper](https://arxiv.org/abs/2612.30024v1)] — *preprint · first posted 2026-12-18*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- SmearLens: Cell-Guided Region Selection for Bone Marrow Smears [[paper](https://arxiv.org/abs/2612.22482v1)] [[code](https://github.com/xmindflow/smearlens)] — *preprint · first posted 2026-12-14*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- μMatch: Foundation Models for Semi-supervised Learning and Domain Adaptation in EM [[paper](https://arxiv.org/abs/2606.21605v2)] — *preprint · first posted 2026-06-19*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- MisLocus: A single-cell imaging benchmark for protein mislocalization [[paper](https://arxiv.org/abs/2612.29218v1)] [[code](https://github.com/carpenter-shen-lab/mislocus)] [[dataset](https://huggingface.co/datasets/carpenter-shen-lab/MisLocus)] — *preprint · first posted 2026-12-17*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Assessing Predictive Reliability and Biological Consistency of Gene Imputation Methods in Spatial Transcriptomics [[paper](https://arxiv.org/abs/2612.30660v1)] — *preprint · first posted 2026-12-18*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Spatially Smoothed Dimension Reduction in Spatial Transcriptomics Through Functional Embedding [[paper](https://arxiv.org/abs/2612.21210v1)] [[code](https://github.com/ChengyuRicardoDu/SSDr)] — *preprint · first posted 2026-12-13*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts [[paper](https://arxiv.org/abs/2612.31348v1)] [[code](https://github.com/jtest154/scdae)] — *preprint · first posted 2026-12-18*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models [[paper](https://arxiv.org/abs/2612.24153v2)] — *preprint · first posted 2026-12-15*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation? [[paper](https://arxiv.org/abs/2612.30162v1)] [[dataset](https://huggingface.co/datasets/human-intelligence-ai/BioVirtualCellBench)] — *preprint · first posted 2026-12-18*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- MeCoGen: Mechanistically Conditioned Generative Forecasting of Single-Cell Dynamics [[paper](https://arxiv.org/abs/2612.29944v1)] — *preprint · first posted 2026-12-18*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- RhinoNet: Unsupervised Learning for Phenoscaping and Generation of High Dimensional Point Clouds [[paper](https://arxiv.org/abs/2610.23898v2)] — *preprint · first posted 2026-09-28*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- TGCell: Temporal Graph Learning for Modeling Cellular Dynamics [[paper](https://arxiv.org/abs/2605.28659v2)] — *preprint · first posted 2026-05-27*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- Beyond Observational Pretraining: Predicting Single-Cell Genetic Perturbations Across Contexts, Unseen Genes, and Combinations with Theorema-Cell-1 [[paper](https://arxiv.org/abs/2612.29454v1)] [[code](https://github.com/TheoremaAI/theorema-cell-1)] [[website](https://huggingface.co/TheoremaAI/theorema-cell-1)] — *preprint · first posted 2026-12-16*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "arXiv",
+      "entry": "- BRUSH: Bottleneck Retrieval Using Stain-level Human-interpretable concepts [[paper](https://arxiv.org/abs/2612.23259v1)] [[code](https://github.com/gmum/BRUSH)] — *preprint · first posted 2026-12-14*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Benchmarking computational methods for spatial multi-omics integration [[paper](https://www.biorxiv.org/content/10.64898/2026.12.10.772854v1)] — *preprint · first posted 2026-12-11*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- EPPT: Combining foundation models with database knowledge to predict the cellular effect of chemical perturbations [[paper](https://www.biorxiv.org/content/10.64898/2026.12.11.773245v1)] [[code](https://github.com/moxie-mrc-core-exposome/eppt)] — *preprint · first posted 2026-12-14*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- ChronoRegNet links cellular circadian phase to continuous regulatory dynamics in single-cell multiomics [[paper](https://www.biorxiv.org/content/10.64898/2026.12.07.771900v1)] — *preprint · first posted 2026-12-14*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics [[paper](https://www.biorxiv.org/content/10.64898/2026.12.10.773108v1)] — *preprint · first posted 2026-12-14*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Dissecting cellular remodeling and molecular responses in human immune aging with PRIMORA [[paper](https://www.biorxiv.org/content/10.64898/2026.12.10.773106v1)] — *preprint · first posted 2026-12-14*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- From Automated Modeling of a Regulatory T-Cell Population to Generative Reconstruction of its Tissue Adaptation. [[paper](https://www.biorxiv.org/content/10.64898/2026.12.10.773078v1)] — *preprint · first posted 2026-12-14*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Inferring spatially varying intercellular and intracellular signaling via hierarchical graph neural networks [[paper](https://www.biorxiv.org/content/10.64898/2026.12.11.773346v1)] — *preprint · first posted 2026-12-14*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Mouse estrous cycle classifier: a multiple-instance learning framework for vaginal cytology staging. [[paper](https://www.biorxiv.org/content/10.64898/2026.12.11.773396v1)] — *preprint · first posted 2026-12-14*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Thin2Seg: single-cell segmentation of label-free FLIM at low photon counts [[paper](https://www.biorxiv.org/content/10.64898/2026.11.26.769454v2)] — *preprint · first posted 2026-11-27*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- ScaleST: Predicting Spatial Gene Expression at and Beyond Spot Resolution from Histology [[paper](https://www.biorxiv.org/content/10.64898/2026.12.13.773541v1)] — *preprint · first posted 2026-12-15*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- SCALER: A Unified Generative Framework for Virtual Embryo Modeling from Cell States to Tissue Organization [[paper](https://www.biorxiv.org/content/10.64898/2026.12.09.772128v1)] — *preprint · first posted 2026-12-15*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- PertRake: Calibrated Poisson raking enables efficient single-cell perturbation prediction [[paper](https://www.biorxiv.org/content/10.64898/2026.12.13.773759v1)] — *preprint · first posted 2026-12-15*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Deep Learning-Driven Multi-Omics Integration for Survival and Drug Response Prediction in Ovarian Cancer [[paper](https://www.biorxiv.org/content/10.64898/2026.12.10.772832v1)] — *preprint · first posted 2026-12-15*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Deep Learning-Enabled Label-Free Quantification of Polyploid Cancer Cells [[paper](https://www.biorxiv.org/content/10.64898/2026.12.13.772595v1)] — *preprint · first posted 2026-12-15*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- scTREND: An annotation-free single-cell time-resolved and condition-dependent hazard model [[paper](https://www.biorxiv.org/content/10.64898/2026.01.26.701686v2)] [[code](https://github.com/R301Carbine/scTREND)] — *preprint · first posted 2026-01-29*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Limits of colour normalisation for naturally faded archival slides revealed by restaining the same sections [[paper](https://www.biorxiv.org/content/10.64898/2026.12.11.773449v1)] [[code](https://github.com/cbhindex/fadebench)] [[website](https://cbhindex.github.io/fadebench-explorer)] — *preprint · first posted 2026-12-19*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Spatial Multiplex Immunofluorescence Language Engine (SMILE) facilitates conversation-based proteomics imaging analysis [[paper](https://www.biorxiv.org/content/10.64898/2026.12.12.773501v1)] — *preprint · first posted 2026-12-20*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Workflow Design Limits LLM Agent Performance in Cancer Single-Cell RNA Sequencing Annotation [[paper](https://www.biorxiv.org/content/10.64898/2026.12.14.773953v1)] — *preprint · first posted 2026-12-16*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- A Decade in Anti-Cancer Drug Sensitivity Prediction: An in-depth Analysis of Published Deep Learning Models [[paper](https://www.biorxiv.org/content/10.64898/2026.12.14.773927v1)] — *preprint · first posted 2026-12-16*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Morphology-enhanced whole-slide reconstruction of cell-resolved spatial transcriptomes [[paper](https://www.biorxiv.org/content/10.64898/2026.12.15.774075v1)] [[code](https://github.com/Jialin77777/MorEST)] — *preprint · first posted 2026-12-16*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Charting single-nucleus chromatin accessibility in human pancreatic islets [[paper](https://www.biorxiv.org/content/10.64898/2026.12.15.774143v1)] [[code](https://github.com/madsenlab/IsletATAC_Atlas)] [[website](https://www.isletcartography.com/)] — *preprint · first posted 2026-12-16*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Dose moves the output, not the accuracy: a pre-registered in-domain test of a cell-perturbation foundation model [[paper](https://www.biorxiv.org/content/10.64898/2026.12.16.774690v3)] — *preprint · first posted 2026-12-17*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- 3DBrainOne: an integrated end-to-end platform for 3D histological analysis of whole mouse brains [[paper](https://www.biorxiv.org/content/10.64898/2026.05.06.723327v2)] — *preprint · first posted 2026-05-11*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- PertVC: biologically informed prediction of single-cell transcriptional responses to genetic perturbations [[paper](https://www.biorxiv.org/content/10.64898/2026.12.16.774720v1)] — *preprint · first posted 2026-12-17*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- K-Nexus predicts perturbation-responsive single-cell expression distributions through gene-to-cell AI modeling [[paper](https://www.biorxiv.org/content/10.64898/2026.12.15.774442v1)] — *preprint · first posted 2026-12-17*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Single-Cell Atlas Integration through Batch-Invariant Representation Learning [[paper](https://www.biorxiv.org/content/10.64898/2026.12.17.773713v1)] — *preprint · first posted 2026-12-17*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Learning cellular state dynamics through structured perturbation operators [[paper](https://www.biorxiv.org/content/10.64898/2026.12.16.774672v1)] — *preprint · first posted 2026-12-17*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Cells are not sentences: rank-based tokenization in single-cell foundation models limits the capture of gene regulation [[paper](https://www.biorxiv.org/content/10.64898/2026.12.16.774671v1)] — *preprint · first posted 2026-12-17*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- QUASAR: Uncertainty-aware deep learning for cell-type deconvolution with confidence and prediction interval estimation [[paper](https://www.biorxiv.org/content/10.64898/2026.12.18.775067v1)] [[code](https://github.com/SergejRuff/QUASAR)] — *preprint · first posted 2026-12-18*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Probabilistic inference of high-magnification single-cell images for liquid biopsy microscopy with generative conditional flow matching [[paper](https://www.biorxiv.org/content/10.64898/2026.12.17.775012v1)] — *preprint · first posted 2026-12-18*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Geometric Analysis Reveals Collagen Reticularity as a Prognostic Biomarker in Recurrent and/or Metastatic Head and Neck Squamous Cell Carcinoma [[paper](https://www.biorxiv.org/content/10.64898/2026.12.11.773183v1)] — *preprint · first posted 2026-12-18*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Towards Principled Evaluation of Single-Cell Perturbation Prediction Models [[paper](https://www.biorxiv.org/content/10.64898/2026.07.23.740433v2)] [[code](https://github.com/Virtual-Cell-Research-Community/scPertEval-reproducibility)] [[website](https://saezlab.github.io/PerturbationEvaluationAtlas/)] — *preprint · first posted 2026-07-27*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Beyond the noisy ground truth: when do in silico predictions outperform spatial transcriptomics observations? [[paper](https://www.biorxiv.org/content/10.64898/2026.12.11.773232v1)] — *preprint · first posted 2026-12-18*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "entry": "- Multi-parametric MRI encodes signals that predict spatial gene expression in the mouse brain [[paper](https://www.biorxiv.org/content/10.64898/2026.12.14.773995v1)] — *preprint · first posted 2026-12-16*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "medRxiv",
+      "entry": "- Do whole-slide foundation-model embeddings improve clinicopathologic prognostic models in head and neck cancer? [[paper](https://www.medrxiv.org/content/10.64898/2026.12.13.26370346v1)] — *preprint · first posted 2026-12-15*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "medRxiv",
+      "entry": "- Foundation model-based whole-slide image analysis in prediction of metastatic risk and clinical outcomes in cutaneous squamous cell carcinoma [[paper](https://www.medrxiv.org/content/10.64898/2026.12.15.26370499v1)] — *preprint · first posted 2026-12-17*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "medRxiv",
+      "entry": "- A hierarchical generative model of healthy cell states identifies candidate therapeutics in aortic dissection [[paper](https://www.medrxiv.org/content/10.64898/2026.12.16.26370613v1)] — *preprint · first posted 2026-12-17*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "Research Square",
+      "entry": "- Multimodal Deep Learning for Breast Cancer: A Systematic Review of Histopathological Imaging and Genomic Data Integration [[paper](https://www.researchsquare.com/article/rs-12124768/v1)] — *preprint · first posted 2026-12-15*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "Research Square",
+      "entry": "- Building a Comprehensive Multi-Modal Biomedical Knowledge Graph: Integrating Clinical Records, Histopathology Imaging, and Multi-Omics Data for Breast Cancer Precision Medicine [[paper](https://www.researchsquare.com/article/rs-11904608/v1)] — *preprint · first posted 2026-12-14*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "Research Square",
+      "entry": "- Beyond Accuracy: Evaluating Calibration and Selective Prediction in Medical Image Classification Under Hospital-Level Distribution Shift [[paper](https://www.researchsquare.com/article/rs-11975448/v1)] — *preprint · first posted 2026-12-15*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "Research Square",
+      "entry": "- A Knowledge-enhanced Self-distillation Visual-language Pre-trained Foundation Model for Pathology [[paper](https://www.researchsquare.com/article/rs-12055734/v1)] [[code](https://github.com/KellerKang/KSVLP)] — *preprint · first posted 2026-12-14*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "Research Square",
+      "entry": "- A skeletal muscle–adapted pipeline for fibre- and nucleus-resolved spatial transcriptomics [[paper](https://www.researchsquare.com/article/rs-11746053/v1)] [[code](https://github.com/irmaz101/myofiber-spatial-pipeline)] — *preprint · first posted 2026-12-16*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "Research Square",
+      "entry": "- A human natural killer cell atlas links pathological remodeling to clinical phenotypes. [[paper](https://www.researchsquare.com/article/rs-11728554/v1)] [[code](https://github.com/F1Meng/NKceiver)] [[website](https://github.com/F1Meng/HNKA)] — *preprint · first posted 2026-12-14*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "Research Square",
+      "entry": "- Digital twins forecast individual immune trajectories [[paper](https://www.researchsquare.com/article/rs-11576122/v1)] [[code](https://github.com/Youzhuqinghuan/ImmuneTwins)] — *preprint · first posted 2026-12-16*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "Research Square",
+      "entry": "- HistAgent: an evidence-grounded agent for spatial molecular reasoning from routine histology [[paper](https://www.researchsquare.com/article/rs-10677502/v1)] [[code](https://github.com/zipging/HistAgent)] — *preprint · first posted 2026-08-18*"
+    },
+    {
+      "action": "add_preprint",
+      "year": 2026,
+      "venue": "Preprints.org",
+      "entry": "- End-to-End Deep Learning Enables the Discovery of Multi-Purpose Biomarkers from Pre-Existing Data [[paper](https://doi.org/10.20944/preprints202612.0269.v1)] — *preprint · first posted 2026-12-02*"
+    },
+    {
+      "id": "10.1186/s12859-026-06490-4",
+      "action": "exclude_journal_policy",
+      "title": "TissueFormer",
+      "reason": "Published in BMC Bioinformatics (not CAS 2025 Major Zone 1)."
+    },
+    {
+      "id": "10.1093/biomet/asag071",
+      "action": "exclude_journal_policy",
+      "title": "Principal Decomposition with Nested Submanifolds (arXiv:2502.10010)",
+      "reason": "Formally published in Biometrika (not CAS 2025 Major Zone 1)."
+    },
+    {
+      "id": "10.64898/2026.10.03.755900",
+      "action": "exclude_scope",
+      "title": "UniMedSeg",
+      "reason": "Full-text PDF verified 16 radiology/endoscopy/dermoscopy datasets; zero pathology/histology data."
+    },
+    {
+      "id": "10.64898/2026.11.16.766905",
+      "action": "exclude_scope",
+      "title": "TB granulomas spatial biology",
+      "reason": "Full-text PDF verified wet-lab/spatial study applying off-the-shelf STFlow downstream without DL method/benchmark contribution."
+    },
+    {
+      "id": "10.64898/2026.12.15.26370567",
+      "action": "exclude_scope",
+      "title": "Decidual luminal cells",
+      "reason": "Full-text verified biology study using off-the-shelf CellViT++/EfficientNetV2s patch classification without DL contribution."
+    },
+    {
+      "id": "10.64898/2026.11.12.26367994",
+      "action": "exclude_scope",
+      "title": "FlahyRecovery",
+      "reason": "Full-text verified explicit rejection of neural networks in favor of tree ensembles."
+    },
+    {
+      "id": "10.21203/rs.3.rs-11851042/v1",
+      "action": "pending_method",
+      "title": "MetaboCast: predicting spatial metabolite maps from spatial transcriptomics with per-ion reliability",
+      "reason": "Abstract lacks architectural specification (neural vs factorization/regression); kept pending primary RS PDF check."
+    }
+  ]
+}

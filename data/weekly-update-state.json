@@ -12,17 +12,8 @@
       "last_successful_until": "2026-11-01"
     }
   },
-  "last_audit": "docs/updates/2026-12-14.json",
-  "pending_publication_checks": [
-    {
-      "arxiv_id": "2610.07694",
-      "doi": "10.1109/TPAMI.2026.3743436",
-      "current_year": 2026,
-      "publisher_url": "https://ieeexplore.ieee.org/document/11735099/",
-      "reason": "2026 TPAMI DOI verified; volume/issue pending. Recheck publisher assignment.",
-      "last_checked": "2026-12-14"
-    }
-  ],
+  "last_audit": "docs/updates/2026-12-21.json",
+  "pending_publication_checks": [],
   "pending_metadata_checks": [
     {
       "source": "arxiv",
@@ -534,38 +525,23 @@
       "last_checked": "2026-12-08"
     },
     {
-      "id": "10.64898/2026.12.10.772854",
-      "source": "biorxiv",
-      "title": "Benchmarking computational methods for spatial multi-omics integration",
+      "source": "europepmc",
+      "id": "10.21203/rs.3.rs-11851042/v1",
+      "title": "MetaboCast: predicting spatial metabolite maps from spatial transcriptomics with per-ion reliability",
+      "paper_url": "https://www.researchsquare.com/article/rs-11851042/v1",
       "action": "pending_method",
-      "reason": "Benchmarks 15 spatial multi-omics integration methods and proposes Spatial-OEC; full text needed to confirm deep-learning benchmark representation.",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "id": "10.64898/2026.11.01.763494",
-      "source": "biorxiv",
-      "title": "Layer-Weighted Source-Anchored Transfer Learning for Multi-Omics Survival Prediction and Risk Stratification in Younger Breast Cancer Patients",
-      "action": "pending_method_audit",
-      "reason": "Existing 2026.md entry updated to v3 (2026-12-08); abstract emphasizes Elastic Net transfer learning (LSAT-EN) requiring full-text audit for neural comparators.",
-      "last_checked": "2026-12-14"
+      "reason": "Europe PMC abstract does not specify whether MetaboCast uses neural networks vs classical factorization/regression; retain pending primary RS PDF method inspection.",
+      "last_checked": "2026-12-21"
     }
   ],
   "pending_acceptance_checks": [
-    {
-      "source": "arxiv",
-      "id": "2502.10010",
-      "title": "Principal Decomposition with Nested Submanifolds",
-      "paper_url": "https://arxiv.org/abs/2502.10010",
-      "reason": "Author reports Biometrika acceptance, but no formal publisher/Crossref article found; keep arXiv, apply journal eligibility if formally published.",
-      "last_checked": "2026-11-02"
-    },
     {
       "source": "arxiv",
       "id": "2610.33059",
       "title": "MOSAIC: Towards a Universal Latent Space for Computational Pathology Foundation Models",
       "paper_url": "https://arxiv.org/abs/2610.33059",
       "reason": "Author reports WACV2027 acceptance; no independent official proceedings/program confirmation located.",
-      "last_checked": "2026-11-02"
+      "last_checked": "2026-12-21"
     },
     {
       "source": "arxiv",
@@ -573,7 +549,7 @@
       "title": "PathKGen: Pathology Knowledge Assisted MLLM for Explainable Histopathology",
       "paper_url": "https://arxiv.org/abs/2610.33691",
       "reason": "Author reports WACV2027 acceptance; no independent official proceedings/program confirmation located.",
-      "last_checked": "2026-11-02"
+      "last_checked": "2026-12-21"
     },
     {
       "source": "arxiv",
@@ -581,7 +557,7 @@
       "title": "Biology-Guided Context-Aware Residual Propagation for Spatial Gene Expression Prediction from Histology",
       "paper_url": "https://arxiv.org/abs/2610.35167",
       "reason": "Author reports WACV2027 acceptance; no independent official proceedings/program confirmation located.",
-      "last_checked": "2026-11-02"
+      "last_checked": "2026-12-21"
     },
     {
       "source": "arxiv",
@@ -589,7 +565,7 @@
       "title": "DNA Methylation-Component Regression for Tumor Lineage Classification from H&E Whole-Slide Images",
       "paper_url": "https://arxiv.org/abs/2612.08239v1",
       "reason": "Author comment notes SPIE Medical Imaging Conference Proceedings; await formal proceedings publication DOI/URL.",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-21"
     },
     {
       "source": "arxiv",
@@ -597,7 +573,7 @@
       "title": "A Small-Model Approach to Zero-Shot Perturbation Response Prediction",
       "paper_url": "https://arxiv.org/abs/2612.12026v2",
       "reason": "Author reports AAAI-27 Main Track acceptance; keep arXiv until AAAI 2027 proceedings publish.",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-21"
     },
     {
       "source": "arxiv",
@@ -605,7 +581,7 @@
       "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
       "paper_url": "https://arxiv.org/abs/2612.15465v1",
       "reason": "Author reports WACV 2027 acceptance; keep arXiv until WACV 2027 proceedings publish.",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-21"
     },
     {
       "source": "arxiv",
@@ -613,7 +589,7 @@
       "title": "OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks",
       "paper_url": "https://arxiv.org/abs/2612.16976v1",
       "reason": "Author reports AAAI 2027 acceptance; keep arXiv until AAAI 2027 proceedings publish.",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-21"
     },
     {
       "source": "arxiv",
@@ -621,7 +597,7 @@
       "title": "UFST: Uncertainty-Guided View Fusion via Evidential Routing for Spatial Domain Identification",
       "paper_url": "https://arxiv.org/abs/2612.18600v1",
       "reason": "Author reports AAAI-27 acceptance; keep arXiv until AAAI 2027 proceedings publish.",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-21"
     },
     {
       "source": "arxiv",
@@ -629,13 +605,45 @@
       "title": "Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification",
       "paper_url": "https://arxiv.org/abs/2604.07298",
       "reason": "Resubmitted arXiv:2612.18876v1 reports IEEE BIBM 2026 short paper acceptance; no formal IEEE Xplore DOI found yet.",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-21"
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.17899",
+      "title": "More Genes, Faster Inference: Efficient Large-Panel Spatial Transcriptomics Prediction from Histology",
+      "paper_url": "https://arxiv.org/abs/2611.17899v2",
+      "reason": "Author v2 comment notes Accepted at KDD 2027; await official ACM/KDD proceedings DOI (note KDD is not currently in config/journal-policy.json conference allowlist).",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.30310",
+      "title": "PathDense: Dense Morphological Representation Learning for Histopathology",
+      "paper_url": "https://arxiv.org/abs/2612.30310v1",
+      "reason": "Author comment notes Accepted by AAAI 2027; keep arXiv until official AAAI 2027 proceedings publish.",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "source": "arxiv",
+      "id": "2604.15494",
+      "title": "ProtoTTA: Explainable Test-Time Adaptation via Prototype Guidance",
+      "paper_url": "https://arxiv.org/abs/2604.15494v2",
+      "reason": "Author comment notes ICLR 2027 Main Conference (preliminary workshop at ICLR 2026 TTU); await official ICLR 2027 OpenReview/proceedings confirmation.",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.28313",
+      "title": "Beyond Pixels: Hierarchical Prototype Reasoning for Efficient Few-Shot Whole-Slide Segmentation",
+      "paper_url": "https://arxiv.org/abs/2612.28313v1",
+      "reason": "Author comment notes accepted by AAAI 2027; keep arXiv until official AAAI 2027 proceedings publish.",
+      "last_checked": "2026-12-21"
     }
   ],
   "pending_recall_review": {
     "scope_revision": "2026-11-02",
-    "retrieval_cutoff_utc": "2026-12-13",
-    "pending_item_level_review": 3694,
+    "retrieval_cutoff_utc": "2026-12-20",
+    "pending_item_level_review": 3867,
     "files": [
       "docs/updates/2026-11-30-pending-01.json",
       "docs/updates/2026-11-30-pending-02.json",
@@ -653,13 +661,14 @@
       "docs/updates/2026-11-30-pending-14.json",
       "docs/updates/2026-12-05-pending.json",
       "docs/updates/2026-12-08-pending.json",
-      "docs/updates/2026-12-14-pending.json"
+      "docs/updates/2026-12-14-pending.json",
+      "docs/updates/2026-12-21-pending.json"
     ],
-    "arxiv_revision_coverage": "atom_api_502_failed_html_2batch_plus_dec2026_plain_search_reviewed",
+    "arxiv_revision_coverage": "complete_atom_api_2026-10-18_to_12-20_dec13_to_20_delta_reviewed",
     "checkpoint_rule": "Recover pending records and complete the relevant source interval review before advancing that source checkpoint.",
-    "latest_batch": "docs/updates/2026-12-14.json",
-    "pending_total": 3930,
-    "biorxiv_interval_coverage": "chunked_complete_1775_records_2026-12-07_to_2026-12-13_delta_reviewed_plus_pathology_category"
+    "latest_batch": "docs/updates/2026-12-21.json",
+    "pending_total": 4101,
+    "biorxiv_interval_coverage": "chunked_complete_2038_records_2026-12-13_to_2026-12-20_delta_reviewed_plus_pathology_category"
   },
   "pending_conference_checks": [
     {
@@ -668,7 +677,7 @@
       "title": "CMVAE: Contrastive Supervision Improves Single-Omic Latent Manifold for Breast Cancer Survival Prognosis",
       "paper_url": "https://www.biorxiv.org/content/10.64898/2026.10.30.763085v1",
       "reason": "Author claims workshop acceptance; await independent official proceedings/program confirmation.",
-      "last_checked": "2026-11-07"
+      "last_checked": "2026-12-21"
     },
     {
       "source": "arxiv",
@@ -676,7 +685,7 @@
       "title": "Input- and Feature-Space Correction for Cross-Hospital IHC Grading",
       "paper_url": "https://arxiv.org/abs/2610.22756v1",
       "reason": "Author claims workshop acceptance; await independent official proceedings/program confirmation.",
-      "last_checked": "2026-11-07"
+      "last_checked": "2026-12-21"
     },
     {
       "source": "arxiv",
@@ -687,17 +696,17 @@
       "jref": "Proc. 36. Workshop Computational Intelligence, Berlin (2026) 51-77",
       "action": "pending_conference_identity",
       "reason": "Formally published in KITopen / 36. Workshop Computational Intelligence (2026-10-27), which is outside the config/journal-policy.json conference allowlist; held pending policy verification.",
-      "last_checked": "2026-12-08"
+      "last_checked": "2026-12-21"
     }
   ],
   "additional_sources": {
     "europepmc_preprints": {
       "last_successful_until": null,
       "bootstrap_since": "2023-01-01",
-      "last_retrieval_until": "2026-12-13",
+      "last_retrieval_until": "2026-12-20",
       "retrieval_status": "complete",
       "review_status": "partial",
-      "pending_index_candidates": 27210,
+      "pending_index_candidates": 28428,
       "pending_files": [
         "docs/updates/2026-11-30-additional-queue-01.json",
         "docs/updates/2026-11-30-additional-queue-02.json",
@@ -707,11 +716,11 @@
         "docs/updates/2026-11-30-additional-queue-06.json"
       ],
       "pending_external_records": "docs/updates/2026-11-30-external-pending.json",
-      "official_domain_leads": "docs/updates/2026-12-14-queries.json",
+      "official_domain_leads": "docs/updates/2026-12-21-queries.json",
       "checkpoint_rule": "Finish source review and publish before advancing. Retrieve recent updates independently while preserving the historical queue.",
       "pending_manifest_format": "consolidated_snapshot",
       "pending_snapshot_date": "2026-11-30",
-      "latest_delta": "docs/updates/2026-12-14-additional-pending.json"
+      "latest_delta": "docs/updates/2026-12-21-additional-pending.json"
     }
   }
 }
