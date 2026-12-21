@@ -9376,7 +9376,8 @@
       "title": "SIGMMA: Hierarchical Graph-Based Multi-Scale Multi-modal Contrastive Alignment of Histopathology Image and Spatial Transcriptome",
       "title_sha256": "851d43d0cc7f3cdc81d092f5292577a0dd3b94dc20010649c132e6dcdf9c7dd3",
       "paper_urls": [
-        "https://arxiv.org/abs/2511.15464"
+        "https://arxiv.org/abs/2511.15464",
+        "https://www.biorxiv.org/content/10.64898/2026.12.17.774243v1"
       ],
       "relation": "research",
       "method_terms": [
@@ -14422,6 +14423,72 @@
       "scope_rationale": "Introduces pseudodynamics+, a physics-informed neural network framework solving high-dimensional cellular population flow PDEs across time-resolved single-cell transcriptomic landscapes.",
       "evidence_basis": "Primary paper abstract",
       "source_url": "https://www.biorxiv.org/content/10.64898/2025.11.30.691399v2"
+    },
+    {
+      "title": "Segger: Fast and accurate cell segmentation of imaging-based spatial transcriptomics data",
+      "title_sha256": "d00dd5325af0d6194d70d1c2b6c45d5dd8080e599296be6bf45b013103d1c419",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.1101/2025.03.14.643160v3"
+      ],
+      "relation": "research",
+      "method_terms": [],
+      "scope_rationale": "Proposes Segger, a heterogeneous graph neural network framing cell segmentation in imaging-based spatial transcriptomics as transcript-to-cell link prediction.",
+      "evidence_basis": "bioRxiv abstract and EPMC first-posted verification",
+      "source_url": "https://www.biorxiv.org/content/10.1101/2025.03.14.643160v3"
+    },
+    {
+      "title": "LivecellX: Corrective Deep Learning for Object-Oriented Single-Cell Analysis in Live-Cell Imaging",
+      "title_sha256": "9428bc528c20d488c289e0d0e0136ca63dfdabc540e4559c5e43ba0e1ca52e81",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.1101/2025.02.23.639532v4"
+      ],
+      "relation": "research",
+      "method_terms": [],
+      "scope_rationale": "Proposes LivecellX, a corrective deep-learning pipeline and benchmark detecting and fixing frame-to-frame single-cell segmentation and tracking errors in live-cell imaging.",
+      "evidence_basis": "bioRxiv abstract and EPMC first-posted verification",
+      "source_url": "https://www.biorxiv.org/content/10.1101/2025.02.23.639532v4"
+    },
+    {
+      "title": "Hidden sampling biases inflate performance in gene regulatory network inference",
+      "title_sha256": "b2bd87d4ed9587d8c4a174edc02380c48da6e3ed995981d60d6ec231dfdf7ab3",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2025.12.19.695616v3"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [],
+      "scope_rationale": "Audits negative-sampling degree biases that inflate supervised graph neural network and graph autoencoder benchmarks in single-cell GRN inference.",
+      "evidence_basis": "bioRxiv abstract and EPMC first-posted verification",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.19.695616v3"
+    },
+    {
+      "title": "Using multi-agent reinforcement learning to infer virtual cell models representing cell dynamics and interactions with CellTRIP",
+      "title_sha256": "6741c410f1f98d3ab4699c9f4781be9fd1ca386250fa9952e2a4d90620c07a2d",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.1101/2025.11.21.689815v2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multi-agent reinforcement learning",
+        "self-attention",
+        "virtual cell"
+      ],
+      "scope_rationale": "Proposes CellTRIP, a multi-agent reinforcement learning virtual-cell framework optimized with self-attention to simulate single-cell developmental dynamics and spatial perturbations.",
+      "evidence_basis": "bioRxiv abstract and EPMC first-posted verification (v1 2025-11-24)",
+      "source_url": "https://www.biorxiv.org/content/10.1101/2025.11.21.689815v2"
+    },
+    {
+      "title": "Discovering nonlinear interaction networks from single-cell gene expression",
+      "title_sha256": "2303e13729cdc2ef17eafa3ffeeccb5a87b5f18d9436860120aed4489c1f24d0",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.1101/2025.09.28.678927v2"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep-learning gene network inference benchmark"
+      ],
+      "scope_rationale": "Introduces RiCE and systematically benchmarks nonlinear gene interaction inference against deep-learning-based single-cell GRN inference approaches across 15 experimental datasets.",
+      "evidence_basis": "bioRxiv abstract and EPMC first-posted verification (v1 2025-09-29)",
+      "source_url": "https://www.biorxiv.org/content/10.1101/2025.09.28.678927v2"
     }
   ]
 }

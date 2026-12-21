@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-16",
+  "updated": "2026-12-21",
   "normalization": "SHA256 of search_preprints.normalized(title); identifiers use search_preprints.paper_identity",
   "purpose": "Route previous method-scope removals and unresolved cases to their recorded review before readmission. Keep all retrieval candidates.",
   "audit": "docs/updates/2026-11-16-deep-learning-scope.md",
@@ -1061,7 +1061,9 @@
     "doi:10.7150/thno.121257",
     "doi:10.7150/thno.90336",
     "doi:10.7150/thno.96921",
-    "doi:10.7150/thno.99516"
+    "doi:10.7150/thno.99516",
+    "doi:10.64898/2026.11.01.763494",
+    "10.64898/2026.11.01.763494"
   ],
   "title_sha256": [
     "00142fc4e00dee5e6f4f08d7f41434bf0e1a851cba039757a214047e0f719d84",
@@ -2144,6 +2146,8 @@
     "fee611348378aa3457d49edefcec5b1cb29fcd50c334eca056ab64ea17f7b514",
     "fefd30c53b2ae1d951045f5cefd877f17579e8f3e31098e6d2125371cd56c4e0",
     "ff79ba7a7e0483b553542efcbf17d7bb177e7b60696c7199fe6dad8acbe2dd8c",
-    "ff9cb61100eaf048e02e4de25bacf5f81a4dab80aa5d9bbb11028815ba5bf870"
+    "ff9cb61100eaf048e02e4de25bacf5f81a4dab80aa5d9bbb11028815ba5bf870",
+    "351e5dfd84521ecabc8bd9ef864ccdfe0b656ee7008b426c4f3b153186ac879c",
+    "ce3f8e7850a2e60dca42cc0f99f961efc5d7d4e93b3c27da6bd51858cb451d77"
   ]
 }

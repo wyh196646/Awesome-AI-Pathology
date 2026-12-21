@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-12-21",
   "policy": "config/journal-policy.json",
   "normalization": "SHA256 of NFKD HTML-unescaped lowercase title with non-ASCII-alphanumeric removed",
   "purpose": "Prevent removed formal journal publications from returning as new preprint candidates",
@@ -3273,7 +3273,8 @@
     "doi:10.7554/elife.96713",
     "doi:10.7717/peerj.17184",
     "doi:10.7717/peerj.19729",
-    "doi:10.7717/peerj.21548"
+    "doi:10.7717/peerj.21548",
+    "doi:10.1093/biomet/asag071"
   ],
   "title_sha256": [
     "0011d2a12e7b873d2ec726fed6b8945d806cfc94fed2b0e92753fa87a15e7ca9",

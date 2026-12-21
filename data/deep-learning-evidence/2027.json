@@ -35,6 +35,19 @@
       "scope_rationale": "Uses neural hypergraph aggregation for cross-magnification histology and microbiome-aware cancer survival modeling.",
       "evidence_basis": "Primary paper abstract",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42868931/"
+    },
+    {
+      "title": "Anchor-driven Multi-modal Multi-scale Expert Selection for Survival Prediction",
+      "title_sha256": "1984a3b90dc3c76222023c8c937641acae737c96009539688c8e4636294b93a9",
+      "paper_urls": [
+        "https://doi.org/10.1109/TPAMI.2026.3743436",
+        "https://arxiv.org/abs/2610.07694v1"
+      ],
+      "relation": "research",
+      "method_terms": [],
+      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
+      "evidence_basis": "Crossref formal Vol. 49 Issue 1 (Jan 2027, pp. 1231-1245) metadata + arXiv abstract",
+      "source_url": "http://arxiv.org/abs/2610.07694v1"
     }
   ]
 }
