@@ -1,4 +1,4 @@
-"""Reject journal entries without verified CAS major-zone-1 and SCIE evidence."""
+"""Reject journal entries without verified CAS major-zones-1-2 and SCIE evidence."""
 import html
 import json
 import re
@@ -22,7 +22,8 @@ def venue_type(name, policy):
     key = venue_key(name)
     for journal in policy["journals"]:
         if key in {venue_key(n) for n in [journal["title"], *journal["aliases"]]}:
-            if (journal["cas_major_zone"] == policy["required_zone"] == 1 and
+            if (policy.get("allowed_zones") == [1, 2] and
+                    journal["cas_major_zone"] in policy["allowed_zones"] and
                     "SCIE" in journal["wos_index"].split(", ") and
                     journal.get("cas_source") in policy["sources"] and
                     journal.get("current_index_source") in policy["sources"]):
@@ -53,8 +54,10 @@ def collection_entries(root=ROOT):
 
 def validate_collection(root=ROOT):
     policy = json.loads((root / "config/journal-policy.json").read_text(encoding="utf-8"))
-    if policy["partition"] != "major" or policy["required_index"] != "SCIE":
-        raise ValueError("Journal policy must use CAS major partitions and SCIE membership")
+    if (policy["partition"] != "major" or
+            policy["required_index"] != "SCIE" or
+            policy.get("allowed_zones") != [1, 2]):
+        raise ValueError("Journal policy must use CAS major partitions (zones 1-2) and SCIE membership")
     counts = {"journal": 0, "conference": 0, "preprint": 0, "technical_report": 0}
     errors = []
     for path, number, year, venue, line in collection_entries(root):
@@ -64,7 +67,7 @@ def validate_collection(root=ROOT):
         else:
             counts[kind] += 1
     if errors:
-        raise ValueError("Journal entries outside the verified CAS zone-1 allowlist:\n" + "\n".join(errors))
+        raise ValueError("Journal entries outside the verified CAS zones 1-2 allowlist:\n" + "\n".join(errors))
     return counts
 
 

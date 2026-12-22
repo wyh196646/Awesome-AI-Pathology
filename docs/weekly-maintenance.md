@@ -136,16 +136,18 @@ is insufficient to determine the collection year.
 ## Journal eligibility
 
 Every formal journal entry, including older years, must be **SCIE indexed** and
-**zone 1 in the major category of the CAS 2025 upgraded edition**. CAS stopped
-publishing editions from 2026, so 2025 is the latest available edition. The
-[2026-10-08 cleanup](updates/2026-10-08-cas-zone1.md) records the institutional
-sources, title matching and exclusions. JCR Q1, CAS minor-category zone 1,
-the Top label and the separate 2026 Xinrui table do not satisfy this rule.
+**zone 1 or 2 in the major category of the CAS 2025 upgraded edition** (zones 3–4
+and non-SCIE/ESCI journals are excluded). CAS stopped publishing editions from 2026,
+so 2025 is the latest available edition. The
+[2026-12-22 zone 1–2 policy update](updates/2026-12-22-cas-zone1-2-policy.md) and the
+historical [2026-10-08 cleanup](updates/2026-10-08-cas-zone1.md) record the
+institutional sources, title matching and exclusions. JCR Q1/Q2, CAS minor-category
+zones, the Top label and the separate 2026 Xinrui table do not satisfy this rule.
 
 Use [config/journal-policy.json](../config/journal-policy.json) as the journal
-allowlist. A new journal requires verified title/ISSN, CAS major-zone-1 evidence
+allowlist. A new journal requires verified title/ISSN, CAS major-zones 1–2 evidence
 and SCIE membership before adding it to that file or to the bibliography.
-Unranked, non-SCIE and unverifiable journals remain excluded. Conferences,
+Zones 3–4, non-SCIE/ESCI, unranked and unverifiable journals remain excluded. Conferences,
 workshops, unpublished preprints and existing technical reports retain their
 separate topical screening rules. Book-series chapters are not eligible as
 journal publications.

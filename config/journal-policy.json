@@ -3,7 +3,10 @@
   "updated": "2026-12-22",
   "cas_edition": 2025,
   "partition": "major",
-  "required_zone": 1,
+  "allowed_zones": [
+    1,
+    2
+  ],
   "required_index": "SCIE",
   "applies_to": "All publication years in README.md and papers/*.md",
   "unverified_journal_action": "exclude_until_verified",
@@ -111,6 +114,23 @@
   ],
   "journals": [
     {
+      "title": "ACM COMPUTING SURVEYS",
+      "aliases": [
+        "ACM Computing Surveys"
+      ],
+      "cas_major_zone": 1,
+      "issn": "0360-0300",
+      "eissn": "1557-7341",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 81,
+      "scie_source": "scie_2025_06",
+      "scie_row": 23,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "ACM COMPUTING SURVEYS"
+    },
+    {
       "title": "ACS Nano",
       "aliases": [
         "Acs Nano"
@@ -213,6 +233,24 @@
       "current_index_title": "AGEING RESEARCH REVIEWS"
     },
     {
+      "title": "Alzheimers & Dementia",
+      "aliases": [
+        "ALZHEIMERS & DEMENTIA",
+        "Alzheimer's & Dementia"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1552-5260",
+      "eissn": "1552-5279",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 889,
+      "scie_source": "scie_2025_06",
+      "scie_row": 423,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Alzheimers & Dementia"
+    },
+    {
       "title": "AMERICAN JOURNAL OF HUMAN GENETICS",
       "aliases": [
         "American Journal Of Human Genetics"
@@ -228,6 +266,75 @@
       "scie_row": 464,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "AMERICAN JOURNAL OF HUMAN GENETICS"
+    },
+    {
+      "title": "AMERICAN JOURNAL OF PATHOLOGY",
+      "aliases": [
+        "The American Journal Of Pathology",
+        "The American Journal of Pathology"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0002-9440",
+      "eissn": "1525-2191",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 1008,
+      "scie_source": "scie_2025_06",
+      "scie_row": 484,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "AMERICAN JOURNAL OF PATHOLOGY"
+    },
+    {
+      "title": "AMERICAN JOURNAL OF RESPIRATORY CELL AND MOLECULAR BIOLOGY",
+      "aliases": [
+        "American Journal Of Respiratory Cell And Molecular Biology"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1044-1549",
+      "eissn": "1535-4989",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 1033,
+      "scie_source": "scie_2025_06",
+      "scie_row": 503,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "AMERICAN JOURNAL OF RESPIRATORY CELL AND MOLECULAR BIOLOGY"
+    },
+    {
+      "title": "AMERICAN JOURNAL OF SURGICAL PATHOLOGY",
+      "aliases": [
+        "The American Journal of Surgical Pathology"
+      ],
+      "cas_major_zone": 1,
+      "issn": "0147-5185",
+      "eissn": "1532-0979",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 1044,
+      "scie_source": "scie_2025_06",
+      "scie_row": 510,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "AMERICAN JOURNAL OF SURGICAL PATHOLOGY"
+    },
+    {
+      "title": "Analytica Chimica Acta",
+      "aliases": [
+        "ANALYTICA CHIMICA ACTA"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0003-2670",
+      "eissn": "1873-4324",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 1149,
+      "scie_source": "scie_2025_06",
+      "scie_row": 549,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Analytica Chimica Acta"
     },
     {
       "title": "ANALYTICAL CHEMISTRY",
@@ -247,21 +354,56 @@
       "current_index_title": "ANALYTICAL CHEMISTRY"
     },
     {
-      "title": "Annual Review of Physiology",
+      "title": "Annals of Clinical and Translational Neurology",
       "aliases": [
-        "Annual Review Of Physiology"
+        "ANNALS OF CLINICAL AND TRANSLATIONAL NEUROLOGY",
+        "Annals Of Clinical And Translational Neurology"
       ],
-      "cas_major_zone": 1,
-      "issn": "0066-4278",
-      "eissn": "1545-1585",
+      "cas_major_zone": 2,
+      "issn": "2328-9503",
+      "eissn": "2328-9503",
       "wos_index": "SCIE",
       "cas_source": "cas_2025",
       "cas_sheet": "Sheet1",
-      "cas_row": 1434,
+      "cas_row": 1289,
       "scie_source": "scie_2025_06",
-      "scie_row": 735,
+      "scie_row": 637,
       "current_index_source": "wos_2026_index_check",
-      "current_index_title": "Annual Review of Physiology"
+      "current_index_title": "Annals of Clinical and Translational Neurology"
+    },
+    {
+      "title": "Annual Review of Biomedical Data Science",
+      "aliases": [
+        "ANNUAL REVIEW OF BIOMEDICAL DATA  SCIENCE"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2574-3414",
+      "eissn": "2574-3414",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 1399,
+      "scie_source": "scie_2025_06",
+      "scie_row": 707,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Annual Review of Biomedical Data Science"
+    },
+    {
+      "title": "Annual Review of Cancer Biology",
+      "aliases": [
+        "ANNUAL REVIEW OF CANCER BIOLOGY"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2472-3428",
+      "eissn": "2472-3428",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 1402,
+      "scie_source": "scie_2025_06",
+      "scie_row": 710,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Annual Review of Cancer Biology"
     },
     {
       "title": "Annual Review of Pathology-Mechanisms of Disease",
@@ -281,6 +423,57 @@
       "current_index_title": "Annual Review of Pathology-Mechanisms of Disease"
     },
     {
+      "title": "Annual Review of Physiology",
+      "aliases": [
+        "Annual Review Of Physiology"
+      ],
+      "cas_major_zone": 1,
+      "issn": "0066-4278",
+      "eissn": "1545-1585",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 1434,
+      "scie_source": "scie_2025_06",
+      "scie_row": 735,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Annual Review of Physiology"
+    },
+    {
+      "title": "APPLIED SOFT COMPUTING",
+      "aliases": [
+        "Applied Soft Computing"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1568-4946",
+      "eissn": "1872-9681",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 1644,
+      "scie_source": "scie_2025_06",
+      "scie_row": 837,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "APPLIED SOFT COMPUTING"
+    },
+    {
+      "title": "Artificial Intelligence in Medicine",
+      "aliases": [
+        "ARTIFICIAL INTELLIGENCE IN MEDICINE"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0933-3657",
+      "eissn": "1873-2860",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 1951,
+      "scie_source": "scie_2025_06",
+      "scie_row": 963,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Artificial Intelligence in Medicine"
+    },
+    {
       "title": "ARTIFICIAL INTELLIGENCE REVIEW",
       "aliases": [
         "Artificial Intelligence Review"
@@ -298,23 +491,6 @@
       "current_index_title": "ARTIFICIAL INTELLIGENCE REVIEW"
     },
     {
-      "title": "BMC Medicine",
-      "aliases": [
-        "BMC Medicine"
-      ],
-      "cas_major_zone": 1,
-      "issn": "1741-7015",
-      "eissn": "1741-7015",
-      "wos_index": "SCIE",
-      "cas_source": "cas_2025",
-      "cas_sheet": "Sheet1",
-      "cas_row": 2787,
-      "scie_source": "scie_2025_06",
-      "scie_row": 1375,
-      "current_index_source": "wos_2026_index_check",
-      "current_index_title": "BMC Medicine"
-    },
-    {
       "title": "Bioactive Materials",
       "aliases": [
         "Bioactive Materials"
@@ -330,6 +506,143 @@
       "scie_row": 1150,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "Bioactive Materials"
+    },
+    {
+      "title": "BIOCHEMICAL PHARMACOLOGY",
+      "aliases": [
+        "Biochemical Pharmacology"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0006-2952",
+      "eissn": "1873-2968",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2516,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1161,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "BIOCHEMICAL PHARMACOLOGY"
+    },
+    {
+      "title": "BIOCHIMICA ET BIOPHYSICA ACTA-MOLECULAR BASIS OF DISEASE",
+      "aliases": [
+        "Biochimica Et Biophysica Acta. Molecular Basis Of Disease"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0925-4439",
+      "eissn": "1879-260X",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2532,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1173,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "BIOCHIMICA ET BIOPHYSICA ACTA-MOLECULAR BASIS OF DISEASE"
+    },
+    {
+      "title": "BIOCHIMICA ET BIOPHYSICA ACTA-REVIEWS ON CANCER",
+      "aliases": [
+        "Biochimica Et Biophysica Acta. Reviews On Cancer"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0304-419X",
+      "eissn": "1879-2561",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2535,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1176,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "BIOCHIMICA ET BIOPHYSICA ACTA-REVIEWS ON CANCER"
+    },
+    {
+      "title": "Biology-Basel",
+      "aliases": [
+        "BIOLOGY-BASEL",
+        "Biology"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "2079-7737",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2617,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1236,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Biology-Basel"
+    },
+    {
+      "title": "Biomarker Research",
+      "aliases": [
+        "BIOMARKER RESEARCH"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "2050-7771",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2620,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1247,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Biomarker Research"
+    },
+    {
+      "title": "Biomedical Signal Processing and Control",
+      "aliases": [
+        "BIOMEDICAL SIGNAL PROCESSING AND CONTROL"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1746-8094",
+      "eissn": "1746-8108",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2650,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1270,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Biomedical Signal Processing and Control"
+    },
+    {
+      "title": "BIOMETRIKA",
+      "aliases": [
+        "Biometrika"
+      ],
+      "cas_major_zone": 1,
+      "issn": "0006-3444",
+      "eissn": "1464-3510",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2657,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1276,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "BIOMETRIKA"
+    },
+    {
+      "title": "Biomolecules",
+      "aliases": [
+        "BIOMOLECULES"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "2218-273X",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2664,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1280,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Biomolecules"
     },
     {
       "title": "BIOSENSORS & BIOELECTRONICS",
@@ -364,6 +677,229 @@
       "scie_row": 1315,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "BIOTECHNOLOGY ADVANCES"
+    },
+    {
+      "title": "BMC BIOLOGY",
+      "aliases": [
+        "Bmc Biology"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "1741-7007",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2765,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1353,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "BMC BIOLOGY"
+    },
+    {
+      "title": "BMC GENOMICS",
+      "aliases": [
+        "BMC Genomics",
+        "Bmc Genomics"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1471-2164",
+      "eissn": "1471-2164",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2776,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1364,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "BMC GENOMICS"
+    },
+    {
+      "title": "BMC Medical Research Methodology",
+      "aliases": [
+        "BMC MEDICAL RESEARCH METHODOLOGY",
+        "Bmc Medical Research Methodology"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "1471-2288",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2786,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1374,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "BMC Medical Research Methodology"
+    },
+    {
+      "title": "BMC Medicine",
+      "aliases": [
+        "BMC Medicine"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1741-7015",
+      "eissn": "1741-7015",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2787,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1375,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "BMC Medicine"
+    },
+    {
+      "title": "BONE",
+      "aliases": [
+        "Bone"
+      ],
+      "cas_major_zone": 2,
+      "issn": "8756-3282",
+      "eissn": "1873-2763",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2889,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1420,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "BONE"
+    },
+    {
+      "title": "BRAIN",
+      "aliases": [
+        "Brain"
+      ],
+      "cas_major_zone": 1,
+      "issn": "0006-8950",
+      "eissn": "1460-2156",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2944,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1442,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "BRAIN"
+    },
+    {
+      "title": "BREAST CANCER RESEARCH",
+      "aliases": [
+        "Breast Cancer Research"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1465-5411",
+      "eissn": "1465-542X",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2970,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1481,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "BREAST CANCER RESEARCH"
+    },
+    {
+      "title": "BRIEFINGS IN BIOINFORMATICS",
+      "aliases": [
+        "Briefings in Bioinformatics"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1467-5463",
+      "eissn": "1477-4054",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 2984,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1488,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "BRIEFINGS IN BIOINFORMATICS"
+    },
+    {
+      "title": "BRITISH JOURNAL OF CANCER",
+      "aliases": [
+        "British Journal Of Cancer"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0007-0920",
+      "eissn": "1532-1827",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 3005,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1495,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "BRITISH JOURNAL OF CANCER"
+    },
+    {
+      "title": "BRITISH JOURNAL OF DERMATOLOGY",
+      "aliases": [
+        "The British Journal Of Dermatology"
+      ],
+      "cas_major_zone": 1,
+      "issn": "0007-0963",
+      "eissn": "1365-2133",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 3009,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1497,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "BRITISH JOURNAL OF DERMATOLOGY"
+    },
+    {
+      "title": "Burns & Trauma",
+      "aliases": [
+        "BURNS & TRAUMA"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2321-3868",
+      "eissn": "2321-3876",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 3165,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1568,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Burns & Trauma"
+    },
+    {
+      "title": "CANCER AND METASTASIS REVIEWS",
+      "aliases": [
+        "Cancer Metastasis Reviews"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0167-7659",
+      "eissn": "1573-7233",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 3371,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1629,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "CANCER AND METASTASIS REVIEWS"
+    },
+    {
+      "title": "Cancer Biology & Medicine",
+      "aliases": [
+        "CANCER BIOLOGY & MEDICINE"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2095-3941",
+      "eissn": "2095-3941",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 3372,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1630,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Cancer Biology & Medicine"
     },
     {
       "title": "CANCER CELL",
@@ -451,6 +987,24 @@
       "current_index_title": "CANCER RESEARCH"
     },
     {
+      "title": "Cancer Research and Treatment",
+      "aliases": [
+        "CANCER RESEARCH AND TREATMENT",
+        "Cancer Research And Treatment"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1598-2998",
+      "eissn": "2005-9256",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 3406,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1661,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Cancer Research and Treatment"
+    },
+    {
       "title": "CELL",
       "aliases": [
         "Cell"
@@ -466,6 +1020,23 @@
       "scie_row": 1714,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "CELL"
+    },
+    {
+      "title": "Cell Death Discovery",
+      "aliases": [
+        "CELL DEATH DISCOVERY"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "2058-7716",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 3566,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1728,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Cell Death Discovery"
     },
     {
       "title": "Cell Discovery",
@@ -570,6 +1141,75 @@
       "current_index_title": "Cell Systems"
     },
     {
+      "title": "Cells",
+      "aliases": [
+        "CELLS"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "2073-4409",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 3589,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1740,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Cells"
+    },
+    {
+      "title": "Cellular and Molecular Gastroenterology and Hepatology",
+      "aliases": [
+        "CELLULAR AND MOLECULAR GASTROENTEROLOGY AND HEPATOLOGY"
+      ],
+      "cas_major_zone": 1,
+      "issn": "2352-345X",
+      "eissn": "2352-345X",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 3593,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1749,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Cellular and Molecular Gastroenterology and Hepatology"
+    },
+    {
+      "title": "CELLULAR ONCOLOGY",
+      "aliases": [
+        "Cellular Oncology",
+        "Cellular Oncology (Dordrecht, Netherlands)"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2211-3428",
+      "eissn": "2211-3436",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 3598,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1756,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "CELLULAR ONCOLOGY"
+    },
+    {
+      "title": "CHEMICO-BIOLOGICAL INTERACTIONS",
+      "aliases": [
+        "Chemico-Biological Interactions"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0009-2797",
+      "eissn": "1872-7786",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 3705,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1819,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "CHEMICO-BIOLOGICAL INTERACTIONS"
+    },
+    {
       "title": "CIRCULATION RESEARCH",
       "aliases": [
         "Circulation Research"
@@ -585,6 +1225,24 @@
       "scie_row": 1916,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "CIRCULATION RESEARCH"
+    },
+    {
+      "title": "Clinical and Translational Medicine",
+      "aliases": [
+        "CLINICAL AND TRANSLATIONAL MEDICINE",
+        "Clinical And Translational Medicine"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2001-1326",
+      "eissn": "2001-1326",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 4033,
+      "scie_source": "scie_2025_06",
+      "scie_row": 1958,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Clinical and Translational Medicine"
     },
     {
       "title": "CLINICAL CANCER RESEARCH",
@@ -621,6 +1279,74 @@
       "current_index_title": "Communications Biology"
     },
     {
+      "title": "Computer Methods and Programs in Biomedicine",
+      "aliases": [
+        "COMPUTER METHODS AND PROGRAMS IN BIOMEDICINE"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0169-2607",
+      "eissn": "1872-7565",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 4477,
+      "scie_source": "scie_2025_06",
+      "scie_row": 2200,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Computer Methods and Programs in Biomedicine"
+    },
+    {
+      "title": "COMPUTERIZED MEDICAL IMAGING AND GRAPHICS",
+      "aliases": [
+        "Computerized Medical Imaging and Graphics"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0895-6111",
+      "eissn": "1879-0771",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 4497,
+      "scie_source": "scie_2025_06",
+      "scie_row": 2198,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "COMPUTERIZED MEDICAL IMAGING AND GRAPHICS"
+    },
+    {
+      "title": "CURRENT OPINION IN BIOTECHNOLOGY",
+      "aliases": [
+        "Current Opinion In Biotechnology"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0958-1669",
+      "eissn": "1879-0429",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 5007,
+      "scie_source": "scie_2025_06",
+      "scie_row": 2377,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "CURRENT OPINION IN BIOTECHNOLOGY"
+    },
+    {
+      "title": "CURRENT OPINION IN IMMUNOLOGY",
+      "aliases": [
+        "Current Opinion In Immunology"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0952-7915",
+      "eissn": "1879-0372",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 5025,
+      "scie_source": "scie_2025_06",
+      "scie_row": 2394,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "CURRENT OPINION IN IMMUNOLOGY"
+    },
+    {
       "title": "Cyborg and Bionic Systems",
       "aliases": [
         "Cyborg And Bionic Systems (Washington, D.C.)"
@@ -638,6 +1364,23 @@
       "current_index_title": "Cyborg and Bionic Systems"
     },
     {
+      "title": "DIABETOLOGIA",
+      "aliases": [
+        "Diabetologia"
+      ],
+      "cas_major_zone": 1,
+      "issn": "0012-186X",
+      "eissn": "1432-0428",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 5344,
+      "scie_source": "scie_2025_06",
+      "scie_row": 2539,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "DIABETOLOGIA"
+    },
+    {
       "title": "DRUG RESISTANCE UPDATES",
       "aliases": [
         "Drug Resistance Updates : Reviews And Commentaries In Antimicrobial And Anticancer Chemotherapy"
@@ -653,6 +1396,40 @@
       "scie_row": 2628,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "DRUG RESISTANCE UPDATES"
+    },
+    {
+      "title": "EBioMedicine",
+      "aliases": [
+        "eBioMedicine"
+      ],
+      "cas_major_zone": 1,
+      "issn": "2352-3964",
+      "eissn": "2352-3964",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 5652,
+      "scie_source": "scie_2025_06",
+      "scie_row": 2671,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "EBioMedicine"
+    },
+    {
+      "title": "ECOTOXICOLOGY AND ENVIRONMENTAL SAFETY",
+      "aliases": [
+        "Ecotoxicology And Environmental Safety"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0147-6513",
+      "eissn": "1090-2414",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 5772,
+      "scie_source": "scie_2025_06",
+      "scie_row": 2714,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "ECOTOXICOLOGY AND ENVIRONMENTAL SAFETY"
     },
     {
       "title": "ENVIRONMENTAL SCIENCE & TECHNOLOGY",
@@ -689,6 +1466,164 @@
       "current_index_title": "EUROPEAN JOURNAL OF CANCER"
     },
     {
+      "title": "European Urology Focus",
+      "aliases": [
+        "EUROPEAN UROLOGY FOCUS"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "2405-4569",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 6785,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3090,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "European Urology Focus"
+    },
+    {
+      "title": "European Urology Open Science",
+      "aliases": [
+        "EUROPEAN UROLOGY OPEN SCIENCE"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2666-1691",
+      "eissn": "2666-1683",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 6787,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3092,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "European Urology Open Science"
+    },
+    {
+      "title": "EXPERT SYSTEMS WITH APPLICATIONS",
+      "aliases": [
+        "Expert Systems with Applications"
+      ],
+      "cas_major_zone": 1,
+      "issn": "0957-4174",
+      "eissn": "1873-6793",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 6896,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3167,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "EXPERT SYSTEMS WITH APPLICATIONS"
+    },
+    {
+      "title": "FASEB JOURNAL",
+      "aliases": [
+        "Faseb Journal : Official Publication Of The Federation Of American Societies For Experimental Biology",
+        "The FASEB Journal"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0892-6638",
+      "eissn": "1530-6860",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 6958,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3191,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "FASEB JOURNAL"
+    },
+    {
+      "title": "Frontiers in Cell and Developmental Biology",
+      "aliases": [
+        "FRONTIERS IN CELL AND DEVELOPMENTAL BIOLOGY",
+        "Frontiers In Cell And Developmental Biology"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2296-634X",
+      "eissn": "2296-634X",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 7302,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3355,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Frontiers in Cell and Developmental Biology"
+    },
+    {
+      "title": "Frontiers in Immunology",
+      "aliases": [
+        "FRONTIERS IN IMMUNOLOGY",
+        "Frontiers In Immunology"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1664-3224",
+      "eissn": "1664-3224",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 7335,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3370,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Frontiers in Immunology"
+    },
+    {
+      "title": "Frontiers in Veterinary Science",
+      "aliases": [
+        "FRONTIERS IN VETERINARY SCIENCE",
+        "Frontiers In Veterinary Science"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "2297-1769",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 7382,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3398,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Frontiers in Veterinary Science"
+    },
+    {
+      "title": "Frontiers of Computer Science",
+      "aliases": [
+        "FRONTIERS OF COMPUTER SCIENCE",
+        "Frontiers Of Computer Science"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2095-2228",
+      "eissn": "2095-2236",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 7391,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3401,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Frontiers of Computer Science"
+    },
+    {
+      "title": "FUNCTIONAL & INTEGRATIVE GENOMICS",
+      "aliases": [
+        "Functional & Integrative Genomics"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1438-793X",
+      "eissn": "1438-7948",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 7422,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3418,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "FUNCTIONAL & INTEGRATIVE GENOMICS"
+    },
+    {
       "title": "Gastroenterology",
       "aliases": [
         "GASTROENTEROLOGY"
@@ -705,6 +1640,23 @@
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "Gastroenterology",
       "current_index_page": 3
+    },
+    {
+      "title": "Genes & Diseases",
+      "aliases": [
+        "GENES & DISEASES"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2352-4820",
+      "eissn": "2352-3042",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 7542,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3475,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Genes & Diseases"
     },
     {
       "title": "GENOME BIOLOGY",
@@ -758,6 +1710,75 @@
       "current_index_title": "GENOME RESEARCH"
     },
     {
+      "title": "GENOMICS",
+      "aliases": [
+        "Genomics"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0888-7543",
+      "eissn": "1089-8646",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 7572,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3496,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "GENOMICS"
+    },
+    {
+      "title": "GENOMICS PROTEOMICS & BIOINFORMATICS",
+      "aliases": [
+        "Genomics, Proteomics & Bioinformatics"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1672-0229",
+      "eissn": "2210-3244",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 7571,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3497,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "GENOMICS PROTEOMICS & BIOINFORMATICS"
+    },
+    {
+      "title": "GeroScience",
+      "aliases": [
+        "GEROSCIENCE",
+        "Geroscience"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2509-2715",
+      "eissn": "2509-2723",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 7737,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3579,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "GeroScience"
+    },
+    {
+      "title": "GigaScience",
+      "aliases": [
+        "GIGASCIENCE"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2047-217X",
+      "eissn": "2047-217X",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 7753,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3582,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "GigaScience"
+    },
+    {
       "title": "GUT",
       "aliases": [
         "Gut"
@@ -775,6 +1796,24 @@
       "current_index_title": "GUT"
     },
     {
+      "title": "Health Information Science and Systems",
+      "aliases": [
+        "HEALTH INFORMATION SCIENCE AND SYSTEMS",
+        "Health Information Science And Systems"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2047-2501",
+      "eissn": "2047-2501",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8005,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3667,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Health Information Science and Systems"
+    },
+    {
       "title": "HEPATOLOGY",
       "aliases": [
         "Hepatology (Baltimore, Md.)"
@@ -790,6 +1829,125 @@
       "scie_row": 3707,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "HEPATOLOGY"
+    },
+    {
+      "title": "Hepatology Communications",
+      "aliases": [
+        "HEPATOLOGY COMMUNICATIONS"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "2471-254X",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8091,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3708,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Hepatology Communications"
+    },
+    {
+      "title": "HISTOPATHOLOGY",
+      "aliases": [
+        "Histopathology"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0309-0167",
+      "eissn": "1365-2559",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8169,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3744,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "HISTOPATHOLOGY"
+    },
+    {
+      "title": "HUMAN GENETICS",
+      "aliases": [
+        "Human Genetics"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0340-6717",
+      "eissn": "1432-1203",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8341,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3798,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "HUMAN GENETICS"
+    },
+    {
+      "title": "Human Genomics",
+      "aliases": [
+        "HUMAN GENOMICS"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1473-9542",
+      "eissn": "1479-7364",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8343,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3799,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Human Genomics"
+    },
+    {
+      "title": "IEEE Computational Intelligence Magazine",
+      "aliases": [
+        "IEEE COMPUTATIONAL INTELLIGENCE MAGAZINE"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1556-603X",
+      "eissn": "1556-6048",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8464,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3849,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE Computational Intelligence Magazine"
+    },
+    {
+      "title": "IEEE Journal of Biomedical and Health Informatics",
+      "aliases": [
+        "IEEE JOURNAL OF BIOMEDICAL AND HEALTH INFORMATICS"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2168-2194",
+      "eissn": "2168-2208",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8484,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3867,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE Journal of Biomedical and Health Informatics"
+    },
+    {
+      "title": "IEEE Journal of Selected Topics in Signal Processing",
+      "aliases": [
+        "IEEE JOURNAL OF SELECTED TOPICS IN SIGNAL PROCESSING"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1932-4553",
+      "eissn": "1941-0484",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8494,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3874,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE Journal of Selected Topics in Signal Processing"
     },
     {
       "title": "IEEE Reviews in Biomedical Engineering",
@@ -810,6 +1968,75 @@
       "current_index_page": 10
     },
     {
+      "title": "IEEE SIGNAL PROCESSING MAGAZINE",
+      "aliases": [
+        "IEEE Signal Processing Magazine"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1053-5888",
+      "eissn": "1558-0792",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8538,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3898,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE SIGNAL PROCESSING MAGAZINE"
+    },
+    {
+      "title": "IEEE Transactions on Big Data",
+      "aliases": [
+        "IEEE TRANSACTIONS ON BIG DATA"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2332-7790",
+      "eissn": "2332-7790",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8551,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3910,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE Transactions on Big Data"
+    },
+    {
+      "title": "IEEE Transactions on Biomedical Circuits and Systems",
+      "aliases": [
+        "IEEE TRANSACTIONS ON BIOMEDICAL CIRCUITS AND SYSTEMS"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1932-4545",
+      "eissn": "1940-9990",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8552,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3911,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE Transactions on Biomedical Circuits and Systems"
+    },
+    {
+      "title": "IEEE TRANSACTIONS ON BIOMEDICAL ENGINEERING",
+      "aliases": [
+        "IEEE Transactions on Biomedical Engineering",
+        "Ieee Transactions On Bio-Medical Engineering"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0018-9294",
+      "eissn": "1558-2531",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8553,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3912,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE TRANSACTIONS ON BIOMEDICAL ENGINEERING"
+    },
+    {
       "title": "IEEE TRANSACTIONS ON CIRCUITS AND SYSTEMS FOR VIDEO TECHNOLOGY",
       "aliases": [
         "IEEE Transactions on Circuits and Systems for Video Technology"
@@ -828,6 +2055,23 @@
       "current_index_page": 20
     },
     {
+      "title": "IEEE Transactions on Computational Imaging",
+      "aliases": [
+        "IEEE TRANSACTIONS ON COMPUTATIONAL IMAGING"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2573-0436",
+      "eissn": "2333-9403",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8563,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3923,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE Transactions on Computational Imaging"
+    },
+    {
       "title": "IEEE Transactions on Cybernetics",
       "aliases": [
         "IEEE Transactions on Cybernetics"
@@ -844,6 +2088,23 @@
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "IEEE Transactions on Cybernetics",
       "current_index_page": 18
+    },
+    {
+      "title": "IEEE Transactions on Emerging Topics in Computational Intelligence",
+      "aliases": [
+        "IEEE TRANSACTIONS ON EMERGING TOPICS IN COMPUTATIONAL INTELLIGENCE"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2471-285X",
+      "eissn": "2471-285X",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8577,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3937,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE Transactions on Emerging Topics in Computational Intelligence"
     },
     {
       "title": "IEEE TRANSACTIONS ON EVOLUTIONARY COMPUTATION",
@@ -880,6 +2141,23 @@
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "IEEE TRANSACTIONS ON FUZZY SYSTEMS",
       "current_index_page": 23
+    },
+    {
+      "title": "IEEE Transactions on Human-Machine Systems",
+      "aliases": [
+        "IEEE TRANSACTIONS ON HUMAN-MACHINE SYSTEMS"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2168-2291",
+      "eissn": "2168-2305",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8587,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3947,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE Transactions on Human-Machine Systems"
     },
     {
       "title": "IEEE TRANSACTIONS ON IMAGE PROCESSING",
@@ -1007,6 +2285,23 @@
       "current_index_title": "IEEE Transactions on Neural Networks and Learning Systems"
     },
     {
+      "title": "IEEE TRANSACTIONS ON NEURAL SYSTEMS AND REHABILITATION ENGINEERING",
+      "aliases": [
+        "IEEE Transactions on Neural Systems and Rehabilitation Engineering"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1534-4320",
+      "eissn": "1558-0210",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8611,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3970,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE TRANSACTIONS ON NEURAL SYSTEMS AND REHABILITATION ENGINEERING"
+    },
+    {
       "title": "IEEE TRANSACTIONS ON PATTERN ANALYSIS AND MACHINE INTELLIGENCE",
       "aliases": [
         "IEEE Transactions on Pattern Analysis and Machine Intelligence"
@@ -1022,6 +2317,23 @@
       "scie_row": 3973,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "IEEE TRANSACTIONS ON PATTERN ANALYSIS AND MACHINE INTELLIGENCE"
+    },
+    {
+      "title": "IEEE TRANSACTIONS ON SIGNAL PROCESSING",
+      "aliases": [
+        "IEEE Transactions on Signal Processing"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1053-587X",
+      "eissn": "1941-0476",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8626,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3983,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE TRANSACTIONS ON SIGNAL PROCESSING"
     },
     {
       "title": "IEEE Transactions on Systems Man Cybernetics-Systems",
@@ -1043,6 +2355,23 @@
       "current_index_page": 32
     },
     {
+      "title": "IEEE TRANSACTIONS ON VISUALIZATION AND COMPUTER GRAPHICS",
+      "aliases": [
+        "IEEE Transactions on Visualization and Computer Graphics"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1077-2626",
+      "eissn": "1941-0506",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8637,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3994,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE TRANSACTIONS ON VISUALIZATION AND COMPUTER GRAPHICS"
+    },
+    {
       "title": "iMeta",
       "aliases": [
         "Imeta"
@@ -1058,6 +2387,161 @@
       "scie_row": 4041,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "iMeta"
+    },
+    {
+      "title": "INFLAMMATION",
+      "aliases": [
+        "Inflammation"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0360-3997",
+      "eissn": "1573-2576",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8929,
+      "scie_source": "scie_2025_06",
+      "scie_row": 4117,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "INFLAMMATION"
+    },
+    {
+      "title": "Interdisciplinary Sciences-Computational Life Sciences",
+      "aliases": [
+        "INTERDISCIPLINARY SCIENCES-COMPUTATIONAL LIFE SCIENCES",
+        "Interdisciplinary Sciences, Computational Life Sciences"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1913-2751",
+      "eissn": "1867-1462",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 9122,
+      "scie_source": "scie_2025_06",
+      "scie_row": 4204,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Interdisciplinary Sciences-Computational Life Sciences"
+    },
+    {
+      "title": "International Immunopharmacology",
+      "aliases": [
+        "INTERNATIONAL IMMUNOPHARMACOLOGY"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1567-5769",
+      "eissn": "1878-1705",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 9198,
+      "scie_source": "scie_2025_06",
+      "scie_row": 4233,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "International Immunopharmacology"
+    },
+    {
+      "title": "International Journal of Biological Macromolecules",
+      "aliases": [
+        "INTERNATIONAL JOURNAL OF BIOLOGICAL MACROMOLECULES",
+        "International Journal Of Biological Macromolecules"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0141-8130",
+      "eissn": "1879-0003",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 9321,
+      "scie_source": "scie_2025_06",
+      "scie_row": 4278,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "International Journal of Biological Macromolecules"
+    },
+    {
+      "title": "International Journal of Biological Sciences",
+      "aliases": [
+        "INTERNATIONAL JOURNAL OF BIOLOGICAL SCIENCES"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1449-2288",
+      "eissn": "1449-2288",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 9323,
+      "scie_source": "scie_2025_06",
+      "scie_row": 4280,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "International Journal of Biological Sciences"
+    },
+    {
+      "title": "INTERNATIONAL JOURNAL OF CANCER",
+      "aliases": [
+        "International Journal of Cancer"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0020-7136",
+      "eissn": "1097-0215",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 9349,
+      "scie_source": "scie_2025_06",
+      "scie_row": 4286,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "INTERNATIONAL JOURNAL OF CANCER"
+    },
+    {
+      "title": "INTERNATIONAL JOURNAL OF COMPUTER VISION",
+      "aliases": [
+        "International Journal of Computer Vision"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0920-5691",
+      "eissn": "1573-1405",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 9415,
+      "scie_source": "scie_2025_06",
+      "scie_row": 4316,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "INTERNATIONAL JOURNAL OF COMPUTER VISION"
+    },
+    {
+      "title": "INTERNATIONAL JOURNAL OF HUMAN-COMPUTER STUDIES",
+      "aliases": [
+        "International Journal of Human-Computer Studies"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1071-5819",
+      "eissn": "1095-9300",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 9654,
+      "scie_source": "scie_2025_06",
+      "scie_row": 4393,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "INTERNATIONAL JOURNAL OF HUMAN-COMPUTER STUDIES"
+    },
+    {
+      "title": "INTERNATIONAL JOURNAL OF MOLECULAR MEDICINE",
+      "aliases": [
+        "International Journal Of Molecular Medicine"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1107-3756",
+      "eissn": "1791-244X",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 9830,
+      "scie_source": "scie_2025_06",
+      "scie_row": 4452,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "INTERNATIONAL JOURNAL OF MOLECULAR MEDICINE"
     },
     {
       "title": "International Journal of Oral Science",
@@ -1077,21 +2561,39 @@
       "current_index_title": "International Journal of Oral Science"
     },
     {
-      "title": "JAMA-JOURNAL OF THE AMERICAN MEDICAL ASSOCIATION",
+      "title": "International Journal of Surgery",
       "aliases": [
-        "JAMA"
+        "INTERNATIONAL JOURNAL OF SURGERY",
+        "International Journal Of Surgery (London, England)"
       ],
-      "cas_major_zone": 1,
-      "issn": "0098-7484",
-      "eissn": "1538-3598",
+      "cas_major_zone": 2,
+      "issn": "1743-9191",
+      "eissn": "1743-9159",
       "wos_index": "SCIE",
       "cas_source": "cas_2025",
       "cas_sheet": "Sheet1",
-      "cas_row": 10522,
+      "cas_row": 10069,
       "scie_source": "scie_2025_06",
-      "scie_row": 4710,
+      "scie_row": 4562,
       "current_index_source": "wos_2026_index_check",
-      "current_index_title": "JAMA-JOURNAL OF THE AMERICAN MEDICAL ASSOCIATION"
+      "current_index_title": "International Journal of Surgery"
+    },
+    {
+      "title": "iScience",
+      "aliases": [
+        "ISCIENCE"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "2589-0042",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 10391,
+      "scie_source": "scie_2025_06",
+      "scie_row": 4662,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "iScience"
     },
     {
       "title": "JAMA Dermatology",
@@ -1128,6 +2630,23 @@
       "current_index_title": "JAMA Oncology"
     },
     {
+      "title": "JAMA-JOURNAL OF THE AMERICAN MEDICAL ASSOCIATION",
+      "aliases": [
+        "JAMA"
+      ],
+      "cas_major_zone": 1,
+      "issn": "0098-7484",
+      "eissn": "1538-3598",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 10522,
+      "scie_source": "scie_2025_06",
+      "scie_row": 4710,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "JAMA-JOURNAL OF THE AMERICAN MEDICAL ASSOCIATION"
+    },
+    {
       "title": "JCI Insight",
       "aliases": [
         "JCI Insight"
@@ -1143,6 +2662,24 @@
       "scie_row": 4735,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "JCI Insight"
+    },
+    {
+      "title": "JCO Precision Oncology",
+      "aliases": [
+        "JCO PRECISION ONCOLOGY",
+        "Jco Precision Oncology"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "2473-4284",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 10571,
+      "scie_source": "scie_2025_06",
+      "scie_row": 4737,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "JCO Precision Oncology"
     },
     {
       "title": "JHEP Reports",
@@ -1196,6 +2733,23 @@
       "current_index_title": "Journal of Advanced Research"
     },
     {
+      "title": "JOURNAL OF BIOMEDICAL INFORMATICS",
+      "aliases": [
+        "Journal of Biomedical Informatics"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1532-0464",
+      "eissn": "1532-0480",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 11057,
+      "scie_source": "scie_2025_06",
+      "scie_row": 4934,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "JOURNAL OF BIOMEDICAL INFORMATICS"
+    },
+    {
       "title": "JOURNAL OF BIOMEDICAL SCIENCE",
       "aliases": [
         "Journal Of Biomedical Science"
@@ -1211,6 +2765,58 @@
       "scie_row": 4938,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "JOURNAL OF BIOMEDICAL SCIENCE"
+    },
+    {
+      "title": "JOURNAL OF CELL BIOLOGY",
+      "aliases": [
+        "Journal of Cell Biology"
+      ],
+      "cas_major_zone": 1,
+      "issn": "0021-9525",
+      "eissn": "1540-8140",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 11154,
+      "scie_source": "scie_2025_06",
+      "scie_row": 4989,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "JOURNAL OF CELL BIOLOGY"
+    },
+    {
+      "title": "Journal of Chemical Information and Modeling",
+      "aliases": [
+        "JOURNAL OF CHEMICAL INFORMATION AND MODELING",
+        "Journal Of Chemical Information And Modeling"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1549-9596",
+      "eissn": "1549-960X",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 11176,
+      "scie_source": "scie_2025_06",
+      "scie_row": 5007,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Journal of Chemical Information and Modeling"
+    },
+    {
+      "title": "JOURNAL OF CLINICAL ONCOLOGY",
+      "aliases": [
+        "Journal of Clinical Oncology"
+      ],
+      "cas_major_zone": 1,
+      "issn": "0732-183X",
+      "eissn": "1527-7755",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 11271,
+      "scie_source": "scie_2025_06",
+      "scie_row": 5055,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "JOURNAL OF CLINICAL ONCOLOGY"
     },
     {
       "title": "JOURNAL OF DENTAL RESEARCH",
@@ -1264,6 +2870,58 @@
       "current_index_title": "Journal of Hematology & Oncology"
     },
     {
+      "title": "JOURNAL OF INVESTIGATIVE DERMATOLOGY",
+      "aliases": [
+        "Journal of Investigative Dermatology"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0022-202X",
+      "eissn": "1523-1747",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 12371,
+      "scie_source": "scie_2025_06",
+      "scie_row": 5515,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "JOURNAL OF INVESTIGATIVE DERMATOLOGY"
+    },
+    {
+      "title": "JOURNAL OF MOLECULAR BIOLOGY",
+      "aliases": [
+        "Journal Of Molecular Biology"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0022-2836",
+      "eissn": "1089-8638",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 12728,
+      "scie_source": "scie_2025_06",
+      "scie_row": 5660,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "JOURNAL OF MOLECULAR BIOLOGY"
+    },
+    {
+      "title": "Journal of Molecular Cell Biology",
+      "aliases": [
+        "JOURNAL OF MOLECULAR CELL BIOLOGY",
+        "Journal Of Molecular Cell Biology"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1674-2788",
+      "eissn": "1759-4685",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 12729,
+      "scie_source": "scie_2025_06",
+      "scie_row": 5661,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Journal of Molecular Cell Biology"
+    },
+    {
       "title": "Journal of Orthopaedic Translation",
       "aliases": [
         "Journal Of Orthopaedic Translation"
@@ -1281,38 +2939,244 @@
       "current_index_title": "Journal of Orthopaedic Translation"
     },
     {
-      "title": "JOURNAL OF CELL BIOLOGY",
+      "title": "JOURNAL OF PATHOLOGY",
       "aliases": [
-        "Journal of Cell Biology"
+        "The Journal of Pathology"
       ],
-      "cas_major_zone": 1,
-      "issn": "0021-9525",
-      "eissn": "1540-8140",
+      "cas_major_zone": 2,
+      "issn": "0022-3417",
+      "eissn": "1096-9896",
       "wos_index": "SCIE",
       "cas_source": "cas_2025",
       "cas_sheet": "Sheet1",
-      "cas_row": 11154,
+      "cas_row": 13013,
       "scie_source": "scie_2025_06",
-      "scie_row": 4989,
+      "scie_row": 5834,
       "current_index_source": "wos_2026_index_check",
-      "current_index_title": "JOURNAL OF CELL BIOLOGY"
+      "current_index_title": "JOURNAL OF PATHOLOGY"
     },
     {
-      "title": "JOURNAL OF CLINICAL ONCOLOGY",
+      "title": "JOURNAL OF PHYSICAL CHEMISTRY B",
       "aliases": [
-        "Journal of Clinical Oncology"
+        "The Journal Of Physical Chemistry. B"
       ],
-      "cas_major_zone": 1,
-      "issn": "0732-183X",
-      "eissn": "1527-7755",
+      "cas_major_zone": 2,
+      "issn": "1520-6106",
+      "eissn": "1520-5207",
       "wos_index": "SCIE",
       "cas_source": "cas_2025",
       "cas_sheet": "Sheet1",
-      "cas_row": 11271,
+      "cas_row": 13115,
       "scie_source": "scie_2025_06",
-      "scie_row": 5055,
+      "scie_row": 5885,
       "current_index_source": "wos_2026_index_check",
-      "current_index_title": "JOURNAL OF CLINICAL ONCOLOGY"
+      "current_index_title": "JOURNAL OF PHYSICAL CHEMISTRY B"
+    },
+    {
+      "title": "JOURNAL OF PROTEOME RESEARCH",
+      "aliases": [
+        "Journal Of Proteome Research"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1535-3893",
+      "eissn": "1535-3907",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 13250,
+      "scie_source": "scie_2025_06",
+      "scie_row": 5946,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "JOURNAL OF PROTEOME RESEARCH"
+    },
+    {
+      "title": "JOURNAL OF THE AMERICAN MEDICAL INFORMATICS ASSOCIATION",
+      "aliases": [
+        "Journal of the American Medical Informatics Association"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1067-5027",
+      "eissn": "1527-974X",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 13679,
+      "scie_source": "scie_2025_06",
+      "scie_row": 6122,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "JOURNAL OF THE AMERICAN MEDICAL INFORMATICS ASSOCIATION"
+    },
+    {
+      "title": "JOURNAL OF THE AMERICAN SOCIETY OF NEPHROLOGY",
+      "aliases": [
+        "Journal of the American Society of Nephrology"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1046-6673",
+      "eissn": "1533-3450",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 13695,
+      "scie_source": "scie_2025_06",
+      "scie_row": 6134,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "JOURNAL OF THE AMERICAN SOCIETY OF NEPHROLOGY"
+    },
+    {
+      "title": "Journal of the Royal Society Interface",
+      "aliases": [
+        "JOURNAL OF THE ROYAL SOCIETY INTERFACE",
+        "Journal Of The Royal Society, Interface"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1742-5689",
+      "eissn": "1742-5662",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 13863,
+      "scie_source": "scie_2025_06",
+      "scie_row": 6229,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Journal of the Royal Society Interface"
+    },
+    {
+      "title": "Journal of Translational Medicine",
+      "aliases": [
+        "JOURNAL OF TRANSLATIONAL MEDICINE"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "1479-5876",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 13947,
+      "scie_source": "scie_2025_06",
+      "scie_row": 6267,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Journal of Translational Medicine"
+    },
+    {
+      "title": "Journal of Zhejiang University-SCIENCE B",
+      "aliases": [
+        "JOURNAL OF ZHEJIANG UNIVERSITY-SCIENCE B",
+        "Journal Of Zhejiang University. Science. B"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1673-1581",
+      "eissn": "1862-1783",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 14104,
+      "scie_source": "scie_2025_06",
+      "scie_row": 6347,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Journal of Zhejiang University-SCIENCE B"
+    },
+    {
+      "title": "KNOWLEDGE-BASED SYSTEMS",
+      "aliases": [
+        "Knowledge-Based Systems"
+      ],
+      "cas_major_zone": 1,
+      "issn": "0950-7051",
+      "eissn": "1872-7409",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 14217,
+      "scie_source": "scie_2025_06",
+      "scie_row": 6384,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "KNOWLEDGE-BASED SYSTEMS"
+    },
+    {
+      "title": "LAB ON A CHIP",
+      "aliases": [
+        "Lab On A Chip"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1473-0197",
+      "eissn": "1473-0189",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 14289,
+      "scie_source": "scie_2025_06",
+      "scie_row": 6409,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "LAB ON A CHIP"
+    },
+    {
+      "title": "LABORATORY INVESTIGATION",
+      "aliases": [
+        "Laboratory Investigation"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0023-6837",
+      "eissn": "1530-0307",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 14297,
+      "scie_source": "scie_2025_06",
+      "scie_row": 6411,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "LABORATORY INVESTIGATION"
+    },
+    {
+      "title": "Lancet Digital Health",
+      "aliases": [
+        "The Lancet Digital Health"
+      ],
+      "cas_major_zone": 1,
+      "issn": null,
+      "eissn": "2589-7500",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 14311,
+      "scie_source": "scie_2025_06",
+      "scie_row": 6418,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Lancet Digital Health"
+    },
+    {
+      "title": "LANCET ONCOLOGY",
+      "aliases": [
+        "The Lancet Oncology"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1470-2045",
+      "eissn": "1474-5488",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 14320,
+      "scie_source": "scie_2025_06",
+      "scie_row": 6427,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "LANCET ONCOLOGY"
+    },
+    {
+      "title": "LANGMUIR",
+      "aliases": [
+        "Langmuir : The Acs Journal Of Surfaces And Colloids"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0743-7463",
+      "eissn": "1520-5827",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 14346,
+      "scie_source": "scie_2025_06",
+      "scie_row": 6442,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "LANGMUIR"
     },
     {
       "title": "LEUKEMIA",
@@ -1366,6 +3230,23 @@
       "current_index_title": "MEDICAL IMAGE ANALYSIS"
     },
     {
+      "title": "Microorganisms",
+      "aliases": [
+        "MICROORGANISMS"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "2076-2607",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 15289,
+      "scie_source": "scie_2025_06",
+      "scie_row": 6839,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Microorganisms"
+    },
+    {
       "title": "MODERN PATHOLOGY",
       "aliases": [
         "Modern Pathology"
@@ -1381,6 +3262,41 @@
       "scie_row": 6895,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "MODERN PATHOLOGY"
+    },
+    {
+      "title": "MOLECULAR & CELLULAR PROTEOMICS",
+      "aliases": [
+        "Molecular & Cellular Proteomics",
+        "Molecular & Cellular Proteomics : Mcp"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "1535-9484",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 15453,
+      "scie_source": "scie_2025_06",
+      "scie_row": 6921,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "MOLECULAR & CELLULAR PROTEOMICS"
+    },
+    {
+      "title": "MOLECULAR NEUROBIOLOGY",
+      "aliases": [
+        "Molecular Neurobiology"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0893-7648",
+      "eissn": "1559-1182",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 15502,
+      "scie_source": "scie_2025_06",
+      "scie_row": 6944,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "MOLECULAR NEUROBIOLOGY"
     },
     {
       "title": "MOLECULAR PSYCHIATRY",
@@ -1415,6 +3331,23 @@
       "scie_row": 6962,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "Molecular Systems Biology"
+    },
+    {
+      "title": "NANO LETTERS",
+      "aliases": [
+        "Nano Letters"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1530-6984",
+      "eissn": "1530-6992",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 15684,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7027,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "NANO LETTERS"
     },
     {
       "title": "National Science Review",
@@ -1570,6 +3503,23 @@
       "current_index_title": "NATURE GENETICS"
     },
     {
+      "title": "NATURE IMMUNOLOGY",
+      "aliases": [
+        "Nature Immunology"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1529-2908",
+      "eissn": "1529-2916",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 15784,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7081,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "NATURE IMMUNOLOGY"
+    },
+    {
       "title": "Nature Machine Intelligence",
       "aliases": [
         "Nature Machine Intelligence"
@@ -1638,6 +3588,23 @@
       "current_index_title": "Nature Microbiology"
     },
     {
+      "title": "Nature Protocols",
+      "aliases": [
+        "NATURE PROTOCOLS"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1754-2189",
+      "eissn": "1750-2799",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 15796,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7093,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Nature Protocols"
+    },
+    {
       "title": "Nature Reviews Clinical Oncology",
       "aliases": [
         "Nature Reviews Clinical Oncology"
@@ -1653,24 +3620,6 @@
       "scie_row": 7097,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "Nature Reviews Clinical Oncology"
-    },
-    {
-      "title": "Nature Reviews Nephrology",
-      "aliases": [
-        "Nature Reviews Nephrology",
-        "Nature Reviews. Nephrology"
-      ],
-      "cas_major_zone": 1,
-      "issn": "1759-5061",
-      "eissn": "1759-507X",
-      "wos_index": "SCIE",
-      "cas_source": "cas_2025",
-      "cas_sheet": "Sheet1",
-      "cas_row": 15812,
-      "scie_source": "scie_2025_06",
-      "scie_row": 7109,
-      "current_index_source": "wos_2026_index_check",
-      "current_index_title": "Nature Reviews Nephrology"
     },
     {
       "title": "NATURE REVIEWS GENETICS",
@@ -1707,6 +3656,75 @@
       "current_index_title": "NATURE REVIEWS MOLECULAR CELL BIOLOGY"
     },
     {
+      "title": "Nature Reviews Nephrology",
+      "aliases": [
+        "Nature Reviews Nephrology",
+        "Nature Reviews. Nephrology"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1759-5061",
+      "eissn": "1759-507X",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 15812,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7109,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Nature Reviews Nephrology"
+    },
+    {
+      "title": "NEOPLASIA",
+      "aliases": [
+        "Neoplasia (New York, N.Y.)"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1476-5586",
+      "eissn": "1476-5586",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 15854,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7130,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "NEOPLASIA"
+    },
+    {
+      "title": "NEURAL NETWORKS",
+      "aliases": [
+        "Neural Networks : The Official Journal Of The International Neural Network Society"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0893-6080",
+      "eissn": "1879-2782",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 15893,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7150,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "NEURAL NETWORKS"
+    },
+    {
+      "title": "Neural Regeneration Research",
+      "aliases": [
+        "NEURAL REGENERATION RESEARCH"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1673-5374",
+      "eissn": "1876-7958",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 15896,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7154,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Neural Regeneration Research"
+    },
+    {
       "title": "NEURO-ONCOLOGY",
       "aliases": [
         "Neuro-Oncology"
@@ -1722,6 +3740,23 @@
       "scie_row": 7197,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "NEURO-ONCOLOGY"
+    },
+    {
+      "title": "NEUROCOMPUTING",
+      "aliases": [
+        "Neurocomputing"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0925-2312",
+      "eissn": "1872-8286",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 15912,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7165,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "NEUROCOMPUTING"
     },
     {
       "title": "Neuron",
@@ -1741,6 +3776,93 @@
       "current_index_title": "Neuron"
     },
     {
+      "title": "npj Breast Cancer",
+      "aliases": [
+        "NPJ BREAST CANCER",
+        "Npj Breast Cancer"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "2374-4677",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 16193,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7302,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "npj Breast Cancer"
+    },
+    {
+      "title": "npj Digital Medicine",
+      "aliases": [
+        "npj Digital Medicine"
+      ],
+      "cas_major_zone": 1,
+      "issn": "2398-6352",
+      "eissn": "2398-6352",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 16197,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7306,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "npj Digital Medicine"
+    },
+    {
+      "title": "npj Precision Oncology",
+      "aliases": [
+        "npj Precision Oncology"
+      ],
+      "cas_major_zone": 1,
+      "issn": null,
+      "eissn": "2397-768X",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 16203,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7313,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "npj Precision Oncology"
+    },
+    {
+      "title": "npj Systems Biology and Applications",
+      "aliases": [
+        "NPJ SYSTEMS BIOLOGY AND APPLICATIONS",
+        "Npj Systems Biology And Applications"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "2056-7189",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 16210,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7320,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "npj Systems Biology and Applications"
+    },
+    {
+      "title": "NUCLEIC ACIDS RESEARCH",
+      "aliases": [
+        "Nucleic Acids Research"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0305-1048",
+      "eissn": "1362-4962",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 16236,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7338,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "NUCLEIC ACIDS RESEARCH"
+    },
+    {
       "title": "ONCOGENE",
       "aliases": [
         "Oncogene"
@@ -1756,6 +3878,57 @@
       "scie_row": 7419,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "ONCOGENE"
+    },
+    {
+      "title": "Optica",
+      "aliases": [
+        "OPTICA"
+      ],
+      "cas_major_zone": 1,
+      "issn": "2334-2536",
+      "eissn": "2334-2536",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 16486,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7466,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Optica"
+    },
+    {
+      "title": "OPTICS AND LASER TECHNOLOGY",
+      "aliases": [
+        "Optics & Laser Technology"
+      ],
+      "cas_major_zone": 2,
+      "issn": "0030-3992",
+      "eissn": "1879-2545",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 16495,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7476,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "OPTICS AND LASER TECHNOLOGY"
+    },
+    {
+      "title": "PATTERN RECOGNITION",
+      "aliases": [
+        "Pattern Recognition"
+      ],
+      "cas_major_zone": 1,
+      "issn": "0031-3203",
+      "eissn": "1873-5142",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 16796,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7608,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "PATTERN RECOGNITION"
     },
     {
       "title": "PLOS BIOLOGY",
@@ -1775,21 +3948,40 @@
       "current_index_title": "PLOS BIOLOGY"
     },
     {
-      "title": "PATTERN RECOGNITION",
+      "title": "PLoS Computational Biology",
       "aliases": [
-        "Pattern Recognition"
+        "PLOS COMPUTATIONAL BIOLOGY",
+        "PLOS Computational Biology"
       ],
-      "cas_major_zone": 1,
-      "issn": "0031-3203",
-      "eissn": "1873-5142",
+      "cas_major_zone": 2,
+      "issn": "1553-734X",
+      "eissn": "1553-7358",
       "wos_index": "SCIE",
       "cas_source": "cas_2025",
       "cas_sheet": "Sheet1",
-      "cas_row": 16796,
+      "cas_row": 17285,
       "scie_source": "scie_2025_06",
-      "scie_row": 7608,
+      "scie_row": 7894,
       "current_index_source": "wos_2026_index_check",
-      "current_index_title": "PATTERN RECOGNITION"
+      "current_index_title": "PLoS Computational Biology"
+    },
+    {
+      "title": "PLoS Genetics",
+      "aliases": [
+        "PLOS GENETICS",
+        "PLOS Genetics"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1553-7404",
+      "eissn": "1553-7404",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 17286,
+      "scie_source": "scie_2025_06",
+      "scie_row": 7895,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "PLoS Genetics"
     },
     {
       "title": "PROCEEDINGS OF THE NATIONAL ACADEMY OF SCIENCES OF THE UNITED STATES OF AMERICA",
@@ -1826,6 +4018,23 @@
       "current_index_title": "Protein & Cell"
     },
     {
+      "title": "REPRODUCTION",
+      "aliases": [
+        "Reproduction (Cambridge, England)"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1470-1626",
+      "eissn": "1741-7899",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 18271,
+      "scie_source": "scie_2025_06",
+      "scie_row": 8262,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "REPRODUCTION"
+    },
+    {
       "title": "Research",
       "aliases": [
         "Research"
@@ -1841,6 +4050,23 @@
       "scie_row": 8273,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "Research"
+    },
+    {
+      "title": "RESPIRATORY RESEARCH",
+      "aliases": [
+        "Respiratory Research"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "1465-993X",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 18374,
+      "scie_source": "scie_2025_06",
+      "scie_row": 8296,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "RESPIRATORY RESEARCH"
     },
     {
       "title": "Science Advances",
@@ -1877,6 +4103,91 @@
       "current_index_title": "Science Bulletin"
     },
     {
+      "title": "Scientific Data",
+      "aliases": [
+        "SCIENTIFIC DATA"
+      ],
+      "cas_major_zone": 2,
+      "issn": null,
+      "eissn": "2052-4463",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 19349,
+      "scie_source": "scie_2025_06",
+      "scie_row": 8545,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Scientific Data"
+    },
+    {
+      "title": "SEMINARS IN CANCER BIOLOGY",
+      "aliases": [
+        "Seminars In Cancer Biology"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1044-579X",
+      "eissn": "1096-3650",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 19423,
+      "scie_source": "scie_2025_06",
+      "scie_row": 8567,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "SEMINARS IN CANCER BIOLOGY"
+    },
+    {
+      "title": "SEMINARS IN CELL & DEVELOPMENTAL BIOLOGY",
+      "aliases": [
+        "Seminars In Cell & Developmental Biology"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1084-9521",
+      "eissn": "1096-3634",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 19425,
+      "scie_source": "scie_2025_06",
+      "scie_row": 8568,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "SEMINARS IN CELL & DEVELOPMENTAL BIOLOGY"
+    },
+    {
+      "title": "Small Methods",
+      "aliases": [
+        "SMALL METHODS"
+      ],
+      "cas_major_zone": 2,
+      "issn": "2366-9608",
+      "eissn": "2366-9608",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 19625,
+      "scie_source": "scie_2025_06",
+      "scie_row": 8666,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "Small Methods"
+    },
+    {
+      "title": "SPECTROCHIMICA ACTA PART A-MOLECULAR AND BIOMOLECULAR SPECTROSCOPY",
+      "aliases": [
+        "Spectrochimica Acta. Part A, Molecular And Biomolecular Spectroscopy"
+      ],
+      "cas_major_zone": 2,
+      "issn": "1386-1425",
+      "eissn": "1873-3557",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 19949,
+      "scie_source": "scie_2025_06",
+      "scie_row": 8746,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "SPECTROCHIMICA ACTA PART A-MOLECULAR AND BIOMOLECULAR SPECTROSCOPY"
+    },
+    {
       "title": "Stem Cell Reports",
       "aliases": [
         "Stem Cell Reports"
@@ -1892,74 +4203,6 @@
       "scie_row": 8792,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "Stem Cell Reports"
-    },
-    {
-      "title": "AMERICAN JOURNAL OF SURGICAL PATHOLOGY",
-      "aliases": [
-        "The American Journal of Surgical Pathology"
-      ],
-      "cas_major_zone": 1,
-      "issn": "0147-5185",
-      "eissn": "1532-0979",
-      "wos_index": "SCIE",
-      "cas_source": "cas_2025",
-      "cas_sheet": "Sheet1",
-      "cas_row": 1044,
-      "scie_source": "scie_2025_06",
-      "scie_row": 510,
-      "current_index_source": "wos_2026_index_check",
-      "current_index_title": "AMERICAN JOURNAL OF SURGICAL PATHOLOGY"
-    },
-    {
-      "title": "BRITISH JOURNAL OF DERMATOLOGY",
-      "aliases": [
-        "The British Journal Of Dermatology"
-      ],
-      "cas_major_zone": 1,
-      "issn": "0007-0963",
-      "eissn": "1365-2133",
-      "wos_index": "SCIE",
-      "cas_source": "cas_2025",
-      "cas_sheet": "Sheet1",
-      "cas_row": 3009,
-      "scie_source": "scie_2025_06",
-      "scie_row": 1497,
-      "current_index_source": "wos_2026_index_check",
-      "current_index_title": "BRITISH JOURNAL OF DERMATOLOGY"
-    },
-    {
-      "title": "Lancet Digital Health",
-      "aliases": [
-        "The Lancet Digital Health"
-      ],
-      "cas_major_zone": 1,
-      "issn": null,
-      "eissn": "2589-7500",
-      "wos_index": "SCIE",
-      "cas_source": "cas_2025",
-      "cas_sheet": "Sheet1",
-      "cas_row": 14311,
-      "scie_source": "scie_2025_06",
-      "scie_row": 6418,
-      "current_index_source": "wos_2026_index_check",
-      "current_index_title": "Lancet Digital Health"
-    },
-    {
-      "title": "LANCET ONCOLOGY",
-      "aliases": [
-        "The Lancet Oncology"
-      ],
-      "cas_major_zone": 1,
-      "issn": "1470-2045",
-      "eissn": "1474-5488",
-      "wos_index": "SCIE",
-      "cas_source": "cas_2025",
-      "cas_sheet": "Sheet1",
-      "cas_row": 14320,
-      "scie_source": "scie_2025_06",
-      "scie_row": 6427,
-      "current_index_source": "wos_2026_index_check",
-      "current_index_title": "LANCET ONCOLOGY"
     },
     {
       "title": "Theranostics",
@@ -1979,55 +4222,56 @@
       "current_index_title": "Theranostics"
     },
     {
-      "title": "EBioMedicine",
+      "title": "VETERINARY PATHOLOGY",
       "aliases": [
-        "eBioMedicine"
+        "Veterinary Pathology"
       ],
-      "cas_major_zone": 1,
-      "issn": "2352-3964",
-      "eissn": "2352-3964",
+      "cas_major_zone": 2,
+      "issn": "0300-9858",
+      "eissn": "1544-2217",
       "wos_index": "SCIE",
       "cas_source": "cas_2025",
       "cas_sheet": "Sheet1",
-      "cas_row": 5652,
+      "cas_row": 21289,
       "scie_source": "scie_2025_06",
-      "scie_row": 2671,
+      "scie_row": 9264,
       "current_index_source": "wos_2026_index_check",
-      "current_index_title": "EBioMedicine"
+      "current_index_title": "VETERINARY PATHOLOGY"
     },
     {
-      "title": "npj Digital Medicine",
+      "title": "VIRCHOWS ARCHIV",
       "aliases": [
-        "npj Digital Medicine"
+        "Virchows Archiv"
       ],
-      "cas_major_zone": 1,
-      "issn": "2398-6352",
-      "eissn": "2398-6352",
+      "cas_major_zone": 2,
+      "issn": "0945-6317",
+      "eissn": "1432-2307",
       "wos_index": "SCIE",
       "cas_source": "cas_2025",
       "cas_sheet": "Sheet1",
-      "cas_row": 16197,
+      "cas_row": 21334,
       "scie_source": "scie_2025_06",
-      "scie_row": 7306,
+      "scie_row": 9277,
       "current_index_source": "wos_2026_index_check",
-      "current_index_title": "npj Digital Medicine"
+      "current_index_title": "VIRCHOWS ARCHIV"
     },
     {
-      "title": "npj Precision Oncology",
+      "title": "Wiley Interdisciplinary Reviews-RNA",
       "aliases": [
-        "npj Precision Oncology"
+        "WILEY INTERDISCIPLINARY REVIEWS-RNA",
+        "Wiley Interdisciplinary Reviews. Rna"
       ],
-      "cas_major_zone": 1,
-      "issn": null,
-      "eissn": "2397-768X",
+      "cas_major_zone": 2,
+      "issn": "1757-7004",
+      "eissn": "1757-7012",
       "wos_index": "SCIE",
       "cas_source": "cas_2025",
       "cas_sheet": "Sheet1",
-      "cas_row": 16203,
+      "cas_row": 21502,
       "scie_source": "scie_2025_06",
-      "scie_row": 7313,
+      "scie_row": 9355,
       "current_index_source": "wos_2026_index_check",
-      "current_index_title": "npj Precision Oncology"
+      "current_index_title": "Wiley Interdisciplinary Reviews-RNA"
     }
   ]
 }
