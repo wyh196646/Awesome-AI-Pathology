@@ -19,14 +19,33 @@ class JournalPolicyTests(unittest.TestCase):
     def setUp(self):
         self.policy = json.loads((ROOT / "config/journal-policy.json").read_text(encoding="utf-8"))
 
-    def test_scie_zone_1_journals_are_kept_and_jcr_q1_is_insufficient(self):
+    def test_scie_zones_1_and_2_are_kept_and_zone_3_or_non_scie_rejected(self):
         for venue in ["Medical Image Analysis", "IEEE Transactions on Medical Imaging",
-                      "IEEE Transactions on Pattern Analysis and Machine Intelligence"]:
+                      "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+                      "IEEE Transactions on Image Processing",
+                      "IEEE Journal of Biomedical and Health Informatics",
+                      "IEEE Transactions on Biomedical Engineering",
+                      "IEEE Transactions on Visualization and Computer Graphics",
+                      "Briefings in Bioinformatics"]:
             self.assertEqual(policy_module.venue_type(venue, self.policy), "journal")
-        for venue in ["Bioinformatics", "Briefings in Bioinformatics", "Scientific Reports",
-                      "IEEE Journal of Biomedical and Health Informatics", "Cell Genomics",
+        for venue in ["Bioinformatics", "Scientific Reports", "Cell Genomics",
                       "MedComm", "npj Imaging", "Nature 2026"]:
             self.assertEqual(policy_module.venue_type(venue, self.policy), "ineligible_or_unverified_journal")
+
+    def test_cas_zone_3_journal_is_rejected_even_if_present_in_allowlist(self):
+        policy = json.loads(json.dumps(self.policy))
+        policy["journals"].append({
+            "title": "Mock CAS Zone 3 Journal",
+            "aliases": [],
+            "cas_major_zone": 3,
+            "wos_index": "SCIE",
+            "cas_source": "cas_2025",
+            "current_index_source": "wos_2026_index_check",
+        })
+        self.assertEqual(
+            policy_module.venue_type("Mock CAS Zone 3 Journal", policy),
+            "ineligible_or_unverified_journal",
+        )
 
     def test_conferences_preprints_and_verified_title_aliases(self):
         for venue, kind in [("MICCAI 2026", "conference"), ("NeurIPS 2026 Workshops", "conference"),

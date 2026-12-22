@@ -181,7 +181,7 @@ def matches_exclusion_identities(record, exclusions):
 def journal_policy_exclusion(record, exclusions):
     """Flag known excluded formal publications for screening; do not delete candidates."""
     if matches_exclusion_identities(record, exclusions):
-        return "Known formal journal publication removed by the CAS major-zone-1/SCIE policy"
+        return "Known formal journal publication removed by the CAS major-zones-1-2/SCIE policy"
     return None
 
 

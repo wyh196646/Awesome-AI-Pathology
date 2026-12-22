@@ -18,7 +18,7 @@ Datasets, benchmarks and reviews qualify through direct support for deep-learnin
 Spatial and single-cell methods can qualify without histopathology-image input.
 See the [keyword set and weekly maintenance policy](docs/weekly-maintenance.md).
 
-Journal entries require **SCIE indexing and CAS 2025 upgraded major-category zone 1**,
+Journal entries require **SCIE indexing and CAS 2025 upgraded major-category zone 1 or 2** (zones 3–4 and non-SCIE journals are excluded),
 using the latest available CAS edition for every publication year.
 See the [verified journal policy](config/journal-policy.json).
 
@@ -32,7 +32,7 @@ See the [verified journal policy](config/journal-policy.json).
 - 🤝 Open for community contributions
 
 ## Surveyed Venue List
-Journal searches and additions follow the verified CAS zone-1 allowlist.
+Journal searches and additions follow the verified CAS zones 1–2 allowlist.
 Conferences and preprint servers are screened for topical relevance.
 
 **Computer Vision / Machine Learning / AI Conferences**
@@ -51,7 +51,7 @@ Conferences and preprint servers are screened for topical relevance.
 - MIDL
 - ML4H
 
-**Journals: SCIE and CAS 2025 major-category zone 1**
+**Journals: SCIE and CAS 2025 major-category zones 1–2**
 - IEEE Transactions on Medical Imaging
 - Medical Image Analysis
 - Pattern Recognition
@@ -68,6 +68,11 @@ Conferences and preprint servers are screened for topical relevance.
 - IEEE Transactions on Industrial Informatics
 - IEEE Transactions on Information Forensics and Security
 - IEEE Reviews in Biomedical Engineering
+- IEEE Journal of Biomedical and Health Informatics
+- IEEE Transactions on Biomedical Engineering
+- IEEE Transactions on Visualization and Computer Graphics
+- IEEE Transactions on Signal Processing
+- IEEE Transactions on Computational Imaging
 - Nature
 - Nature Medicine
 - Nature Cancer
@@ -95,8 +100,11 @@ Conferences and preprint servers are screened for topical relevance.
 - Genome Biology, Genome Medicine and Genome Research
 - Science Advances, Cell Systems and Cell Reports Medicine
 - Cancer Research, Clinical Cancer Research and Journal of Clinical Oncology
+- Briefings in Bioinformatics, Computer Methods and Programs in Biomedicine and PLOS Computational Biology
+- Computerized Medical Imaging and Graphics, Artificial Intelligence in Medicine and International Journal of Computer Vision
+- Laboratory Investigation, Histopathology, The Journal of Pathology, Virchows Archiv and Scientific Data
 
-These are representative venues. The [machine-readable allowlist](config/journal-policy.json) covers all 111 verified titles.
+These are representative venues. The [machine-readable allowlist](config/journal-policy.json) covers all 242 verified titles.
 
 **Preprints / Technical Reports**
 - arXiv
