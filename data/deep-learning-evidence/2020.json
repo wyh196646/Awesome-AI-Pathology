@@ -192,6 +192,66 @@
       "scope_rationale": "Reviewed primary abstract or method evidence identifies a substantive neural/deep-learning model, clinical evaluation or directly supporting benchmark/review.",
       "evidence_basis": "item_level_context_review",
       "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7064517/fullTextXML"
+    },
+    {
+      "title": "Multiplex Cellular Communities in Multi-Gigapixel Colorectal Cancer Histology Images for Tissue Phenotyping",
+      "title_sha256": "695d487ff189985fcbe49b36010243030a1017f00c0e2ce6324d8578264c44e0",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2020.3023795"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multi-resolution deep features",
+        "multiplex cellular graph"
+      ],
+      "scope_rationale": "Integrates multi-resolution deep features within multiplex cellular community graphs for tissue phenotyping in colorectal cancer histology WSIs.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tip.2020.3023795"
+    },
+    {
+      "title": "Spatially-Variant CNN-Based Point Spread Function Estimation for Blind Deconvolution and Depth Estimation in Optical Microscopy",
+      "title_sha256": "16aa796fd16ef65d678ba38ce7368c95bb59d320ab36a10e5b8ecd2968531041",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2020.2986880"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "convolutional neural network",
+        "blind deconvolution"
+      ],
+      "scope_rationale": "Estimates spatially-variant optical microscopy PSF parameters via CNNs for blind deconvolution and focal-plane depth recovery.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tip.2020.2986880"
+    },
+    {
+      "title": "A Recurrent Neural Network for Particle Tracking in Microscopy Images Using Future Information, Track Hypotheses, and Multiple Detections",
+      "title_sha256": "d2529a3eb024f2fa0a49064dc7e1c0b917e53b88fd8e164cd3cccdebfa6e92f4",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2020.2964515"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "recurrent neural network",
+        "particle tracking"
+      ],
+      "scope_rationale": "Introduces a bidirectional deep recurrent neural network for label-free tracking of subcellular and viral particles in time-lapse fluorescence microscopy.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tip.2020.2964515"
+    },
+    {
+      "title": "High-Resolution Encoder-Decoder Networks for Low-Contrast Medical Image Segmentation",
+      "title_sha256": "37230e318ab334cd011e5e69fd5ffe9885276c728f8bc299e72c001608ddfa35",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2019.2919937"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "high-resolution encoder-decoder",
+        "dilated convolutions"
+      ],
+      "scope_rationale": "Proposes HMEDN with multi-scale dense connections and high-resolution dilated pathways evaluated on cell instance segmentation in microscopy.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tip.2019.2919937"
     }
   ]
 }

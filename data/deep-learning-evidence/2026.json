@@ -29559,6 +29559,402 @@
       "scope_rationale": "Integrates LoRA-adapted Prov-GigaPath dual-scale H&E visual encoding with autoregressive gene-ranking prediction and a Qwen-based evidence-grounded spatial agent for spatial molecular reasoning.",
       "evidence_basis": "Research Square site cross-check + primary repository verification",
       "source_url": "https://www.researchsquare.com/article/rs-10677502/v1"
+    },
+    {
+      "title": "USIGAN: Unbalanced Self-Information Feature Transport for Weakly Paired Image IHC Virtual Staining",
+      "title_sha256": "4449993ba398fc2772c69dbf1f990cfaf3662df0526f32ad6019ac568ba568bd",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2026.3679993",
+        "https://arxiv.org/abs/2507.05843"
+      ],
+      "relation": "research",
+      "method_terms": [],
+      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
+      "evidence_basis": "item_level_context_review",
+      "source_url": "https://europepmc.org/article/MED/41945805"
+    },
+    {
+      "title": "Imbalanced Multiclassification Challenges in Whole Slide Image: Cross-Patient Pseudo Bags Generation and Curriculum Contrastive Learning With Dynamic Rebalancing",
+      "title_sha256": "8e1bc9ce491a4e5e0f9fccb1f0d42841d284d1146dff87917809ca2da56aebde",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2026.3654402",
+        "https://arxiv.org/abs/2411.11262"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiple-instance learning",
+        "curriculum contrastive learning"
+      ],
+      "scope_rationale": "Proposes a cross-patient pseudo-bag MIL and curriculum contrastive learning framework for imbalanced multi-classification on histopathological whole-slide images.",
+      "evidence_basis": "pubmed_abstract_and_crossref",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41564047/"
+    },
+    {
+      "title": "Efficient Self-Supervised Grading of Prostate Cancer Pathology",
+      "title_sha256": "c6f5355599960d0e13e6784db8c458f4a01f5cfb720ea82fe4dae8d33a674166",
+      "paper_urls": [
+        "https://doi.org/10.1109/tsmc.2026.3662748",
+        "https://arxiv.org/abs/2501.15520"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Self-supervised learning",
+        "deep learning"
+      ],
+      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tsmc.2026.3662748"
+    },
+    {
+      "title": "Content Generation Models in Computational Pathology: A Comprehensive Survey on Methods, Applications, and Challenges",
+      "title_sha256": "7f94dd182a5c07a0d3c5e0edd7aa86373d27662576666cc377f332374138705f",
+      "paper_urls": [
+        "https://doi.org/10.1109/rbme.2025.3619086",
+        "https://arxiv.org/abs/2505.10993"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "diffusion models",
+        "generative adversarial networks",
+        "vision-language models"
+      ],
+      "scope_rationale": "Abstract explicitly connects the dataset, benchmark or review to deep-learning methods.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/rbme.2025.3619086"
+    },
+    {
+      "title": "INRR: Plug-and-Play and Self-Learned Regularization for Implicit Neural Representations",
+      "title_sha256": "def872b76be2a82165ac6561494ff86193ef3a94360b08a8ab604247d11246c2",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2026.3744683"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "implicit neural representation",
+        "regularization"
+      ],
+      "scope_rationale": "Proposes INRR, an implicit neural representation regularizer demonstrated directly on spatial transcriptomics recovery alongside inverse imaging tasks.",
+      "evidence_basis": "pubmed_abstract_and_crossref",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42932212/"
+    },
+    {
+      "title": "A Dynamic Fractional Fourier Transformer With Local-Global Spectral Attention for Medical Hyperspectral Image Classification",
+      "title_sha256": "4ae9c130e24a4beff19a8b651d2762f1e7d6511e327effc30b4d642a4333500e",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2026.3729466"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "fractional Fourier transformer",
+        "spectral attention"
+      ],
+      "scope_rationale": "Proposes FracTrans, a fractional Fourier Transformer with local-global spectral attention for pathological medical hyperspectral image classification.",
+      "evidence_basis": "pubmed_abstract_and_crossref",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42704799/"
+    },
+    {
+      "title": "Noise-Induced Cross-Modal Information Interaction and Dual-Prompt Learning for Medical Image Segmentation",
+      "title_sha256": "68f8cd76f963ea882d310c76590f8b2f27d7193fba37e1b0eb159655d15b0bd9",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2026.3723239"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "cross-attention",
+        "dual-prompt learning"
+      ],
+      "scope_rationale": "Proposes a text-guided multimodal segmentation network using wavelet prompt encoding and cross-attention, evaluated on cell segmentation and clinical tasks.",
+      "evidence_basis": "pubmed_abstract_and_crossref",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42611659/"
+    },
+    {
+      "title": "Foundation Model-Based Zero-Shot Tissue Segmentation of Pathological Images via the Mixture of Local-to-Global Experts",
+      "title_sha256": "edfdd6e0f827a45b0c4b85a0900bbd8b8d1cf9919cc336bde8b9ceccb36aac3d",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2026.3705155"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "CONCH foundation model",
+        "mixture of experts",
+        "LLM"
+      ],
+      "scope_rationale": "Proposes ZSPMLG, adapting the CONCH pathology vision-language foundation model with local and global expert mixtures for zero-shot pathological tissue segmentation.",
+      "evidence_basis": "pubmed_abstract_and_crossref",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42340907/"
+    },
+    {
+      "title": "PromptReg: Interactive Registration by \"Corresponding Prompts\" for Segment Anything Model (SAM)",
+      "title_sha256": "06a4e52e020220b1cfccb7eec9f281994bd73b228e5073e647dfdb37e6b357a0",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2026.3683270"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Segment Anything Model",
+        "interactive registration"
+      ],
+      "scope_rationale": "Proposes PromptReg using inverted Segment Anything Model (SAM) prompts for multimodal registration, evaluated on 2D histopathology and radiological images.",
+      "evidence_basis": "pubmed_abstract_and_crossref",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41996435/"
+    },
+    {
+      "title": "Decoupling Target Semantics via Text-Anchored Visual Contrast for Semi-Supervised Medical Image Segmentation",
+      "title_sha256": "ebada82b192c5e8c5b5cb1f0f2c1a1d8c50b27eb5e03b070044b2af736a2c7d4",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2026.3674365"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "teacher-student",
+        "contrastive learning"
+      ],
+      "scope_rationale": "Proposes TeViD, a dual-decoder teacher-student semi-supervised segmentation framework with text-anchored visual contrast evaluated on pathology and medical benchmarks.",
+      "evidence_basis": "pubmed_abstract_and_crossref",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41860912/"
+    },
+    {
+      "title": "Long-Tailed and Inter-Class Homogeneity Matters in Multi-Class Weakly Supervised Tissue Segmentation of Histopathology Images",
+      "title_sha256": "8a6ae7d29ce61069a6de99793f1512302436a6e1542cdcde14db5f5b7db7f2e6",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2026.3671622"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "weakly supervised segmentation",
+        "diffusion",
+        "CAM"
+      ],
+      "scope_rationale": "Proposes LoHo combining diffusion data generation, CAM feature recalibration, and grade-skip learning for multi-class weakly supervised tissue segmentation in WSIs.",
+      "evidence_basis": "pubmed_abstract_and_crossref",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41817972/"
+    },
+    {
+      "title": "CD-Former: A Cross-Modal Dual-Interaction Transformer With Whole-Slide Image Pyramids and Genomics for Survival Prediction",
+      "title_sha256": "d1298d101500909c4047475850d841e270b6fd49cb9bb0e31f01808d9679671e",
+      "paper_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3672108"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "dual-interaction Transformer",
+        "WSI pyramids"
+      ],
+      "scope_rationale": "Proposes CD-Former coupling hierarchical whole-slide image pyramids with genomic profiles for multimodal cancer survival prediction.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tcsvt.2026.3672108"
+    },
+    {
+      "title": "SeCoMIL: Semantic Anchor-Based Context-Aware Multiple Instance Learning for Whole Slide Image Classification",
+      "title_sha256": "21cd2935bcee07f0bd710229e2501334277a8a9742c76d0cb91dba6182254bb0",
+      "paper_urls": [
+        "https://doi.org/10.1109/tcsvt.2025.3621757"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "context-aware MIL",
+        "semantic anchor"
+      ],
+      "scope_rationale": "Proposes SeCoMIL using semantic anchor context modeling while preserving spatial patch geometry for WSI classification.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tcsvt.2025.3621757"
+    },
+    {
+      "title": "ICMIL: An Interactive Contrastive Multiple Instance Learning Framework Using Foundation Model Features for Histopathology Image Classification",
+      "title_sha256": "9e4eadc87bfdd8efa3953461e39c8b848358f1886e7c3ef0d60e19a8050d094f",
+      "paper_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3708293"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model features",
+        "graph attention MIL",
+        "contrastive learning"
+      ],
+      "scope_rationale": "Proposes ICMIL integrating Transformer graph attention and contrastive bag learning over foundation model features for histopathology WSI classification.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tcsvt.2026.3708293"
+    },
+    {
+      "title": "Prompt Generation and Adaptation in SAMs for Domain Generalized Cross-Tissue Nuclei Segmentation",
+      "title_sha256": "0935eba626b095c15efc85a4e8b506ed472f32bd45a174c1f88ff384ba86466c",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmm.2026.3761078"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Segment Anything Model",
+        "prompt adaptation",
+        "nuclei segmentation"
+      ],
+      "scope_rationale": "Title explicitly identifies prompt generation and adaptation in Segment Anything Models (SAMs) for domain-generalized cross-tissue nuclei segmentation.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://doi.org/10.1109/tmm.2026.3761078"
+    },
+    {
+      "title": "BiFlow-GAN: Integrating Bidirectional Flows and Cross-Modal Enhancement for Multi-Modal Spatial Transcriptomics",
+      "title_sha256": "74bd7b31eb3b8be2eb21fdae31123fb042b26603dee3d7cb492faf6e8ab36490",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmm.2026.3755553"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "ViT",
+        "multi-view GNN",
+        "GAN"
+      ],
+      "scope_rationale": "Proposes BiFlow-GAN combining ViT histological morphological features with multi-view graph neural networks for multimodal spatial transcriptomics.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tmm.2026.3755553"
+    },
+    {
+      "title": "DUFSurv: Dual-Level Uncertainty-Guided Histopathology-Genomics Fusion for Reliable Cancer Survival Prediction",
+      "title_sha256": "9b2cddad60473cf1c1be69dff4b6cb6974009a7bd99515f788623f8237032f4c",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmm.2026.3765307"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "uncertainty-guided multimodal fusion",
+        "histopathology-genomics"
+      ],
+      "scope_rationale": "Proposes DUFSurv modeling intra-WSI Gaussian mixture morphological prototypes and cross-modal uncertainty fusion for histopathology-genomics survival prediction.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tmm.2026.3765307"
+    },
+    {
+      "title": "Diversity Controlled Diffusion Model for Nuclear Instance Segmentation in Pathology",
+      "title_sha256": "94c19468e6539b9e00cb4f981611eab053ae29f80d74304cf4d1c470f1c72fb9",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmm.2026.3715309"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "diffusion model",
+        "nuclei synthesis"
+      ],
+      "scope_rationale": "Proposes DCDiffusion with style clustering and diversity prototypes to synthesize annotated histopathology patches for nuclear instance segmentation.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tmm.2026.3715309"
+    },
+    {
+      "title": "TP-CAM: Text Prompted Class Activation Maps for Weakly Supervised Histopathological Image Segmentation",
+      "title_sha256": "c6bb2b701400157998a822aca6f7a91977646bcf774f3362c035b2bef3ffc1d9",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmm.2026.3739896"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "text-prompted CAM",
+        "weakly supervised segmentation"
+      ],
+      "scope_rationale": "Proposes TP-CAM incorporating text prompt embeddings into weakly supervised class activation mapping for histopathological tissue segmentation.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tmm.2026.3739896"
+    },
+    {
+      "title": "MHPF-HSI: A Multimodal Framework for Hepatocellular Carcinoma Prognosis Prediction Integrating Microscopic Hyperspectral Imaging",
+      "title_sha256": "8c8d07d091762431cc9763e75111bd178ea746edea7d014def54ab265ff63a38",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmm.2026.3680638"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiscale spectral attention network"
+      ],
+      "scope_rationale": "Introduces MHPF-HSI integrating microscopic hyperspectral pathology images, reports, and clinical records via multiscale spectral attention for HCC prognosis.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tmm.2026.3680638"
+    },
+    {
+      "title": "BezierSurv: Bezier-Based Distribution Representation and Multimodal Self-Paced Learning for Survival Analysis",
+      "title_sha256": "3cbeb031541b470bb39e8dbe71145e8d2a5a4dac51865d93f706774aebf85117",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmm.2026.3718266"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "information bottleneck",
+        "multimodal self-paced learning"
+      ],
+      "scope_rationale": "Proposes BezierSurv with Bezier Gaussian mixture survival representation and information-bottleneck pacing evaluated on pathology-genomics survival benchmarks.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tmm.2026.3718266"
+    },
+    {
+      "title": "AGSTC: Adaptive Gene Selection for Dynamic Graph Co-Adaptation in Spatial Transcriptomics Clustering",
+      "title_sha256": "9930863ca7fa207c5e1d922df1306ea0d451c84eaeab5f65adb5208be033f5c3",
+      "paper_urls": [
+        "https://doi.org/10.1109/tkde.2026.3764231"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "dynamic graph co-adaptation",
+        "spatial transcriptomics"
+      ],
+      "scope_rationale": "Proposes AGSTC integrating dynamic weighted feature graphs and adaptive gene scoring for spatial transcriptomics clustering.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tkde.2026.3764231"
+    },
+    {
+      "title": "CSMVL: Cluster Structure Aware Multi-View Representation Learning for Domain Identification in Spatial Transcriptomics",
+      "title_sha256": "39a23b5b3673ccd1acbb2876e06f275ebc2a33b798eca717c2c3659971754dd2",
+      "paper_urls": [
+        "https://doi.org/10.1109/tkde.2026.3665890"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multi-view representation learning",
+        "graph smoothness"
+      ],
+      "scope_rationale": "Proposes CSMVL learning cluster-structured and spatially smooth representations for spatial transcriptomics tissue domain identification.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tkde.2026.3665890"
+    },
+    {
+      "title": "Boosting Spatially Resolved Transcriptomics Data Clustering via Multi-View Information Rebalance Learning",
+      "title_sha256": "0d5653e9e3e3b02a32db53215bde78da3dcb2ae79a6327c387cb712bad486007",
+      "paper_urls": [
+        "https://doi.org/10.1109/tkde.2026.3700812"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "hypergraph neural networks",
+        "spatial transcriptomics"
+      ],
+      "scope_rationale": "Proposes MIRL building modality-specific hypergraph neural networks across gene expression and histology images for SRT domain clustering.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tkde.2026.3700812"
+    },
+    {
+      "title": "CIPR: Class Imbalance-Aware Pseudo-Label Regeneration for Single-Cell Multi-Omics Clustering",
+      "title_sha256": "fe70e61e7dc59cd38c8aa334881df4038c88fdce6c20dc64d8935c70c4833d54",
+      "paper_urls": [
+        "https://doi.org/10.1109/tkde.2026.3695648"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "imbalanced optimal transport",
+        "single-cell multi-omics clustering"
+      ],
+      "scope_rationale": "Proposes CIPR using imbalanced optimal transport pseudo-label regeneration over joint cellular structural embeddings for single-cell multi-omics clustering.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tkde.2026.3695648"
+    },
+    {
+      "title": "FUSurv: A Multimodal Survival Prediction Framework With Fuzzy Feature Enhancement and Fuzzy-Aware Fusion",
+      "title_sha256": "7890dd9bc3654e38a2133ce74834ea8720274be1052aa479a4bf3b91de8d97e7",
+      "paper_urls": [
+        "https://doi.org/10.1109/tfuzz.2026.3734464"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Mamba",
+        "fuzzy-aware multimodal fusion"
+      ],
+      "scope_rationale": "Proposes FUSurv with a Mamba-based pathway fuzzy feature reweighting and cross-modal fuzzy fusion for multimodal pathology-genomics survival prediction.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tfuzz.2026.3734464"
     }
   ]
 }

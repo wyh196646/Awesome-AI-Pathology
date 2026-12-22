@@ -434,6 +434,20 @@
       "scope_rationale": "Item-level scientific classification of the published task, model family and available method/resource description identifies a deep-learning model, deep-feature pipeline or direct supporting dataset/benchmark/review. Literal keyword absence did not determine admission.",
       "evidence_basis": "item_level_context_review",
       "source_url": "https://doi.org/10.1109/ICIP42928.2021.9506198"
+    },
+    {
+      "title": "Multi-Task Deep Learning for Image Segmentation Using Recursive Approximation Tasks",
+      "title_sha256": "32723fe868f9a241433e08931dd5c7fffebbb19a21e4b2d9348f5f878443e708",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2021.3062726"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multi-task deep neural network"
+      ],
+      "scope_rationale": "Proposes a recursive multi-task deep neural segmentation framework evaluated on weakly annotated microscopy cell imaging.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tip.2021.3062726"
     }
   ]
 }

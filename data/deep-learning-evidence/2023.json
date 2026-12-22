@@ -6478,6 +6478,51 @@
       "scope_rationale": "Uses distribution pooling within a neural feature-extraction and bag-classification pipeline on CAMELYON16 lymph-node metastasis tasks.",
       "evidence_basis": "Primary paper abstract",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/37120993/"
+    },
+    {
+      "title": "CPP-Net: Context-Aware Polygon Proposal Network for Nucleus Segmentation",
+      "title_sha256": "fb1b77d1cc558e908debfa16d1e341b711f9387561627829ba307f310ad3b19a",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2023.3237013"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "polygon proposal network",
+        "convolutional neural network"
+      ],
+      "scope_rationale": "Proposes CPP-Net using multi-point centroid sampling and Shape-Aware Perceptual loss for dense histopathological nucleus instance segmentation.",
+      "evidence_basis": "pubmed_abstract_and_crossref",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37022023/"
+    },
+    {
+      "title": "Marrying Global-Local Spatial Context for Image Patches in Computer-Aided Assessment",
+      "title_sha256": "19de9260579ebb86bb99e654ed0c1cb0d1bb5fa04ec13402d68ae768fd324b56",
+      "paper_urls": [
+        "https://doi.org/10.1109/tsmc.2023.3290205"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "global-local neural network",
+        "WSI assessment"
+      ],
+      "scope_rationale": "Proposes neural architectures coupling local patch semantics with global spatial tissue context for WSI computer-aided assessment.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tsmc.2023.3290205"
+    },
+    {
+      "title": "Evolutionary Computation in Action: Hyperdimensional Deep Embedding Spaces of Gigapixel Pathology Images",
+      "title_sha256": "d8b85283b2850eff9e3f3fd3f044c9e5e38a1b94a701eecdff52aad51e1455ea",
+      "paper_urls": [
+        "https://doi.org/10.1109/tevc.2022.3178299"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep embedding features",
+        "evolutionary feature selection"
+      ],
+      "scope_rationale": "Optimizes compact evolutionary feature selection over gigapixel WSI deep embedding spaces for computational pathology.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tevc.2022.3178299"
     }
   ]
 }

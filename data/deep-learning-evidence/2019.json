@@ -179,6 +179,21 @@
       "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
       "evidence_basis": "abstract_method_component",
       "source_url": "https://europepmc.org/article/MED/31304402"
+    },
+    {
+      "title": "Bayesian Polytrees With Learned Deep Features for Multi-Class Cell Segmentation",
+      "title_sha256": "f78b0bf06e1d5a89977dda6b439cf10c595a51c3fbb93d4d9ff38cc7fb85c70a",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2019.2895455"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep features",
+        "polytree graphical model"
+      ],
+      "scope_rationale": "Combines learned deep visual features with probabilistic polytree message passing for multi-class cell segmentation in fluorescence microscopy.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tip.2019.2895455"
     }
   ]
 }

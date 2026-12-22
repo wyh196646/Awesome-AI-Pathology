@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-09",
+  "updated": "2026-12-22",
   "cas_edition": 2025,
   "partition": "major",
   "required_zone": 1,
@@ -792,6 +792,169 @@
       "current_index_title": "HEPATOLOGY"
     },
     {
+      "title": "IEEE Reviews in Biomedical Engineering",
+      "aliases": [
+        "IEEE Reviews in Biomedical Engineering"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1937-3333",
+      "eissn": "1941-1189",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8530,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3892,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE Reviews in Biomedical Engineering",
+      "current_index_page": 10
+    },
+    {
+      "title": "IEEE TRANSACTIONS ON CIRCUITS AND SYSTEMS FOR VIDEO TECHNOLOGY",
+      "aliases": [
+        "IEEE Transactions on Circuits and Systems for Video Technology"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1051-8215",
+      "eissn": "1558-2205",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8555,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3914,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE TRANSACTIONS ON CIRCUITS AND SYSTEMS FOR VIDEO TECHNOLOGY",
+      "current_index_page": 20
+    },
+    {
+      "title": "IEEE Transactions on Cybernetics",
+      "aliases": [
+        "IEEE Transactions on Cybernetics"
+      ],
+      "cas_major_zone": 1,
+      "issn": "2168-2267",
+      "eissn": "2168-2275",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8570,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3930,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE Transactions on Cybernetics",
+      "current_index_page": 18
+    },
+    {
+      "title": "IEEE TRANSACTIONS ON EVOLUTIONARY COMPUTATION",
+      "aliases": [
+        "IEEE Transactions on Evolutionary Computation"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1089-778X",
+      "eissn": "1941-0026",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8581,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3941,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE TRANSACTIONS ON EVOLUTIONARY COMPUTATION",
+      "current_index_page": 10
+    },
+    {
+      "title": "IEEE TRANSACTIONS ON FUZZY SYSTEMS",
+      "aliases": [
+        "IEEE Transactions on Fuzzy Systems"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1063-6706",
+      "eissn": "1941-0034",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8582,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3942,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE TRANSACTIONS ON FUZZY SYSTEMS",
+      "current_index_page": 23
+    },
+    {
+      "title": "IEEE TRANSACTIONS ON IMAGE PROCESSING",
+      "aliases": [
+        "IEEE Transactions on Image Processing",
+        "Ieee Transactions On Image Processing : A Publication Of The Ieee Signal Processing Society"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1057-7149",
+      "eissn": "1941-0042",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8588,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3948,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE TRANSACTIONS ON IMAGE PROCESSING",
+      "current_index_page": 11
+    },
+    {
+      "title": "IEEE Transactions on Industrial Informatics",
+      "aliases": [
+        "IEEE Transactions on Industrial Informatics"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1551-3203",
+      "eissn": "1941-0050",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8590,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3950,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE Transactions on Industrial Informatics",
+      "current_index_page": 24
+    },
+    {
+      "title": "IEEE Transactions on Information Forensics and Security",
+      "aliases": [
+        "IEEE Transactions on Information Forensics and Security"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1556-6013",
+      "eissn": "1556-6021",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8592,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3952,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE Transactions on Information Forensics and Security",
+      "current_index_page": 30
+    },
+    {
+      "title": "IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING",
+      "aliases": [
+        "IEEE Transactions on Knowledge and Data Engineering"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1041-4347",
+      "eissn": "1558-2191",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8597,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3957,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING",
+      "current_index_page": 18
+    },
+    {
       "title": "IEEE TRANSACTIONS ON MEDICAL IMAGING",
       "aliases": [
         "IEEE Transactions on Medical Imaging"
@@ -807,6 +970,24 @@
       "scie_row": 3960,
       "current_index_source": "wos_2026_index_check",
       "current_index_title": "IEEE TRANSACTIONS ON MEDICAL IMAGING"
+    },
+    {
+      "title": "IEEE TRANSACTIONS ON MULTIMEDIA",
+      "aliases": [
+        "IEEE Transactions on Multimedia"
+      ],
+      "cas_major_zone": 1,
+      "issn": "1520-9210",
+      "eissn": "1941-0077",
+      "wos_index": "SCIE",
+      "cas_source": "cas_2025",
+      "cas_sheet": "Sheet1",
+      "cas_row": 8605,
+      "scie_source": "scie_2025_06",
+      "scie_row": 3963,
+      "current_index_source": "wos_2026_index_check",
+      "current_index_title": "IEEE TRANSACTIONS ON MULTIMEDIA",
+      "current_index_page": 24
     },
     {
       "title": "IEEE Transactions on Neural Networks and Learning Systems",
@@ -843,21 +1024,23 @@
       "current_index_title": "IEEE TRANSACTIONS ON PATTERN ANALYSIS AND MACHINE INTELLIGENCE"
     },
     {
-      "title": "IEEE TRANSACTIONS ON IMAGE PROCESSING",
+      "title": "IEEE Transactions on Systems Man Cybernetics-Systems",
       "aliases": [
-        "Ieee Transactions On Image Processing : A Publication Of The Ieee Signal Processing Society"
+        "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+        "IEEE Transactions on Systems Man Cybernetics-Systems"
       ],
       "cas_major_zone": 1,
-      "issn": "1057-7149",
-      "eissn": "1941-0042",
+      "issn": "2168-2216",
+      "eissn": "2168-2232",
       "wos_index": "SCIE",
       "cas_source": "cas_2025",
       "cas_sheet": "Sheet1",
-      "cas_row": 8588,
+      "cas_row": 8631,
       "scie_source": "scie_2025_06",
-      "scie_row": 3948,
+      "scie_row": 3988,
       "current_index_source": "wos_2026_index_check",
-      "current_index_title": "IEEE TRANSACTIONS ON IMAGE PROCESSING"
+      "current_index_title": "IEEE Transactions on Systems Man Cybernetics-Systems",
+      "current_index_page": 32
     },
     {
       "title": "iMeta",

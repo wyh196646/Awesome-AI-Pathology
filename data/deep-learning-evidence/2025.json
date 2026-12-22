@@ -11098,18 +11098,6 @@
       "source_url": "https://arxiv.org/abs/2507.06418v1"
     },
     {
-      "title": "USIGAN: Unbalanced Self-Information Feature Transport for Weakly Paired Image IHC Virtual Staining",
-      "title_sha256": "4449993ba398fc2772c69dbf1f990cfaf3662df0526f32ad6019ac568ba568bd",
-      "paper_urls": [
-        "https://arxiv.org/abs/2507.05843"
-      ],
-      "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://europepmc.org/article/MED/41945805"
-    },
-    {
       "title": "Whole Slide Concepts: A Supervised Foundation Model For Pathological Images",
       "title_sha256": "f5dc848349abd08abe7ebe5e22ef71f5cd3f32ef1729c1cbc40f83a9235c38f5",
       "paper_urls": [
@@ -11553,22 +11541,6 @@
       "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
       "evidence_basis": "explicit_method_in_title_and_metadata",
       "source_url": "https://arxiv.org/abs/2505.12074v3"
-    },
-    {
-      "title": "Content Generation Models in Computational Pathology: A Comprehensive Survey on Methods, Applications, and Challenges",
-      "title_sha256": "7f94dd182a5c07a0d3c5e0edd7aa86373d27662576666cc377f332374138705f",
-      "paper_urls": [
-        "https://arxiv.org/abs/2505.10993"
-      ],
-      "relation": "supporting_resource",
-      "method_terms": [
-        "diffusion models",
-        "generative adversarial networks",
-        "vision-language models"
-      ],
-      "scope_rationale": "Abstract explicitly connects the dataset, benchmark or review to deep-learning methods.",
-      "evidence_basis": "abstract_supporting_role",
-      "source_url": "https://arxiv.org/abs/2505.10993v2"
     },
     {
       "title": "Enhancing Thyroid Cytology Diagnosis with RAG-Optimized LLMs and Pa-thology Foundation Models",
@@ -12821,21 +12793,6 @@
       "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
       "evidence_basis": "explicit_method_in_title_and_metadata",
       "source_url": "https://arxiv.org/abs/2501.15724v2"
-    },
-    {
-      "title": "Efficient Self-Supervised Grading of Prostate Cancer Pathology",
-      "title_sha256": "c6f5355599960d0e13e6784db8c458f4a01f5cfb720ea82fe4dae8d33a674166",
-      "paper_urls": [
-        "https://arxiv.org/abs/2501.15520"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Self-supervised learning",
-        "deep learning"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://arxiv.org/abs/2501.15520v1"
     },
     {
       "title": "Deep Learning Based Segmentation of Blood Vessels from H&E Stained Oesophageal Adenocarcinoma Whole-Slide Images",
@@ -14489,6 +14446,172 @@
       "scope_rationale": "Introduces RiCE and systematically benchmarks nonlinear gene interaction inference against deep-learning-based single-cell GRN inference approaches across 15 experimental datasets.",
       "evidence_basis": "bioRxiv abstract and EPMC first-posted verification (v1 2025-09-29)",
       "source_url": "https://www.biorxiv.org/content/10.1101/2025.09.28.678927v2"
+    },
+    {
+      "title": "Context-Aware Contrastive Learning for Virtual IHC Staining With Inconsistent Image Pairs",
+      "title_sha256": "c635d23c89470c6e32f7a35d163e497505bd8fd043b5acc25d63652b9a2e62de",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2025.3633565"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "contrastive learning",
+        "virtual IHC staining"
+      ],
+      "scope_rationale": "Proposes ConCLR, a two-stage context-aware contrastive learning network for virtual IHC staining from weakly aligned H&E and IHC histopathology patches.",
+      "evidence_basis": "pubmed_abstract_and_crossref",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41284417/"
+    },
+    {
+      "title": "Semi-Supervised Medical Hyperspectral Image Segmentation Using Adversarial Consistency Constraint Learning and Cross Indication Network",
+      "title_sha256": "db5e03d8e5199175a73e4c3f1dab5670176b13c8220f3f28aaf825bedeb36655",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2025.3598499"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "adversarial consistency",
+        "cross indication attention"
+      ],
+      "scope_rationale": "Proposes ACCL-CINet for semi-supervised medical hyperspectral pathology segmentation using dual spatial-spectral encoders and pixel perceptual consistency.",
+      "evidence_basis": "pubmed_abstract_and_crossref",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40828725/"
+    },
+    {
+      "title": "UFPF: A Universal Feature Perception Framework for Microscopic Hyperspectral Images",
+      "title_sha256": "20b5722032229088435e4552c241d219411cb42d434d3632565a3dcb45d922ec",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2025.3594151"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Mamba",
+        "spatial-spectral foundation"
+      ],
+      "scope_rationale": "Proposes UFPF, a Mamba-based spatial-spectral representation framework for microscopic hyperspectral histopathology diagnostics.",
+      "evidence_basis": "pubmed_abstract_and_crossref",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40763051/"
+    },
+    {
+      "title": "NSB-H2GAN: \"Negative Sample\"-Boosted Hierarchical Heterogeneous Graph Attention Network for Interpretable Classification of Whole-Slide Images",
+      "title_sha256": "9e9d4b7de816a71a350ad89c87318859a1919ad4c348b0f66517c2b1f1a8e9c0",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2025.3583127"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "heterogeneous graph attention network",
+        "DPP negative sampling"
+      ],
+      "scope_rationale": "Proposes NSB-H2GAN, a hierarchical heterogeneous graph attention network with multi-scale negative sampling for interpretable WSI classification on CAMELYON16 and TCGA.",
+      "evidence_basis": "pubmed_abstract_and_crossref",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40601445/"
+    },
+    {
+      "title": "DAWN: Domain-Adaptive Weakly Supervised Nuclei Segmentation via Cross-Task Interactions",
+      "title_sha256": "4025474de8f71ecc961e89d9bee81dec22e354927c708e748cb3e4df26bcbf6b",
+      "paper_urls": [
+        "https://doi.org/10.1109/tcsvt.2024.3515467"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "domain adaptation",
+        "weakly supervised nuclei segmentation"
+      ],
+      "scope_rationale": "Proposes DAWN utilizing cross-task detection supervision for domain-adaptive weakly supervised nuclei segmentation.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tcsvt.2024.3515467"
+    },
+    {
+      "title": "Focus Your Attention: Multiple Instance Learning With Attention Modification for Whole Slide Pathological Image Classification",
+      "title_sha256": "343a167569e2b19daa1716250d55bca6d6bfb42f180afc4ccf39e859db4b9fd5",
+      "paper_urls": [
+        "https://doi.org/10.1109/tcsvt.2025.3528625"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiple instance learning",
+        "attention mixup"
+      ],
+      "scope_rationale": "Proposes FAMIL combining dual-branch attention modification (ABMix/ABMask) for whole-slide pathological image classification.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tcsvt.2025.3528625"
+    },
+    {
+      "title": "Multi-Granularity Topology-Aware Cell Localization and Counting in Pathological Images",
+      "title_sha256": "f4aef1d0331fbca027e7cb1b89a62594a0d3e0c1e458863c884d98532583a494",
+      "paper_urls": [
+        "https://doi.org/10.1109/tcsvt.2025.3526940"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "topology-aware deep loss",
+        "cell localization"
+      ],
+      "scope_rationale": "Introduces multi-granularity topological loss constraints in deep cell localization and counting networks on pathological images.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tcsvt.2025.3526940"
+    },
+    {
+      "title": "FCAformer: Fuzzy-Enhanced Class-Aware Attention Based Transformer for Weakly Supervised Histopathology Image Segmentation",
+      "title_sha256": "4082120a6a227e7450ffb05e3867c063ec149acd5ccf074d8c61f183112c994c",
+      "paper_urls": [
+        "https://doi.org/10.1109/tfuzz.2025.3583819"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Transformer",
+        "fuzzy class-aware attention"
+      ],
+      "scope_rationale": "Proposes FCAformer using Transformer global context and fuzzy class-aware attention for weakly supervised histopathology segmentation.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tfuzz.2025.3583819"
+    },
+    {
+      "title": "A Reconstructed UNet Model With Hybrid Fuzzy Pooling for Gastric Cancer Segmentation in Tissue Pathology Images",
+      "title_sha256": "66d643c54cd2bab235a81266706158de8406c13a05a1cbda821afd985497f376",
+      "paper_urls": [
+        "https://doi.org/10.1109/tfuzz.2024.3474699"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "reconstructed U-Net",
+        "hybrid fuzzy pooling"
+      ],
+      "scope_rationale": "Proposes an image-reconstructed U-Net with hybrid fuzzy pooling for gastric cancer histopathology segmentation.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tfuzz.2024.3474699"
+    },
+    {
+      "title": "Analysis and Validation of Image Search Engines in Histopathology",
+      "title_sha256": "5e85e26d8bc9f27c59335cafc8b702b85f970c581a5242b7e7848fd180693387",
+      "paper_urls": [
+        "https://doi.org/10.1109/rbme.2024.3425769"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "Yottixel",
+        "SISH",
+        "RetCCL"
+      ],
+      "scope_rationale": "Systematically evaluates and benchmarks WSI histopathology search engines including deep self-supervised retrieval models SISH and RetCCL across 200k+ patches.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/rbme.2024.3425769"
+    },
+    {
+      "title": "Deep Learning in Breast Cancer Imaging: A Decade of Progress and Future Directions",
+      "title_sha256": "1f1f987b7eb1131035c54b9c7d42df29392a42111890f7bfa99ce7be00039ff2",
+      "paper_urls": [
+        "https://doi.org/10.1109/rbme.2024.3357877"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning",
+        "digital pathology review"
+      ],
+      "scope_rationale": "Comprehensive review of deep learning across digital pathology and multi-modality breast cancer imaging over the past decade.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/rbme.2024.3357877"
     }
   ]
 }

@@ -9,8 +9,8 @@
 Awesome AI Pathology papers, including top AI conferences and journals such as CVPR, ICCV,
 ECCV, NeurIPS, ICML, ICLR, ACM MM, MICCAI, MIDL, Nature, Nature Medicine, Nature Methods,
 Nature Biomedical Engineering, npj Digital Medicine, The Lancet Digital Health, Medical
-Image Analysis, IEEE Transactions on Medical Imaging, and IEEE Transactions on Pattern
-Analysis and Machine Intelligence (TPAMI).
+Image Analysis, IEEE Transactions on Medical Imaging, IEEE Transactions on Image Processing (TIP),
+and IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI).
 
 Scope focuses on deep-learning research in computational pathology, tissue/cell imaging,
 spatial transcriptomics/proteomics, single-cell methods and cancer multimodal omics.
@@ -24,9 +24,9 @@ See the [verified journal policy](config/journal-policy.json).
 
 ## Highlights
 
-- 📚 4,537 curated publication entries in computational pathology and tissue omics
+- 📚 4,596 curated publication entries in computational pathology and tissue omics
 - 🧠 Foundation models, WSI analysis, VLMs, agents, and spatial omics
-- 🏛️ Top conferences and journals: CVPR, ICCV, NeurIPS, ICML, ICLR, MICCAI, MIDL, Nature, Cell, Lancet, IEEE TPAMI, IEEE TMI, MedIA
+- 🏛️ Top conferences and journals: CVPR, ICCV, NeurIPS, ICML, ICLR, MICCAI, MIDL, Nature, Cell, Lancet, IEEE TPAMI, IEEE TMI, IEEE TIP, IEEE TCSVT, IEEE TMM, MedIA
 - 📊 Year-by-year and venue-by-venue paper tracking
 - 🔎 DOI links, official proceedings, and reproducible search records
 - 🤝 Open for community contributions
@@ -56,7 +56,18 @@ Conferences and preprint servers are screened for topical relevance.
 - Medical Image Analysis
 - Pattern Recognition
 - IEEE Transactions on Pattern Analysis and Machine Intelligence
+- IEEE Transactions on Image Processing
 - IEEE Transactions on Neural Networks and Learning Systems
+- IEEE Transactions on Circuits and Systems for Video Technology
+- IEEE Transactions on Multimedia
+- IEEE Transactions on Cybernetics
+- IEEE Transactions on Knowledge and Data Engineering
+- IEEE Transactions on Systems, Man, and Cybernetics: Systems
+- IEEE Transactions on Fuzzy Systems
+- IEEE Transactions on Evolutionary Computation
+- IEEE Transactions on Industrial Informatics
+- IEEE Transactions on Information Forensics and Security
+- IEEE Reviews in Biomedical Engineering
 - Nature
 - Nature Medicine
 - Nature Cancer
@@ -85,7 +96,7 @@ Conferences and preprint servers are screened for topical relevance.
 - Science Advances, Cell Systems and Cell Reports Medicine
 - Cancer Research, Clinical Cancer Research and Journal of Clinical Oncology
 
-These are representative venues. The [machine-readable allowlist](config/journal-policy.json) covers all 101 verified titles.
+These are representative venues. The [machine-readable allowlist](config/journal-policy.json) covers all 111 verified titles.
 
 **Preprints / Technical Reports**
 - arXiv
@@ -122,7 +133,7 @@ Earlier years remain on this page.
 
 # 2026
 
-**2,196 publications** · [Browse the complete 2026 list](papers/2026.md)
+**2,222 publications** · [Browse the complete 2026 list](papers/2026.md)
 
 - [Nature](papers/2026.md#nature) (3)
 - [Nature Medicine](papers/2026.md#nature-medicine) (6)
@@ -162,7 +173,6 @@ Earlier years remain on this page.
 - [Genome Medicine](papers/2026.md#genome-medicine) (4)
 - [Genome Research](papers/2026.md#genome-research) (5)
 - [Hepatology (Baltimore, Md.)](papers/2026.md#hepatology-baltimore-md) (1)
-- [Ieee Transactions On Image Processing : A Publication Of The Ieee Signal Processing Society](papers/2026.md#ieee-transactions-on-image-processing--a-publication-of-the-ieee-signal-processing-society) (1)
 - [Imeta](papers/2026.md#imeta) (1)
 - [JCI Insight](papers/2026.md#jci-insight) (1)
 - [Jhep Reports : Innovation In Hepatology](papers/2026.md#jhep-reports--innovation-in-hepatology) (1)
@@ -209,14 +219,20 @@ Earlier years remain on this page.
 - [SSRN](papers/2026.md#ssrn) (5)
 - [Gastroenterology](papers/2026.md#gastroenterology) (2)
 - [EMNLP Findings 2026](papers/2026.md#emnlp-findings-2026) (1)
-- [IEEE Transactions on Image Processing](papers/2026.md#ieee-transactions-on-image-processing) (2)
+- [IEEE Transactions on Image Processing](papers/2026.md#ieee-transactions-on-image-processing) (12)
 - [Journal of Dental Research](papers/2026.md#journal-of-dental-research) (1)
+- [IEEE Transactions on Systems, Man, and Cybernetics: Systems](papers/2026.md#ieee-transactions-on-systems-man-and-cybernetics-systems) (1)
+- [IEEE Reviews in Biomedical Engineering](papers/2026.md#ieee-reviews-in-biomedical-engineering) (1)
+- [IEEE Transactions on Circuits and Systems for Video Technology](papers/2026.md#ieee-transactions-on-circuits-and-systems-for-video-technology) (3)
+- [IEEE Transactions on Multimedia](papers/2026.md#ieee-transactions-on-multimedia) (7)
+- [IEEE Transactions on Knowledge and Data Engineering](papers/2026.md#ieee-transactions-on-knowledge-and-data-engineering) (4)
+- [IEEE Transactions on Fuzzy Systems](papers/2026.md#ieee-transactions-on-fuzzy-systems) (1)
 
 ---
 
 # 2025
 
-**1,038 publications** · [Browse the complete 2025 list](papers/2025.md)
+**1,046 publications** · [Browse the complete 2025 list](papers/2025.md)
 
 - [Nature](papers/2025.md#nature) (4)
 - [Nature Medicine](papers/2025.md#nature-medicine) (3)
@@ -285,7 +301,7 @@ Earlier years remain on this page.
 - [EMNLP 2025](papers/2025.md#emnlp-2025) (2)
 - [MIDL 2025](papers/2025.md#midl-2025) (13)
 - [ML4H 2025](papers/2025.md#ml4h-2025) (3)
-- [arXiv](papers/2025.md#arxiv) (343)
+- [arXiv](papers/2025.md#arxiv) (340)
 - [bioRxiv](papers/2025.md#biorxiv) (21)
 - [medRxiv](papers/2025.md#medrxiv) (12)
 - [CIKM 2025](papers/2025.md#cikm-2025) (1)
@@ -301,13 +317,16 @@ Earlier years remain on this page.
 - [Research Square](papers/2025.md#research-square) (5)
 - [Authorea](papers/2025.md#authorea) (2)
 - [SciELO Preprints](papers/2025.md#scielo-preprints) (1)
-- [IEEE Transactions on Image Processing](papers/2025.md#ieee-transactions-on-image-processing) (2)
+- [IEEE Transactions on Image Processing](papers/2025.md#ieee-transactions-on-image-processing) (6)
+- [IEEE Transactions on Circuits and Systems for Video Technology](papers/2025.md#ieee-transactions-on-circuits-and-systems-for-video-technology) (3)
+- [IEEE Transactions on Fuzzy Systems](papers/2025.md#ieee-transactions-on-fuzzy-systems) (2)
+- [IEEE Reviews in Biomedical Engineering](papers/2025.md#ieee-reviews-in-biomedical-engineering) (2)
 
 ---
 
 # 2024
 
-**738 publications** · [Browse the complete 2024 list](papers/2024.md)
+**751 publications** · [Browse the complete 2024 list](papers/2024.md)
 
 - [Nature](papers/2024.md#nature) (3)
 - [Nature Medicine](papers/2024.md#nature-medicine) (10)
@@ -368,7 +387,7 @@ Earlier years remain on this page.
 - [INTERSPEECH 2024](papers/2024.md#interspeech-2024) (1)
 - [IJCAI 2024](papers/2024.md#ijcai-2024) (1)
 - [ML4H 2024](papers/2024.md#ml4h-2024) (3)
-- [arXiv](papers/2024.md#arxiv) (212)
+- [arXiv](papers/2024.md#arxiv) (211)
 - [CIKM 2024](papers/2024.md#cikm-2024) (1)
 - [EMBC 2024](papers/2024.md#embc-2024) (1)
 - [PSB 2024](papers/2024.md#psb-2024) (2)
@@ -386,13 +405,19 @@ Earlier years remain on this page.
 - [ICBME 2024](papers/2024.md#icbme-2024) (1)
 - [medRxiv](papers/2024.md#medrxiv) (7)
 - [Research Square](papers/2024.md#research-square) (4)
-- [IEEE Transactions on Image Processing](papers/2024.md#ieee-transactions-on-image-processing) (1)
+- [IEEE Transactions on Image Processing](papers/2024.md#ieee-transactions-on-image-processing) (3)
+- [IEEE Transactions on Circuits and Systems for Video Technology](papers/2024.md#ieee-transactions-on-circuits-and-systems-for-video-technology) (5)
+- [IEEE Transactions on Cybernetics](papers/2024.md#ieee-transactions-on-cybernetics) (1)
+- [IEEE Transactions on Knowledge and Data Engineering](papers/2024.md#ieee-transactions-on-knowledge-and-data-engineering) (1)
+- [IEEE Transactions on Fuzzy Systems](papers/2024.md#ieee-transactions-on-fuzzy-systems) (3)
+- [IEEE Transactions on Industrial Informatics](papers/2024.md#ieee-transactions-on-industrial-informatics) (1)
+- [IEEE Reviews in Biomedical Engineering](papers/2024.md#ieee-reviews-in-biomedical-engineering) (1)
 
 ---
 
 # 2023
 
-**464 publications** · [Browse the complete 2023 list](papers/2023.md)
+**467 publications** · [Browse the complete 2023 list](papers/2023.md)
 
 - [Nature Medicine](papers/2023.md#nature-medicine) (2)
 - [Nature Methods](papers/2023.md#nature-methods) (3)
@@ -457,6 +482,9 @@ Earlier years remain on this page.
 - [TrustCom 2023](papers/2023.md#trustcom-2023) (1)
 - [Research Square](papers/2023.md#research-square) (1)
 - [Artificial Intelligence Review](papers/2023.md#artificial-intelligence-review) (1)
+- [IEEE Transactions on Image Processing](papers/2023.md#ieee-transactions-on-image-processing) (1)
+- [IEEE Transactions on Systems, Man, and Cybernetics: Systems](papers/2023.md#ieee-transactions-on-systems-man-and-cybernetics-systems) (1)
+- [IEEE Transactions on Evolutionary Computation](papers/2023.md#ieee-transactions-on-evolutionary-computation) (1)
 
 ---
 
@@ -552,6 +580,11 @@ Earlier years remain on this page.
 
 - Whole-cell segmentation of tissue images with human-level performance using large-scale data annotation and deep learning [[paper](https://doi.org/10.1038/s41587-021-01094-0)][[dataset](https://datasets.deepcell.org/)][[code](https://github.com/vanvalenlab/deepcell-tf)]
 
+**IEEE Transactions on Image Processing**
+
+- Big-Hypergraph Factorization Neural Network for Survival Prediction From Whole Slide Image [[paper](https://doi.org/10.1109/tip.2021.3139229)]
+- Intra- and Inter-Pair Consistency for Semi-Supervised Gland Segmentation [[paper](https://doi.org/10.1109/tip.2021.3136716)]
+
 ---
 
 # 2021
@@ -619,6 +652,10 @@ Earlier years remain on this page.
 **Nature Biotechnology**
 
 - Super-resolved spatial transcriptomics by deep data fusion [[paper](https://doi.org/10.1038/s41587-021-01075-3)][[code](https://github.com/ludvb/xfuse)]
+
+**IEEE Transactions on Image Processing**
+
+- Multi-Task Deep Learning for Image Segmentation Using Recursive Approximation Tasks [[paper](https://doi.org/10.1109/tip.2021.3062726)]
 
 **ECCV Workshop 2021**
 
@@ -704,6 +741,13 @@ Earlier years remain on this page.
 
 - Pan-cancer diagnostic consensus through searching archival histopathology images using artificial intelligence [[paper](https://www.nature.com/articles/s41746-020-0238-2)]
 
+**IEEE Transactions on Image Processing**
+
+- Multiplex Cellular Communities in Multi-Gigapixel Colorectal Cancer Histology Images for Tissue Phenotyping [[paper](https://doi.org/10.1109/tip.2020.3023795)]
+- Spatially-Variant CNN-Based Point Spread Function Estimation for Blind Deconvolution and Depth Estimation in Optical Microscopy [[paper](https://doi.org/10.1109/tip.2020.2986880)]
+- A Recurrent Neural Network for Particle Tracking in Microscopy Images Using Future Information, Track Hypotheses, and Multiple Detections [[paper](https://doi.org/10.1109/tip.2020.2964515)]
+- High-Resolution Encoder-Decoder Networks for Low-Contrast Medical Image Segmentation [[paper](https://doi.org/10.1109/tip.2019.2919937)]
+
 ---
 
 # 2019
@@ -748,6 +792,10 @@ Earlier years remain on this page.
 
 - Similar image search for histopathology: SMILY [[paper](https://www.nature.com/articles/s41746-019-0131-z)]
 
+**IEEE Transactions on Image Processing**
+
+- Bayesian Polytrees With Learned Deep Features for Multi-Class Cell Segmentation [[paper](https://doi.org/10.1109/tip.2019.2895455)]
+
 ---
 
 # 2018
@@ -767,6 +815,10 @@ Earlier years remain on this page.
 **Nature Medicine**
 
 - Classification and mutation prediction from non–small cell lung cancer histopathology images using deep learning [[paper](https://www.nature.com/articles/s41591-018-0177-5)][[code](https://github.com/ncoudray/DeepPATH)]
+
+**IEEE Transactions on Image Processing**
+
+- Her2Net: A Deep Framework for Semantic Segmentation and Classification of Cell Membranes and Nuclei in Breast Cancer Evaluation [[paper](https://doi.org/10.1109/tip.2018.2795742)]
 
 ---
 
