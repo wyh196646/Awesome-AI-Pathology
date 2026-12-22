@@ -55,6 +55,22 @@
       "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
       "evidence_basis": "explicit_method_in_title_and_metadata",
       "source_url": "https://europepmc.org/article/MED/30224757"
+    },
+    {
+      "title": "Her2Net: A Deep Framework for Semantic Segmentation and Classification of Cell Membranes and Nuclei in Breast Cancer Evaluation",
+      "title_sha256": "1ebbe885cdeb6e89a13c03f3e6711e65e1e43578a99589ba40b6e1a04c1734c1",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2018.2795742"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Her2Net",
+        "convolutional LSTM",
+        "semantic segmentation"
+      ],
+      "scope_rationale": "Proposes Her2Net combining CNN encoders, spatial pyramid pooling, and trapezoidal LSTM for cell membrane and nucleus segmentation and HER2 scoring in breast cancer.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tip.2018.2795742"
     }
   ]
 }

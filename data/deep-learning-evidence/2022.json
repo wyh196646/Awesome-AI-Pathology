@@ -449,6 +449,36 @@
       "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
       "evidence_basis": "explicit_method_in_title_and_metadata",
       "source_url": "https://europepmc.org/article/MED/34795433"
+    },
+    {
+      "title": "Big-Hypergraph Factorization Neural Network for Survival Prediction From Whole Slide Image",
+      "title_sha256": "712db02051b3245ecbaa5229502c552f6ac1ade418746fa1d30bc8bbd85eae7e",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2021.3139229"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "hypergraph factorization neural network",
+        "survival prediction"
+      ],
+      "scope_rationale": "Proposes a big-hypergraph factorization neural network embedding WSI cell-level tumor microenvironment graphs for cancer survival prediction.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tip.2021.3139229"
+    },
+    {
+      "title": "Intra- and Inter-Pair Consistency for Semi-Supervised Gland Segmentation",
+      "title_sha256": "e5eef67f97577da87e6ddf3760796a20db516fcba818cd63263a2da54df8d224",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2021.3136716"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "semi-supervised segmentation",
+        "consistency attention"
+      ],
+      "scope_rationale": "Proposes I2CS, an intra- and inter-pair consistency deep network for semi-supervised gland segmentation in histology images.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tip.2021.3136716"
     }
   ]
 }

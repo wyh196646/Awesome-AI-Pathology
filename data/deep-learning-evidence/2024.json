@@ -6791,20 +6791,6 @@
       "source_url": "https://arxiv.org/abs/2411.11458v2"
     },
     {
-      "title": "Cross-Patient Pseudo Bags Generation and Curriculum Contrastive Learning for Imbalanced Multiclassification of Whole Slide Image",
-      "title_sha256": "5d9ca76651361ebb80925f28488d778389cb99213834a3515223e712f0301747",
-      "paper_urls": [
-        "https://arxiv.org/abs/2411.11262"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Contrastive Learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://arxiv.org/abs/2411.11262v1"
-    },
-    {
       "title": "Deep Learning for Fetal Inflammatory Response Diagnosis in the Umbilical Cord",
       "title_sha256": "cd52822e7ffc08faf6a6d684c193246a2c38cc63b6ea72355c8415621a30de89",
       "paper_urls": [
@@ -10326,6 +10312,218 @@
       "scope_rationale": "Uses weakly supervised multi-scale transformers on histology slides for glioma diagnosis and molecular-marker prediction.",
       "evidence_basis": "Primary paper abstract",
       "source_url": "https://doi.org/10.1038/s42256-024-00868-w"
+    },
+    {
+      "title": "Model-Based Explainable Deep Learning for Light-Field Microscopy Imaging",
+      "title_sha256": "b39b7864b985fcd8d5e12075978c7e11353747531178f384e746d1857e4818c4",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2024.3387297"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "model-based neural network",
+        "knowledge distillation"
+      ],
+      "scope_rationale": "Integrates wave-optics physics with neural architectures and layer-wise knowledge distillation for 3D cellular neuron localization in light-field microscopy.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tip.2024.3387297"
+    },
+    {
+      "title": "Neural Graph Refinement for Robust Recognition of Nuclei Communities in Histopathological Landscape",
+      "title_sha256": "7d9f77c4bb79d485a97314190d22639ee12ed13518230451a7e537b4c736d61a",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2023.3337666"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph representation learning",
+        "nuclei graph"
+      ],
+      "scope_rationale": "Proposes neural graph refinement over nuclei appearance and geometric graphs to classify histopathological nuclei communities.",
+      "evidence_basis": "pubmed_abstract_and_crossref",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38064329/"
+    },
+    {
+      "title": "Rethinking Multiple Instance Learning for Whole Slide Image Classification: A Good Instance Classifier Is All You Need",
+      "title_sha256": "29be40a548a89f1ad710283b87e53e909e41d2d6fb55cfd6983d7b8bd602a35b",
+      "paper_urls": [
+        "https://doi.org/10.1109/tcsvt.2024.3400876"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "instance-level MIL",
+        "contrastive learning",
+        "prototype learning"
+      ],
+      "scope_rationale": "Proposes an instance-level MIL framework uniting contrastive and prototype learning for WSI bag and instance classification.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tcsvt.2024.3400876"
+    },
+    {
+      "title": "Error-Robust and Label-Efficient Deep Learning for Understanding Tumor Microenvironment From Spatial Transcriptomics",
+      "title_sha256": "811e1685ad0967a8d5a8ccd5969f4acd41f16dd57830f6f897b77efae8d04824",
+      "paper_urls": [
+        "https://doi.org/10.1109/tcsvt.2023.3301677"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph deep learning",
+        "curriculum learning"
+      ],
+      "scope_rationale": "Proposes noise-aware curriculum and confidence learning for graph deep neural spatial domain clustering in tumor microenvironment spatial transcriptomics.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tcsvt.2023.3301677"
+    },
+    {
+      "title": "SAC-Net: Enhancing Spatiotemporal Aggregation in Cervical Histological Image Classification via Label-Efficient Weakly Supervised Learning",
+      "title_sha256": "31b12db85596f607a0da91c1a44ea7bdaba4c509cf15051582921555c13f419c",
+      "paper_urls": [
+        "https://doi.org/10.1109/tcsvt.2023.3294938"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "weakly supervised learning",
+        "spatiotemporal aggregation"
+      ],
+      "scope_rationale": "Proposes SAC-Net for weakly supervised cervical histopathology WSI classification via patch spatiotemporal dependency aggregation.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tcsvt.2023.3294938"
+    },
+    {
+      "title": "SpecTr: Spectral Transformer for Microscopic Hyperspectral Pathology Image Segmentation",
+      "title_sha256": "2ec87e29249b11251765ad7d89bf5e40dd820462ed6171d83b741d566fc4e710",
+      "paper_urls": [
+        "https://doi.org/10.1109/tcsvt.2023.3326196"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "spectral Transformer",
+        "hyperspectral pathology"
+      ],
+      "scope_rationale": "Proposes SpecTr, a multi-scale spectral Transformer for microscopic hyperspectral pathology image segmentation.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tcsvt.2023.3326196"
+    },
+    {
+      "title": "ERDUnet: An Efficient Residual Double-Coding Unet for Medical Image Segmentation",
+      "title_sha256": "e0407d695284e809d887d1d6d1eed754ad5cbaff632deccfb52b4c1a41089a18",
+      "paper_urls": [
+        "https://doi.org/10.1109/tcsvt.2023.3300846"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "convolutional U-Net",
+        "attention"
+      ],
+      "scope_rationale": "Proposes ERDUnet with double-coding residual attention evaluated on GlaS colon histology gland segmentation and Data Science Bowl 2018 nuclei.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tcsvt.2023.3300846"
+    },
+    {
+      "title": "FedDBL: Communication and Data Efficient Federated Deep-Broad Learning for Histopathological Tissue Classification",
+      "title_sha256": "e0825e1ed2002617b24748613973e10f68f94c6a63fb21c34d4227c259307f5f",
+      "paper_urls": [
+        "https://doi.org/10.1109/tcyb.2024.3403927"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "federated learning",
+        "deep broad learning"
+      ],
+      "scope_rationale": "Proposes FedDBL combining pretrained deep histopathology feature extractors with single-round federated broad learning for tissue classification.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tcyb.2024.3403927"
+    },
+    {
+      "title": "Multi-View Adaptive Fusion Network for Spatially Resolved Transcriptomics Data Clustering",
+      "title_sha256": "835b78a356fca8b91d5254aaf9cd9d46092a865a71640a6a602d34f259e72350",
+      "paper_urls": [
+        "https://doi.org/10.1109/tkde.2024.3450333"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "end-to-end deep learning",
+        "multi-view adaptive fusion"
+      ],
+      "scope_rationale": "Proposes MAFN, an end-to-end deep multi-view adaptive fusion network integrating spatial locations and gene expression for SRT clustering.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tkde.2024.3450333"
+    },
+    {
+      "title": "High-order Topology for Deep Single-Cell Multiview Fuzzy Clustering",
+      "title_sha256": "e125240f4f72f3d8456e632802ca16f6b18a63d29603fd4ad17f2e6b934f75ce",
+      "paper_urls": [
+        "https://doi.org/10.1109/tfuzz.2024.3399740"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep multi-view clustering",
+        "single-cell RNA-seq"
+      ],
+      "scope_rationale": "Proposes scMFC, a high-order random-walk deep single-cell multi-view fuzzy clustering network for scRNA-seq cell subtyping.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tfuzz.2024.3399740"
+    },
+    {
+      "title": "SLIDE-Net: A Sequential Modeling Approach With Adaptive Fuzzy C-Mean Empowered Data Balancing Policy for IDC Detection",
+      "title_sha256": "4d02f0e88c092b21891c18c1dedeb0804fc5293cd8fd2262da9e7b49a777296c",
+      "paper_urls": [
+        "https://doi.org/10.1109/tfuzz.2024.3373534"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "SequentialLSTM",
+        "EfficientNet",
+        "WSI IDC"
+      ],
+      "scope_rationale": "Proposes SLIDE-Net combining EfficientNet, SequentialLSTM patch modeling, and adaptive fuzzy C-means balancing for IDC WSI detection.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tfuzz.2024.3373534"
+    },
+    {
+      "title": "FMDNN: A Fuzzy-Guided Multigranular Deep Neural Network for Histopathological Image Classification",
+      "title_sha256": "93c861d1119d53922465a14a2e5081fa5341e4064cc5c992e0ac418d66c828f7",
+      "paper_urls": [
+        "https://doi.org/10.1109/tfuzz.2024.3410929"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep neural network",
+        "multi-granular fusion"
+      ],
+      "scope_rationale": "Proposes FMDNN integrating coarse-to-fine cellular morphological granularity with fuzzy representation in a deep network for histopathology classification.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tfuzz.2024.3410929"
+    },
+    {
+      "title": "Exploring Adversarial Attacks in Federated Learning for Medical Imaging",
+      "title_sha256": "d7092fa9a1fe68f2f33804a20857346a53563646055ae6d6a3433ab100268e5f",
+      "paper_urls": [
+        "https://doi.org/10.1109/tii.2024.3423457"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "federated learning",
+        "adversarial attacks"
+      ],
+      "scope_rationale": "Evaluates adversarial attack transferability across federated deep-learning models directly on computational pathology and MRI tumor datasets.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tii.2024.3423457"
+    },
+    {
+      "title": "Vision Transformers for Computational Histopathology",
+      "title_sha256": "fbf9e73fbca77e036bdebab13eeecb8945dee317dc2aa5b4a0ba1051e1ef8666",
+      "paper_urls": [
+        "https://doi.org/10.1109/rbme.2023.3297604"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "Vision Transformers",
+        "computational histopathology"
+      ],
+      "scope_rationale": "Comprehensive survey of Vision Transformer architectures for WSI classification, segmentation, and survival regression in computational histopathology.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/rbme.2023.3297604"
     }
   ]
 }

@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-22",
+  "scope": "IEEE Transactions on Image Processing backfill + full CAS 2025 Major Zone 1 & SCIE IEEE journal audit",
+  "baseline_commit": "2ec91f030906128bd02f622cf7a82ef1faaffb68",
+  "baseline_entries": 4537,
+  "new_entries": 59,
+  "migrated_preprints": 4,
+  "recovered_from_excluded_journal_identities": 5,
+  "total_entries": 4596,
+  "journal_policy_change": {
+    "previous_verified_journals": 101,
+    "updated_verified_journals": 111,
+    "added_journals": 10,
+    "updated_aliases": [
+      "IEEE TRANSACTIONS ON IMAGE PROCESSING (added exact alias 'IEEE Transactions on Image Processing' and current_index_page 11)"
+    ]
+  },
+  "ieee_transactions_audit": {
+    "total_cas2025_major_zone1_plus_scie_transactions": 30,
+    "total_cas2025_major_zone1_plus_scie_other_journals": 7,
+    "already_allowlisted_transactions": [
+      "IEEE TRANSACTIONS ON MEDICAL IMAGING",
+      "IEEE TRANSACTIONS ON PATTERN ANALYSIS AND MACHINE INTELLIGENCE",
+      "IEEE Transactions on Neural Networks and Learning Systems",
+      "IEEE TRANSACTIONS ON IMAGE PROCESSING"
+    ],
+    "newly_added_cas2025_major_zone1_scie_journals": [
+      {
+        "title": "IEEE Transactions on Circuits and Systems for Video Technology",
+        "issn": "1051-8215",
+        "eissn": "1558-2205",
+        "cas_row": 8555,
+        "scie_row": 3914,
+        "jcr2026_page": 20,
+        "added_papers": 11,
+        "recovered_papers": 1
+      },
+      {
+        "title": "IEEE Transactions on Multimedia",
+        "issn": "1520-9210",
+        "eissn": "1941-0077",
+        "cas_row": 8605,
+        "scie_row": 3963,
+        "jcr2026_page": 24,
+        "added_papers": 7
+      },
+      {
+        "title": "IEEE Transactions on Knowledge and Data Engineering",
+        "issn": "1041-4347",
+        "eissn": "1558-2191",
+        "cas_row": 8597,
+        "scie_row": 3957,
+        "jcr2026_page": 18,
+        "added_papers": 5
+      },
+      {
+        "title": "IEEE Transactions on Fuzzy Systems",
+        "issn": "1063-6706",
+        "eissn": "1941-0034",
+        "cas_row": 8582,
+        "scie_row": 3942,
+        "jcr2026_page": 23,
+        "added_papers": 6,
+        "recovered_papers": 1
+      },
+      {
+        "title": "IEEE Transactions on Cybernetics",
+        "issn": "2168-2267",
+        "eissn": "2168-2275",
+        "cas_row": 8570,
+        "scie_row": 3930,
+        "jcr2026_page": 18,
+        "added_papers": 1,
+        "recovered_papers": 1
+      },
+      {
+        "title": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+        "issn": "2168-2216",
+        "eissn": "2168-2232",
+        "cas_row": 8631,
+        "scie_row": 3988,
+        "jcr2026_page": 32,
+        "added_papers": 1,
+        "promoted_preprints": 1
+      },
+      {
+        "title": "IEEE Transactions on Evolutionary Computation",
+        "issn": "1089-778X",
+        "eissn": "1941-0026",
+        "cas_row": 8581,
+        "scie_row": 3941,
+        "jcr2026_page": 10,
+        "added_papers": 1,
+        "recovered_papers": 1
+      },
+      {
+        "title": "IEEE Transactions on Industrial Informatics",
+        "issn": "1551-3203",
+        "eissn": "1941-0050",
+        "cas_row": 8590,
+        "scie_row": 3950,
+        "jcr2026_page": 24,
+        "added_papers": 1
+      },
+      {
+        "title": "IEEE Transactions on Information Forensics and Security",
+        "issn": "1556-6013",
+        "eissn": "1556-6021",
+        "cas_row": 8592,
+        "scie_row": 3952,
+        "jcr2026_page": 30,
+        "added_papers": 0,
+        "note": "No pathology/spatial-omics papers found in OpenAlex 2023-2027 scan; biometrics/security papers excluded."
+      },
+      {
+        "title": "IEEE Reviews in Biomedical Engineering",
+        "issn": "1937-3333",
+        "eissn": "1941-1189",
+        "cas_row": 8530,
+        "scie_row": 3892,
+        "jcr2026_page": 10,
+        "added_papers": 3,
+        "recovered_papers": 1,
+        "promoted_preprints": 1
+      }
+    ],
+    "zone1_transactions_outside_domain_scope": [
+      "IEEE Transactions on Affective Computing",
+      "IEEE TRANSACTIONS ON ANTENNAS AND PROPAGATION",
+      "IEEE Transactions on Cognitive Communications and Networking",
+      "IEEE TRANSACTIONS ON GEOSCIENCE AND REMOTE SENSING",
+      "IEEE TRANSACTIONS ON INDUSTRIAL ELECTRONICS",
+      "IEEE Transactions on Intelligent Vehicles",
+      "IEEE TRANSACTIONS ON MICROWAVE THEORY AND TECHNIQUES",
+      "IEEE TRANSACTIONS ON MOBILE COMPUTING",
+      "IEEE TRANSACTIONS ON POWER ELECTRONICS",
+      "IEEE TRANSACTIONS ON POWER SYSTEMS",
+      "IEEE Transactions on Robotics",
+      "IEEE Transactions on Smart Grid",
+      "IEEE TRANSACTIONS ON SOFTWARE ENGINEERING",
+      "IEEE Transactions on Sustainable Energy",
+      "IEEE Transactions on Transportation Electrification",
+      "IEEE TRANSACTIONS ON WIRELESS COMMUNICATIONS",
+      "IEEE-ASME TRANSACTIONS ON MECHATRONICS"
+    ],
+    "notable_ineligible_ieee_journals_cas2025": [
+      {"title": "IEEE Journal of Biomedical and Health Informatics", "cas_row": 8484, "cas_major_zone": 2, "top": true, "scie": true},
+      {"title": "IEEE TRANSACTIONS ON BIOMEDICAL ENGINEERING", "cas_row": 8553, "cas_major_zone": 2, "top": false, "scie": true},
+      {"title": "IEEE TRANSACTIONS ON VISUALIZATION AND COMPUTER GRAPHICS", "cas_row": 8637, "cas_major_zone": 2, "top": true, "scie": true},
+      {"title": "IEEE TRANSACTIONS ON SIGNAL PROCESSING", "cas_row": 8626, "cas_major_zone": 2, "top": true, "scie": true},
+      {"title": "IEEE Transactions on Computational Imaging", "cas_row": 8563, "cas_major_zone": 2, "top": false, "scie": true},
+      {"title": "IEEE Transactions on Big Data", "cas_row": 8551, "cas_major_zone": 2, "top": false, "scie": true},
+      {"title": "IEEE Transactions on Biomedical Circuits and Systems", "cas_row": 8552, "cas_major_zone": 2, "top": false, "scie": true},
+      {"title": "IEEE Transactions on Radiation and Plasma Medical Sciences", "cas_row": 8620, "cas_major_zone": 2, "top": false, "scie": false},
+      {"title": "IEEE-ACM Transactions on Computational Biology and Bioinformatics", "cas_row": 8643, "cas_major_zone": 3, "top": false, "scie": false},
+      {"title": "IEEE TRANSACTIONS ON NANOBIOSCIENCE", "cas_row": 8606, "cas_major_zone": 3, "top": false, "scie": true},
+      {"title": "IEEE Transactions on Medical Robotics and Bionics", "cas_row": 8601, "cas_major_zone": 3, "top": false, "scie": false}
+    ]
+  },
+  "ieee_tip_backfill": {
+    "pubmed_2023_to_2027_unfiltered": 2470,
+    "openalex_2018_to_2027_added": 177,
+    "merged_records": 2647,
+    "item_level_full_abstract_reviewed": 63,
+    "existing_tip_entries_before": 6,
+    "duplicate_heading_fixed": "Merged 'Ieee Transactions On Image Processing : A Publication Of The Ieee Signal Processing Society' (10.1109/tip.2026.3700912) into 'IEEE Transactions on Image Processing'",
+    "promoted_preprints": 2,
+    "new_tip_additions_by_year": {
+      "2026": 7,
+      "2025": 4,
+      "2024": 2,
+      "2023": 1,
+      "2022": 2,
+      "2021": 1,
+      "2020": 4,
+      "2019": 1,
+      "2018": 1
+    },
+    "total_tip_entries_after": 31
+  },
+  "preprint_to_journal_promotions": [
+    {"from": "2025 arXiv:2507.05843", "to": "2026 IEEE Transactions on Image Processing", "doi": "10.1109/tip.2026.3679993"},
+    {"from": "2024 arXiv:2411.11262", "to": "2026 IEEE Transactions on Image Processing", "doi": "10.1109/tip.2026.3654402"},
+    {"from": "2025 arXiv:2501.15520", "to": "2026 IEEE Transactions on Systems, Man, and Cybernetics: Systems", "doi": "10.1109/tsmc.2026.3662748"},
+    {"from": "2025 arXiv:2505.10993", "to": "2026 IEEE Reviews in Biomedical Engineering", "doi": "10.1109/rbme.2025.3619086"}
+  ],
+  "follow_up_note": "IEEE TNNLS (already allowlisted, currently 6 entries) showed 59 OpenAlex 2023-2027 leads for a future dedicated backfill."
+}
