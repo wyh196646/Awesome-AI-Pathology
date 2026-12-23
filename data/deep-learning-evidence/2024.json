@@ -10524,6 +10524,38 @@
       "scope_rationale": "Comprehensive survey of Vision Transformer architectures for WSI classification, segmentation, and survival regression in computational histopathology.",
       "evidence_basis": "crossref_metadata_and_openalex_abstract",
       "source_url": "https://doi.org/10.1109/rbme.2023.3297604"
+    },
+    {
+      "title": "Domain Generalization with Small Data",
+      "title_sha256": "279fcce203652938b907841958c80c6a4ec277ce70c3bc47a498871508ee8dc3",
+      "paper_urls": [
+        "https://doi.org/10.1007/s11263-024-02028-4"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "probabilistic embeddings",
+        "domain generalization",
+        "contrastive semantic alignment"
+      ],
+      "scope_rationale": "Proposes a probabilistic embedding neural framework with probabilistic MMD and contrastive semantic alignment losses for small-sample domain generalization, validated on multi-center breast histopathology epithelium-stroma classification (NKI, VGH, IHC).",
+      "evidence_basis": "springer_article_page_and_abstract",
+      "source_url": "https://doi.org/10.1007/s11263-024-02028-4"
+    },
+    {
+      "title": "Learning to Generalize over Subpartitions for Heterogeneity-Aware Domain Adaptive Nuclei Segmentation",
+      "title_sha256": "28c1e033c46a5f2e4305d93eb7db95f55fc61acf4afed061177da5d50be05324",
+      "paper_urls": [
+        "https://doi.org/10.1007/s11263-024-02004-y"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "open compound domain adaptation",
+        "neural disentanglement",
+        "nuclei segmentation"
+      ],
+      "scope_rationale": "Proposes a two-stage open compound domain adaptation neural disentanglement framework with dual-branch nucleus shape preservation for cross-modality and cross-stain histopathology nuclei segmentation.",
+      "evidence_basis": "springer_article_page_and_abstract",
+      "source_url": "https://doi.org/10.1007/s11263-024-02004-y"
     }
   ]
 }

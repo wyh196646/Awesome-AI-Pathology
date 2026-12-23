@@ -14612,6 +14612,38 @@
       "scope_rationale": "Comprehensive review of deep learning across digital pathology and multi-modality breast cancer imaging over the past decade.",
       "evidence_basis": "crossref_metadata_and_openalex_abstract",
       "source_url": "https://doi.org/10.1109/rbme.2024.3357877"
+    },
+    {
+      "title": "FlowSDF: Flow Matching for Medical Image Segmentation Using Distance Transforms",
+      "title_sha256": "d966eee3a95cb1813bad69cd0e8e35d60bfe92d0e467f9d0b5b845f3023a6249",
+      "paper_urls": [
+        "https://doi.org/10.1007/s11263-025-02373-y"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "conditional flow matching",
+        "generative segmentation",
+        "signed distance function"
+      ],
+      "scope_rationale": "Proposes FlowSDF, an image-guided conditional flow matching framework over signed distance functions evaluated on public histopathology nuclei (MoNuSeg) and colorectal gland (GlaS) segmentation benchmarks.",
+      "evidence_basis": "springer_article_page_and_github_repo",
+      "source_url": "https://doi.org/10.1007/s11263-025-02373-y"
+    },
+    {
+      "title": "RepSNet: A Nucleus Instance Segmentation Model Based on Boundary Regression and Structural Re-Parameterization",
+      "title_sha256": "5aca5b4af666141803e084336ebcf73722de251c43c308f401f5c6b9fb9183d7",
+      "paper_urls": [
+        "https://doi.org/10.1007/s11263-024-02332-z"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "structural re-parameterization",
+        "encoder-decoder CNN",
+        "boundary regression"
+      ],
+      "scope_rationale": "Proposes RepSNet, a structurally re-parameterizable encoder-decoder neural network with pixel-wise boundary position regression and boundary voting for H&E histopathology nucleus instance segmentation and classification on the Lizard dataset.",
+      "evidence_basis": "springer_article_page_and_abstract",
+      "source_url": "https://doi.org/10.1007/s11263-024-02332-z"
     }
   ]
 }

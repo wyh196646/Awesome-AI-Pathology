@@ -10,7 +10,7 @@ Awesome AI Pathology papers, including top AI conferences and journals such as C
 ECCV, NeurIPS, ICML, ICLR, ACM MM, MICCAI, MIDL, Nature, Nature Medicine, Nature Methods,
 Nature Biomedical Engineering, npj Digital Medicine, The Lancet Digital Health, Medical
 Image Analysis, IEEE Transactions on Medical Imaging, IEEE Transactions on Image Processing (TIP),
-and IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI).
+IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), and International Journal of Computer Vision (IJCV).
 
 Scope focuses on deep-learning research in computational pathology, tissue/cell imaging,
 spatial transcriptomics/proteomics, single-cell methods and cancer multimodal omics.
@@ -24,9 +24,9 @@ See the [verified journal policy](config/journal-policy.json).
 
 ## Highlights
 
-- 📚 4,596 curated publication entries in computational pathology and tissue omics
+- 📚 4,605 curated publication entries in computational pathology and tissue omics
 - 🧠 Foundation models, WSI analysis, VLMs, agents, and spatial omics
-- 🏛️ Top conferences and journals: CVPR, ICCV, NeurIPS, ICML, ICLR, MICCAI, MIDL, Nature, Cell, Lancet, IEEE TPAMI, IEEE TMI, IEEE TIP, IEEE TCSVT, IEEE TMM, MedIA
+- 🏛️ Top conferences and journals: CVPR, ICCV, NeurIPS, ICML, ICLR, MICCAI, MIDL, Nature, Cell, Lancet, IEEE TPAMI, IEEE TMI, IEEE TIP, IEEE TCSVT, IEEE TMM, IJCV, MedIA
 - 📊 Year-by-year and venue-by-venue paper tracking
 - 🔎 DOI links, official proceedings, and reproducible search records
 - 🤝 Open for community contributions
@@ -141,7 +141,7 @@ Earlier years remain on this page.
 
 # 2026
 
-**2,222 publications** · [Browse the complete 2026 list](papers/2026.md)
+**2,226 publications** · [Browse the complete 2026 list](papers/2026.md)
 
 - [Nature](papers/2026.md#nature) (3)
 - [Nature Medicine](papers/2026.md#nature-medicine) (6)
@@ -235,12 +235,13 @@ Earlier years remain on this page.
 - [IEEE Transactions on Multimedia](papers/2026.md#ieee-transactions-on-multimedia) (7)
 - [IEEE Transactions on Knowledge and Data Engineering](papers/2026.md#ieee-transactions-on-knowledge-and-data-engineering) (4)
 - [IEEE Transactions on Fuzzy Systems](papers/2026.md#ieee-transactions-on-fuzzy-systems) (1)
+- [International Journal of Computer Vision](papers/2026.md#international-journal-of-computer-vision) (4)
 
 ---
 
 # 2025
 
-**1,046 publications** · [Browse the complete 2025 list](papers/2025.md)
+**1,048 publications** · [Browse the complete 2025 list](papers/2025.md)
 
 - [Nature](papers/2025.md#nature) (4)
 - [Nature Medicine](papers/2025.md#nature-medicine) (3)
@@ -329,12 +330,13 @@ Earlier years remain on this page.
 - [IEEE Transactions on Circuits and Systems for Video Technology](papers/2025.md#ieee-transactions-on-circuits-and-systems-for-video-technology) (3)
 - [IEEE Transactions on Fuzzy Systems](papers/2025.md#ieee-transactions-on-fuzzy-systems) (2)
 - [IEEE Reviews in Biomedical Engineering](papers/2025.md#ieee-reviews-in-biomedical-engineering) (2)
+- [International Journal of Computer Vision](papers/2025.md#international-journal-of-computer-vision) (2)
 
 ---
 
 # 2024
 
-**751 publications** · [Browse the complete 2024 list](papers/2024.md)
+**753 publications** · [Browse the complete 2024 list](papers/2024.md)
 
 - [Nature](papers/2024.md#nature) (3)
 - [Nature Medicine](papers/2024.md#nature-medicine) (10)
@@ -420,6 +422,7 @@ Earlier years remain on this page.
 - [IEEE Transactions on Fuzzy Systems](papers/2024.md#ieee-transactions-on-fuzzy-systems) (3)
 - [IEEE Transactions on Industrial Informatics](papers/2024.md#ieee-transactions-on-industrial-informatics) (1)
 - [IEEE Reviews in Biomedical Engineering](papers/2024.md#ieee-reviews-in-biomedical-engineering) (1)
+- [International Journal of Computer Vision](papers/2024.md#international-journal-of-computer-vision) (2)
 
 ---
 
@@ -697,6 +700,10 @@ Earlier years remain on this page.
 **ICIP 2021**
 
 - UniToPatho, A Labeled Histopathological Dataset for Colorectal Polyps Classification and Adenoma Dysplasia Grading [[paper](https://doi.org/10.1109/ICIP42928.2021.9506198)][[dataset](https://ieee-dataport.org/open-access/unitopatho)]
+
+**International Journal of Computer Vision**
+
+- A Comprehensive Analysis of Weakly-Supervised Semantic Segmentation in Different Image Domains [[paper](https://doi.org/10.1007/s11263-020-01373-4)][[code](https://github.com/lyndonchan/wsss-analysis)]
 
 ---
 
