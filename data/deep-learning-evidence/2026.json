@@ -30018,6 +30018,3064 @@
       "scope_rationale": "Proposes VSLP, a two-stage histopathology segmentation framework combining a pre-trained transformer with test-time augmentation and variational optimization using Wasserstein fidelity and a learned regularizer from global tissue label proportions.",
       "evidence_basis": "springer_article_page_and_abstract",
       "source_url": "https://doi.org/10.1007/s11263-026-02856-6"
+    },
+    {
+      "title": "STHELAR, a Multi-tissue Dataset Linking Spatial Transcriptomics and Histology for Cell Type Annotation",
+      "title_sha256": "d5fa528a8786dc7ae3f6d52519bc954f2e23733e5cd4e08a44d082dd7a490e8e",
+      "paper_urls": [
+        "https://www.nature.com/articles/s41597-026-06937-6"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "To address this issue, we introduce a pipeline to build STHELAR, a large-scale dataset that integrates spatial transcriptomics with Hematoxylin and Eosin (H&E) whole-slide images for cell type annotation.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://www.nature.com/articles/s41597-026-06937-6"
+    },
+    {
+      "title": "A High Magnifications Histopathology Image Dataset for Oral Squamous Cell Carcinoma Diagnosis and Prognosis",
+      "title_sha256": "63c5b2a3937a6b590011397640467d0ab45e163bf17d56b342cbf11a7632fa26",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41597-026-06736-z"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Oral Squamous Cell Carcinoma (OSCC) is a prevalent and aggressive malignancy where deep learning-based computer-aided diagnosis and prognosis can enhance clinical assessments.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41597-026-06736-z"
+    },
+    {
+      "title": "CLWD: a Chinese histopathology dataset for lung adenocarcinoma subtype classification",
+      "title_sha256": "23317612b46fc2d8717f9dc568471b6835e8365c6f463caa5b2a50fdda244537",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41597-026-06906-z"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "Herein, we present the CLWD dataset, a valuable resource for the lung cancer pathology community, comprising 408 whole-slide images (WSIs) from 210 patients specifically curated for the study of lung adenocarcinoma subtypes.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41597-026-06906-z"
+    },
+    {
+      "title": "Dental Odontogenic Lesion CBCT and Histopathology Integrated Dataset for Benchmarking Deep Learning Algorithms",
+      "title_sha256": "409def4ee64f2c74de4cd1cf3e3854484cafc5740cc7ef7a02c742cd56a128dd",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41597-026-07112-7"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "Deep Learning"
+      ],
+      "scope_rationale": "With the rise of artificial intelligence (AI) and deep learning, automated diagnostic solutions have shown great promise.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41597-026-07112-7"
+    },
+    {
+      "title": "HMI-LUSC: A Histological Hyperspectral Imaging Dataset for Lung Squamous Cell Carcinoma",
+      "title_sha256": "d2029d1963fee70b892446be1e27999bc891a4c3556b13e1b9a93f16abcd145b",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41597-026-06766-7"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "To address this gap, we present HMI-LUSC, the first open HMI dataset for lung squamous cell carcinoma (LUSC).",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41597-026-06766-7"
+    },
+    {
+      "title": "Large-Scale Histological Image Dataset with Metadata for Colorectal Cancer Microenvironment",
+      "title_sha256": "ea08031f5dcb2eb2cd46de2ea413c61382fee2dfe9a46ed828a22e53d2c20f10",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41597-026-06675-9"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Although deep learning (DL) has advanced substantially in medical imaging analysis, its application in CRC remains limited due to a shortage of comprehensively annotated datasets and large-scale, high-quality histological images.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41597-026-06675-9"
+    },
+    {
+      "title": "Malignant vs. Non-malignant Annotations on TCGA Breast Cancer Whole Slide Images for AI Analysis",
+      "title_sha256": "107ee64303b80213510cba54bc0bfd57a0fc11807134a316562582d0c11d0b13",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41597-026-07106-5"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Annotated data allows deep learning models to learn features and analyze histological structures.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41597-026-07106-5"
+    },
+    {
+      "title": "Matched MRI, Segmentations, and Histopathologic Images of Brain Metastases from Primary Lung Cancer",
+      "title_sha256": "08cf8e717dea5b784459bb86dd829a45b313fd50ea6a85fd2702c172bca8a417",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41597-025-06353-2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "Thus, there is a critical need for a large, heterogeneous, annotated, open-access brain metastasis dataset with matched radiologic and histopathologic imaging.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41597-025-06353-2"
+    },
+    {
+      "title": "The PAR dataset: Prostate biopsy whole slide images from an underrepresented Middle Eastern population",
+      "title_sha256": "20d36b851118342e3bff28ac7d00e78cc56c8e8d1da85d28bd0129298c769a1e",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41597-026-07798-9"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "This motivates the public release of our dataset to support the development and validation of pathology AI models across globally diverse populations.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41597-026-07798-9"
+    },
+    {
+      "title": "A Large-Scale Peripheral Blood Cell Dataset for Automated Hematological Analysis",
+      "title_sha256": "102f04a9ecf76f518979f02c2b34c344a2b4367b518e6c43a58be824d9baf441",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41597-026-06761-y"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning",
+        "DenseNet"
+      ],
+      "scope_rationale": "We present a comprehensive peripheral blood cell dataset comprising 31,489 high-resolution microscopic images across 13 distinct cell classes, representing the largest publicly available collection for automated blood cell analysis.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41597-026-06761-y"
+    },
+    {
+      "title": "A unified spatial transcriptome profiling of ten mouse organs",
+      "title_sha256": "f1c8406a50ff4f1bf6b5fc47ee035a8dbbf2b1045fbc00d92b81fe2fc4eb52fc",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41597-026-07752-9"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Spatial transcriptomics has enabled numerous deep learning models in this area, and training them requires large amounts of high-quality data, especially expression matrices paired with histological images.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41597-026-07752-9"
+    },
+    {
+      "title": "DiagR1: A Vision-Language Model Trained via Reinforcement Learning for Digestive Pathology Diagnosis",
+      "title_sha256": "a5e0518b5f7b27ba42aafd79be5520b234a42986f6f8960f0161cec2c1971c57",
+      "paper_urls": [
+        "https://ieeexplore.ieee.org/document/11419719/"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Vision-Language"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics deep-learning study (DiagR1: A Vision-Language Model Trained via Reinforcement Learning for Digestive Pathology Diagnosis) in computational pathology, cell imaging, or spatial/single-cell omics.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://ieeexplore.ieee.org/document/11419719/"
+    },
+    {
+      "title": "Leveraging Vision-Language Embeddings for Zero-Shot Learning in Histopathology Images",
+      "title_sha256": "a25026be751c1006473213925ec88cb8acd198e15a0d8a196b15fb5929fd8be2",
+      "paper_urls": [
+        "https://doi.org/10.1109/JBHI.2025.3584802"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Vision-Language",
+        "VLM"
+      ],
+      "scope_rationale": "Recent vision-language model (VLM) advancements have expanded ZSL capabilities, allowing task performance without task-specific fine-tuning.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/JBHI.2025.3584802"
+    },
+    {
+      "title": "A Digital Twin-Inspired Closed-Loop Latent Simulation Framework for Cross-Cohort Breast Cancer Subtype Classification under Modality-Disjoint Learning",
+      "title_sha256": "7580f7962f8943148555a9a0a8ea1858216cd1c3f071711210b156fc15e507e9",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3696086"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "GRU"
+      ],
+      "scope_rationale": "Breast cancer PAM50 subtype classification is hindered by the single-pass prediction paradigm of existing deep learning systems, which provide no mechanism for iterative representation refinement or uncertainty trajectory analysis.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3696086"
+    },
+    {
+      "title": "A tissue and cell-level annotated H&E and PD-L1 histopathology image dataset in non-small cell lung cancer",
+      "title_sha256": "73965cc51ecf31000673ec28d47dfcae636b9adf2fe21f5b43808ab96939fb87",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3685529"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "To fill this gap, we introduce the 'IGNITE data toolkit', a multi-stain, multi-centric, and multi-scanner dataset of annotated NSCLC digital pathology images.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3685529"
+    },
+    {
+      "title": "Evaluation of Self-Supervised Representation Learning for Mitosis Detection in Histopathological Images",
+      "title_sha256": "83e0b6be99e32d3a10a1ad27591e50fd39c660e28e933c708e2823b77c311fdc",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2025.3629587"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Self-Supervised",
+        "Representation Learning",
+        "deep learning"
+      ],
+      "scope_rationale": "To address this challenge, classical image processing techniques and deep learning-based algorithms have been employed.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2025.3629587"
+    },
+    {
+      "title": "Global Explainability of A Deep Abstaining Classifier for Cancer Pathology Reports",
+      "title_sha256": "2b5f1ac1bd75f2194d06fb466a1fd5667328050ec89b44653848b378ac00782f",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3703343",
+        "https://arxiv.org/abs/2504.01202"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "We present a global explainability method to characterize sources of errors in a real-world multitask deep abstaining classifier (DAC), in the context of cancer histology prediction.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3703343"
+    },
+    {
+      "title": "KAFSTExp: Kernel Adaptive Filtering With Nyström Approximation for Predicting Spatial Gene Expression From Histology Images",
+      "title_sha256": "c6c665a758ea7f4b9bf147bf4d75f7c959ed0fd0f2f81ba8dd4f19cc7156e207",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2025.3595101"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "foundation model",
+        "UNI"
+      ],
+      "scope_rationale": "Existing deep learning models often struggle to generalize on limited ST datasets due to their large and overparameterized architectures.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2025.3595101"
+    },
+    {
+      "title": "LadderMIL: Multiple-instance Learning with Coarse-to-Fine Self-Distillation",
+      "title_sha256": "fd0d36345ff58c0f18dd958109506a9b8f41f68518a205ad487eb303a0e711a0",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3725951"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Multiple Instance Learning",
+        "MIL"
+      ],
+      "scope_rationale": "Multiple Instance Learning (MIL) for whole slide image (WSI) analysis in computational pathology often neglects instance-level learning as supervision is typically provided only at the bag level, hindering the integrated consideration of instance and bag-level information during the analysis.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3725951"
+    },
+    {
+      "title": "MILA-MIL:Mamba-Inspired Linear Attention Multiple Instance Learning for Whole-Slide Image Survival Prediction",
+      "title_sha256": "8b9f5f75fe80b0c344817b6584c397870c0c5de46458b61f7c90ff9cb9643fec",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3692378"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "MIL",
+        "Mamba",
+        "Multiple Instance Learning"
+      ],
+      "scope_rationale": "While Multiple Instance Learning (MIL) has emerged as a predominant paradigm, existing methods often struggle to balance the capture of fine-grained morphological gradients with the efficient modeling of long-range prognostic dependencies in ultra-long sequences.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3692378"
+    },
+    {
+      "title": "MPT-MIL: Multimodal Aware Prompt Tuning for Prediction of Cancer Survival",
+      "title_sha256": "57171a51d0f12133b532caf42d81eaa912b9e61f5db5cab905b5b17f9d72552a",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2025.3640398"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "MIL",
+        "pre-trained",
+        "multiple instance learning"
+      ],
+      "scope_rationale": "However, current methods face several challenges, such as the suboptimal adaptation of pre-trained vision foundation models to specific tasks during feature extraction from whole slide images (WSIs), and the fact that many pathology-based models fail to integrate repetitive gene expression information during pre-traini",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2025.3640398"
+    },
+    {
+      "title": "Privacy-Preserving Data Augmentation for Digital Pathology Using Improved DCGAN",
+      "title_sha256": "ed5440161bb1f2c0bb39fe560698d076db8260ce9ee5398242da92df92f58342",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2025.3551720"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "Generative Adversarial",
+        "self-supervised"
+      ],
+      "scope_rationale": "However, the availability of WSI datasets is often limited by privacy regulations, which constrains the performance and generalizability of deep learning models.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2025.3551720"
+    },
+    {
+      "title": "RAPT: Retrieval-Augmented Visual Prompting with Text-Guidance for Pathological Image Classification",
+      "title_sha256": "e974c34da8ef8421abb042bb6cf08cb05ecdcda7eaa14a970de5176f76257f30",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3703057"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "Pre-trained",
+        "Vision-Language"
+      ],
+      "scope_rationale": "Pre-trained Vision-Language Models (VLMs) offer a natural pathway to connect visual evidence with textual concepts, but adapting them to the domain of cancer pathology remains challenging due to fine-grained and heterogeneous morphological patterns.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3703057"
+    },
+    {
+      "title": "Reliable Multimodal Cancer Survival Prediction With Confidence-Aware Risk Modeling",
+      "title_sha256": "3547304be2fd76469b5db8b33b08f7513c0ff957c4223d30b214fee47e0654e8",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2025.3613406"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Thus, we propose ReCaSP, a novel and reliable cancer survival prediction framework that effectively integrates histology and transcriptomics data via multimodal alignment and fusion, providing the auxiliary confidence levels for survival predictions through a confidence-aware risk modeling mechanism.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2025.3613406"
+    },
+    {
+      "title": "Semi-Supervised Domain Adaptation with Latent Diffusion for Pathology Image Classification",
+      "title_sha256": "790ace160b8a4b97b7a407a05ade8cda8ca7b3d18f67272c2f6e055e49cc8a42",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3727978"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Semi-Supervised",
+        "Domain Adaptation",
+        "Deep learning"
+      ],
+      "scope_rationale": "Deep learning models in computational pathology often fail to generalize across cohorts and institutions due to domain shift.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3727978"
+    },
+    {
+      "title": "Towards Accurate and Lightweight Peripheral Neuroblastic Tumor Diagnosis via Contrastive Multi-scale Pathological Image Analysis",
+      "title_sha256": "a50108f250ab1421946c6ccd130466bc46c1cef3449b05c3a883832cb56a2b0b",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3727578"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Swin",
+        "Transformer"
+      ],
+      "scope_rationale": "To address these challenges, we propose CoPath, a framework consisting of CoHisNet and PathVote.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3727578"
+    },
+    {
+      "title": "A Dual-branch Network with Cross-scale Feature Interaction and Alignment for Weakly Supervised Whole Slide Image Analysis",
+      "title_sha256": "5b2f205ebd07f8a695329ae77acb1b933035d66519f3aaa3f1c66af899ed2a4d",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3702553"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Weakly Supervised",
+        "multiple instance learning",
+        "MIL"
+      ],
+      "scope_rationale": "Recently, weakly supervised multiple instance learning (MIL) has become a widely adopted approach for WSI processing, as it enables effective learning from slide-level labels without the need for exhaustive pixel-level annotations.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3702553"
+    },
+    {
+      "title": "Dirichlet Process-Guided Dynamic Filtering for Mitosis Detection with Single Point Supervision",
+      "title_sha256": "2bc2d88921c5d172ed273092ed273d39f5741b48c20604a1285a8b6a1134c977",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3727613"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Multiple Instance Learning",
+        "Domain Adaptation"
+      ],
+      "scope_rationale": "We propose DDFMitos-Net, a point-supervised teacher-student framework for distribution-aware proposal filtering.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3727613"
+    },
+    {
+      "title": "Image-Enhanced Multi-Modal Contrastive Transformer for Subcellular Spatial Transcriptomics",
+      "title_sha256": "c0530afc0e38fb625a4a8ede78607513a14214ea88e2bd060312448ab4b789ff",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2025.3630325"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Transformer",
+        "contrastive learning"
+      ],
+      "scope_rationale": "In this study, we present SIMMT, an image-enhanced multi-modal contrastive transformer framework for identifying spatial domains and enhancing subcellular data.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2025.3630325"
+    },
+    {
+      "title": "Knowledge-Driven Multiple Instance Learning With Hierarchical Cluster-Incorporated Aware Filtering for Larynx Pathological Grading",
+      "title_sha256": "3aff916c2b95a01b18185513c0a60ba9f95953116d92ca7403c10b07c12c2dfa",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2025.3609838"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Multiple Instance Learning",
+        "MIL"
+      ],
+      "scope_rationale": "However, existing multiple instance learning (MIL) methods tend to overrepresent weakly relevant non-tumor regions and irrelevant background, leading to poor grading performance and interpretability.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2025.3609838"
+    },
+    {
+      "title": "Leveraging Dual-Teacher Collaboration and Discriminative Language Guidance for Robust Blood Cell Detection",
+      "title_sha256": "8ff6c2de55a65ce3fa7dfe6c08c3d2bd1855014461969ec04dce33e5c1955703",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3735020"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "YOLO"
+      ],
+      "scope_rationale": "To overcome these issues, we first propose a dual-teacher collaboration framework that employs a hierarchical fusion-filtering strategy to integrate the strengths of both the local teacher and the external teacher, effectively counteracting missed detections from sparse data.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3735020"
+    },
+    {
+      "title": "PGST: A Prototype-Guided Parameter-Efficient Network for Spatial Transcriptomics Prediction",
+      "title_sha256": "c2b1ac5600024a145359fec0f7b0ed112996e2beb3ddce8a50e945e0134389c8",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3666148"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "contrastive learning",
+        "graph neural"
+      ],
+      "scope_rationale": "Current methods tend to use lower-cost deep learning approaches for gene expression prediction, yet face severe challenges.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3666148"
+    },
+    {
+      "title": "Cluster-Guided Contrastive Learning With Masked Autoencoder for Spatial Domain Identification Based on Spatial Transcriptomics",
+      "title_sha256": "5d876d59dc66b975a456b59e74921e7c13bc6c08a883eff22c6681ae08d9107f",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2025.3586483"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Contrastive Learning",
+        "Autoencoder",
+        "self-supervised"
+      ],
+      "scope_rationale": "To alleviate this issue, we propose STMCCL, a novel self-supervised learning framework that jointly trains a masked autoencoder and cluster-guided contrastive learning.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2025.3586483"
+    },
+    {
+      "title": "Enhancing Deep Learning Inference of Gene Regulatory Networks via Construction of Image Representation of Cell-Cell Interactions From scRNA-Seq Data",
+      "title_sha256": "848e564dcba9af0196922c4b694dfc0f561b058c70dac25c35f7b18b0aa769ef",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2025.3617167"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Deep Learning",
+        "convolutional neural",
+        "CNN"
+      ],
+      "scope_rationale": "Here we propose a highly accurate and computationally efficient strategy for scRNA-seq-based GRN inference.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2025.3617167"
+    },
+    {
+      "title": "Graph Contrastive Learning for Inferring Spatial Cell Composition from Integrated Single-cell RNA Sequencing and Spatial Transcriptomics",
+      "title_sha256": "ce8214ef7d8dd31cf79bf6551e9874c2773799af2ca8eb6c23920059fe832289",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3701789"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Contrastive Learning"
+      ],
+      "scope_rationale": "We propose Graph Contrastive learning for Inferring spatial cell composition from integrated single-cell RNA sequencing (scRNA-seq) and Spatial transcriptomics (GCIRS).",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3701789"
+    },
+    {
+      "title": "GraphSTAR: Proximal Operator-Based Graph Neural Network Enhanced by Dynamic Graph Aggregation for Spatial Transcriptomics",
+      "title_sha256": "3044405b8565d41875fc9f536a040c4d5286d863f546f82fc66d6b75450b7bc3",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2025.3644379"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Graph Neural"
+      ],
+      "scope_rationale": "Subsequently, a reassembled graph neural network is established by incorporating the graph aggregation into the feed-forward propagation using proximal operators, progressively refining spatial-informed latent representation to decipher spatial expression patterns of genes.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2025.3644379"
+    },
+    {
+      "title": "MambaCell: A Self-Supervised Mamba Framework for Multi-Task Cell Representation Learning",
+      "title_sha256": "ce2d84ca5364d79773d6fcfb6ab7cc7790b88b897ff1f097c13756a94db296e6",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3697580"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Self-Supervised",
+        "Mamba",
+        "Representation Learning"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics deep-learning study (MambaCell: A Self-Supervised Mamba Framework for Multi-Task Cell Representation Learning) in computational pathology, cell imaging, or spatial/single-cell omics.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3697580"
+    },
+    {
+      "title": "Multiview Transformer-Based Hierarchical Fusion Model for Cell Type Identification",
+      "title_sha256": "453576af07cb43960a2d0c3f4763b6ae62e4818240bd50ebc6bdb10b229bd695",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3733404"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Transformer"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics deep-learning study (Multiview Transformer-Based Hierarchical Fusion Model for Cell Type Identification) in computational pathology, cell imaging, or spatial/single-cell omics.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3733404"
+    },
+    {
+      "title": "scProca: A Cross-Attention-Enhanced Deep Generative Model for Single-Cell Transcriptomics and Proteomics Integration and Imputation",
+      "title_sha256": "838703e8ef7e896be738714bf2f8fea4c8c63535f7af4f4a57c50b6fe0c8b185",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2025.3615771"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Deep Generative"
+      ],
+      "scope_rationale": "We introduce scProca, a deep generative model that incorporates inter-cellular relationships via cross-attention mechanisms to handle heterogeneous inputs, whether from RNA-seq or co-profiling datasets.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2025.3615771"
+    },
+    {
+      "title": "Sparser2Sparse: Single-shot Sparser-to-Sparse Learning for Spatial Transcriptomics Imputation with Natural Image Co-learning",
+      "title_sha256": "72289d218da4a415020f7ec214c39094c15297ac2d3f8e50462308895c8ac495",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3679252"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "self-supervised"
+      ],
+      "scope_rationale": "We present Single-shot Sparser-to-Sparse (S2S-ST), a novel framework for accurate ST imputation that requires only a single and low-cost sparsely sampled ST dataset alongside widely available natural images for co-training.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3679252"
+    },
+    {
+      "title": "Structure-Aware Consensus Representation Learning With Dual-Channel Attention for Multi-Omics Cancer Subtype Clustering",
+      "title_sha256": "844693567ce0171c3f8bcedbbb5d1a613d674d14dfe5a0fb466390a9e1196f56",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2025.3649227"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Representation Learning"
+      ],
+      "scope_rationale": "Second, representation learning and clustering are often decoupled, preventing joint optimization of feature representations and the clustering affinity matrix, ultimately leading to suboptimal performance.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2025.3649227"
+    },
+    {
+      "title": "TransGRN: A Transfer Learning-Based Framework for Inferring Gene Regulatory Networks Across Cell Lines",
+      "title_sha256": "e292ae9e95385edc1365948293c797ebee0edba4125a7b8eb7407d5ab2b24b22",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2025.3628564"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics deep-learning study (TransGRN: A Transfer Learning-Based Framework for Inferring Gene Regulatory Networks Across Cell Lines) in computational pathology, cell imaging, or spatial/single-cell omics.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2025.3628564"
+    },
+    {
+      "title": "Federated deep multiple instance learning for histopathological whole-slide image classification",
+      "title_sha256": "2c5624723744e12237a5931b03cc8ed8c1d9be16ef3a7a12a8b1e6a4ccc56dd0",
+      "paper_urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S1746809425015708"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiple instance learning"
+      ],
+      "scope_rationale": "Verified Biomedical Signal Processing and Control deep-learning study (Federated deep multiple instance learning for histopathological whole-slide image classification) in computational pathology, cell imaging, or spatial/single-cell omics.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S1746809425015708"
+    },
+    {
+      "title": "Transforming subcellular spatial transcriptomics: deep learning models for cell segmentation",
+      "title_sha256": "ae484d8afeff34743a289a702725327b61fcf09957dbdb60730cefff6ef89cb3",
+      "paper_urls": [
+        "https://doi.org/10.1093/nar/gkag782"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "convolutional neural",
+        "transformer"
+      ],
+      "scope_rationale": "Recent advances in deep learning models have been instrumental in developing tools to enable more accurate transcript-to-cell maapping across a wider range of tissues and resolutions.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/nar/gkag782"
+    },
+    {
+      "title": "SCALE: unsupervised multiscale domain identification in spatial omics data",
+      "title_sha256": "245126a2e1a3430d47d4f325a670aa8a3c3f06e673ec05f74912d75446b80c0c",
+      "paper_urls": [
+        "https://doi.org/10.1093/nar/gkaf1456"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "representation learning"
+      ],
+      "scope_rationale": "In this work, we present SCALE, an unsupervised algorithm for multiscale domain identification in spatial transcriptomics data.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/nar/gkaf1456"
+    },
+    {
+      "title": "scDifformer: diffusion-based post-training for virtual cell modeling across large-scale single-cell data",
+      "title_sha256": "2a9bf2412e96af0d24fadcfea7b33b45057b4bb35e55cc7c885c1acd37db7240",
+      "paper_urls": [
+        "https://doi.org/10.1093/nar/gkag706"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "transformer",
+        "graph neural"
+      ],
+      "scope_rationale": "To address this gap, we present scDifformer, a context-aware transformer model augmented with a denoising diffusion module and a dedicated post-training phase.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/nar/gkag706"
+    },
+    {
+      "title": "A comprehensive survey of computer vision methods for spatial transcriptomics",
+      "title_sha256": "4bfe33f46c43270da8265eea46c91256307fa432b84fe7b5ee10dbd489d9afe6",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag255"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "In this paper, we present the first systematic survey of computer vision AI models for ST analytics, categorizing approaches across architectures, learning paradigms, tasks, and datasets, and tracing their technological evolution.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag255"
+    },
+    {
+      "title": "BiChemoCLAM: a weakly supervised multimodal framework for chemotherapy response prediction",
+      "title_sha256": "9232306ad12fbcb6bdde03476e0223c31ebba980fc476eec82d75c4a2b505bb5",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbaf728"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "weakly supervised",
+        "deep learning",
+        "multiple instance learning"
+      ],
+      "scope_rationale": "While whole slide image provides high-resolution insights into tumour environments, existing weakly supervised learning frameworks struggle to effectively integrate molecular data, such as gene expression, limiting their predictive power in complex chemotherapy response and small-sample scenarios.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbaf728"
+    },
+    {
+      "title": "DeSpaST: deconvoluting spatial transcriptomics signals to cell-level resolution using histology images",
+      "title_sha256": "2b34002b777d60a340035a3b9f87b1d0b98170ecd0224ed5df4d4dcbfbb1fc13",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag415"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph convolutional",
+        "message passing"
+      ],
+      "scope_rationale": "Here, we present DeSpaST (Deconvoluting Spatial Transcriptomics Signals to Cell-Level Resolution Using Histology Images), a dynamic edge-conditioned graph convolutional network that deconvolves spot-level ST data into cell-level gene expression profiles using only paired histology images.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag415"
+    },
+    {
+      "title": "Estimating tumour immune infiltration: methodological convergence across histology and spatial technologies",
+      "title_sha256": "cbec812042f79428ea4ec04aa26675d3158e532f1f4ced9f03e3fcfc8645275a",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag176"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "Estimating tumour immune infiltration is critical for understanding cancer biology and predicting patient response to surgery and immunotherapy.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag176"
+    },
+    {
+      "title": "Histopathology-centered computational evolution of spatial omics: integration, mapping, and foundation models",
+      "title_sha256": "49c7f7e449e4b6d1c59f493d39af2dff291888220fcfe6713f8501c29c02357e",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag387"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "Spatial omics (SO) enables spatially resolved molecular profiling, while hematoxylin and eosin (H&E) imaging remains the gold standard for morphological assessment in clinical pathology.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag387"
+    },
+    {
+      "title": "Identifying batch-integrated domains from spatial transcriptomics via graph autoencoder with contrastive learning based on cross-modality and data augmentation",
+      "title_sha256": "8ea9e3f478b236dc5d56bb941f0acd187d29dcce014f34027d4aa752bd1864ff",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag248"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "autoencoder",
+        "contrastive learning",
+        "self-supervised"
+      ],
+      "scope_rationale": "To overcome these challenges, we propose GCAST, a graph contrastive autoencoder framework for spatial transcriptomics that seamlessly integrates multimodal SRT data.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag248"
+    },
+    {
+      "title": "S2potAE: multimodal spatial spot autoencoder integrating image and transcriptomic features for deconvolution",
+      "title_sha256": "6395b955b5f3e2e92d501bac677021c2ed04cea270609a886683f1a205957c9f",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag020"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "autoencoder"
+      ],
+      "scope_rationale": "To address these challenges, we introduce S$^{2}$potAE, a novel spatial spot autoencoder framework that integrates gene expression data, spatial coordinates, and morphological features from histology images for precise spot-level deconvolution.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag020"
+    },
+    {
+      "title": "SHEST: single-cell-level artificial intelligence from haematoxylin and eosin morphology for cell-type prediction and spatial transcriptomics reconstruction",
+      "title_sha256": "f17f42637f82ba501a203dae5ebc1a521a86007dc5315ecc5a117c40bd66064f",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag037"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "We present SHEST, a multi-task profiling framework that leverages haematoxylin and eosin morphology to predict cellular composition and reconstruct spatial gene expression at single-cell resolution.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag037"
+    },
+    {
+      "title": "ST-ConMa: a multimodal foundation framework for spatial transcriptomics via image-gene contrastive and matching learning",
+      "title_sha256": "8f85ef5b6c2c0bd00a75c6f932159b0bb1a7e07e01170146a0403e10ef5d33a1",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag535"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "foundation model",
+        "pretrained"
+      ],
+      "scope_rationale": "Although numerous deep learning models have been developed for ST, most existing approaches are task-specific, and multimodal foundation models with broad knowledge of ST remain scarce.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag535"
+    },
+    {
+      "title": "ST2HE: enhancing spatial transcriptomics interpretability via virtual staining for histological annotation",
+      "title_sha256": "77ce6cd1ab9cdc0fbf8170dcf6d59629f5f7b98a54334d8d158487689c878237",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag326"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "diffusion model"
+      ],
+      "scope_rationale": "We present ST2HE, a cross-platform generative framework that synthesizes virtual hematoxylin and eosin images directly from HR-ST data.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag326"
+    },
+    {
+      "title": "Systematic evaluation of computational methods for cell segmentation",
+      "title_sha256": "63c7b43cdf9429d1a9e0e8cba551059cc855fce2c04da354f56e51184df28297",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag066"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Current surveys primarily categorize methods by their technical evolution stages, which may not fully capture the paradigm shift brought by deep learning.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag066"
+    },
+    {
+      "title": "3D reconstruction of spatial transcriptomics with spatial pattern enhanced graph convolutional neural network",
+      "title_sha256": "3d19121cbb2a3ff9e4567abc56586d20aa563922b8e3be61530b1f6b8d8b348b",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag060"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph convolutional",
+        "neural network",
+        "deep learning"
+      ],
+      "scope_rationale": "However, the existing statistical and deep learning algorithms used for analyzing SRT data rely solely on two-dimensional (2D) spatial coordinates, which limits their ability to accurately identify spatial domains, spatially variable genes (SVGs), cell-to-cell communications, and developmental trajectories in a three-d",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag060"
+    },
+    {
+      "title": "An unsupervised method for spatial transcriptomics analysis based on adversarial autoencoder",
+      "title_sha256": "2a1ec19c5cbab636a86214ebd92dd8b60d8378940dcea21a0c97ecae6f3b8d37",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag070"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "autoencoder",
+        "graph convolutional",
+        "GCN"
+      ],
+      "scope_rationale": "Here, we present DACN, a unified framework that integrates an improved adversarial autoencoder (AAE) with a graph convolutional network (GCN) to robustly analyze ST data across varying resolutions and throughputs.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag070"
+    },
+    {
+      "title": "Annotation-free phenotype prediction using knowledge-augmented clustering from single-cell RNA sequencing data",
+      "title_sha256": "9d78e9d574a86f1b7eeab99cba7cdb50144312778fe6dfdc20556c3158526a64",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag395"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "pretrained",
+        "foundation model",
+        "multiple instance learning"
+      ],
+      "scope_rationale": "This dependence makes their predictive performance highly sensitive to subjective annotation quality, labeling inconsistencies, and dataset-specific biases, ultimately hindering their generalizability across diverse patient cohorts.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag395"
+    },
+    {
+      "title": "Benchmarking computational methods for multi-omics biomarker discovery in cancer",
+      "title_sha256": "27a69576cda1667840b78cfe0c1f9bf071f002d290a5092eec834b5227f9a1e0",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag200"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Here, we systematically benchmark 20 representative statistical, machine learning and deep learning methods using curated gold-standard prognostic and therapeutic biomarkers across five real-world datasets.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag200"
+    },
+    {
+      "title": "Biased multi-view contrastive learning with attentive masking for spatial transcriptomic analysis",
+      "title_sha256": "55e08e1cbe1d11d019ccf0e15c6d70104c0e67bc020581abbf6760c7a9ac3f4d",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag215"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "contrastive learning",
+        "autoencoder"
+      ],
+      "scope_rationale": "To address this limitation, we propose stCAMBL, a biased multi-view contrastive framework that integrates spatial graph structure modeling with attentive feature masking and partial contrastive regularization.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag215"
+    },
+    {
+      "title": "BOMIFA: biologically informed multi-omics integration with graph contrastive learning for cancer prognosis in women",
+      "title_sha256": "8831308de9d8bdd49cd77ffbfc64598be10f806ae10819cd4d8eab1fc0815095",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag500"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "contrastive learning",
+        "representation learning",
+        "attention mechanism"
+      ],
+      "scope_rationale": "To address these limitations, we propose BOMIFA (Biologically informed Omics representation and Multi-omics Integration Framework), a deep graph-based framework for survival prediction and biomarker discovery in female patients using DNA methylation, mRNA, and miRNA expression data.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag500"
+    },
+    {
+      "title": "Cross-modality representation and multi-sample integration of spatially resolved omics data",
+      "title_sha256": "c3952644e2614e79091a44752378c5c69941b9d89ebf886b2f7c277e93bf3d91",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag214"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "contrastive learning",
+        "graph attention"
+      ],
+      "scope_rationale": "In this study, we propose PRESENT, a contrastive learning-based integrative framework for cross-modality representation of spatial multi-omics data.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag214"
+    },
+    {
+      "title": "CTMAP: an adversarial cross-modal learning framework for accurate and robust cell-type annotation in single-cell resolution spatial transcriptomics",
+      "title_sha256": "8c388b57ee0d7a250d646a647e6275fd996e3c9ff77ccb0f35e7e3447f938c97",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag391"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Here, we propose CTMAP, a deep learning-based cross-modal integration framework for robust cell-type annotation of scST cells.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag391"
+    },
+    {
+      "title": "Decoding cell-cell communication in spatial transcriptomics: mechanistic insights, modeling constraints, and analytical caveats",
+      "title_sha256": "5d85b190807f4834163d44c0de4aedbc4c37a52b634d82224ce964fee560471f",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag477"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "In this review, we examine recent methodological developments in CCC inference from ST data, focusing on how statistical, optimal transport, and deep learning frameworks incorporate spatial information to model ligand-receptor (LR) interactions and downstream signaling.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag477"
+    },
+    {
+      "title": "DiSCO: deconvoluting spatial transcriptomics via combinatorial optimization with a foundational diffusion model",
+      "title_sha256": "9ef20ff75cb48370e65280005450207f94882724edda536e84a90fd32ef54a6e",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag207"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "diffusion model",
+        "Pretrained"
+      ],
+      "scope_rationale": "To address this problem, we design a foundational diffusion model to deconvoluting spatial transcriptomics based on combinatorial optimization, termed DiSCO.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag207"
+    },
+    {
+      "title": "DuaST: an integrated deep learning framework for spatial transcriptomics with cross-branch interaction",
+      "title_sha256": "53047c7a0193c6004a045d064c42ab2d3c6ac1f185cffe9402cd026fcb47d545",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag174"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "contrastive learning",
+        "attention-based"
+      ],
+      "scope_rationale": "In this study, we propose DuaST, an integrated dual-branch learning framework for ST.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag174"
+    },
+    {
+      "title": "Empowering multifaceted analysis of spatial transcriptomics data with RGAST",
+      "title_sha256": "cfb5335500f67d3d06e695f0396f65c4e89cafcdb12fcdcec36d86a3d329b054",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag298"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Graph Attention"
+      ],
+      "scope_rationale": "We present RGAST (Relational Graph Attention network for ST analysis), a framework that builds upon and extends our earlier HERGAST model (specifically designed for large-scale ST data analysis) for diverse downstream analysis.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag298"
+    },
+    {
+      "title": "GAMMI: graph-guided contrastive and adversarial integration of single-cell and spatial multi-omics data",
+      "title_sha256": "3cd1fc572290d15a0e568a7fce103423c662ffb3dd782278f2e15e48b6897d32",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag218"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "domain adaptation"
+      ],
+      "scope_rationale": "Here we present GAMMI (Graph-guided Adversarial Mosaic Multi-omics Integration), a unified graph learning framework for mosaic integration of heterogeneous single-cell and spatial multi-omics data.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag218"
+    },
+    {
+      "title": "Gene-Chronos: parameter-efficient developmental time inference using a pretrained single-cell foundation model",
+      "title_sha256": "637582c31d38d51807452e52c4d700376b4b144f71ecb6e2c2a816b2262a3df0",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag469"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "pretrained",
+        "foundation model",
+        "representation learning"
+      ],
+      "scope_rationale": "Existing temporal inference methods often show limited robustness across heterogeneous datasets, and recent single-cell foundation models, although powerful for representation learning, are not designed to capture continuous temporal relationships.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag469"
+    },
+    {
+      "title": "Graph-based contrastive learning enables unified integration and niche transfer across single-cell and spatial multi-omics",
+      "title_sha256": "d7142b1ad42496a897265397f34e1bdde59b72159d99c8318c6429182f661953",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag432"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "contrastive learning",
+        "deep-learning"
+      ],
+      "scope_rationale": "The rapid growth of single-cell and spatial omics has outpaced computational methods capable of unifying these data into a cohesive framework for tissue atlas construction and cross-sample analysis.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag432"
+    },
+    {
+      "title": "MLN2SVG: domain-aware spatially variable gene detection using contrastive variational autoencoder and multi-level neighbor search",
+      "title_sha256": "433e435e6ad87475eb4d7c54069680abe91bd68a9c090a2a18dcc6ec1d904a06",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag210"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "variational autoencoder"
+      ],
+      "scope_rationale": "To address these limitations, we propose MLN2SVG, a domain-aware framework that integrates contrastive variational autoencoding with a multi-level neighbor (MLN) search algorithm to jointly learn tissue domains and SVGs.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag210"
+    },
+    {
+      "title": "ModelistsGCN: a multimodal graph convolutional network framework for single-cell spatial transcriptomic cell typing",
+      "title_sha256": "0b8dcc8506df7cb0457fc6129290b6386be666b2d0e86aad8cd90cbc287c581a",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag340"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph convolutional",
+        "semi-supervised"
+      ],
+      "scope_rationale": "Here, we introduce ModelistsGCN, a semi-supervised multimodal graph convolutional framework that integrates gene expression, spatial proximity, and quantitative cellular morphology for spatial single-cell cell typing.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag340"
+    },
+    {
+      "title": "Navigating cell maps by deep learning integration of single-cell and spatially resolved transcriptomics",
+      "title_sha256": "6a33b3f012494f583cac1b33ae42d026859ea3b42ecaf3f7628fb16cde72e1dc",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag404"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "graph attention",
+        "autoencoder"
+      ],
+      "scope_rationale": "To obtain a more comprehensive view of heterogeneous spatial domains and cellular gene expression, we present Cell2Map, an unsupervised deep learning method that integrates scRNA-seq and SRT data from the same tissue region.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag404"
+    },
+    {
+      "title": "Optimal transport for label transfer in single-cell multi-omics integration",
+      "title_sha256": "e6342973e9e32c5602b47c0e4eb55abffce4730c11a4b8f0609cb31b8481a787",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag334"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "semi-supervised"
+      ],
+      "scope_rationale": "Here, we present single-cell Optimal Transport-based Label Transfer (scOT-LT), a semi-supervised label-transfer framework that aligns single-cell RNA sequencing (scRNA-seq) and scATAC-seq data using label-aware unbalanced optimal transport, which tolerates compositional mismatch while favoring label-consistent correspo",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag334"
+    },
+    {
+      "title": "PVAED: prior-guided variational autoencoders with diffusion denoising for interpretable single-cell representation learning",
+      "title_sha256": "896697c600cb4c23ab59eaa65afcb5fb7e3acba8c6ba01d67414552fedb2ee9a",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag259"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "representation learning",
+        "variational autoencoder",
+        "VAE"
+      ],
+      "scope_rationale": "To address this limitation, we present PVAED, a dimensionality reduction framework that integrates biological prior knowledge into a variational autoencoder (VAE) and further refines its latent embeddings with a diffusion-based denoising module.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag259"
+    },
+    {
+      "title": "scDeepAPA: a deep learning framework for single-cell alternative polyadenylation identification",
+      "title_sha256": "4f756270443bb6c6440d0a7890e8d54f1a05f4abfe7ac093cc0da29187c23a80",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag339"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "Mamba",
+        "LSTM"
+      ],
+      "scope_rationale": "Here, we present scDeepAPA, a deep learning framework specifically optimized for scRNA-seq data to enable accurate polyadenylation site (PAS) detection, isoform quantification, and functional interpretation of APA events at single-cell resolution.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag339"
+    },
+    {
+      "title": "scGACL: a generative adversarial network with multi-scale contrastive learning for accurate single-cell RNA sequencing imputation",
+      "title_sha256": "498f550503157cb4023c24418db83ca8efefb0ae40969e4267703a8e42d2ebfb",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag018"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "generative adversarial",
+        "contrastive learning",
+        "GAN"
+      ],
+      "scope_rationale": "To overcome this limitation, we propose scGACL, a generative adversarial network (GAN) integrated with multi-scale contrastive learning.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag018"
+    },
+    {
+      "title": "scGenoByte: a GenoByte embedding transformer with biological priors for cell type annotation",
+      "title_sha256": "36ba92985b22090a838201753f98aef0813e4862a63e3b781d7d2f867aeb8c37",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag369"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "transformer"
+      ],
+      "scope_rationale": "Verified Briefings in Bioinformatics deep-learning study (scGenoByte: a GenoByte embedding transformer with biological priors for cell type annotation) in computational pathology, cell imaging, or spatial/single-cell omics.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag369"
+    },
+    {
+      "title": "scGPD: single-cell informed gene panel design for targeted spatial transcriptomics",
+      "title_sha256": "29635895059e0a642d4e5dea56dd9815ca1695e9f07ecd56afaf9ab18e779c30",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag160"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "To address the limitations of the existing methods, we introduce single-cell informed Gene Panel Design (scGPD), a deep learning-based framework for gene panel design that leverages single-cell RNA-seq data to identify compact, nonredundant sets of genes for spatial profiling.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag160"
+    },
+    {
+      "title": "scHashFormer: a hash-driven graph transformer for scalable scRNA-seq clustering",
+      "title_sha256": "7e57551193d35af851857a48211101e3a10e1b466526376fed5c541e37dfce5d",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag402"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "transformer"
+      ],
+      "scope_rationale": "Verified Briefings in Bioinformatics deep-learning study (scHashFormer: a hash-driven graph transformer for scalable scRNA-seq clustering) in computational pathology, cell imaging, or spatial/single-cell omics.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag402"
+    },
+    {
+      "title": "Semi-supervised disentangled representation learning for single-cell RNA sequencing data",
+      "title_sha256": "cac54e49212b6f1853bd33687b6657623387722ef3de6a0b1dd444856910553e",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag222"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Semi-supervised",
+        "representation learning"
+      ],
+      "scope_rationale": "To address these challenges, we propose SCDRL (Semi-Supervised Disentangled Representation Learning for Single-Cell RNA Sequencing Data), a method that uses gene expression profiles together with a small proportion of labeled samples to learn disentangled representations that separate batch effects, cell types, and oth",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag222"
+    },
+    {
+      "title": "SpaHDSRL: hierarchical dual-graph self-supervised representation learning for integrating spatially resolved multi-omics data",
+      "title_sha256": "f86248880e85e84f6736b0513b98b3a2d116df91dacc7df71668323c792d3951",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag517"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "self-supervised",
+        "representation learning"
+      ],
+      "scope_rationale": "Here, we propose SpaHDSRL, a hierarchical dual-graph self-supervised representation learning framework for spatial multi-omics integration.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag517"
+    },
+    {
+      "title": "Spatial information matters: are traditional imputation methods effective for spatial transcriptomics data?",
+      "title_sha256": "a6c4bd1eacc4c82407f30651a4c5da6ad4d0bccb6ba4b6b12b12b8f2441d7622",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag027"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep-learning"
+      ],
+      "scope_rationale": "In this study, we evaluate seven SOTA imputation methods across five emerging SRT platforms encompassing 23 datasets.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag027"
+    },
+    {
+      "title": "Spatial multi-omics integration by cross-modal graph contrastive learning",
+      "title_sha256": "6ce963182c0089921f963c9b6c9e7635d3c76a1bd7cfc543c30d684c9d0900e9",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag192"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "contrastive learning"
+      ],
+      "scope_rationale": "To address this, we present CoMo, a graph-based framework that synergizes multi-modal feature learning through cross attention mechanisms, coupled with dual optimization via neighbor-aware contrastive loss for cross-omics feature fusion and cluster-aware contrastive loss for spatially coherent domain identification.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag192"
+    },
+    {
+      "title": "SpatialDG: a novel spatial domain identification method for spatially resolved transcriptomics data based on dual-graph neural network",
+      "title_sha256": "f2c636948753ee08f9e6f06f1792a42eb030d22b04a26cae9d723580652671a6",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag145"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph neural",
+        "self-supervised",
+        "contrastive learning"
+      ],
+      "scope_rationale": "Yet, the inherent noise, high dimensionality, and spatial sparsity of ST data present substantial challenges to the unsupervised delineation of these domains.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag145"
+    },
+    {
+      "title": "spMosaic: multi-sample integration for scalable spatial domain discovery based on spatial transcriptomics",
+      "title_sha256": "597a0066c10fdca38e64e66576ebd7d07a2e0ed3dc276216f82dc985f1ae9c58",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag527"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "autoencoder"
+      ],
+      "scope_rationale": "However, identifying spatial domains that are reproducible across samples and individuals remains challenging due to batch effects, inter-individual heterogeneity, increasing dataset sizes and the incomparability of spatial coordinates across independently processed tissue sections.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag527"
+    },
+    {
+      "title": "SPOmiAlign: a modality-agnostic computational framework for multimodal spatial omics alignment enabled by a feature matching foundation model",
+      "title_sha256": "26b7edfec7d76e58226d11be43b301ddc30128b86273f7a71e7844bf15b0b5e0",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag331"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model"
+      ],
+      "scope_rationale": "To address these challenges, we introduce SPOmiAlign, a modality-agnostic framework for spatial multimodal alignment, enabled by a feature-matching foundation model that serves as a general computational primitive for spatial multi-omics alignment.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag331"
+    },
+    {
+      "title": "STGNET: extending panel coverage in imaging-based spatial transcriptomics using deep generative adversarial networks",
+      "title_sha256": "e2110303c5bb1a7dc2e8739ffca684773f0325d5a7f561db36ac24e5cb83d714",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag122"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep generative",
+        "deep learning",
+        "generative adversarial"
+      ],
+      "scope_rationale": "To overcome this limitation, we introduce STGNET, a deep learning framework that extends gene panel coverage by integrating generative adversarial networks (GANs) with graph neural networks.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag122"
+    },
+    {
+      "title": "STRESS: spatial transcriptomics resolution enhancing method based on the state-space model",
+      "title_sha256": "1c032a70942ea5f38c75574db0b18f3502dca7745027803d9db8b4e58435c60c",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag444"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "To address this limitation, we present STRESS, a deep learning framework for tissue-level spatial expression refinement using only SRT gene expression profiles and spatial coordinates, without relying on histological images or single-cell references.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag444"
+    },
+    {
+      "title": "Toward next-generation machine learning and deep learning for spatial omics",
+      "title_sha256": "d32d6150ee3e19a60b966af95a8b876c9f8245bc5d164e6afe8fe97ff1932b5d",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag131"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "deep-learning",
+        "graph neural"
+      ],
+      "scope_rationale": "Although machine-learning (ML) and deep-learning (DL) methods have rapidly proliferated to meet these demands, the field still lacks clear methodological guidance for selecting models adapted to specific spatial constraints and biological questions.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag131"
+    },
+    {
+      "title": "Unraveling cell-cell communication through spatial transcriptomics: a review of computational methods",
+      "title_sha256": "9dbcdc4f578b572e99055d2702e4b66d5ba65630e85e90c8d60e75a15e7dd30d",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbag446"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "One trajectory, spatial pattern-based methods, assumes CCC events manifest as identifiable spatial patterns, such as colocalization, coordinated spatial signals, or higher-order spatial organization captured by deep learning models.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbag446"
+    },
+    {
+      "title": "A modular deep learning pipeline for stromal TILs scoring in breast cancer H&E slides",
+      "title_sha256": "ac1cd58a328446fae9054f3c92eb02f952cbd36c2f1a415236b58bfa8c6dafd2",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2026.109374"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "pretrained"
+      ],
+      "scope_rationale": "This work presents a modular deep learning pipeline that delivers fully automated and continuous stromal TILs (sTILs) scores in line with the International Immuno-Oncology Biomarker Working Group (IIOBWG) guidelines.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2026.109374"
+    },
+    {
+      "title": "A novel multimodal diagnostic framework integrating hyperspectral imaging and deep learning for predicting RET gene mutations in medullary thyroid carcinoma",
+      "title_sha256": "711aa3545f212aacbb50efef972e13d44b4b76ec9833013cbc14c41fee6cebe8",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2025.109207"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "deep-learning",
+        "CNN"
+      ],
+      "scope_rationale": "We developed a rapid, cost-effective, multimodal deep-learning framework to predict RET mutations from standard H&E-stained slides.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2025.109207"
+    },
+    {
+      "title": "A semi-supervised deep learning and IoMT framework for robust prostate cancer grading under imperfect histopathology data conditions",
+      "title_sha256": "9388dfbc6991749471e8d5b6f8c514b652b565b4b9bff8106afcd053e419db43",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2026.109527"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "semi-supervised",
+        "deep learning"
+      ],
+      "scope_rationale": "Deep learning has shown remarkable promise in histopathological cancer diagnostics; however, its performance heavily depends on the availability of large-scale, high-quality labelled data, which is often an unrealistic assumption in clinical practice.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2026.109527"
+    },
+    {
+      "title": "CellViT++: Energy-efficient and adaptive cell segmentation and classification using foundation models",
+      "title_sha256": "4452c994ff5afe804a62dbb6f9f812cca4cd7b39c935512a6c98f8dc15c9bea3",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2025.109206"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Deep learning",
+        "Vision Transformer",
+        "pretrained"
+      ],
+      "scope_rationale": "Deep learning-based cell segmentation and classification methods in digital pathology are critical for diagnostics but are hampered by models that require extensive annotated datasets, are computationally expensive, and lack adaptability to new cell types.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2025.109206"
+    },
+    {
+      "title": "Detection-driven two-stage framework for intraoperative ROSE WSI classification",
+      "title_sha256": "58153c393f09c09e77dfd1b5e7cd5c3083b8e56adad2e109ebbb7ceae6bfa8e7",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2025.109084"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Transformer",
+        "foundation model",
+        "multiple instance learning"
+      ],
+      "scope_rationale": "To address challenges, we propose a novel two-stage framework for fast and precise ROSE WSI classification, following the clinical diagnostic workflow of cytopathologists.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2025.109084"
+    },
+    {
+      "title": "dMMR prediction from colorectal cancer histopathology: Leveraging non-tumor and low-magnification regions",
+      "title_sha256": "2839cd941cb869f10da7a7deede98e4a37f91a9f8db60e17143ca3beef291c1f",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2026.109317"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep-learning",
+        "MIL",
+        "foundation model"
+      ],
+      "scope_rationale": "While deep-learning approaches have shown promise for predicting dMMR from histopathological images, most studies focus exclusively on tumor regions and single-scale representations.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2026.109317"
+    },
+    {
+      "title": "DS-MTNet: A dual-stream multi-task network for histopathology localization and histologic risk stratification from small biopsy specimens of bladder cancer",
+      "title_sha256": "393bd1a40c8e1fc4516d7f08ebbaa93e39366c200310267c611f057fb45e23f4",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2026.109464"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "In addition, a multi-task learning framework with a hard weight control mechanism is employed to jointly optimize cancer region detection and risk stratification, thereby reducing task interference and enhancing knowledge sharing across tasks.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2026.109464"
+    },
+    {
+      "title": "HIPPA-DGCN: Survival analysis on whole slide images via hyper-image patches and position-aware dense graph convolutional networks",
+      "title_sha256": "6c0adfa7c72629df4cf47e39e1fc18ffad980e8cb5dc30de16a6d7e73decc850",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2026.109407"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph convolutional"
+      ],
+      "scope_rationale": "This study aims to develop a computationally efficient framework for accurate and interpretable survival prediction from WSIs.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2026.109407"
+    },
+    {
+      "title": "LSP-DETR: Efficient and scalable nuclei segmentation in whole-slide images",
+      "title_sha256": "1efa9c29b866e34140a2f369e68e9be606cd8e5a8dfd6c0e4764fe30d734223a",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2026.109614"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "TRansformer",
+        "StarDist"
+      ],
+      "scope_rationale": "We introduce a faster, scalable, and end-to-end framework capable of processing large-scale image tiles while accurately modeling biologically realistic overlapping nuclei.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2026.109614"
+    },
+    {
+      "title": "MMFVS-Net: A triple-symmetric cross-attention network for multimodal optical image fusion and high-accuracy virtual staining of breast cancer tissues",
+      "title_sha256": "fe1c73983d70060eb26177882974c189d046f329e254c08d802336cead0e2aa5",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2026.109536"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "attention network",
+        "deep learning"
+      ],
+      "scope_rationale": "Virtual staining is based on label-free imaging technology and deep learning, which enables the efficient and non-destructive generation of virtual stained images with effects similar to those of traditional pathological staining, thus holding great application potential in future clinical medical practice.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2026.109536"
+    },
+    {
+      "title": "MOSAIC: Multi-scale orientation-aware segmentation and instance classification network for histopathological image analysis",
+      "title_sha256": "3f7a9875eacdee175e2ab56fd4d62bfb474f7b18c1cb13c56b46ab6e2b472495",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2026.109334"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "transformer"
+      ],
+      "scope_rationale": "The objective of this work is to develop a unified computational framework that is robust to effective magnification variability, arbitrary orientations, and long-range contextual dependencies, without relying on multi-magnification supervision or magnification-specific retraining.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2026.109334"
+    },
+    {
+      "title": "Perceptual quality assessment in digital pathology: Modeling diagnostic usability from expert opinions",
+      "title_sha256": "74b588db99e57d01e136b8fa10cffdda2f2312d01c6a1c03f0e5a508900741cf",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2026.109473"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "contrastive learning"
+      ],
+      "scope_rationale": "In this paper, we propose a framework that combines subjective usability evaluation with an objective no-reference quality assessment method.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2026.109473"
+    },
+    {
+      "title": "Predictive model of Ki67 expression level in osteosarcoma based on weakly supervised segmentation and multi-type feature fusion",
+      "title_sha256": "bbfa2f526756e3334bcf59c839e579e69bf88660efcb54de33489020381dd297",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2025.109098"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "weakly supervised",
+        "Hover-Net",
+        "MLP"
+      ],
+      "scope_rationale": "This study aims to develop an efficient and low-cost artificial intelligence model to predict Ki67 expression levels from pathological images.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2025.109098"
+    },
+    {
+      "title": "Renal Cell Carcinoma subtyping: Learning from multi-resolution localization",
+      "title_sha256": "dcd69586c7d0dd1f73600a9421c827b4813de0ef3459b0989f3dbab00c944d00",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2025.109155"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Self-Supervised"
+      ],
+      "scope_rationale": "This study investigates a Self-Supervised Learning (SSL) framework that exploits the multi-resolution structure of Whole histological Slide Images (WSIs) to reduce annotation requirements while maintaining reliable diagnostic performance.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2025.109155"
+    },
+    {
+      "title": "SegRenal: AI-Driven segmentation of frozen sections in transplant kidney biopsies - A comparative analysis of deep learning models",
+      "title_sha256": "dd72c07f44ea53c17096e0b5f035ec4c8bbe84c6dfb757be63189873bc764f26",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2025.109216"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "UNet",
+        "ResNet"
+      ],
+      "scope_rationale": "While deep learning (DL) has been used for permanent sections, its application to frozen tissue is limited.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2025.109216"
+    },
+    {
+      "title": "Uncertainty-aware AI for tumor subtyping with histology and immunohistochemistry: A multi-center study in Renal Cell Carcinoma",
+      "title_sha256": "d52b0e031bbfbcb3410ea097018e0c518186b151b54f3157a53c424d089d1495",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2026.109373"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "This study aims to develop an uncertainty-aware artificial intelligence framework that integrates histological and immunohistochemistry data to improve RCC subtype classification and optimize laboratory workflows.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2026.109373"
+    },
+    {
+      "title": "Glo-MMF: A modular multi-model framework for automated morphometry of glomerular ultrastructural features",
+      "title_sha256": "2a95009ad2d393271a40efe43c3c1e13a8fa511e33cfeca0ad66523504b3cb7e",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2026.109431"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "To address this, we developed Glo-MMF, a modular framework that integrates automated analysis, incorporating segmentation, classification, and detection.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2026.109431"
+    },
+    {
+      "title": "Noninvasive real-time dynamic monitoring of white blood cells based on microscopic imaging and deep learning",
+      "title_sha256": "401dc30d8f0f857d1a177bf49ab645a96983314736cb2ba6a7569b1aff300c41",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2026.109238"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "This work aims to develop a noninvasive system that continuously monitors WBC dynamics in nailfold microcirculation by combining a compact optical imaging device with deep learning-based detection and tracking.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2026.109238"
+    },
+    {
+      "title": "Annotator reliability and probabilistic consensus for semantic segmentation in digital pathology",
+      "title_sha256": "fb86cd4b31995534cd5c8c1e67b0b76c9c519f3fa25327f9dc680d4ed262b0a6",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.artmed.2026.103459"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "In this study, we propose a novel approach based on the concept of self-consistency, which characterizes an expert's behavior by quantifying annotation certainty.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.artmed.2026.103459"
+    },
+    {
+      "title": "Artificial Intelligence and Machine Learning solutions-based oral cancer screening and detection: A scoping review",
+      "title_sha256": "1e2b92d50302de3f273d5c58ba64e78e242a0ef1eb42b2ef76932ab453f7a60e",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.artmed.2026.103480"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning",
+        "Convolutional Neural"
+      ],
+      "scope_rationale": "Artificial Intelligence (AI) and Machine Learning (ML) have emerged as promising tools, leveraging deep learning and image analysis to enhance diagnostic accuracy and automate screening processes.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.artmed.2026.103480"
+    },
+    {
+      "title": "EvoPS: Evolutionary Patch Selection in the Training Embedding Space of Whole Slide Images",
+      "title_sha256": "0f26150e732fc89ec3bb543fe0002e2d138a426428d5bccb029f9674ef2c4fe4",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.artmed.2026.103398"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "To address this gap, we propose EvoPS (Evolutionary Patch Selection), a novel framework that formulates patch selection within the training embedding space as a multi-objective optimization problem and leverages an evolutionary search to simultaneously minimize the number of selected patch embeddings and maximize the p",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.artmed.2026.103398"
+    },
+    {
+      "title": "From slides to AI-ready maps: Standardized multi-layer tissue maps as metadata for artificial intelligence in digital pathology",
+      "title_sha256": "2b31555173a998cb29598442570ded629655b56e4dc17fe30c77acd3a7ae2a36",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.artmed.2026.103368"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "We propose a general framework to generate 2D index maps (tissue maps) that describe the morphological content of WSIs using common syntax and semantics to achieve interoperability between catalogs.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.artmed.2026.103368"
+    },
+    {
+      "title": "Quantification of the tumor microenvironment and prognostic analysis in colorectal cancer based on CAMuTILS",
+      "title_sha256": "0b17c0d1bc8ef0812ddac562e3cef7a157fa064cc3bca2abd86400865c450504",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.artmed.2026.103498"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Transformer",
+        "attention-based"
+      ],
+      "scope_rationale": "In this study, we develop a CAMuTILS-based TME scoring framework for quantitative analysis and prognostic evaluation in colorectal cancer.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.artmed.2026.103498"
+    },
+    {
+      "title": "UniStain: A unified and organ-aware virtual H&E staining framework for label-free autofluorescence images",
+      "title_sha256": "104352762897dd8944f8dc04b72fe6f58f83d2a93c8f326d2d94102aff141d16",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.artmed.2025.103335"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "We present UniStain, a breakthrough virtual staining framework that leverages label-free autofluorescence (AF) imaging and prompt-based deep learning to overcome these challenges.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.artmed.2025.103335"
+    },
+    {
+      "title": "A systematic review of machine and deep learning techniques for acute lymphoblastic leukemia diagnosis",
+      "title_sha256": "6217a429518a003313a0c9aa2374a679a65a9cd4a2e57f3abca67909978340c1",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.artmed.2026.103393"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "In recent years, machine learning and deep learning approaches have emerged as promising tools for automating and enhancing diagnostic processes.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.artmed.2026.103393"
+    },
+    {
+      "title": "A multi-expert deep learning framework with LLM-guided arbitration for multimodal histopathology prediction",
+      "title_sha256": "175079cfa0824455b76b474260993767edf75a125d4a6f2f0eaceaad4a0c76d9",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.compmedimag.2026.102704"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "LLM",
+        "large language model"
+      ],
+      "scope_rationale": "Recent advances in deep learning have significantly improved the accuracy of computational pathology; however conventional model ensembling strategies often lack adaptability and interpretability hindering the clinical adaptability.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.compmedimag.2026.102704"
+    },
+    {
+      "title": "Benchmarking pathology foundation models for predicting microsatellite instability in colorectal cancer histopathology",
+      "title_sha256": "f76135d0ed444beeb4792a2afeacc23af2c9ff16e5df27b6b0494ce9068229e8",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.compmedimag.2025.102680"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "UNI",
+        "CONCH"
+      ],
+      "scope_rationale": "We evaluated three leading foundation models, UNI, Virchow2, and CONCH, for predicting microsatellite instability status from colorectal cancer whole-slide images, an essential routine clinical test.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.compmedimag.2025.102680"
+    },
+    {
+      "title": "GenoPath-MCA: Multimodal masked cross-attention between genomics and pathology for survival prediction",
+      "title_sha256": "e3a75b7657b14b157abb4cc38a34d9aef2a7c889aef5e1d5a7316df4562ee067",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.compmedimag.2026.102699"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "attention mechanism"
+      ],
+      "scope_rationale": "We propose GenoPath-MCA, a novel multimodal framework that models dense cross-modal interactions between histopathology and gene expression data.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.compmedimag.2026.102699"
+    },
+    {
+      "title": "LLM2image: A novel framework for accurate diagnosis of diarrhea viruses using pathological images and semantic information",
+      "title_sha256": "f999e6d7c78de27d64daa7121b4c7e657f07a1412f64a037bf0bed28fb1ca6be",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.compmedimag.2026.102735"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "MLP",
+        "transformer"
+      ],
+      "scope_rationale": "Existing deep learning approaches, however, often rely solely on visual features, lacking integration of clinical semantics and struggling with limited annotated data.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.compmedimag.2026.102735"
+    },
+    {
+      "title": "ME-Mamba: Multi-Expert Mamba with efficient knowledge capture and fusion for multimodal survival analysis",
+      "title_sha256": "c4f60950bd1394373fa527050f1ec597e4281682478e2a763f8f5c2498edbec8",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.compmedimag.2026.102733"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Mamba",
+        "Transformer"
+      ],
+      "scope_rationale": "Multimodal survival analysis integrating Whole Slide Images (WSIs) and genomics is critical for precision oncology but remains challenged by the quadratic computational complexity and noise susceptibility of Transformer-based fusion mechanisms.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.compmedimag.2026.102733"
+    },
+    {
+      "title": "SLDPC: Slide-Level Dual-Prompt Collaboration for few-shot whole slide image classification",
+      "title_sha256": "67b1e9ff4a98fdea32c02fe7f7f73a506bad460d734624ba3962946e487857c4",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.compmedimag.2026.102768"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Weakly Supervised",
+        "Multiple Instance Learning",
+        "MIL"
+      ],
+      "scope_rationale": "Few-shot Weakly Supervised Whole Slide Image (WSI) Classification (FSWC) represents a critical challenge in digital pathology.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.compmedimag.2026.102768"
+    },
+    {
+      "title": "Spectral attribute reasoning for interpretable multi-modal pathological segmentation",
+      "title_sha256": "2d3415954a155a7b2019a5da3b3fa9ce8f74a28f1fa4f7d31d95bdbb892b3690",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.compmedimag.2026.102707"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "representation learning"
+      ],
+      "scope_rationale": "However, most multi-modal methods emphasize representation learning and modality alignment, but they offer limited insight into how the modalities interact to inform segmentation.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.compmedimag.2026.102707"
+    },
+    {
+      "title": "HiCAF-Net: A Hierarchical Cross-Attention Fusion framework for cross-cancer subtype classification using histopathological and genomic data",
+      "title_sha256": "c3c7f1251caba3cb8b16ccee47d52cf09e04417751ffcc0ec58a8bac36dbaa66",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.compmedimag.2026.102788"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "attention-based",
+        "multiple instance learning",
+        "graph convolutional"
+      ],
+      "scope_rationale": "In this study, we propose HiCAF-Net, a novel Hierarchical Cross-Attention Fusion and multitask learning framework designed for actionable knowledge discovery from fragmented oncology data.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.compmedimag.2026.102788"
+    },
+    {
+      "title": "Pseudo-label-free instance screening of non-tumor regions in whole slide images for improved classification and survival prediction",
+      "title_sha256": "cd5bbad6106620e4314a72610c2aebbc49097389b00beb7197f13351e1270df8",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.compmedimag.2026.102738"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Multiple instance learning",
+        "MIL"
+      ],
+      "scope_rationale": "Multiple instance learning (MIL) regards a whole slide image (WSI) as a bag, from which image instances (patches) are cropped to extract features, thereby addressing the challenge that the ultra-high resolution of WSIs makes direct feature extraction infeasible.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.compmedimag.2026.102738"
+    },
+    {
+      "title": "Artificial intelligence in genitourinary pathology",
+      "title_sha256": "8290566d0a76638a1e9f5cdaa35a4370a8d37c3cf9dd9bc8d370e2aa3bc17b99",
+      "paper_urls": [
+        "https://doi.org/10.1111/his.70020"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "Because internationally recognized guidelines still omit detailed instructions for safe roll-out and sustained performance, we distilled insights from real-world deployments and pioneering pilot studies into two complementary roadmaps: the nine-step VALIDATED framework, which focuses on governance and safety oversight,",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1111/his.70020"
+    },
+    {
+      "title": "Artificial intelligence modelling in grading breast phyllodes tumours",
+      "title_sha256": "8dc77b08eda66af62bcbf5c3870f21c9c78f0ee78c82d878645289905af793d3",
+      "paper_urls": [
+        "https://doi.org/10.1111/his.70144"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "Diagnosing and grading PTs present a challenge for pathologists, as there are multiple histological parameters and their own tiers.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1111/his.70144"
+    },
+    {
+      "title": "Optimizing breast core needle biopsy biomarker throughput using an AI-based workflow",
+      "title_sha256": "13dc8295cc99afbda99d2be6a8a6d6b70c65d91f03e9c546e2ee43d7d3082277",
+      "paper_urls": [
+        "https://doi.org/10.1111/his.70181"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "To evaluate the feasibility, appropriate relevance and impact on turnaround time (TAT) of an AI-supported workflow in which AI, integrated in the Laboratory Information System (LIS) as well as in the daily workflow, autonomously triggers breast biomarker testing (ER, PR, HER2, Ki-67) for breast core needle biopsies wit",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1111/his.70181"
+    },
+    {
+      "title": "Whole-slide analysis of mitotic activity in melanoma reveals higher-proliferation hotspots and distinct spatial patterns",
+      "title_sha256": "a9dc34733db9a0b78fb7945704423b4b59e65a3c87a54c34bf61ac5010727179",
+      "paper_urls": [
+        "https://doi.org/10.1111/his.70248"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "We developed and evaluated a deep learning-based mitosis detection algorithm for whole-slide images (WSIs) of melanoma and investigated its utility for hotspot identification and spatial analysis of mitotic distribution.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1111/his.70248"
+    },
+    {
+      "title": "Comprehensive and reproducible grading of the Updated Sydney System in gastric biopsies using artificial intelligence: multi-pathologist validation and a reader study",
+      "title_sha256": "dad1c1848bb48b3eeffe359cc657037a063c9bd1b807de881904924d4311fe72",
+      "paper_urls": [
+        "https://doi.org/10.1111/his.70258"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "weakly supervised",
+        "multiple instance learning"
+      ],
+      "scope_rationale": "The Updated Sydney System is the most widely used framework for histological grading of gastritis, but complete grading in routine gastric biopsies is time-consuming and subject to interobserver variability.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1111/his.70258"
+    },
+    {
+      "title": "AI for tumour proportion scoring of programmed death-ligand 1 immunohistochemistry in non-small cell lung cancer: a review of commercial and non-commercial tools",
+      "title_sha256": "56f411e6110a8192ae97735d6aad3ad333c28ae6506d93f530fd91d011742cc2",
+      "paper_urls": [
+        "https://doi.org/10.1111/his.70268"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "Programmed death-ligand 1 (PD-L1) expression, commonly quantified as tumour proportion score (TPS), is a key biomarker guiding immunotherapy in non-small cell lung cancer (NSCLC).",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1111/his.70268"
+    },
+    {
+      "title": "AI-based segmentation of occult cervical lymph node metastases: potential reduction of cytokeratin staining",
+      "title_sha256": "bb5167d3d7db8fe0179b7f3a721e2dfc16529e528d7c7cfa030eebf3a6711cbe",
+      "paper_urls": [
+        "https://doi.org/10.1111/his.70267"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "deep-learning",
+        "pre-trained"
+      ],
+      "scope_rationale": "Advances in deep learning offer the potential to enhance tumour detection directly from routine H&E sections, particularly in the context of subtle and occult metastatic disease.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1111/his.70267"
+    },
+    {
+      "title": "Visual steatosis assessment: method-dependent variation and systematically higher estimates compared with AI measurement",
+      "title_sha256": "b56696e0a61318ce3245c85342fd6dcd9149dc0aa62378f8d3127d8ca9f71da6",
+      "paper_urls": [
+        "https://doi.org/10.1111/his.70272"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "Despite its clinical importance, histological steatosis assessment remains poorly standardized and highly variable among pathologists.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1111/his.70272"
+    },
+    {
+      "title": "A multi-modal survival prediction framework with group-based batch training and structural consistency alignment",
+      "title_sha256": "6660e6f666e5dffef00cf7c1430961de58e9cba35677207fde0873cb9ce240d6",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.jbi.2026.105044"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "We propose PRISM, an efficient multi-modal learning framework for integrating WSIs with transcriptomic profiles.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.jbi.2026.105044"
+    },
+    {
+      "title": "Integrating histology and spatial transcriptomics via multimodal transformers and contrastive representation learning for accurate gene expression prediction",
+      "title_sha256": "12a8ec9c43492aed3d810ddcf2d0545a0a6cbd58339c7f5cf3bdb6ce3c304823",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.jbi.2026.105003"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "representation learning",
+        "multimodal learning",
+        "Transformer"
+      ],
+      "scope_rationale": "To address these limitations, we propose a unified multimodal learning framework that integrates histological imaging and spatial transcriptomics through a shared latent representation space.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.jbi.2026.105003"
+    },
+    {
+      "title": "scCLIP: A contrastive masked-reconstruction framework for paired single-cell multi-omics integration",
+      "title_sha256": "294935f594a8dfa3c27c23ec8c4f80b488efd5d384b0ca90872d75dfbece3e98",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.jbi.2026.105078"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "We present scCLIP, a contrastive masked-reconstruction framework for paired single-cell multi-omics integration.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.jbi.2026.105078"
+    },
+    {
+      "title": "Sparse autoencoders reveal interpretable cell-type programs in single-cell foundation model representations",
+      "title_sha256": "184f510afa2e7957e7aa9f51f508c78864db3f2f365c57e3b65d89930d492a7c",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.jbi.2026.105056"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "scGPT",
+        "transformer"
+      ],
+      "scope_rationale": "Single-cell foundation models such as scGPT learn rich representations of cellular identity, yet the biological programs encoded in their internal activations remain opaque.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.jbi.2026.105056"
+    },
+    {
+      "title": "Artificial Intelligence (AI)-Assisted Human Epidermal Growth Factor Receptor 2 (HER2) Scoring in Breast Cancer: Diagnostic Agreement and Understanding Discordance",
+      "title_sha256": "9392953dc5b42f49a173a634e291aec5314fd17313aba151322e398285f65d29",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.labinv.2026.106150"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "With trastuzumab deruxtecan demonstrating clinical benefit in human epidermal growth factor receptor 2 (HER2)-low and -ultralow breast cancer, precise discrimination at the lowest end of the HER2 immunohistochemistry (IHC) spectrum has become essential.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.labinv.2026.106150"
+    },
+    {
+      "title": "Deep Learning-Based Positive Region Segmentation and Spatial Registration of Virtual Multiplex Immunohistochemical Whole-Slide Images",
+      "title_sha256": "446ad4e9d8893a7d6db48c45a69ff575b4945290abc7a194b17847288364e2d1",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.labinv.2026.106139"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Deep Learning",
+        "U-Net"
+      ],
+      "scope_rationale": "This study aims to facilitate virtual multiplexing by establishing a deep learning-based analytical framework for precise identification and spatial reconstruction of positive regions in multiple immunohistochemistry (IHC) images.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.labinv.2026.106139"
+    },
+    {
+      "title": "Direct Measurement and AI-based Inference Reveal Histological Section Thickness as a Variable Physical Property Accessible from Routine H&E Images",
+      "title_sha256": "3648c1ab8af7d1fdc95550d03eab038c5fcd43697dc4d95b24255ef910b850fd",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.labinv.2026.106166"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "convolutional neural",
+        "generative adversarial"
+      ],
+      "scope_rationale": "Among the convolutional neural network-based regression models, the best-performing ResNet50 achieved a coefficient of determination of 0.86 and a mean absolute error of 0.28 μm in the independent test set.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.labinv.2026.106166"
+    },
+    {
+      "title": "Dual-Stream Deep Feature and Cell Phenotype Fusion Model for the Diagnosis of Myeloproliferative Neoplasms",
+      "title_sha256": "dd3cf60e56304d6ec48c09ba33c3e328c1734fbcbe51055daf34170001bea0b5",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.labinv.2026.106090"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "convolutional neural"
+      ],
+      "scope_rationale": "The model integrates deep learning features from whole-slide images with detailed phenotypic data extracted from cellular components, particularly megakaryocytes, which are pivotal in MPN pathology.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.labinv.2026.106090"
+    },
+    {
+      "title": "General Pathologists Achieve Near-Specialist Diagnostic Performance Using Deep Learning-Based Virtual Staining for Donor Kidney Assessment: A Retrospective-Prospective Diagnostic Concordance Study",
+      "title_sha256": "184a548a971320ecb8fb266041bcb19da5282f61e2bec113aa5ce6935d395099",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.labinv.2026.106077"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Deep Learning"
+      ],
+      "scope_rationale": "In conclusion, deep learning-based virtual staining significantly improves the precision of donor kidney evaluations by GPs, approaching specialist-level performance.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.labinv.2026.106077"
+    },
+    {
+      "title": "Pathologist-Artificial Intelligence Concordance in HER2 Interpretation for Advanced Biliary Tract Cancer: Intraobserver, Interobserver, and Human-Artificial Intelligence Variability",
+      "title_sha256": "422daf86528f0ce3e02b9bc206d1f2961c7dd4f15092605d658ee07734287b3b",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.labinv.2025.104259"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "Biliary tract cancer (BTC) is a rare, aggressive malignancy with a poor prognosis.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.labinv.2025.104259"
+    },
+    {
+      "title": "Prediction of Lymph Node Metastasis in Early Gastric Cancer Using Foundation Model Ensembles and Patch-Based Histopathological Interpretation",
+      "title_sha256": "156118d506681480a0a5e8de08f20834b461a4589201f890ec7ad0f6b40f839d",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.labinv.2026.106161"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Foundation Model",
+        "deep learning"
+      ],
+      "scope_rationale": "We developed and evaluated a deep learning framework using multiple pathology foundation models for LNM prediction and explored histologic features associated with model-predicted metastatic risk.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.labinv.2026.106161"
+    },
+    {
+      "title": "Using Consensus-Based Reasoning and Large Language Models to Extract Structured Data From Surgical Pathology Reports",
+      "title_sha256": "fc5238e1aa30e76f5b3fdad8e4c9de7e1489b274960554cc06ae4acd0ad19d70",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.labinv.2025.104272"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "LLM"
+      ],
+      "scope_rationale": "To overcome these challenges, we present a consensus-driven, reasoning-based framework that adapts multiple locally deployed large language models (LLMs) to extract both standard diagnostic variables (such as site, laterality, histology, stage, grade, and behavior) and organ-specific biomarkers.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.labinv.2025.104272"
+    },
+    {
+      "title": "Comprehensive Assessment of Artificial Intelligence as a Stand-Alone Tool for Cervical Cancer Screening Using a 50% Negative Cutoff Value",
+      "title_sha256": "2bd6d244a2f92b2bed2e65a610fe327dd07dee28c561c967b7a26933fbfc2774",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.labinv.2026.106126"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "An emerging application of artificial intelligence (AI) in cervical cytology is its use as an independent screener for triaging cases that do not require human review.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.labinv.2026.106126"
+    },
+    {
+      "title": "Histo-Miner: Deep learning based tissue features extraction pipeline from H&E whole slide images of cutaneous squamous cell carcinoma",
+      "title_sha256": "f937812fa009bb6ebbec20f7c5f114c433e5bff1a35182ca801130e36028bd48",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1013907"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Deep learning",
+        "convolutional neural"
+      ],
+      "scope_rationale": "Here, we propose Histo-Miner, a deep learning-based pipeline designed for the analysis of skin WSIs.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1013907"
+    },
+    {
+      "title": "Histology-informed spatial domain identification through multi-view graph convolutional networks",
+      "title_sha256": "5ab5480cc6f9e04b1389890e65ddfd068887dd8ee724aff0fcf61e270e5633ca",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1014281"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph convolutional",
+        "convolutional neural",
+        "attention mechanism"
+      ],
+      "scope_rationale": "We present STESH, a Spatial Transcriptomics clustering method that combines Expression, Spatial information and Histology.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1014281"
+    },
+    {
+      "title": "Multiscale segmentation using hierarchical phase-contrast tomography and deep learning",
+      "title_sha256": "bb16193c5fee0207293cb30bb6b98d10e5c0e0f23eec591663ca1b252c2c3a91",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1013923"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Building on these hierarchical multiscale datasets, we developed a deep learning-based segmentation pipeline that is initially trained on manually annotated high-resolution HiP-CT data and then extended to lower-resolution whole-organ scans using pseudo-labels generated from high-resolution predictions and multiscale i",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1013923"
+    },
+    {
+      "title": "SmartHisto: Bayesian active learning for histology images",
+      "title_sha256": "8b30e1fd070ddce70a64abdf66696da9fb6158c8cc94d04dede4cb90eeecde94",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1013611"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "neural network"
+      ],
+      "scope_rationale": "Recent advancements in deep learning and image processing have enabled neural network models to rapidly accelerate image analysis by utilizing large expert-annotated datasets.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1013611"
+    },
+    {
+      "title": "Spatially guided translation from histology images to transcriptomic profiles using foundation model-driven contrastive learning",
+      "title_sha256": "697cbeaea1cd780c4eb89663b0c9b2963471906a8f465c3ccd07d7ef78d8ed8b",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1014762"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "contrastive learning",
+        "deep learning"
+      ],
+      "scope_rationale": "Recent deep learning methods predict ST from histology images, but often fail to capture both morphological features and spatial context.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1014762"
+    },
+    {
+      "title": "Transcriptomic-guided whole-slide image classification for molecular subtype identification",
+      "title_sha256": "308a50de26ce28335ce6ce2e4861a219b5ec9257ef2d2be9cd807ef3ebb09167",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1013950"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "autoencoder",
+        "multimodal learning"
+      ],
+      "scope_rationale": "Here we propose TEMI, a novel framework for molecular subtype classification of cancers using whole-slide images (WSIs), augmented with transcriptomic data during training.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1013950"
+    },
+    {
+      "title": "AddaGCN: Spatial transcriptomics deconvolution using graph convolutional networks with adversarial discriminative domain adaptation",
+      "title_sha256": "d85dcc4e5a03af4aaa1615e7aa79680ee13b6d72c57e12fb3612b731f6d12347",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1014609"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph convolutional",
+        "domain adaptation"
+      ],
+      "scope_rationale": "Here we propose AddaGCN, a robust deconvolution method to infer cell type composition from spatial transcriptomic data.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1014609"
+    },
+    {
+      "title": "AugGCL: Multimodal graph learning for spatial transcriptomics analysis with enhanced gene and morphological data",
+      "title_sha256": "62fa51a7de679f169780b9036e3748e86b1ba119edb50ca84cc769827188b294",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1013912"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph convolutional"
+      ],
+      "scope_rationale": "To address these challenges, AugGCL is proposed, an augmented graph-convolutional learning framework that enhances spatial structure decoding and gene expression reconstruction through targeted augmentation of both gene and image data.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1013912"
+    },
+    {
+      "title": "BiCLUM: Bilateral contrastive learning for unpaired single-cell multi-omics integration",
+      "title_sha256": "d71e32b6a3f9c56aa628a9c0740272b63990e5f5fb30d0b972e3fffb989b9952",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1013932"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "contrastive learning"
+      ],
+      "scope_rationale": "In this work, we propose BiCLUM, a Bilateral Contrastive Learning approach for Unpaired single-cell Multi-omics integration, which simultaneously enforces cell-level and feature-level alignment across modalities.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1013932"
+    },
+    {
+      "title": "CA-CAE: A deep learning-based multi-omics model for pan-cancer subtype classification and prognosis prediction",
+      "title_sha256": "4c6be184a52836d6d4e0ddd4a3e41535dde4b58e6bede8cf5ada3b25936fa8b7",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1014015"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "autoencoder",
+        "attention mechanism"
+      ],
+      "scope_rationale": "By integrating deep learning techniques, it is possible to more accurately identify cancer subtypes, providing a robust basis for personalized treatment of cancer patients.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1014015"
+    },
+    {
+      "title": "CASER: A semi-supervised model with multi-omics data integration prioritizes cancer-associated epigenetic regulator genes",
+      "title_sha256": "c6e88574e254567622971c7c7f3840cb75db8831dcc57822a41f701a20fa30c0",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1014253"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "semi-supervised"
+      ],
+      "scope_rationale": "In this study, we introduce a semi-supervised machine-learning approach based on tri-training model, termed Cancer-ASsociated Epigenetic Regulator identification (CASER).",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1014253"
+    },
+    {
+      "title": "Cell type annotation for scATAC-seq via DNA large language model and graph domain adaptation",
+      "title_sha256": "92ac7b059b9e78f6eb7725fce1fdef4fb0085a3cacc131bf36a4a4cf9bf60fea",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1014226"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "large language model",
+        "domain adaptation",
+        "pretrained"
+      ],
+      "scope_rationale": "However, existing methods are limited by insufficient sequence representation and lack of neighborhood modeling during domain adaptation.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1014226"
+    },
+    {
+      "title": "iDCF: Interpretable deconvolution of cell fractions via biologically-informed deep learning using scRNA-seq data",
+      "title_sha256": "64a955b65d84890502624ef8b84f62564e2cf0ea7dcf8960fe7881f6b324983c",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1014727"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "deep neural",
+        "neural network"
+      ],
+      "scope_rationale": "While computational deconvolution offers a scalable alternative, current deep learning methods predominantly operate as \"black boxes,\" neglecting the structural constraints of biological laws.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1014727"
+    },
+    {
+      "title": "Partial domain adaptation enables cross domain cell type annotation between scRNA-seq and snRNA-seq",
+      "title_sha256": "733b91b93a4ace9c660bcf2fff88a235cfe77e1245945a685311c625d8be8e57",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1014223"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "domain adaptation"
+      ],
+      "scope_rationale": "We introduce ScNucAdapt, a method designed for cross-annotation between paired and unpaired scRNA-seq and snRNA-seq datasets.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1014223"
+    },
+    {
+      "title": "ScanNet: Single-cell annotation informed by transcriptional regulation Network via iterative heterogeneous graph learning",
+      "title_sha256": "e23a22c9155352ba901861d8cd5f198db36154958b73181391b8433025f7b5e4",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1014602"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph convolutional"
+      ],
+      "scope_rationale": "Therefore, we introduce ScanNet, a Single cell annotation method informed by transcriptional regulation Network, to integrate prior knowledge of TRN into data of gene expression and capture the cell-type-specific characteristics underlying TRN mechanism.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1014602"
+    },
+    {
+      "title": "scGSI: Graph-guided self-supervised integration of paired single-cell multi-omics",
+      "title_sha256": "7048551c073d902e6763caac43baa4d592f43c5e035a6427705da2e9787dda51",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1014773"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "self-supervised"
+      ],
+      "scope_rationale": "To address these challenges, we present scGSI, a graph-guided self-supervised framework for paired single-cell multi-omics integration.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1014773"
+    },
+    {
+      "title": "scHilda: Hierarchical Integration of LLM with KG database for single cell type annotation",
+      "title_sha256": "c59f7d658c8bf1e5353fea27e5df23222dcd1bde0366346a2aa8bd683fdc811d",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1014291"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "LLM"
+      ],
+      "scope_rationale": "Furthermore, a critical challenge is utilizing imperfect and potentially noisy external knowledge bases in a principled and robust manner to effectively constrain and enhance the LLM's reasoning capabilities.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1014291"
+    },
+    {
+      "title": "scKanFormer: A Transformer-KAN framework with biologically informed attention for cell type annotation in large-scale scRNA-seq data",
+      "title_sha256": "525464ef3fa52ff1476b9cc8d2be1c79cc0fac46b5c96efde4318992e437cd52",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1014607"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Transformer",
+        "deep learning",
+        "Convolutional Neural"
+      ],
+      "scope_rationale": "Although deep learning has achieved remarkable progress in cell type annotation tasks, it still exhibits limitations in interpretability and robustness against batch effects.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1014607"
+    },
+    {
+      "title": "SpaLSTF: Diffusion-based generative model with BiLSTM and XCA-Transformer for spatial transcriptomics imputation",
+      "title_sha256": "0b54251f72dcbb27d2b2089d16eda25d767881acb54751f4a4134af3a62f3c08",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1013954"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Transformer",
+        "diffusion model",
+        "attention mechanism"
+      ],
+      "scope_rationale": "To overcome those limitations, we propose SpaLSTF, a novel method for enhancing ST gene expression using a conditional diffusion model guided by scRNA-seq data.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1013954"
+    },
+    {
+      "title": "StPedf: Cell trajectory inference of spatial transcriptomics via spatial proximity embedding and spatial density-adaptive fusion",
+      "title_sha256": "01df5b3a6e2ee8b26daa31f6b424bbcc1da76a7b3c1caa596b9b9ec053c58049",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1014346"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "neural network"
+      ],
+      "scope_rationale": "Here, we introduce StPedf, whose core lies in employing a neural network with a masking mechanism to capture complex nonlinear interactions between high-dimensional genes and spatial positions.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1014346"
+    },
+    {
+      "title": "Contrastive virtual staining enhances deep learning-based PDAC subtyping from H&E-stained tissue cores",
+      "title_sha256": "c8a02464bbfd500171e9dd624e7dc62a075003ba079847fd90e02c36e7a05e64",
+      "paper_urls": [
+        "https://doi.org/10.1002/path.6491"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "However, most current approaches evaluate success by image quality measures rather than assessing diagnostically relevant features.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1002/path.6491"
+    },
+    {
+      "title": "Deep learning-based H&E-derived risk scores in colorectal cancer: associations with tumour morphology, biology, and predicted drug response",
+      "title_sha256": "4d96ddf6a69a1303b8936668afe3c3581120b62669ab29b6c5c803caab00dc5c",
+      "paper_urls": [
+        "https://doi.org/10.1002/path.70039"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Deep learning",
+        "weakly supervised"
+      ],
+      "scope_rationale": "Over recent years, several deep learning (DL) models have been presented to predict colorectal cancer (CRC) patient survival directly from haematoxylin and eosin (H&E)-stained routine whole-slide images (WSIs).",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1002/path.70039"
+    },
+    {
+      "title": "DUCK-Net: automated deep learning segmentation of ductular reactions in murine liver injury captures multicellular niche dynamics from H&E morphology",
+      "title_sha256": "68aedba7b5f7a907e5a18c81a36b1479035542ca3eb3b11e78b246958ec0590f",
+      "paper_urls": [
+        "https://doi.org/10.1002/path.70113"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Here, we apply a deep learning model, Deep Understanding Convolutional Kernel (DUCK-Net), to the automated detection and segmentation of DRs in whole-slide histopathological images of murine models of liver damage.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1002/path.70113"
+    },
+    {
+      "title": "EBV status prediction in gastric carcinoma biopsy images using multiple bag instance learning and foundation model in multicenter data",
+      "title_sha256": "cde7938b9242d55b86494a76c74a59579cfb7dbfc2c082cafbf1a0c37b7d3a10",
+      "paper_urls": [
+        "https://doi.org/10.1002/path.70105"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "deep learning"
+      ],
+      "scope_rationale": "We developed a deep learning-based diagnostic pipeline that predicts EBV status directly from H&E-stained gastric biopsy slides.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1002/path.70105"
+    },
+    {
+      "title": "Hierarchical image pyramid transformer framework for automated breast cancer molecular subtyping using tissue microarrays",
+      "title_sha256": "779f4d1fd457d7aa650e154a21ea254ec5dec0291675611599b926c3932d6a81",
+      "paper_urls": [
+        "https://doi.org/10.1002/path.70028"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "transformer",
+        "deep learning",
+        "multiple instance learning"
+      ],
+      "scope_rationale": "While deep learning shows promise in digital pathology, existing models face computational and technical hurdles in capturing multiscale morphological features and long-range dependencies from high-resolution images, particularly in the context of tissue microarrays (TMAs).",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1002/path.70028"
+    },
+    {
+      "title": "Integrating artificial intelligence (AI) into colorectal cancer reporting",
+      "title_sha256": "ed7cca9156f12f504a2378eedf9d6739e7205a4daeae92c8f039cefca68db270",
+      "paper_urls": [
+        "https://doi.org/10.1002/path.70029"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "vision-language"
+      ],
+      "scope_rationale": "Artificial intelligence (AI) and deep learning (DL) are transforming cancer research and clinical care, with histopathology playing a central role in this transformation.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1002/path.70029"
+    },
+    {
+      "title": "What practicing pathologists and oncologists should know about the new computational pathology-based companion diagnostic tools",
+      "title_sha256": "55b73a24c6ce2b3a73248c45aa328e1a4f53ba58efa9397cda7ee49045c96dc8",
+      "paper_urls": [
+        "https://doi.org/10.1002/path.70045"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "The integration of artificial intelligence into pathology is transforming the assessment of histological and immunohistochemical (IHC) slides, offering opportunities to reduce variability and streamline diagnostics.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1002/path.70045"
+    },
+    {
+      "title": "Development of an automated artificial intelligence-based tool for reticulin fibrosis assessment in bone marrow biopsies",
+      "title_sha256": "09ceeb1959d6d256e85fe7a2949cff3dde7de00323cfd04509ef716e6862e4a5",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-025-04122-5"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "Bone marrow fibrosis plays a critical role in the diagnosis, prognosis, and management of haematological disorders, particularly myeloproliferative neoplasms like primary myelofibrosis.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-025-04122-5"
+    },
+    {
+      "title": "Deep learning for classification of aggressive versus non-aggressive central giant cell granuloma using whole-slide histopathology images",
+      "title_sha256": "37ba1cb2d262a2ad41291c87e9218472287888e0daed74693f74acabaafb0be1",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-025-04160-z"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Deep learning",
+        "ResNet",
+        "pre-trained"
+      ],
+      "scope_rationale": "Microscopic images of aggressive and non-aggressive cases of central giant cell granuloma (CGCG) were analyzed by deep learning algorithms in order to assess its potential as a tool in predicting the biological behavior of CGCG.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-025-04160-z"
+    },
+    {
+      "title": "FigATree: a novel framework for histological subtyping and grading of lung adenocarcinoma",
+      "title_sha256": "029a089ce23e45c332b38e56ed144af1483152dc3c00b08a71f693e70d9a325d",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-025-04355-4"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "foundation model"
+      ],
+      "scope_rationale": "Conventional deep learning methods often lack the granularity and interpretability required for clinical translation.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-025-04355-4"
+    },
+    {
+      "title": "Vision transformer-based diagnosis of psoriasis and eczema in whole-slide histology",
+      "title_sha256": "b819466ae5603a7b44ff1ca10ed140bc0c5507c95d4206c18acfea08bb43b5ee",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04445-x"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Vision transformer",
+        "Virchow",
+        "foundation model"
+      ],
+      "scope_rationale": "To address this challenge, we developed a computer-assisted diagnostic framework that combines the Virchow foundation model, pretrained on 1.5 million whole-slide images, with multi-instance learning (MIL) to classify psoriasis and eczema from digitized histopathology slides.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04445-x"
+    },
+    {
+      "title": "Digital pathology platforms with integrated AI algorithms: a structured landscape analysis and recommendations for clinical implementation",
+      "title_sha256": "3538d16391bb7019ddd6e23e6a289233d50d25a04d812cd04d051b5e155de76b",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04480-8"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "To ensure sustainable acquisition decisions, the regulatory framework and the site-specific technical infrastructure must be considered.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04480-8"
+    },
+    {
+      "title": "Cross-platform deep learning enables automated cytomorphologic subtyping of acute leukemia from bone marrow smears",
+      "title_sha256": "2f350eca3d7d0f089212fc4449f36eb411364cd79f262916af345c407f88959f",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04492-4"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "Transformer"
+      ],
+      "scope_rationale": "Here we developed a deep learning framework for automated cell-level classification and case-level subtyping of acute leukemia from Wright-Giemsa-stained bone marrow smears.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04492-4"
+    },
+    {
+      "title": "An AI framework for automated quality control of paraffin block and slide consistency: a clinical evaluation and human-machine comparison study",
+      "title_sha256": "239a25f7c3e692277d8ac46887c6a867531412aa347f935b0d8f0cfdc7b0bd54",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04535-w"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "This study aims to develop a deep learning-based automated verification framework for reliable morphological matching between paraffin blocks and their histological slides.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04535-w"
+    },
+    {
+      "title": "Artificial intelligence enhances cancer cell selection for HER2 gene amplification assessment in breast carcinoma",
+      "title_sha256": "5149fd5ab6d0c14fa142025f8b8ffef35dd5918e95ace96c06f3b7a0aa9d4352",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04534-x"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "This study aimed to develop and validate an artificial intelligence-based cancer cell detection model for detecting breast carcinoma in bright-field in situ hybridization (ISH) whole-slide images, with the goal of improving cancer cell selection prior to the quantification of HER2 and CEP17 gene copies.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04534-x"
+    },
+    {
+      "title": "A multimodal explainable ai framework to assist in the differential diagnosis of head and neck reactive follicular hyperplasia and follicular lymphoma: an international multicentre study",
+      "title_sha256": "cae6c9e2cd7f8e8efc58e48612f048708c22c858373ee56e688be4cc97e050f4",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04527-w"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "convolutional neural",
+        "graph neural",
+        "GNN"
+      ],
+      "scope_rationale": "We developed and evaluated an explainable multimodal artificial intelligence framework to assist in this differential diagnosis.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04527-w"
+    },
+    {
+      "title": "The evolution of prostate cancer grading: from Gleason score to risk taxonomy and the artificial intelligence revolution",
+      "title_sha256": "123e4e1efc8536789a0b2cdd683ca9d0b26e81b2b3a8fa71644a976e2c78d252",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04571-6"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "Intraductal carcinoma of the prostate (IDC-P), which often overlaps morphologically and biologically with cribriform carcinoma, is similarly associated with aggressive disease and is now addressed within a more unified diagnostic and grading framework following the recent joint GUPS/ISUP recommendations.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04571-6"
+    },
+    {
+      "title": "The promise of artificial intelligence in diagnostic breast pathology",
+      "title_sha256": "7ba5cb7c1e91e0a4e629c0ef287a0ab01c756a5c2adcc915072e21e3a73fea93",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04578-z"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "To evaluate the diagnostic performance of the Pathology Artificial Intelligence Guidance Engine Breast (Paige PaBr), an AI tool, in analyzing digital histology images for breast cancer diagnosis, a retrospective study of 250 digitized breast biopsy images scanned at the University of Florida Jacksonville was conducted.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04578-z"
+    },
+    {
+      "title": "An artificial intelligence solution for evaluation of prostate needle core biopsy specimens: impact in a non-specialist setting",
+      "title_sha256": "a2d96be7bf04bc06fd1b9b7312ff2f9a80c72734c13577b8a534b45f4bdb7086",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04594-z"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "The diagnosis of prostate cancer rests on the histopathological evaluation of prostate needle core biopsy specimens (NCBS) supplemented by immunohistochemistry as required.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04594-z"
+    },
+    {
+      "title": "High performance deep-learning model for the diagnosis of auto-immune hepatitis based on histological whole slide images",
+      "title_sha256": "63561b02dbaf5b83b034fc2403a5c042ef98ad2a0e1f8f5d4a414db6b500b191",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04621-z"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep-learning"
+      ],
+      "scope_rationale": "We trained a multiple-instance deep-learning model (DLM) from Whole Slide Images alone for the initial diagnosis of AIH.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04621-z"
+    },
+    {
+      "title": "AI-assisted TURP slide review: a multi-reader study of efficiency, diagnostic performance, and human-AI error patterns",
+      "title_sha256": "de7540c27dc662eb49feeb236e68e732cc5ee14adef85214f3f6e719e67a8e74",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04645-5"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "UNI"
+      ],
+      "scope_rationale": "We developed an AI tool for slide-level detection of prostatic adenocarcinoma using 6,535 H&E whole-slide images from biopsies and TURP specimens, with feature extraction by UNI, classification through a CLAM framework, and presentation on a custom OpenSeadragon-based viewer.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04645-5"
+    },
+    {
+      "title": "Deep learning-based assessment of HER2-ultralow expression in breast cancer: a multi-center validation study across primary and metastatic lesions",
+      "title_sha256": "258397bbef6de33bfbf480bf5f45095e092e3a1645b2ef6e165c2b172332910b",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04654-4"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Deep learning"
+      ],
+      "scope_rationale": "We developed and validated a whole-slide image (WSI)-based deep learning (DL) model to standardize the identification and quantification of HER2-ultralow expression.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04654-4"
+    },
+    {
+      "title": "Deep learning augmented pathological grading and intraductal carcinoma of the prostate signatures improve recurrence prediction after intensity-modulated radiation therapy",
+      "title_sha256": "b6142fc5ce199feafbb430c2a9fbd6ca0110b75125fe9dd0cac4104e78cbd3b8",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04680-2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Deep learning"
+      ],
+      "scope_rationale": "We aimed to develop a precise risk model by integrating the status of intraductal carcinoma of the prostate (IDC-P) and the International Society of Urological Pathology Grade Group (ISUP GG) with deep learning (DL)-based grading to predict clinical recurrence after intensity-modulated radiation therapy (IMRT).",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04680-2"
+    },
+    {
+      "title": "Guidance for laboratory implementation, governance and continuous assurance of artificial intelligence in histopathology",
+      "title_sha256": "43119c805401831685cbb83d33f7cfabe60da9f8e89a00d288c95ae9c5dc2d24",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04684-y"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "This paper proposes a practical framework for the clinical implementation of AI specifically within pathology laboratories.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04684-y"
+    },
+    {
+      "title": "Deep learning in breast cancer histopathology: predicting and detecting axillary lymph node metastasis",
+      "title_sha256": "50b51a8401435992cc024d4d2b8d0a1da0d933fce99fe4d9c55b7807d04da047",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04711-y"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Deep learning"
+      ],
+      "scope_rationale": "Deep learning (DL) methods are increasingly applied to digitized hematoxylin and eosin (H&E) slides in breast cancer to assist in staging and prognosis.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04711-y"
+    },
+    {
+      "title": "Uncertainty-aware and interpretable deep learning in cytopathology: toward trustworthy AI-powered diagnostics",
+      "title_sha256": "316c4e41406e5882580952ecb15535d4debe7ddd1da3407d590e3d6aab214fdc",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00428-026-04727-4"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Deep learning has shown remarkable success in cytopathology, particularly in cervical cancer screening and thyroid nodule classification.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00428-026-04727-4"
+    },
+    {
+      "title": "Generalizable Single-cell Multimodal Data Integration with Self-supervised Learning",
+      "title_sha256": "f628b1b138d9e3b17a63a5d37bd4d3b5508a53efd30f094eee4ddcf31263f9ad",
+      "paper_urls": [
+        "https://doi.org/10.1093/gpbjnl/qzaf129"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Self-supervised",
+        "deep learning"
+      ],
+      "scope_rationale": "To overcome these challenges, we present multimodal integration with self-supervised learning (MINERVA), a unified deep learning framework employing self-supervised strategies for single-cell multimodal integration.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/gpbjnl/qzaf129"
+    },
+    {
+      "title": "HyperSTAR: Unveiling Tissue Structure and Tumor Microenvironment from Spatial Omics by Hypergraph Learning",
+      "title_sha256": "2a70d9a23ac9e1c09a269e5a1819e5b9d46a29fbdb66dba3fa487bd71b8b2d7a",
+      "paper_urls": [
+        "https://doi.org/10.1093/gpbjnl/qzaf128"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "convolutional neural",
+        "graph neural"
+      ],
+      "scope_rationale": "To address this, we propose HyperSTAR, a hypergraph-based method designed to precisely identify spatial domains across varying resolutions by leveraging higher-order relationships among spatially adjacent tissue programs.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/gpbjnl/qzaf128"
+    },
+    {
+      "title": "SAFAARI: Contrastive Adversarial Open-set Domain Adaptation for Single-cell Integration & Annotation",
+      "title_sha256": "66f7b91c37f1aadb7be454aff0713f109496fac8f7777c46083d3b02a48996ca",
+      "paper_urls": [
+        "https://doi.org/10.1093/gpbjnl/qzag008"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Domain Adaptation",
+        "deep learning",
+        "contrastive learning"
+      ],
+      "scope_rationale": "We present SAFAARI (Single-cell Annotation and Fusion with Adversarial Open-set Domain Adaptation Reliable for Data Integration), a unified deep learning framework designed for cell annotation, batch correction, and multi-omics integration.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/gpbjnl/qzag008"
+    },
+    {
+      "title": "SPCC: Inferring Spatial Cell-Cell Interaction by Integrating Single-cell and Spatial Transcriptomics",
+      "title_sha256": "95318abcb8f4d4ec5e6559640344c4b58bcaadd3d4df938fa7a93ff24f2dba25",
+      "paper_urls": [
+        "https://doi.org/10.1093/gpbjnl/qzag083"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "variational autoencoder"
+      ],
+      "scope_rationale": "Here, we developed a deep learning computational framework for alignment and mapping of unpaired single-cell and the spatial data by using adversarial joint-variational autoencoder and Random Forest model (SPCC).",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/gpbjnl/qzag083"
+    },
+    {
+      "title": "STCGCar: Graph Contrastive Learning with Reliable Augmentation for Spatial Transcriptomics Clustering",
+      "title_sha256": "2449106849176401fae116cf18b6797b3caed00c0e30ec5a78d49066dc44e222",
+      "paper_urls": [
+        "https://doi.org/10.1093/gpbjnl/qzag098"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Contrastive Learning",
+        "graph neural",
+        "GNN"
+      ],
+      "scope_rationale": "While graph neural networks (GNNs) have shown significant advancements in spatial clustering, they tend to be insensitive to noisy edges, leading to intersections among identified spatial domains.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/gpbjnl/qzag098"
+    },
+    {
+      "title": "Segmentation of single-cell impedance signals using deep learning: a multi-dataset study",
+      "title_sha256": "d93408caf1ded71e677bbaba44f462c67c7f5bf25a06600489e62c35fa9522db",
+      "paper_urls": [
+        "https://doi.org/10.1109/tbme.2026.3694594"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "This study investigates the integration of MIC with deep learning (DL) to enable effective processing of raw impedance signals from various MIC systems.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/tbme.2026.3694594"
+    },
+    {
+      "title": "Next-Generation Disease Profiling by Integrating Histopathology with Spatial Multi-Omics Data",
+      "title_sha256": "3b4cd176b11154a732ce6127610a765f5d62aba42ec0fd1f1e7c3a275ae29ffd",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.ajpath.2026.03.014"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "The field of pathology has experienced several transformative changes in recent years with the advent of digital pathology and spatial multi-omics.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.ajpath.2026.03.014"
+    },
+    {
+      "title": "Redefining Pathobiology with Spatial Multi-Omics at the Intersection of Biology, Computation, and Histopathological Assessment",
+      "title_sha256": "26a669e7a5981db68ae3cf7bd6dea873c88fd1ad9ee77a8c351212af63baf16a",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.ajpath.2026.01.007"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "Spatial profiling technologies are transforming our understanding of tissue organization by enabling high-resolution mapping of molecular features in situ.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.ajpath.2026.01.007"
+    },
+    {
+      "title": "Pathology-genomic fusion via biologically informed cross-modality graph learning for survival analysis",
+      "title_sha256": "4024f02bd0a03be06dc849ddb6191f84b7e3df2170efc4980d781d83806fb54e",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3721444",
+        "https://arxiv.org/abs/2404.08023v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "cross-modality graph learning",
+        "multimodal survival analysis"
+      ],
+      "scope_rationale": "Proposes a biologically informed cross-modality graph neural learning framework for pathology-genomic survival analysis.",
+      "evidence_basis": "2026-11-07-recovery-decisions-02.json_and_primary_metadata",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3721444"
+    },
+    {
+      "title": "A nasal cytology dataset for object detection and deep learning",
+      "title_sha256": "e6b718d7d0202e10fa6c592ec8a7c074c55c154a5ba76e9b80e91516a0521884",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.bspc.2025.109263",
+        "https://arxiv.org/abs/2404.13745v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "object detection",
+        "deep learning",
+        "cytology benchmark dataset"
+      ],
+      "scope_rationale": "Constructs an annotated nasal cytology dataset benchmarking deep-learning object detectors for automated cytological screening.",
+      "evidence_basis": "2026-11-07-recovery-decisions-02.json_and_primary_metadata",
+      "source_url": "https://doi.org/10.1016/j.bspc.2025.109263"
+    },
+    {
+      "title": "VIGIL: Vision-Language Guided Multiple Instance Learning Framework for Ulcerative Colitis Histological Healing Prediction",
+      "title_sha256": "b2d4ce30b5ef488561ca6541f4b786b47f6964faff797806f807f637df91e5c4",
+      "paper_urls": [
+        "https://doi.org/10.1109/tbme.2026.3723583",
+        "https://arxiv.org/abs/2505.09656v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "vision-language model",
+        "multiple instance learning"
+      ],
+      "scope_rationale": "Proposes VIGIL, a vision-language guided multiple instance learning framework for predicting histological healing in ulcerative colitis WSIs.",
+      "evidence_basis": "2026-11-07-recovery-decisions-03.json_and_primary_metadata",
+      "source_url": "https://doi.org/10.1109/tbme.2026.3723583"
     }
   ]
 }

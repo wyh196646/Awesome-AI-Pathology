@@ -479,6 +479,134 @@
       "scope_rationale": "Proposes I2CS, an intra- and inter-pair consistency deep network for semi-supervised gland segmentation in histology images.",
       "evidence_basis": "crossref_metadata_and_openalex_abstract",
       "source_url": "https://doi.org/10.1109/tip.2021.3136716"
+    },
+    {
+      "title": "BRACS: A Dataset for BReAst Carcinoma Subtyping in H&E Histology Images",
+      "title_sha256": "120d79046f57c7171a318678a6812cee8cc5de95bde2a362a5e68058033117a3",
+      "paper_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9575967/"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "Verified Scientific Data resource/benchmark/review entry (BRACS: A Dataset for BReAst Carcinoma Subtyping in H&E Histology Images) directly supporting deep-learning computational pathology or tissue/cell analysis.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9575967/"
+    },
+    {
+      "title": "Histopathological whole slide image dataset for classification of treatment effectiveness to ovarian cancer",
+      "title_sha256": "aaf667d344e563146bb561dab0dadce0c8483d8926a8c8d4acd2a2ac50688146",
+      "paper_urls": [
+        "https://www.nature.com/articles/s41597-022-01127-6"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "Verified Scientific Data resource/benchmark/review entry (Histopathological whole slide image dataset for classification of treatment effectiveness to ovarian cancer) directly supporting deep-learning computational pathology or tissue/cell analysis.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://www.nature.com/articles/s41597-022-01127-6"
+    },
+    {
+      "title": "The Digital Brain Tumour Atlas, an open histopathology resource",
+      "title_sha256": "aeeb10d2c31018ba55ab818c7cbbbf595c3d05929228371b753b29720176b774",
+      "paper_urls": [
+        "https://www.nature.com/articles/s41597-022-01157-0"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "Verified Scientific Data resource/benchmark/review entry (The Digital Brain Tumour Atlas, an open histopathology resource) directly supporting deep-learning computational pathology or tissue/cell analysis.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://www.nature.com/articles/s41597-022-01157-0"
+    },
+    {
+      "title": "HunCRC: annotated pathological slides to enhance deep learning in colorectal cancer",
+      "title_sha256": "7c0287f2e0202e6988ca4bf93493a58bed38efb66fd4cf2e54f68de5f9f3cded",
+      "paper_urls": [
+        "https://www.nature.com/articles/s41597-022-01450-y"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Verified Scientific Data deep-learning study (HunCRC: annotated pathological slides to enhance deep learning in colorectal cancer) in computational pathology, cell imaging, or spatial/single-cell omics.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://www.nature.com/articles/s41597-022-01450-y"
+    },
+    {
+      "title": "HistoML, a markup language for representation and exchange of histopathology annotations",
+      "title_sha256": "441f8aae7547f7b7f3bbbbfaac9da3a2696da7d2d2de2d14f03460f39a660177",
+      "paper_urls": [
+        "https://www.nature.com/articles/s41597-022-01505-0"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "Verified Scientific Data resource/benchmark/review entry (HistoML, a markup language for representation and exchange of histopathology annotations) directly supporting deep-learning computational pathology or tissue/cell analysis.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://www.nature.com/articles/s41597-022-01505-0"
+    },
+    {
+      "title": "A Multi-Task Feature Fusion Model for Cervical Cell Classification",
+      "title_sha256": "c31bd2d06d3bec56992a864cc21902c615da986a4ce8b0c571deb1caf1b2d915",
+      "paper_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/35671309/"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics deep-learning study (A Multi-Task Feature Fusion Model for Cervical Cell Classification) in computational pathology, cell imaging, or spatial/single-cell omics.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35671309/"
+    },
+    {
+      "title": "NuCLS: A scalable crowdsourcing approach and dataset for nucleus classification and segmentation in breast cancer",
+      "title_sha256": "8c3bb52385ef0067d756b13d78272578f3d4df7556666e3239ec4625f3be877a",
+      "paper_urls": [
+        "https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giac037/6586817"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "Verified GigaScience resource/benchmark/review entry (NuCLS: A scalable crowdsourcing approach and dataset for nucleus classification and segmentation in breast cancer) directly supporting deep-learning computational pathology or tissue/cell analysis.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giac037/6586817"
+    },
+    {
+      "title": "Spatial transcriptomics prediction from histology jointly through Transformer and graph neural networks",
+      "title_sha256": "584c56fd27426d6526f49fbdd1bf708c7577928608e6e0acf73de91ab8bae928",
+      "paper_urls": [
+        "https://academic.oup.com/bib/article/23/5/bbac297/6645485"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Transformer",
+        "graph neural"
+      ],
+      "scope_rationale": "Verified Briefings in Bioinformatics deep-learning study (Spatial transcriptomics prediction from histology jointly through Transformer and graph neural networks) in computational pathology, cell imaging, or spatial/single-cell omics.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://academic.oup.com/bib/article/23/5/bbac297/6645485"
+    },
+    {
+      "title": "Building Tools for Machine Learning and Artificial Intelligence in Cancer Research: Best Practices and a Case Study with the PathML Toolkit for Computational Pathology",
+      "title_sha256": "2cbcc4210fcdb6b4c95112cfc2ae7177f9c748cdddbdbcb5b3b6f31e8019a8e0",
+      "paper_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/34880124/"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "Verified Journal of the American Medical Informatics Association resource/benchmark/review entry (Building Tools for Machine Learning and Artificial Intelligence in Cancer Research: Best Practices and a Case Study with the PathML Toolkit for Computational Pathology) directly supporting deep-learning computational pathology or tissue/cell analysis.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34880124/"
     }
   ]
 }

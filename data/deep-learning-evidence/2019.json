@@ -194,6 +194,20 @@
       "scope_rationale": "Combines learned deep visual features with probabilistic polytree message passing for multi-class cell segmentation in fluorescence microscopy.",
       "evidence_basis": "crossref_metadata_and_openalex_abstract",
       "source_url": "https://doi.org/10.1109/tip.2019.2895455"
+    },
+    {
+      "title": "Computational pathology definitions, best practices, and recommendations for regulatory guidance: a white paper from the Digital Pathology Association",
+      "title_sha256": "6074a759c671a505856b05a92c814b61a8023d50b2c58ff8a5d3532ccef95ce0",
+      "paper_urls": [
+        "https://pathsocjournals.onlinelibrary.wiley.com/doi/10.1002/path.5331"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "Verified The Journal of Pathology resource/benchmark/review entry (Computational pathology definitions, best practices, and recommendations for regulatory guidance: a white paper from the Digital Pathology Association) directly supporting deep-learning computational pathology or tissue/cell analysis.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://pathsocjournals.onlinelibrary.wiley.com/doi/10.1002/path.5331"
     }
   ]
 }

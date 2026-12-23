@@ -27,6 +27,21 @@
       "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
       "evidence_basis": "explicit_method_in_title_and_metadata",
       "source_url": "https://europepmc.org/article/MED/29234806"
+    },
+    {
+      "title": "DeepPap: Deep Convolutional Networks for Cervical Cell Classification",
+      "title_sha256": "3a8fd01c00da0a3106e086ef54d77fbbb8f0fac42b4a1b698dfd03742a9022c3",
+      "paper_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/28541229/"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics deep-learning study (DeepPap: Deep Convolutional Networks for Cervical Cell Classification) in computational pathology, cell imaging, or spatial/single-cell omics.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/28541229/"
     }
   ]
 }
