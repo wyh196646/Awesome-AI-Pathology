@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-23",
+  "journal": {
+    "title": "INTERNATIONAL JOURNAL OF COMPUTER VISION",
+    "alias": "International Journal of Computer Vision",
+    "issn": "0920-5691",
+    "eissn": "1573-1405",
+    "cas_major_zone": 2,
+    "cas_row": 9415,
+    "scie_row": 4316
+  },
+  "retrieval_and_screening": {
+    "local_crossref_2022_2026_count": 1496,
+    "springer_search_histopathology_dois": 10,
+    "springer_search_pathology_dois": 17,
+    "historical_2026_10_08_restored_candidates": 6,
+    "unique_dois_inspected_on_springer": 39,
+    "admitted_total": 9,
+    "admitted_restored": 6,
+    "admitted_new": 3,
+    "excluded_total": 30
+  },
+  "collection_counts": {
+    "before": 4596,
+    "after": 4605,
+    "journal_before": 1387,
+    "journal_after": 1396,
+    "by_year_added": {
+      "2026": 4,
+      "2025": 2,
+      "2024": 2,
+      "2021": 1
+    }
+  },
+  "admitted_entries": [
+    {
+      "year": 2026,
+      "status": "restored",
+      "doi": "10.1007/s11263-026-02972-3",
+      "title": "Achieving High-Fidelity and Consistent Super-Resolution in Pathological Images using a Novel Consistency-Restricted Diffusion Framework",
+      "code_url": "https://github.com/ZHT150798/CorPiR"
+    },
+    {
+      "year": 2026,
+      "status": "restored",
+      "doi": "10.1007/s11263-025-02679-x",
+      "title": "FourierMIL: Fourier Filtering-based Multiple Instance Learning for Whole Slide Image Analysis",
+      "code_url": "https://github.com/vkola-lab/ijcv2025"
+    },
+    {
+      "year": 2026,
+      "status": "restored",
+      "doi": "10.1007/s11263-025-02587-0",
+      "title": "Multiple Instance Learning Framework with Masked Hard Instance Mining for Gigapixel Histopathology Image Analysis",
+      "code_url": "https://github.com/DearCaat/MHIM-MIL",
+      "conference_counterpart_retained": "ICCV 2023 (arXiv:2307.15254) retained under 2023 conference rules"
+    },
+    {
+      "year": 2026,
+      "status": "restored",
+      "doi": "10.1007/s11263-026-02856-6",
+      "title": "Semantic Segmentation for Histopathology using Learned Regularization based on Global Proportions",
+      "code_url": "https://github.com/xiaoliangpi/VSLP"
+    },
+    {
+      "year": 2025,
+      "status": "new",
+      "doi": "10.1007/s11263-025-02373-y",
+      "title": "FlowSDF: Flow Matching for Medical Image Segmentation Using Distance Transforms",
+      "code_url": "https://github.com/leabogensperger/FlowSDF",
+      "histopathology_datasets": ["MoNuSeg", "GlaS"]
+    },
+    {
+      "year": 2025,
+      "status": "restored",
+      "doi": "10.1007/s11263-024-02332-z",
+      "title": "RepSNet: A Nucleus Instance Segmentation Model Based on Boundary Regression and Structural Re-Parameterization",
+      "code_url_omitted_404": "https://github.com/luckyrz0/RepSNet"
+    },
+    {
+      "year": 2024,
+      "status": "new",
+      "doi": "10.1007/s11263-024-02028-4",
+      "title": "Domain Generalization with Small Data",
+      "histopathology_datasets": ["NKI", "VGH", "IHC"]
+    },
+    {
+      "year": 2024,
+      "status": "restored",
+      "doi": "10.1007/s11263-024-02004-y",
+      "title": "Learning to Generalize over Subpartitions for Heterogeneity-Aware Domain Adaptive Nuclei Segmentation"
+    },
+    {
+      "year": 2021,
+      "status": "new",
+      "doi": "10.1007/s11263-020-01373-4",
+      "title": "A Comprehensive Analysis of Weakly-Supervised Semantic Segmentation in Different Image Domains",
+      "code_url": "https://github.com/lyndonchan/wsss-analysis"
+    }
+  ],
+  "notable_exclusions": [
+    {"doi": "10.1007/s11263-026-03127-0", "reason": "Chest X-ray radiology gaze estimation (out of histopathology/tissue-omics scope)"},
+    {"doi": "10.1007/s11263-026-02938-5", "reason": "Retinal fundus/UK Biobank genetics and radiography pre-training without histopathology/tissue evaluation"},
+    {"doi": "10.1007/s11263-026-02973-2", "reason": "General medical VLM survey dominated by radiology tasks"},
+    {"doi": "10.1007/s11263-026-03067-9", "reason": "General scene noisy-label segmentation without confirmed histopathology benchmark"},
+    {"doi": "10.1007/s11263-014-0790-9", "reason": "2015 dictionary learning + SPM + linear SVM paper without deep neural learning"}
+  ]
+}

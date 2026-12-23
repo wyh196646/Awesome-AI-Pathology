@@ -29955,6 +29955,69 @@
       "scope_rationale": "Proposes FUSurv with a Mamba-based pathway fuzzy feature reweighting and cross-modal fuzzy fusion for multimodal pathology-genomics survival prediction.",
       "evidence_basis": "crossref_metadata_and_openalex_abstract",
       "source_url": "https://doi.org/10.1109/tfuzz.2026.3734464"
+    },
+    {
+      "title": "Achieving High-Fidelity and Consistent Super-Resolution in Pathological Images using a Novel Consistency-Restricted Diffusion Framework",
+      "title_sha256": "08d7e1eb3154187e4a8e382ebe45c1ef33ece16aa6d0e0f76c50a9e157febe4b",
+      "paper_urls": [
+        "https://doi.org/10.1007/s11263-026-02972-3"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "diffusion model",
+        "cross-attention",
+        "super-resolution"
+      ],
+      "scope_rationale": "Proposes CorPiR, a two-stage regression and consistency-restricted diffusion framework with a cross-attention consistency constrainer for pan-cancer pathological image super-resolution across ten cancer types and four magnification levels.",
+      "evidence_basis": "springer_article_page_and_abstract",
+      "source_url": "https://doi.org/10.1007/s11263-026-02972-3"
+    },
+    {
+      "title": "FourierMIL: Fourier Filtering-based Multiple Instance Learning for Whole Slide Image Analysis",
+      "title_sha256": "d34f9dd80ad2954709723ac681f5e6e93f624441c24ee9cd12852f97892459f1",
+      "paper_urls": [
+        "https://doi.org/10.1007/s11263-025-02679-x"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiple instance learning",
+        "discrete Fourier transform"
+      ],
+      "scope_rationale": "Proposes FourierMIL, an attention-free multiple instance learning architecture using discrete Fourier transforms for gigapixel whole-slide image classification on CAMELYON16, TCGA/CPTAC lung subtyping, and AT8-stained Alzheimer disease neuropathology cohorts.",
+      "evidence_basis": "springer_article_page_and_abstract",
+      "source_url": "https://doi.org/10.1007/s11263-025-02679-x"
+    },
+    {
+      "title": "Multiple Instance Learning Framework with Masked Hard Instance Mining for Gigapixel Histopathology Image Analysis",
+      "title_sha256": "63f12c332b014427e56b599d2adbaf1376eb4e0752a37bb899b4e0fcecb212aa",
+      "paper_urls": [
+        "https://doi.org/10.1007/s11263-025-02587-0"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiple instance learning",
+        "Siamese network",
+        "masked hard instance mining"
+      ],
+      "scope_rationale": "Extends MHIM-MIL with a momentum teacher, class-aware salient instance masking, and global recycle network to mine hard instances for gigapixel whole-slide cancer diagnosis, subtyping, and survival analysis across 12 histopathology benchmarks.",
+      "evidence_basis": "springer_article_page_and_abstract",
+      "source_url": "https://doi.org/10.1007/s11263-025-02587-0"
+    },
+    {
+      "title": "Semantic Segmentation for Histopathology using Learned Regularization based on Global Proportions",
+      "title_sha256": "fb89fdebb5f840e631b9180194a174a09018070e4f795d036bc83ede6bcc5b7e",
+      "paper_urls": [
+        "https://doi.org/10.1007/s11263-026-02856-6"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "pre-trained transformer",
+        "learned variational regularizer",
+        "weakly supervised segmentation"
+      ],
+      "scope_rationale": "Proposes VSLP, a two-stage histopathology segmentation framework combining a pre-trained transformer with test-time augmentation and variational optimization using Wasserstein fidelity and a learned regularizer from global tissue label proportions.",
+      "evidence_basis": "springer_article_page_and_abstract",
+      "source_url": "https://doi.org/10.1007/s11263-026-02856-6"
     }
   ]
 }

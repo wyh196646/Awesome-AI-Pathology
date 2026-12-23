@@ -448,6 +448,22 @@
       "scope_rationale": "Proposes a recursive multi-task deep neural segmentation framework evaluated on weakly annotated microscopy cell imaging.",
       "evidence_basis": "crossref_metadata_and_openalex_abstract",
       "source_url": "https://doi.org/10.1109/tip.2021.3062726"
+    },
+    {
+      "title": "A Comprehensive Analysis of Weakly-Supervised Semantic Segmentation in Different Image Domains",
+      "title_sha256": "542ab721e166c561f2d53693f3b33b0e7ed9655ebf2b488dcc9329b3eaf67a68",
+      "paper_urls": [
+        "https://doi.org/10.1007/s11263-020-01373-4"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "weakly supervised semantic segmentation",
+        "deep convolutional networks",
+        "cross-domain benchmark"
+      ],
+      "scope_rationale": "Evaluates and analyzes deep weakly-supervised semantic segmentation models across histopathology, natural, and satellite image domains, characterizing histopathology-specific challenges such as ambiguous tissue boundaries and class co-occurrence.",
+      "evidence_basis": "springer_article_page_and_abstract",
+      "source_url": "https://doi.org/10.1007/s11263-020-01373-4"
     }
   ]
 }
