@@ -24,9 +24,9 @@ See the [verified journal policy](config/journal-policy.json).
 
 ## Highlights
 
-- 📚 4,605 curated publication entries in computational pathology and tissue omics
+- 📚 5,251 curated publication entries in computational pathology and tissue omics
 - 🧠 Foundation models, WSI analysis, VLMs, agents, and spatial omics
-- 🏛️ Top conferences and journals: CVPR, ICCV, NeurIPS, ICML, ICLR, MICCAI, MIDL, Nature, Cell, Lancet, IEEE TPAMI, IEEE TMI, IEEE TIP, IEEE TCSVT, IEEE TMM, IJCV, MedIA
+- 🏛️ Top conferences and journals: CVPR, ICCV, NeurIPS, ICML, ICLR, MICCAI, MIDL, Nature, Cell, Lancet, IEEE TPAMI, IEEE TMI, IEEE TIP, IEEE JBHI, IEEE TCSVT, IEEE TMM, IJCV, MedIA
 - 📊 Year-by-year and venue-by-venue paper tracking
 - 🔎 DOI links, official proceedings, and reproducible search records
 - 🤝 Open for community contributions
@@ -141,7 +141,7 @@ Earlier years remain on this page.
 
 # 2026
 
-**2,226 publications** · [Browse the complete 2026 list](papers/2026.md)
+**2,431 publications** · [Browse the complete 2026 list](papers/2026.md)
 
 - [Nature](papers/2026.md#nature) (3)
 - [Nature Medicine](papers/2026.md#nature-medicine) (6)
@@ -236,12 +236,29 @@ Earlier years remain on this page.
 - [IEEE Transactions on Knowledge and Data Engineering](papers/2026.md#ieee-transactions-on-knowledge-and-data-engineering) (4)
 - [IEEE Transactions on Fuzzy Systems](papers/2026.md#ieee-transactions-on-fuzzy-systems) (1)
 - [International Journal of Computer Vision](papers/2026.md#international-journal-of-computer-vision) (4)
+- [Artificial Intelligence in Medicine](papers/2026.md#artificial-intelligence-in-medicine) (7)
+- [Biomedical Signal Processing and Control](papers/2026.md#biomedical-signal-processing-and-control) (2)
+- [Briefings in Bioinformatics](papers/2026.md#briefings-in-bioinformatics) (47)
+- [Computer Methods and Programs in Biomedicine](papers/2026.md#computer-methods-and-programs-in-biomedicine) (18)
+- [Computerized Medical Imaging and Graphics](papers/2026.md#computerized-medical-imaging-and-graphics) (9)
+- [Genomics, Proteomics & Bioinformatics](papers/2026.md#genomics-proteomics--bioinformatics) (5)
+- [Histopathology](papers/2026.md#histopathology) (8)
+- [IEEE Journal of Biomedical and Health Informatics](papers/2026.md#ieee-journal-of-biomedical-and-health-informatics) (32)
+- [IEEE Transactions on Biomedical Engineering](papers/2026.md#ieee-transactions-on-biomedical-engineering) (2)
+- [Journal of Biomedical Informatics](papers/2026.md#journal-of-biomedical-informatics) (4)
+- [Laboratory Investigation](papers/2026.md#laboratory-investigation) (9)
+- [Nucleic Acids Research](papers/2026.md#nucleic-acids-research) (3)
+- [PLOS Computational Biology](papers/2026.md#plos-computational-biology) (20)
+- [Scientific Data](papers/2026.md#scientific-data) (11)
+- [The American Journal of Pathology](papers/2026.md#the-american-journal-of-pathology) (2)
+- [The Journal of Pathology](papers/2026.md#the-journal-of-pathology) (7)
+- [Virchows Archiv](papers/2026.md#virchows-archiv) (19)
 
 ---
 
 # 2025
 
-**1,048 publications** · [Browse the complete 2025 list](papers/2025.md)
+**1,228 publications** · [Browse the complete 2025 list](papers/2025.md)
 
 - [Nature](papers/2025.md#nature) (4)
 - [Nature Medicine](papers/2025.md#nature-medicine) (3)
@@ -310,7 +327,7 @@ Earlier years remain on this page.
 - [EMNLP 2025](papers/2025.md#emnlp-2025) (2)
 - [MIDL 2025](papers/2025.md#midl-2025) (13)
 - [ML4H 2025](papers/2025.md#ml4h-2025) (3)
-- [arXiv](papers/2025.md#arxiv) (340)
+- [arXiv](papers/2025.md#arxiv) (339)
 - [bioRxiv](papers/2025.md#biorxiv) (21)
 - [medRxiv](papers/2025.md#medrxiv) (12)
 - [CIKM 2025](papers/2025.md#cikm-2025) (1)
@@ -331,12 +348,29 @@ Earlier years remain on this page.
 - [IEEE Transactions on Fuzzy Systems](papers/2025.md#ieee-transactions-on-fuzzy-systems) (2)
 - [IEEE Reviews in Biomedical Engineering](papers/2025.md#ieee-reviews-in-biomedical-engineering) (2)
 - [International Journal of Computer Vision](papers/2025.md#international-journal-of-computer-vision) (2)
+- [Artificial Intelligence in Medicine](papers/2025.md#artificial-intelligence-in-medicine) (8)
+- [Biomedical Signal Processing and Control](papers/2025.md#biomedical-signal-processing-and-control) (3)
+- [Briefings in Bioinformatics](papers/2025.md#briefings-in-bioinformatics) (47)
+- [Computer Methods and Programs in Biomedicine](papers/2025.md#computer-methods-and-programs-in-biomedicine) (22)
+- [Computerized Medical Imaging and Graphics](papers/2025.md#computerized-medical-imaging-and-graphics) (9)
+- [Genomics, Proteomics & Bioinformatics](papers/2025.md#genomics-proteomics--bioinformatics) (2)
+- [GigaScience](papers/2025.md#gigascience) (1)
+- [Histopathology](papers/2025.md#histopathology) (8)
+- [IEEE Journal of Biomedical and Health Informatics](papers/2025.md#ieee-journal-of-biomedical-and-health-informatics) (25)
+- [Journal of Biomedical Informatics](papers/2025.md#journal-of-biomedical-informatics) (2)
+- [Laboratory Investigation](papers/2025.md#laboratory-investigation) (12)
+- [Nucleic Acids Research](papers/2025.md#nucleic-acids-research) (7)
+- [PLOS Computational Biology](papers/2025.md#plos-computational-biology) (14)
+- [Scientific Data](papers/2025.md#scientific-data) (10)
+- [The American Journal of Pathology](papers/2025.md#the-american-journal-of-pathology) (1)
+- [The Journal of Pathology](papers/2025.md#the-journal-of-pathology) (5)
+- [Virchows Archiv](papers/2025.md#virchows-archiv) (5)
 
 ---
 
 # 2024
 
-**753 publications** · [Browse the complete 2024 list](papers/2024.md)
+**886 publications** · [Browse the complete 2024 list](papers/2024.md)
 
 - [Nature](papers/2024.md#nature) (3)
 - [Nature Medicine](papers/2024.md#nature-medicine) (10)
@@ -423,12 +457,28 @@ Earlier years remain on this page.
 - [IEEE Transactions on Industrial Informatics](papers/2024.md#ieee-transactions-on-industrial-informatics) (1)
 - [IEEE Reviews in Biomedical Engineering](papers/2024.md#ieee-reviews-in-biomedical-engineering) (1)
 - [International Journal of Computer Vision](papers/2024.md#international-journal-of-computer-vision) (2)
+- [Artificial Intelligence in Medicine](papers/2024.md#artificial-intelligence-in-medicine) (5)
+- [Biomedical Signal Processing and Control](papers/2024.md#biomedical-signal-processing-and-control) (1)
+- [Briefings in Bioinformatics](papers/2024.md#briefings-in-bioinformatics) (40)
+- [Computer Methods and Programs in Biomedicine](papers/2024.md#computer-methods-and-programs-in-biomedicine) (17)
+- [Computerized Medical Imaging and Graphics](papers/2024.md#computerized-medical-imaging-and-graphics) (13)
+- [GigaScience](papers/2024.md#gigascience) (3)
+- [Histopathology](papers/2024.md#histopathology) (10)
+- [IEEE Journal of Biomedical and Health Informatics](papers/2024.md#ieee-journal-of-biomedical-and-health-informatics) (16)
+- [Journal of Biomedical Informatics](papers/2024.md#journal-of-biomedical-informatics) (2)
+- [Laboratory Investigation](papers/2024.md#laboratory-investigation) (7)
+- [Neurocomputing](papers/2024.md#neurocomputing) (1)
+- [PLOS Computational Biology](papers/2024.md#plos-computational-biology) (2)
+- [Scientific Data](papers/2024.md#scientific-data) (10)
+- [The American Journal of Pathology](papers/2024.md#the-american-journal-of-pathology) (1)
+- [The Journal of Pathology](papers/2024.md#the-journal-of-pathology) (3)
+- [Virchows Archiv](papers/2024.md#virchows-archiv) (2)
 
 ---
 
 # 2023
 
-**467 publications** · [Browse the complete 2023 list](papers/2023.md)
+**580 publications** · [Browse the complete 2023 list](papers/2023.md)
 
 - [Nature Medicine](papers/2023.md#nature-medicine) (2)
 - [Nature Methods](papers/2023.md#nature-methods) (3)
@@ -496,6 +546,17 @@ Earlier years remain on this page.
 - [IEEE Transactions on Image Processing](papers/2023.md#ieee-transactions-on-image-processing) (1)
 - [IEEE Transactions on Systems, Man, and Cybernetics: Systems](papers/2023.md#ieee-transactions-on-systems-man-and-cybernetics-systems) (1)
 - [IEEE Transactions on Evolutionary Computation](papers/2023.md#ieee-transactions-on-evolutionary-computation) (1)
+- [Artificial Intelligence in Medicine](papers/2023.md#artificial-intelligence-in-medicine) (3)
+- [Briefings in Bioinformatics](papers/2023.md#briefings-in-bioinformatics) (26)
+- [Computer Methods and Programs in Biomedicine](papers/2023.md#computer-methods-and-programs-in-biomedicine) (26)
+- [Computerized Medical Imaging and Graphics](papers/2023.md#computerized-medical-imaging-and-graphics) (12)
+- [Histopathology](papers/2023.md#histopathology) (5)
+- [IEEE Journal of Biomedical and Health Informatics](papers/2023.md#ieee-journal-of-biomedical-and-health-informatics) (15)
+- [Laboratory Investigation](papers/2023.md#laboratory-investigation) (10)
+- [Scientific Data](papers/2023.md#scientific-data) (5)
+- [The American Journal of Pathology](papers/2023.md#the-american-journal-of-pathology) (1)
+- [The Journal of Pathology](papers/2023.md#the-journal-of-pathology) (7)
+- [Virchows Archiv](papers/2023.md#virchows-archiv) (3)
 
 ---
 
@@ -595,6 +656,30 @@ Earlier years remain on this page.
 
 - Big-Hypergraph Factorization Neural Network for Survival Prediction From Whole Slide Image [[paper](https://doi.org/10.1109/tip.2021.3139229)]
 - Intra- and Inter-Pair Consistency for Semi-Supervised Gland Segmentation [[paper](https://doi.org/10.1109/tip.2021.3136716)]
+
+**Briefings in Bioinformatics**
+
+- Spatial transcriptomics prediction from histology jointly through Transformer and graph neural networks [[paper](https://academic.oup.com/bib/article/23/5/bbac297/6645485)][[code](https://github.com/biomed-AI/Hist2ST)]
+
+**GigaScience**
+
+- NuCLS: A scalable crowdsourcing approach and dataset for nucleus classification and segmentation in breast cancer [[paper](https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giac037/6586817)][[dataset](https://sites.google.com/view/nucls/home)]
+
+**IEEE Journal of Biomedical and Health Informatics**
+
+- A Multi-Task Feature Fusion Model for Cervical Cell Classification [[paper](https://pubmed.ncbi.nlm.nih.gov/35671309/)]
+
+**Journal of the American Medical Informatics Association**
+
+- Building Tools for Machine Learning and Artificial Intelligence in Cancer Research: Best Practices and a Case Study with the PathML Toolkit for Computational Pathology [[paper](https://pubmed.ncbi.nlm.nih.gov/34880124/)][[code](https://github.com/Dana-Farber-AIOS/pathml)]
+
+**Scientific Data**
+
+- BRACS: A Dataset for BReAst Carcinoma Subtyping in H&E Histology Images [[paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC9575967/)][[code](https://github.com/histocartography/hact-net)]
+- HistoML, a markup language for representation and exchange of histopathology annotations [[paper](https://www.nature.com/articles/s41597-022-01505-0)]
+- Histopathological whole slide image dataset for classification of treatment effectiveness to ovarian cancer [[paper](https://www.nature.com/articles/s41597-022-01127-6)]
+- HunCRC: annotated pathological slides to enhance deep learning in colorectal cancer [[paper](https://www.nature.com/articles/s41597-022-01450-y)]
+- The Digital Brain Tumour Atlas, an open histopathology resource [[paper](https://www.nature.com/articles/s41597-022-01157-0)]
 
 ---
 
@@ -705,6 +790,18 @@ Earlier years remain on this page.
 
 - A Comprehensive Analysis of Weakly-Supervised Semantic Segmentation in Different Image Domains [[paper](https://doi.org/10.1007/s11263-020-01373-4)][[code](https://github.com/lyndonchan/wsss-analysis)]
 
+**IEEE Journal of Biomedical and Health Informatics**
+
+- Self-Learning for Weakly Supervised Gleason Grading of Local Patterns [[paper](https://doi.org/10.1109/JBHI.2021.3061457)][[code](https://github.com/jusiro/mil_histology)]
+
+**Laboratory Investigation**
+
+- Artificial intelligence and computational pathology [[paper](https://www.nature.com/articles/s41374-020-00514-0)]
+
+**Neurocomputing**
+
+- Comparison-Based Convolutional Neural Networks for Cervical Cell/Clumps Detection in the Limited Data Scenario [[paper](https://www.sciencedirect.com/science/article/abs/pii/S092523122100014X)][[code](https://github.com/kuku-sichuan/ComparisonDetector)]
+
 ---
 
 # 2020
@@ -763,6 +860,10 @@ Earlier years remain on this page.
 - A Recurrent Neural Network for Particle Tracking in Microscopy Images Using Future Information, Track Hypotheses, and Multiple Detections [[paper](https://doi.org/10.1109/tip.2020.2964515)]
 - High-Resolution Encoder-Decoder Networks for Low-Contrast Medical Image Segmentation [[paper](https://doi.org/10.1109/tip.2019.2919937)]
 
+**Computer Methods and Programs in Biomedicine**
+
+- Going deeper through the Gleason scoring scale: An automatic end-to-end system for histology prostate grading and cribriform pattern detection [[paper](https://doi.org/10.1016/j.cmpb.2020.105637)][[dataset](https://data.mendeley.com/datasets/9xxm58dvs3/1)]
+
 ---
 
 # 2019
@@ -811,6 +912,10 @@ Earlier years remain on this page.
 
 - Bayesian Polytrees With Learned Deep Features for Multi-Class Cell Segmentation [[paper](https://doi.org/10.1109/tip.2019.2895455)]
 
+**The Journal of Pathology**
+
+- Computational pathology definitions, best practices, and recommendations for regulatory guidance: a white paper from the Digital Pathology Association [[paper](https://pathsocjournals.onlinelibrary.wiley.com/doi/10.1002/path.5331)]
+
 ---
 
 # 2018
@@ -846,5 +951,9 @@ Earlier years remain on this page.
 **JAMA**
 
 - Diagnostic Assessment of Deep Learning Algorithms for Detection of Lymph Node Metastases in Women With Breast Cancer [[paper](https://doi.org/10.1001/jama.2017.14585)]
+
+**IEEE Journal of Biomedical and Health Informatics**
+
+- DeepPap: Deep Convolutional Networks for Cervical Cell Classification [[paper](https://pubmed.ncbi.nlm.nih.gov/28541229/)]
 
 ---

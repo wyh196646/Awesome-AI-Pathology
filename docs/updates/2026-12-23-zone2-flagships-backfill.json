@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-23",
+  "policy": "SCIE + CAS 2025 major zones 1-2 + deep-learning admission scope",
+  "summary_counts": {
+    "total_before": 4605,
+    "total_after": 5251,
+    "admitted_formal_entries": 647,
+    "preprints_migrated_to_formal": 1,
+    "net_added": 646,
+    "distinct_journals_updated": 20
+  },
+  "bucket_admitted": {
+    "no_abs": 39,
+    "clean_dl": 501,
+    "ambig_approved": 79,
+    "risky_dl": 17,
+    "post_2026_10_08": 11
+  },
+  "excluded_breakdown": {
+    "no_abs_excluded": 6,
+    "clear_non_dl_excluded": 87,
+    "ambig_non_dl_excluded": 85,
+    "risky_dl_excluded": 1,
+    "clean_dl_false_acronym_excluded": 1
+  },
+  "by_year_added": {
+    "2026": 205,
+    "2025": 181,
+    "2024": 133,
+    "2023": 113,
+    "2022": 9,
+    "2021": 3,
+    "2020": 1,
+    "2019": 1,
+    "2017": 1
+  },
+  "by_venue_added": {
+    "Briefings in Bioinformatics": 161,
+    "IEEE Journal of Biomedical and Health Informatics": 91,
+    "Computer Methods and Programs in Biomedicine": 84,
+    "Computerized Medical Imaging and Graphics": 43,
+    "Scientific Data": 41,
+    "Laboratory Investigation": 39,
+    "PLOS Computational Biology": 36,
+    "Histopathology": 31,
+    "Virchows Archiv": 29,
+    "Artificial Intelligence in Medicine": 23,
+    "The Journal of Pathology": 23,
+    "Nucleic Acids Research": 10,
+    "Journal of Biomedical Informatics": 8,
+    "Genomics, Proteomics & Bioinformatics": 7,
+    "Biomedical Signal Processing and Control": 6,
+    "GigaScience": 5,
+    "The American Journal of Pathology": 5,
+    "IEEE Transactions on Biomedical Engineering": 2,
+    "Neurocomputing": 2,
+    "Journal of the American Medical Informatics Association": 1
+  },
+  "migrated_preprints": [
+    {
+      "from": "papers/2025.md (arXiv:2504.01202)",
+      "to": "papers/2026.md (IEEE Journal of Biomedical and Health Informatics, doi:10.1109/jbhi.2026.3703343)"
+    }
+  ],
+  "excluded_notable_cases": [
+    {
+      "doi": "10.1093/nar/gkaf1245",
+      "title": "PBMCpedia",
+      "reason": "Normalized PBMC scRNA-seq database without neural model or DL benchmark role"
+    },
+    {
+      "doi": "10.1109/jbhi.2024.3417014",
+      "title": "DeepFusionCDR",
+      "reason": "General cell-line SMILES drug IC50 prediction outside pathology/tissue/single-cell scope"
+    },
+    {
+      "doi": "10.1016/j.compmedimag.2011.02.006",
+      "reason": "2011 pre-deep-learning review"
+    },
+    {
+      "doi": "10.1016/j.neunet.2024.106520",
+      "reason": "Generic representation-learning paper without pathology/omics scope"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1011444",
+      "title": "iHerd",
+      "reason": "General disease gene network prioritization without confirmed deep-learning/tissue scope"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1012476",
+      "reason": "Optimal-transport dynamic GRN inference without verified neural architecture"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1013743",
+      "title": "TransMarker",
+      "reason": "Cross-state graph optimal transport without verified neural architecture"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1014358",
+      "title": "CARGO",
+      "reason": "Regularized graph optimal transport cytometry framework without verified neural architecture"
+    }
+  ],
+  "annual_file_bytes": {
+    "2023.md": 110213,
+    "2024.md": 162170,
+    "2025.md": 221260,
+    "2026.md": 461916,
+    "2027.md": 1244
+  }
+}

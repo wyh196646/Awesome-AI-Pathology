@@ -464,6 +464,49 @@
       "scope_rationale": "Evaluates and analyzes deep weakly-supervised semantic segmentation models across histopathology, natural, and satellite image domains, characterizing histopathology-specific challenges such as ambiguous tissue boundaries and class co-occurrence.",
       "evidence_basis": "springer_article_page_and_abstract",
       "source_url": "https://doi.org/10.1007/s11263-020-01373-4"
+    },
+    {
+      "title": "Artificial intelligence and computational pathology",
+      "title_sha256": "924712266539021addede764e7b9c79b3fa03440eb26a28f97da7b0f37ee265d",
+      "paper_urls": [
+        "https://www.nature.com/articles/s41374-020-00514-0"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "Verified Laboratory Investigation deep-learning study (Artificial intelligence and computational pathology) in computational pathology, cell imaging, or spatial/single-cell omics.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://www.nature.com/articles/s41374-020-00514-0"
+    },
+    {
+      "title": "Comparison-Based Convolutional Neural Networks for Cervical Cell/Clumps Detection in the Limited Data Scenario",
+      "title_sha256": "942dbdc55dde251df5ac41e5de97e4735d7929bf0ee9694cf83e387ba40b5bc6",
+      "paper_urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S092523122100014X"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Convolutional Neural"
+      ],
+      "scope_rationale": "Verified Neurocomputing deep-learning study (Comparison-Based Convolutional Neural Networks for Cervical Cell/Clumps Detection in the Limited Data Scenario) in computational pathology, cell imaging, or spatial/single-cell omics.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S092523122100014X"
+    },
+    {
+      "title": "Self-Learning for Weakly Supervised Gleason Grading of Local Patterns",
+      "title_sha256": "82d4f9edb9100cb8d260afac2720e8c003bff0ccf7b5f66b08df8ec93f8b7324",
+      "paper_urls": [
+        "https://doi.org/10.1109/JBHI.2021.3061457"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Weakly Supervised"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics deep-learning study (Self-Learning for Weakly Supervised Gleason Grading of Local Patterns) in computational pathology, cell imaging, or spatial/single-cell omics.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://doi.org/10.1109/JBHI.2021.3061457"
     }
   ]
 }
