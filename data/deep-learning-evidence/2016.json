@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "policy": "config/literature-keywords.json",
+  "entries": [
+    {
+      "title": "Gland segmentation in colon histology images: The glas challenge contest",
+      "title_sha256": "e559b9560a3a0e865eb40ee389cff3aebffddd8f6ebf458490ce96f64b101a31",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2016.08.008"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [],
+      "scope_rationale": "Item-level scientific classification of the published task, model family and available method/resource description identifies a deep-learning model, deep-feature pipeline or direct supporting dataset/benchmark/review. Literal keyword absence did not determine admission.",
+      "evidence_basis": "item_level_context_review",
+      "source_url": "https://europepmc.org/article/MED/27614792"
+    }
+  ]
+}
