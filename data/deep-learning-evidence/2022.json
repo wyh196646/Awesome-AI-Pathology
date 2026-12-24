@@ -3,20 +3,6 @@
   "policy": "config/literature-keywords.json",
   "entries": [
     {
-      "title": "PolarMask++: Enhanced Polar Representation for Single-Shot Instance Segmentation and Beyond",
-      "title_sha256": "0109d08fab97bf89d0bee1438640106bff2edeb86a469b63ea3e1f7a213b04b2",
-      "paper_urls": [
-        "https://doi.org/10.1109/tpami.2021.3080324"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "convolutional"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33989151/"
-    },
-    {
       "title": "EBHI-Seg: A Novel Enteroscope Biopsy Histopathological Haematoxylin and Eosin Image Dataset for Image Segmentation Tasks",
       "title_sha256": "c3c7ccf9a1bbc98fede89c2bed5ea260d16335b29edc10a93a3029c65607c33e",
       "paper_urls": [
@@ -74,23 +60,6 @@
       "source_url": "https://arxiv.org/abs/2202.03432"
     },
     {
-      "title": "Digital pathology and artificial intelligence in translational medicine and clinical practice",
-      "title_sha256": "55ae237eff9c0f32fec3b6b2bd5586c2fc2d12c762c6e0b0ec0acfd94924cb2b",
-      "paper_urls": [
-        "https://www.nature.com/articles/s41379-021-00919-2"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "CNN",
-        "DNN",
-        "Deep learning",
-        "convolutional neural networks"
-      ],
-      "scope_rationale": "Reviewed primary abstract or method evidence identifies a substantive neural/deep-learning model, clinical evaluation or directly supporting benchmark/review.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8491759/fullTextXML"
-    },
-    {
       "title": "DigestPath: A benchmark dataset with challenge review for the pathological detection and segmentation of digestive-system",
       "title_sha256": "c5d3dd9f0c8be13abb51b13060e9e1be90c22d7a88a6c5663112c9926ae19a6a",
       "paper_urls": [
@@ -101,20 +70,6 @@
       "scope_rationale": "Item-level scientific classification of the published task, model family and available method/resource description identifies a deep-learning model, deep-feature pipeline or direct supporting dataset/benchmark/review. Literal keyword absence did not determine admission.",
       "evidence_basis": "item_level_context_review",
       "source_url": "https://europepmc.org/article/MED/35679692"
-    },
-    {
-      "title": "Federated Learning for Computational Pathology on Gigapixel Whole Slide Images",
-      "title_sha256": "5c7187e6df7c5fd4d74952208fec4020b25ebc8eb045667ef23d192367825f76",
-      "paper_urls": [
-        "https://www.sciencedirect.com/science/article/pii/S1361841521003431"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
-      "evidence_basis": "primary_method_section",
-      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9340569/fullTextXML"
     },
     {
       "title": "Transformer-based unsupervised contrastive learning for histopathological image classification",
@@ -221,20 +176,6 @@
       "scope_rationale": "Item-level scientific classification of the published task, model family and available method/resource description identifies a deep-learning model, deep-feature pipeline or direct supporting dataset/benchmark/review. Literal keyword absence did not determine admission.",
       "evidence_basis": "item_level_context_review",
       "source_url": "https://europepmc.org/article/MED/35349436"
-    },
-    {
-      "title": "Pathomic Fusion: An Integrated Framework for Fusing Histopathology and Genomic Features for Cancer Diagnosis and Prognosis",
-      "title_sha256": "80a1070f54950020744892d18638be60bc7e444fee58a6f56fbabd54ceb93a99",
-      "paper_urls": [
-        "https://doi.org/10.1109/TMI.2020.3021387"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://europepmc.org/article/MED/32881682"
     },
     {
       "title": "Federated Stain Normalization for Computational Pathology",
@@ -437,20 +378,6 @@
       "source_url": "https://arxiv.org/abs/2204.11425"
     },
     {
-      "title": "Whole-cell segmentation of tissue images with human-level performance using large-scale data annotation and deep learning",
-      "title_sha256": "81438555c894e4a4bf262a02a93ad83d9e12c3151ba75290055101a4c1a158c4",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41587-021-01094-0"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://europepmc.org/article/MED/34795433"
-    },
-    {
       "title": "Big-Hypergraph Factorization Neural Network for Survival Prediction From Whole Slide Image",
       "title_sha256": "712db02051b3245ecbaa5229502c552f6ac1ade418746fa1d30bc8bbd85eae7e",
       "paper_urls": [
@@ -464,21 +391,6 @@
       "scope_rationale": "Proposes a big-hypergraph factorization neural network embedding WSI cell-level tumor microenvironment graphs for cancer survival prediction.",
       "evidence_basis": "crossref_metadata_and_openalex_abstract",
       "source_url": "https://doi.org/10.1109/tip.2021.3139229"
-    },
-    {
-      "title": "Intra- and Inter-Pair Consistency for Semi-Supervised Gland Segmentation",
-      "title_sha256": "e5eef67f97577da87e6ddf3760796a20db516fcba818cd63263a2da54df8d224",
-      "paper_urls": [
-        "https://doi.org/10.1109/tip.2021.3136716"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "semi-supervised segmentation",
-        "consistency attention"
-      ],
-      "scope_rationale": "Proposes I2CS, an intra- and inter-pair consistency deep network for semi-supervised gland segmentation in histology images.",
-      "evidence_basis": "crossref_metadata_and_openalex_abstract",
-      "source_url": "https://doi.org/10.1109/tip.2021.3136716"
     },
     {
       "title": "BRACS: A Dataset for BReAst Carcinoma Subtyping in H&E Histology Images",
@@ -595,18 +507,582 @@
       "source_url": "https://academic.oup.com/bib/article/23/5/bbac297/6645485"
     },
     {
-      "title": "Building Tools for Machine Learning and Artificial Intelligence in Cancer Research: Best Practices and a Case Study with the PathML Toolkit for Computational Pathology",
-      "title_sha256": "2cbcc4210fcdb6b4c95112cfc2ae7177f9c748cdddbdbcb5b3b6f31e8019a8e0",
+      "title": "Label-free intraoperative histology of bone tissue via deep-learning-assisted ultraviolet photoacoustic microscopy",
+      "title_sha256": "08aa8da09495331309ec12ce26803a68fd07821b5a6c71cb49a6c42b367b5808",
       "paper_urls": [
-        "https://pubmed.ncbi.nlm.nih.gov/34880124/"
+        "https://doi.org/10.1038/s41551-022-00940-z"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep-learning"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36123403/"
+    },
+    {
+      "title": "Interpretable deep learning model to predict the molecular classification of endometrial cancer from haematoxylin and eosin-stained whole-slide images: a combined analysis of the PORTEC randomised trials and clinical cohorts",
+      "title_sha256": "e60e3570fa12ebeb12d8e17406941796c9017a205019deba6832aba37fcb691a",
+      "paper_urls": [
+        "https://doi.org/10.1016/s2589-7500(22)00210-2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36496303/"
+    },
+    {
+      "title": "RetCCL: Clustering-guided contrastive learning for whole-slide image retrieval",
+      "title_sha256": "eb024e23d843bf1bb4d0a34acaa5b7aaffa2ea4a65a770e1d09e40333e787007",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2022.102645"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "contrastive learning"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36270093/"
+    },
+    {
+      "title": "Deep learning for computational cytology: A survey",
+      "title_sha256": "54204ab7505bc239583a47c5fcc8b7d6a33eda79007f770caab1e9746f7aab0d",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2022.102691"
       ],
       "relation": "supporting_resource",
       "method_terms": [
-        "computational pathology resource"
+        "Deep learning"
       ],
-      "scope_rationale": "Verified Journal of the American Medical Informatics Association resource/benchmark/review entry (Building Tools for Machine Learning and Artificial Intelligence in Cancer Research: Best Practices and a Case Study with the PathML Toolkit for Computational Pathology) directly supporting deep-learning computational pathology or tissue/cell analysis.",
-      "evidence_basis": "landmark_title_and_abstract_review",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34880124/"
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36455333/"
+    },
+    {
+      "title": "A generalizable and robust deep learning algorithm for mitosis detection in multicenter breast histopathological images",
+      "title_sha256": "524a5b4d6ebe08aa8dea13f494df79849f4b5b141c97e728381651e419e651d9",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2022.102703"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36481608/"
+    },
+    {
+      "title": "A semi-supervised multi-task learning framework for cancer classification with weak annotation in whole-slide images",
+      "title_sha256": "f8bbe19fc8882f78904f6b97b942a6ec5ea506d609043ca04024902a73b1e701",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2022.102652"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "back-propagation"
+      ],
+      "scope_rationale": "Reviewed primary abstract or method evidence identifies a substantive neural/deep-learning model, clinical evaluation or directly supporting benchmark/review.",
+      "evidence_basis": "item_level_context_review",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36327654/"
+    },
+    {
+      "title": "Merging nucleus datasets by correlation-based cross-training",
+      "title_sha256": "a8714df087accd1ded14476bad78d3d2b317c87b96d5252d3df6e803790142bb",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2022.102705"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [],
+      "scope_rationale": "Item-level scientific classification of the published task, model family and available method/resource description identifies a deep-learning model, deep-feature pipeline or direct supporting dataset/benchmark/review. Literal keyword absence did not determine admission.",
+      "evidence_basis": "item_level_context_review",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36525843/"
+    },
+    {
+      "title": "Mitosis domain generalization in histopathology images - The MIDOG challenge",
+      "title_sha256": "a3d0655e1bf4169a5a21b240a315191761212830420bf7131fe7e642e26df3ca",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2022.102699"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Abstract explicitly connects the dataset, benchmark or review to deep-learning methods.",
+      "evidence_basis": "abstract_supporting_role",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36463832/"
+    },
+    {
+      "title": "Multi-channel auto-encoders for learning domain invariant representations enabling superior classification of histopathology images",
+      "title_sha256": "32ab6026dcbdc88b04493fd44fc5fd67e0e9c874fdee31be1826636154b9ff51",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2022.102640"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "auto-encoders"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36260951/"
+    },
+    {
+      "title": "Multi-site cross-organ calibrated deep learning (MuSClD): Automated diagnosis of non-melanoma skin cancer",
+      "title_sha256": "0c6ef7b8a3b49826a5fc1033b72c827d0c0290e8cb676807c2f8cb21be032e8e",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2022.102702"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36516556/"
+    },
+    {
+      "title": "One model is all you need: Multi-task learning enables simultaneous histology image segmentation and classification",
+      "title_sha256": "c4913c40032c5d30c31fabe8ec9fab699a435d965e3a50ce77d1c37de0047aee",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2022.102685"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Deep models",
+        "deep learning"
+      ],
+      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
+      "evidence_basis": "abstract_method_component",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36410209/"
+    },
+    {
+      "title": "Predictive uncertainty estimation for out-of-distribution detection in digital pathology",
+      "title_sha256": "845da88af4a24642da39f4c07d4324cc9d0185e83b9613c811e7722fa2bddf61",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2022.102655"
+      ],
+      "relation": "research",
+      "method_terms": [],
+      "scope_rationale": "Item-level scientific classification of the published task, model family and available method/resource description identifies a deep-learning model, deep-feature pipeline or direct supporting dataset/benchmark/review. Literal keyword absence did not determine admission.",
+      "evidence_basis": "item_level_context_review",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36306568/"
+    },
+    {
+      "title": "SegPC-2021: A challenge & dataset on segmentation of Multiple Myeloma plasma cells from microscopic images",
+      "title_sha256": "3acfbae74d15023e5a4f7eafb1f5b9e9e46d9e11a3ecb60ab9120367353497e3",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2022.102677"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [],
+      "scope_rationale": "Item-level scientific classification of the published task, model family and available method/resource description identifies a deep-learning model, deep-feature pipeline or direct supporting dataset/benchmark/review. Literal keyword absence did not determine admission.",
+      "evidence_basis": "item_level_context_review",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36403309/"
+    },
+    {
+      "title": "A Federated Learning System for Histopathology Image Analysis With an Orchestral Stain-Normalization GAN",
+      "title_sha256": "13db8520482d5c50a954b97fba6cf4d496f007a12883a5592f50840a8b464fa9",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmi.2022.3221724"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "GAN"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36374876/"
+    },
+    {
+      "title": "A ViT-AMC Network With Adaptive Model Fusion and Multiobjective Optimization for Interpretable Laryngeal Tumor Grading From Histopathological Images",
+      "title_sha256": "872d3d98ad3e4bffcff129c6657e83ebbb3a7ce681fc2fad2d9ce6efcf216b0c",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmi.2022.3202248"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "ViT"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36018875/"
+    },
+    {
+      "title": "Cancer Survival Prediction From Whole Slide Images With Self-Supervised Learning and Slide Consistency",
+      "title_sha256": "db345abe2b4c3c170edb587fbe218f305daa9563523f05e9b137e1dd2a6149e3",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmi.2022.3228275"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Self-Supervised Learning"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37015696/"
+    },
+    {
+      "title": "Dual Polarization Modality Fusion Network for Assisting Pathological Diagnosis",
+      "title_sha256": "bfbd9da51223d22d519e331e6f3b3b523d1e3351dfb453d4e5bda2bafd295cd0",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmi.2022.3210113"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "CNN"
+      ],
+      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
+      "evidence_basis": "abstract_method_component",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36155433/"
+    },
+    {
+      "title": "MuRCL: Multi-Instance Reinforcement Contrastive Learning for Whole Slide Image Classification",
+      "title_sha256": "30765dcd88f86cb48fd26550bf9af54df7d8c102706e1f35bcb74ba447d04c9c",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmi.2022.3227066"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Contrastive Learning"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37015475/"
+    },
+    {
+      "title": "Which Pixel to Annotate: A Label-Efficient Nuclei Segmentation Framework",
+      "title_sha256": "135215a2c7faac84a7578d8e4a9ab264b5f4cc558560d3625d8cc8ba8d2cd6d1",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmi.2022.3221666"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "GAN",
+        "deep neural"
+      ],
+      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
+      "evidence_basis": "abstract_method_component",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36355729/"
+    },
+    {
+      "title": "An accurate prediction of the origin for bone metastatic cancer using deep learning on digital pathological images",
+      "title_sha256": "67f7a1309b165b544518ae43aa12defb5a926069f7261a8cd0e642167a45981d",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.ebiom.2022.104426"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36577348/"
+    },
+    {
+      "title": "Facts and Hopes on the Use of Artificial Intelligence for Predictive Immunotherapy Biomarkers in Cancer",
+      "title_sha256": "17ff63e9633cca75bfae8e849a468b7a6a72dccaad782e9e5ba5c212246346bb",
+      "paper_urls": [
+        "https://doi.org/10.1158/1078-0432.ccr-22-0390"
+      ],
+      "relation": "research",
+      "method_terms": [],
+      "scope_rationale": "Item-level scientific classification of the published task, model family and available method/resource description identifies a deep-learning model, deep-feature pipeline or direct supporting dataset/benchmark/review. Literal keyword absence did not determine admission.",
+      "evidence_basis": "item_level_context_review",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36083132/"
+    },
+    {
+      "title": "Predicting Molecular Subtype and Survival of Rhabdomyosarcoma Patients Using Deep Learning of H&E Images: A Report from the Children's Oncology Group",
+      "title_sha256": "644c434714fb0ea5947c61f06f6e225e05fbdefffe24b9aaa83219a6133be093",
+      "paper_urls": [
+        "https://doi.org/10.1158/1078-0432.ccr-22-1663"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Deep Learning"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36346688/"
+    },
+    {
+      "title": "Continuous Conditional Generative Adversarial Networks: Novel Empirical Losses and Label Input Mechanisms",
+      "title_sha256": "a18db161c04e8ed9e8dfe39f122c54d05f20343335867508f0a8918b7ba054f1",
+      "paper_urls": [
+        "https://doi.org/10.1109/tpami.2022.3228915"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Generative Adversarial Networks"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37015376/"
+    },
+    {
+      "title": "Generating Hypergraph-Based High-Order Representations of Whole-Slide Histopathological Images for Survival Prediction",
+      "title_sha256": "10769e132e88d228c9706d0be34f746bd02221f54552479d5a141f0c95e2a54a",
+      "paper_urls": [
+        "https://doi.org/10.1109/tpami.2022.3209652"
+      ],
+      "relation": "research",
+      "method_terms": [],
+      "scope_rationale": "Item-level scientific classification of the published task, model family and available method/resource description identifies a deep-learning model, deep-feature pipeline or direct supporting dataset/benchmark/review. Literal keyword absence did not determine admission.",
+      "evidence_basis": "item_level_context_review",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36155478/"
+    },
+    {
+      "title": "Optimal Transport for Unsupervised Denoising Learning",
+      "title_sha256": "1cc46e4f8ce898d06673f4fdfb3250a9399049e87e1e21247a917236aae0a59d",
+      "paper_urls": [
+        "https://doi.org/10.1109/tpami.2022.3170155"
+      ],
+      "relation": "research",
+      "method_terms": [],
+      "scope_rationale": "Context review confirms direct research on deep pathology/cellular models, pretrained neural features, neural clinical assistance, or supporting model evaluation/data/tooling. Statistical, graph or Bayesian terminology does not negate a substantive neural component.",
+      "evidence_basis": "item_level_context_review",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35471875/"
+    },
+    {
+      "title": "Association of Machine Learning-Based Assessment of Tumor-Infiltrating Lymphocytes on Standard Histologic Images With Outcomes of Immunotherapy in Patients With NSCLC",
+      "title_sha256": "590967ec1be5a8ab415a96414bff3710e2371249a8a2fc9ba905970d245f1d7e",
+      "paper_urls": [
+        "https://doi.org/10.1001/jamaoncol.2022.4933"
+      ],
+      "relation": "research",
+      "method_terms": [],
+      "scope_rationale": "Context review confirms direct research on deep pathology/cellular models, pretrained neural features, neural clinical assistance, or supporting model evaluation/data/tooling. Statistical, graph or Bayesian terminology does not negate a substantive neural component.",
+      "evidence_basis": "item_level_context_review",
+      "source_url": "https://europepmc.org/article/MED/36394839"
+    },
+    {
+      "title": "Continuous Indexing of Fibrosis (CIF): improving the assessment and classification of MPN patients",
+      "title_sha256": "34282dbeae4b6d3fc50d36e777b3f3f9e5ef2d59a1bbe64178d2f6d8c2a1e160",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41375-022-01773-0"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "UNet",
+        "deep learning"
+      ],
+      "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
+      "evidence_basis": "primary_method_section",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9898027/fullTextXML"
+    },
+    {
+      "title": "Evolutionary Computation in Action: Hyperdimensional Deep Embedding Spaces of Gigapixel Pathology Images",
+      "title_sha256": "d8b85283b2850eff9e3f3fd3f044c9e5e38a1b94a701eecdff52aad51e1455ea",
+      "paper_urls": [
+        "https://doi.org/10.1109/tevc.2022.3178299"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep embedding features",
+        "evolutionary feature selection"
+      ],
+      "scope_rationale": "Optimizes compact evolutionary feature selection over gigapixel WSI deep embedding spaces for computational pathology.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tevc.2022.3178299"
+    },
+    {
+      "title": "ReCasNet: Improving consistency within the two-stage mitosis detection framework",
+      "title_sha256": "ff27e8c952ca55227288f840df6fa55df52696e705e3a5620928e2771a8fe35c",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.artmed.2022.102462"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Therefore, deep learning models have been proposed to facilitate this process.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.artmed.2022.102462"
+    },
+    {
+      "title": "Bubble: a fast single-cell RNA-seq imputation using an autoencoder constrained by bulk RNA-seq data",
+      "title_sha256": "6b000589dde167476e954d8070b632eeba81fe73a28d84c0e36ace2a83e854e2",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbac580"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "autoencoder",
+        "deep learning"
+      ],
+      "scope_rationale": "Therefore, there is a need to develop a method to identify and impute these dropout events.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbac580"
+    },
+    {
+      "title": "Multi-view spectral clustering with latent representation learning for applications on multi-omics cancer subtyping",
+      "title_sha256": "4b6358c465f164b89757525a57b326c59d1986a56cc5a753e118b74a7a8ef5af",
+      "paper_urls": [
+        "https://doi.org/10.1093/bib/bbac500"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "representation learning"
+      ],
+      "scope_rationale": "This paper proposes multi-view spectral clustering with latent representation learning (MSCLRL) method to alleviate the above problems.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1093/bib/bbac500"
+    },
+    {
+      "title": "Automatic generation of artificial images of leukocytes and leukemic cells using generative adversarial networks (syntheticcellgan)",
+      "title_sha256": "e5734e3d196e98baec4d96fe53f0228440dfadc8f85a8234d5bb94c1fbe789e1",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2022.107314"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "generative adversarial",
+        "deep learning",
+        "convolutional neural"
+      ],
+      "scope_rationale": "Within the new trend of introducing computer-aided diagnostic tools in laboratory medicine, models based on deep learning are being developed for the automatic identification of different types of cells in peripheral blood.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2022.107314"
+    },
+    {
+      "title": "Interpretable classification of pathology whole-slide images using attention based context-aware graph convolutional neural network",
+      "title_sha256": "c0b2934f7fffc26379f29b21aa74ede5c5ee8ca4fde756d22c1176eec4487968",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2022.107268"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph convolutional",
+        "neural network",
+        "weakly supervised"
+      ],
+      "scope_rationale": "The existing weakly supervised learning methods mainly treat different locations in the slide as independent regions and cannot learn potential nonlinear interactions between instances based on i.i.d assumption, resulting in the model unable to effectively utilize context-ware information to predict the labels of WSIs",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2022.107268"
+    },
+    {
+      "title": "Deep feature based cross-slide registration",
+      "title_sha256": "e6399fd7df0d38724493af80a8b8f3ba608611b6ef671ecb88301f79ba2fc1d7",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.compmedimag.2022.102162"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "We compare the performance on our dataset of data-driven descriptors with that of hand-crafted descriptors.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.compmedimag.2022.102162"
+    },
+    {
+      "title": "Artificial intelligence in breast cancer histopathology",
+      "title_sha256": "effd3a38076669821423796b54890e4b43d59bacec0f3555b370b703386425a9",
+      "paper_urls": [
+        "https://doi.org/10.1111/his.14820"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "computational pathology"
+      ],
+      "scope_rationale": "This is a review on the use of artificial intelligence for digital breast pathology.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1111/his.14820"
+    },
+    {
+      "title": "Classification of Cervical Precursor Lesions via Local Histogram and Cell Morphometric Features",
+      "title_sha256": "edc3c5a881ba7884c0c78664fca41f9a4781e57876ce11f308c187f528499a45",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2022.3218293"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Convolutional Neural",
+        "CNN"
+      ],
+      "scope_rationale": "These algorithms have been tested on a public dataset.The method we propose in the study achieved an accuracy performance of 78.69% in a data set where morphology-based methods were 69.07% and Convolutional Neural Network (CNN) patch-based algorithms were 75.77%.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2022.3218293"
+    },
+    {
+      "title": "Vision-Language Transformer for Interpretable Pathology Visual Question Answering",
+      "title_sha256": "f34faf133e1315fce2715415f9134d5ebbb79706c91a989aad27194afa05dd04",
+      "paper_urls": [
+        "https://doi.org/10.1109/JBHI.2022.3163751"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Vision-Language",
+        "Transformer",
+        "pre-trained"
+      ],
+      "scope_rationale": "Motivated by these limitations, we introduce a vision-language transformer that embeds vision (images) and language (questions) features for an interpretable PathVQA.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/JBHI.2022.3163751"
+    },
+    {
+      "title": "MIST: multiple instance learning network based on Swin Transformer for whole slide image classification of colorectal adenomas",
+      "title_sha256": "dda6d418a73de25edeae609a584c394f8a9cc27e1889c8147ed550c7da2bc163",
+      "paper_urls": [
+        "https://doi.org/10.1002/path.6027"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiple instance learning",
+        "Swin",
+        "Transformer"
+      ],
+      "scope_rationale": "Many deep learning computational pathology studies based on whole slide images (WSIs) have been proposed.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1002/path.6027"
+    },
+    {
+      "title": "A Review of Nuclei Detection and Segmentation on Microscopy Images Using Deep Learning With Applications to Unbiased Stereology Counting",
+      "title_sha256": "f35d0ca0e3710ba21476df6d2e361e878f6910f905961ab5761459e9f5dcaa51",
+      "paper_urls": [
+        "https://doi.org/10.1109/tnnls.2022.3213407"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "Deep Learning"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://europepmc.org/article/MED/36327184"
+    },
+    {
+      "title": "A New Graph Autoencoder-Based Consensus-Guided Model for scRNA-seq Cell Type Detection",
+      "title_sha256": "a55988078ede657e68000e61874ef5a8b92951642b748d8ce98f848203e6bfb2",
+      "paper_urls": [
+        "https://doi.org/10.1109/tnnls.2022.3190289"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Autoencoder"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://europepmc.org/article/MED/35857730"
+    },
+    {
+      "title": "DEBCM: Deep Learning-Based Enhanced Breast Invasive Ductal Carcinoma Classification Model in IoMT Healthcare Systems",
+      "title_sha256": "21521db2a064ef6a0ac9f8bf39da56a7810ee260559df13041ee78d91cf888c7",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2022.3228577"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Deep Learning",
+        "convolutional neural",
+        "CNN"
+      ],
+      "scope_rationale": "This paper proposes a convolutional neural network (CNN)-based diagnosis method for detecting early-stage breast cancer.",
+      "evidence_basis": "local_archive_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2022.3228577"
     }
   ]
 }

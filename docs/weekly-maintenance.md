@@ -129,9 +129,13 @@ before filtering by the keyword families. Generic method titles may conceal
 histology, cell-image or single-cell/spatial-omics evaluations. Follow up
 ambiguous abstracts with the publisher paper or an author-hosted manuscript
 and check the actual datasets. Record unverified candidates separately.
-Use the assigned journal volume/issue year when available; otherwise record
-the verified Early Access year explicitly. A DOI year or PubMed indexing date
-is insufficient to determine the collection year.
+Assign formal journal papers to their earliest verified official publication year (the
+Online-First / Early Access / Epub year when published online prior to the assigned
+volume/issue cover date; never use a future volume/issue cover date to advance an
+already-published paper into the next year). Do not infer the year from a bare DOI
+string alone without checking actual online publication dates. For continuous-issue
+journals (such as Oxford University Press titles where the issue-opening date precedes
+article acceptance), use the article's actual verified online publication date.
 
 ## Journal eligibility
 
@@ -185,9 +189,13 @@ in the verified allowlist. Apply the journal eligibility rule before inclusion.
 Search ICLR, ICML, NeurIPS, CVPR, ICCV, ECCV, AAAI, IJCAI, MICCAI, MIDL and
 relevant ISMB proceedings without an image-input prerequisite.
 
-Assign the formal publication year using the journal issue/publisher or official
-conference year. Check online-first versus issue dates and retain their evidence.
-Do not label submitted papers as accepted or invent unavailable future proceedings.
+Assign formal journal papers using the earliest verified official journal publication
+year (Online-First / Early Access / Epub year over delayed print volume/issue cover
+year, avoiding continuous-issue opening dates that precede acceptance), and assign
+conference papers using the official conference edition year. Cross-check
+online-first, acceptance, and issue dates across primary/bibliographic sources and
+retain their evidence. Do not label submitted papers as accepted or invent
+unavailable future proceedings.
 
 ## Weekly preprint workflow
 

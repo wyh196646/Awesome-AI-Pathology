@@ -3,20 +3,6 @@
   "policy": "config/literature-keywords.json",
   "entries": [
     {
-      "title": "Neural Image Compression for Gigapixel Histopathology Image Analysis",
-      "title_sha256": "2d1a8fbbf5d6b4ab84d18411b45e7b145bd584b0cb9394f9fc9a166fc050e14c",
-      "paper_urls": [
-        "https://doi.org/10.1109/tpami.2019.2936841"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Neural Image Compression"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31442971/"
-    },
-    {
       "title": "AI-based pathology predicts origins for cancers of unknown primary",
       "title_sha256": "92439b44f3872d0b79f216942ce9f6297137582109429283d9bb3b524cca66f8",
       "paper_urls": [
@@ -85,18 +71,6 @@
       "source_url": "https://openaccess.thecvf.com/content/ICCV2021/html/Chen_Multimodal_Co-Attention_Transformer_for_Survival_Prediction_in_Gigapixel_Whole_Slide_ICCV_2021_paper.html"
     },
     {
-      "title": "PAIP 2019: Liver cancer segmentation challenge",
-      "title_sha256": "74d5fb5e126986599e90c56c5aff70693781d3e73f52ec505759c3fd58c34a04",
-      "paper_urls": [
-        "https://doi.org/10.1016/j.media.2020.101854"
-      ],
-      "relation": "supporting_resource",
-      "method_terms": [],
-      "scope_rationale": "Item-level scientific classification of the published task, model family and available method/resource description identifies a deep-learning model, deep-feature pipeline or direct supporting dataset/benchmark/review. Literal keyword absence did not determine admission.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://europepmc.org/article/MED/33091742"
-    },
-    {
       "title": "Residual cyclegan for robust domain transformation of histopathological tissue slides",
       "title_sha256": "b412cd8f6181e93f6a1706eff5a6cc05b4aef58c2e9a4a2fcc84baf82f0f545f",
       "paper_urls": [
@@ -109,20 +83,6 @@
       "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
       "evidence_basis": "explicit_method_in_title_and_metadata",
       "source_url": "https://europepmc.org/article/MED/33647784"
-    },
-    {
-      "title": "Cellpose: a generalist algorithm for cellular segmentation",
-      "title_sha256": "e04f2eaaaca92de3d13eaf2fb26c50ad58f30359fa476ad41b78856b5d6c003a",
-      "paper_urls": [
-        "https://www.nature.com/articles/s41592-020-01018-x"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Cellpose"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://europepmc.org/article/MED/33318659"
     },
     {
       "title": "SpaGCN: Integrating gene expression, spatial location and histology to identify spatial domains and spatially variable genes by graph convolutional network",
@@ -356,20 +316,6 @@
       "source_url": "https://arxiv.org/abs/2111.01557"
     },
     {
-      "title": "Artificial intelligence assistance significantly improves Gleason grading of prostate biopsies by pathologists",
-      "title_sha256": "2b5994733fcd7bad3e320e85367de2944d18c5ec24072111ecb40b4042de3362",
-      "paper_urls": [
-        "https://www.nature.com/articles/s41379-020-0640-y"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Reviewed primary abstract or method evidence identifies a substantive neural/deep-learning model, clinical evaluation or directly supporting benchmark/review.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://europepmc.org/article/MED/32759979"
-    },
-    {
       "title": "Genetic mutation and biological pathway prediction based on whole slide images in breast carcinoma using deep learning",
       "title_sha256": "106a5f8bfb8e518caaf02d2d7a329c26ef21432eeb56bb6b2030a7414cd5f0aa",
       "paper_urls": [
@@ -450,22 +396,6 @@
       "source_url": "https://doi.org/10.1109/tip.2021.3062726"
     },
     {
-      "title": "A Comprehensive Analysis of Weakly-Supervised Semantic Segmentation in Different Image Domains",
-      "title_sha256": "542ab721e166c561f2d53693f3b33b0e7ed9655ebf2b488dcc9329b3eaf67a68",
-      "paper_urls": [
-        "https://doi.org/10.1007/s11263-020-01373-4"
-      ],
-      "relation": "supporting_resource",
-      "method_terms": [
-        "weakly supervised semantic segmentation",
-        "deep convolutional networks",
-        "cross-domain benchmark"
-      ],
-      "scope_rationale": "Evaluates and analyzes deep weakly-supervised semantic segmentation models across histopathology, natural, and satellite image domains, characterizing histopathology-specific challenges such as ambiguous tissue boundaries and class co-occurrence.",
-      "evidence_basis": "springer_article_page_and_abstract",
-      "source_url": "https://doi.org/10.1007/s11263-020-01373-4"
-    },
-    {
       "title": "Artificial intelligence and computational pathology",
       "title_sha256": "924712266539021addede764e7b9c79b3fa03440eb26a28f97da7b0f37ee265d",
       "paper_urls": [
@@ -507,6 +437,94 @@
       "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics deep-learning study (Self-Learning for Weakly Supervised Gleason Grading of Local Patterns) in computational pathology, cell imaging, or spatial/single-cell omics.",
       "evidence_basis": "landmark_title_and_abstract_review",
       "source_url": "https://doi.org/10.1109/JBHI.2021.3061457"
+    },
+    {
+      "title": "PolarMask++: Enhanced Polar Representation for Single-Shot Instance Segmentation and Beyond",
+      "title_sha256": "0109d08fab97bf89d0bee1438640106bff2edeb86a469b63ea3e1f7a213b04b2",
+      "paper_urls": [
+        "https://doi.org/10.1109/tpami.2021.3080324"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "convolutional"
+      ],
+      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
+      "evidence_basis": "abstract_method_component",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33989151/"
+    },
+    {
+      "title": "Digital pathology and artificial intelligence in translational medicine and clinical practice",
+      "title_sha256": "55ae237eff9c0f32fec3b6b2bd5586c2fc2d12c762c6e0b0ec0acfd94924cb2b",
+      "paper_urls": [
+        "https://www.nature.com/articles/s41379-021-00919-2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "CNN",
+        "DNN",
+        "Deep learning",
+        "convolutional neural networks"
+      ],
+      "scope_rationale": "Reviewed primary abstract or method evidence identifies a substantive neural/deep-learning model, clinical evaluation or directly supporting benchmark/review.",
+      "evidence_basis": "item_level_context_review",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8491759/fullTextXML"
+    },
+    {
+      "title": "Federated Learning for Computational Pathology on Gigapixel Whole Slide Images",
+      "title_sha256": "5c7187e6df7c5fd4d74952208fec4020b25ebc8eb045667ef23d192367825f76",
+      "paper_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S1361841521003431"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
+      "evidence_basis": "primary_method_section",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9340569/fullTextXML"
+    },
+    {
+      "title": "Whole-cell segmentation of tissue images with human-level performance using large-scale data annotation and deep learning",
+      "title_sha256": "81438555c894e4a4bf262a02a93ad83d9e12c3151ba75290055101a4c1a158c4",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41587-021-01094-0"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
+      "evidence_basis": "explicit_method_in_title_and_metadata",
+      "source_url": "https://europepmc.org/article/MED/34795433"
+    },
+    {
+      "title": "Intra- and Inter-Pair Consistency for Semi-Supervised Gland Segmentation",
+      "title_sha256": "e5eef67f97577da87e6ddf3760796a20db516fcba818cd63263a2da54df8d224",
+      "paper_urls": [
+        "https://doi.org/10.1109/tip.2021.3136716"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "semi-supervised segmentation",
+        "consistency attention"
+      ],
+      "scope_rationale": "Proposes I2CS, an intra- and inter-pair consistency deep network for semi-supervised gland segmentation in histology images.",
+      "evidence_basis": "crossref_metadata_and_openalex_abstract",
+      "source_url": "https://doi.org/10.1109/tip.2021.3136716"
+    },
+    {
+      "title": "Building Tools for Machine Learning and Artificial Intelligence in Cancer Research: Best Practices and a Case Study with the PathML Toolkit for Computational Pathology",
+      "title_sha256": "2cbcc4210fcdb6b4c95112cfc2ae7177f9c748cdddbdbcb5b3b6f31e8019a8e0",
+      "paper_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/34880124/"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "computational pathology resource"
+      ],
+      "scope_rationale": "Verified Journal of the American Medical Informatics Association resource/benchmark/review entry (Building Tools for Machine Learning and Artificial Intelligence in Cancer Research: Best Practices and a Case Study with the PathML Toolkit for Computational Pathology) directly supporting deep-learning computational pathology or tissue/cell analysis.",
+      "evidence_basis": "landmark_title_and_abstract_review",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34880124/"
     }
   ]
 }

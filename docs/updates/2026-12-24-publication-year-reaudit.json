@@ -1,0 +1,5501 @@
+{
+  "audit_date": "2026-12-24",
+  "trigger_example": {
+    "title": "Pathway-Aware Multimodal Transformer (PAMT): Integrating Pathological Image and Gene Expression for Interpretable Cancer Survival Analysis",
+    "doi": "10.1109/tpami.2025.3611531",
+    "old_year": 2026,
+    "new_year": 2025,
+    "verified_first_pub_date": "2025-09-18",
+    "print_issue_date": "2026-01",
+    "root_cause": "IEEE Early Access on 2025-09-18 preceded Vol. 48 Issue 1 cover date (2026 Jan)."
+  },
+  "policy": "Earliest verified official publication year (Online-First / Early Access / Epub over delayed print volume/issue cover year; continuous-issue opening dates preceding acceptance excluded).",
+  "collection_checked": {
+    "total_entries": 5251,
+    "formal_journals": 2043,
+    "conferences": 1189,
+    "preprints": 2018,
+    "technical_reports": 1,
+    "journal_moves": 311,
+    "conference_mismatches": 0,
+    "preprint_mismatches": 0
+  },
+  "annual_counts_before": {
+    "2027": 4,
+    "2026": 2431,
+    "2025": 1228,
+    "2024": 886,
+    "2023": 580,
+    "2022": 44,
+    "2021": 36,
+    "2020": 19,
+    "2019": 15,
+    "2018": 5,
+    "2017": 3
+  },
+  "annual_counts_after": {
+    "2027": 0,
+    "2026": 2335,
+    "2025": 1250,
+    "2024": 903,
+    "2023": 600,
+    "2022": 78,
+    "2021": 37,
+    "2020": 23,
+    "2019": 17,
+    "2018": 5,
+    "2017": 2,
+    "2016": 1
+  },
+  "transitions": [
+    {
+      "from": 2027,
+      "to": 2026,
+      "count": 4
+    },
+    {
+      "from": 2026,
+      "to": 2025,
+      "count": 100
+    },
+    {
+      "from": 2025,
+      "to": 2024,
+      "count": 83
+    },
+    {
+      "from": 2024,
+      "to": 2025,
+      "count": 5
+    },
+    {
+      "from": 2024,
+      "to": 2023,
+      "count": 60
+    },
+    {
+      "from": 2024,
+      "to": 2022,
+      "count": 3
+    },
+    {
+      "from": 2023,
+      "to": 2024,
+      "count": 2
+    },
+    {
+      "from": 2023,
+      "to": 2022,
+      "count": 38
+    },
+    {
+      "from": 2022,
+      "to": 2021,
+      "count": 6
+    },
+    {
+      "from": 2022,
+      "to": 2020,
+      "count": 1
+    },
+    {
+      "from": 2021,
+      "to": 2020,
+      "count": 4
+    },
+    {
+      "from": 2021,
+      "to": 2019,
+      "count": 1
+    },
+    {
+      "from": 2020,
+      "to": 2019,
+      "count": 2
+    },
+    {
+      "from": 2019,
+      "to": 2020,
+      "count": 1
+    },
+    {
+      "from": 2017,
+      "to": 2016,
+      "count": 1
+    }
+  ],
+  "top_venues_moved": [
+    {
+      "venue": "Medical Image Analysis",
+      "count": 51
+    },
+    {
+      "venue": "IEEE Transactions on Medical Imaging",
+      "count": 44
+    },
+    {
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "count": 30
+    },
+    {
+      "venue": "Modern Pathology",
+      "count": 20
+    },
+    {
+      "venue": "Briefings in Bioinformatics",
+      "count": 11
+    },
+    {
+      "venue": "Computer Methods and Programs in Biomedicine",
+      "count": 11
+    },
+    {
+      "venue": "Pattern Recognition",
+      "count": 11
+    },
+    {
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "count": 10
+    },
+    {
+      "venue": "Histopathology",
+      "count": 8
+    },
+    {
+      "venue": "Advanced Science",
+      "count": 8
+    },
+    {
+      "venue": "Nature Biomedical Engineering",
+      "count": 7
+    },
+    {
+      "venue": "Nature Methods",
+      "count": 6
+    },
+    {
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+      "count": 6
+    },
+    {
+      "venue": "Laboratory Investigation",
+      "count": 6
+    },
+    {
+      "venue": "The Journal of Pathology",
+      "count": 5
+    },
+    {
+      "venue": "Cancer Research",
+      "count": 5
+    },
+    {
+      "venue": "IEEE Transactions on Image Processing",
+      "count": 4
+    },
+    {
+      "venue": "Clinical Cancer Research",
+      "count": 4
+    },
+    {
+      "venue": "Computerized Medical Imaging and Graphics",
+      "count": 4
+    },
+    {
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "count": 4
+    },
+    {
+      "venue": "IEEE Reviews in Biomedical Engineering",
+      "count": 4
+    },
+    {
+      "venue": "Virchows Archiv",
+      "count": 4
+    },
+    {
+      "venue": "Nature Medicine",
+      "count": 3
+    },
+    {
+      "venue": "The Lancet Digital Health",
+      "count": 3
+    },
+    {
+      "venue": "Biomedical Signal Processing and Control",
+      "count": 3
+    },
+    {
+      "venue": "Nature",
+      "count": 3
+    },
+    {
+      "venue": "International Journal of Computer Vision",
+      "count": 2
+    },
+    {
+      "venue": "eBioMedicine",
+      "count": 2
+    },
+    {
+      "venue": "JAMA Oncology",
+      "count": 2
+    },
+    {
+      "venue": "Artificial Intelligence in Medicine",
+      "count": 2
+    },
+    {
+      "venue": "Annual Review of Pathology",
+      "count": 2
+    },
+    {
+      "venue": "Genome Research",
+      "count": 2
+    },
+    {
+      "venue": "Hepatology (Baltimore, Md.)",
+      "count": 2
+    },
+    {
+      "venue": "Nature Computational Science",
+      "count": 2
+    },
+    {
+      "venue": "Nature Biotechnology",
+      "count": 1
+    },
+    {
+      "venue": "Journal of the American Medical Informatics Association",
+      "count": 1
+    },
+    {
+      "venue": "Leukemia",
+      "count": 1
+    },
+    {
+      "venue": "IEEE Transactions on Evolutionary Computation",
+      "count": 1
+    },
+    {
+      "venue": "Cell Systems",
+      "count": 1
+    },
+    {
+      "venue": "European Journal of Cancer",
+      "count": 1
+    },
+    {
+      "venue": "The Lancet Oncology",
+      "count": 1
+    },
+    {
+      "venue": "Biosensors & Bioelectronics",
+      "count": 1
+    },
+    {
+      "venue": "Journal Of Genetics And Genomics = Yi Chuan Xue Bao",
+      "count": 1
+    },
+    {
+      "venue": "National Science Review",
+      "count": 1
+    },
+    {
+      "venue": "Nature Reviews. Molecular Cell Biology",
+      "count": 1
+    },
+    {
+      "venue": "Protein & Cell",
+      "count": 1
+    },
+    {
+      "venue": "IEEE Transactions on Fuzzy Systems",
+      "count": 1
+    },
+    {
+      "venue": "Nature Communications",
+      "count": 1
+    },
+    {
+      "venue": "Cancer Cell",
+      "count": 1
+    },
+    {
+      "venue": "Cell",
+      "count": 1
+    },
+    {
+      "venue": "Theranostics",
+      "count": 1
+    },
+    {
+      "venue": "Journal Of Advanced Research",
+      "count": 1
+    },
+    {
+      "venue": "Nature Machine Intelligence",
+      "count": 1
+    },
+    {
+      "venue": "Genomics, Proteomics & Bioinformatics",
+      "count": 1
+    }
+  ],
+  "notable_edge_cases_kept": [
+    {
+      "doi": "10.1038/s41467-025-67965-1",
+      "venue": "Nature Communications",
+      "filed_year": 2026,
+      "reason": "2025 DOI minted on acceptance; official online/publication date is 2026-01-09."
+    },
+    {
+      "doi": "10.1001/jamaoncol.2025.6430",
+      "venue": "JAMA Oncology",
+      "filed_year": 2026,
+      "reason": "2025 DOI string; official publication date is 2026-02-12."
+    },
+    {
+      "doi": "10.1038/s41698-026-01581-0",
+      "venue": "npj Precision Oncology",
+      "filed_year": 2026,
+      "reason": "Europe PMC firstPublicationDate 2025-11-18 reflects preprint origin; Crossref published-online and OpenAlex are 2026-09-10."
+    },
+    {
+      "doi": "10.1053/j.gastro.2026.05.023",
+      "venue": "Gastroenterology",
+      "filed_year": 2026,
+      "reason": "OpenAlex 2025-03-27 reflects preprint origin; accepted 2026-05-20 and published online 2026-06-10."
+    },
+    {
+      "doi": "10.1093/bib/bbae719",
+      "venue": "Briefings in Bioinformatics",
+      "filed_year": 2025,
+      "reason": "OUP Vol. 26 Issue 1 continuous-issue opening date 2024-11-22 precedes acceptance 2024-12-30; published online 2025-01-12."
+    },
+    {
+      "id": "arXiv:2602.22216 & arXiv:2601.11540",
+      "venue": "arXiv",
+      "filed_year": 2025,
+      "reason": "Official arXiv v1 submission dates are 2025-12-08 and 2025-11-30 respectively despite 2601/2602 identifier prefixes."
+    },
+    {
+      "doi": "10.64898/2025.12.31.25343151",
+      "venue": "medRxiv",
+      "filed_year": 2026,
+      "reason": "First publicly posted on 2026-01-02."
+    }
+  ],
+  "moved_entries": [
+    {
+      "old_year": 2027,
+      "new_year": 2026,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "title": "Anchor-driven Multi-modal Multi-scale Expert Selection for Survival Prediction",
+      "paper_url": "https://doi.org/10.1109/TPAMI.2026.3743436",
+      "doi": "10.1109/tpami.2026.3743436",
+      "pmid": null,
+      "verified_first_pub_date": "2026-10-13",
+      "print_issue_date": "2027-01",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2027,
+      "new_year": 2026,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "HyM2Surv: Hypergraph learning for cross-magnification and microbiome-attentive multimodal survival prediction",
+      "paper_url": "https://doi.org/10.1016/j.media.2026.104343",
+      "doi": "10.1016/j.media.2026.104343",
+      "pmid": "42868931",
+      "verified_first_pub_date": "2026-10-06",
+      "print_issue_date": "2027-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2027,
+      "new_year": 2026,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Streamline pathology foundation model by cross-magnification distillation",
+      "paper_url": "https://doi.org/10.1016/j.media.2026.104352",
+      "doi": "10.1016/j.media.2026.104352",
+      "pmid": "42874158",
+      "verified_first_pub_date": "2026-10-10",
+      "print_issue_date": "2027-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2027,
+      "new_year": 2026,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "The COSAS 2024 challenge: Cross-Organ and Cross-Scanner Adenocarcinoma Segmentation for domain generalization in computational pathology",
+      "paper_url": "https://doi.org/10.1016/j.media.2026.104390",
+      "doi": "10.1016/j.media.2026.104390",
+      "pmid": "43014079",
+      "verified_first_pub_date": "2026-11-09",
+      "print_issue_date": "2027-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Advanced Science",
+      "title": "Biomechanics-Driven 3D Architecture Inference from Histology Using CellSqueeze3D",
+      "paper_url": "https://doi.org/10.1002/advs.202518706",
+      "doi": "10.1002/advs.202518706",
+      "pmid": "41347623",
+      "verified_first_pub_date": "2025-12-05",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Advanced Science",
+      "title": "CELLama: Foundation Model for Single Cell and Spatial Transcriptomics by Cell Embedding Leveraging Language Model Abilities",
+      "paper_url": "https://doi.org/10.1002/advs.202513210",
+      "doi": "10.1002/advs.202513210",
+      "pmid": "41243712",
+      "verified_first_pub_date": "2025-11-17",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Advanced Science",
+      "title": "MR-DELTAnet: A Longitudinal MRI-Transformer Model Predicting Pathological Complete Response and Revealing Immune Microenvironment via scRNA-seq in Locally Advanced Rectal Cancer",
+      "paper_url": "https://doi.org/10.1002/advs.202517721",
+      "doi": "10.1002/advs.202517721",
+      "pmid": "41417633",
+      "verified_first_pub_date": "2025-12-19",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Advanced Science",
+      "title": "Predicting Immunotherapy Outcomes in NSCLC Using RNA and Pathology from Multicenter Clinical Trials",
+      "paper_url": "https://doi.org/10.1002/advs.202502037",
+      "doi": "10.1002/advs.202502037",
+      "pmid": "41159493",
+      "verified_first_pub_date": "2025-10-29",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Advanced Science",
+      "title": "Predicting MammaPrint Recurrence Risk from Breast Cancer Pathological Images Using a Weakly Supervised Transformer",
+      "paper_url": "https://doi.org/10.1002/advs.202510307",
+      "doi": "10.1002/advs.202510307",
+      "pmid": "41204749",
+      "verified_first_pub_date": "2025-11-07",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Artificial Intelligence in Medicine",
+      "title": "UniStain: A unified and organ-aware virtual H&E staining framework for label-free autofluorescence images",
+      "paper_url": "https://doi.org/10.1016/j.artmed.2025.103335",
+      "doi": "10.1016/j.artmed.2025.103335",
+      "pmid": "41478227",
+      "verified_first_pub_date": "2025-12-30",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Biomedical Signal Processing and Control",
+      "title": "A nasal cytology dataset for object detection and deep learning",
+      "paper_url": "https://doi.org/10.1016/j.bspc.2025.109263",
+      "doi": "10.1016/j.bspc.2025.109263",
+      "pmid": null,
+      "verified_first_pub_date": "2025-11-26",
+      "print_issue_date": "2026-04",
+      "sources_corroborated": [
+        "cr_created_elsevier_oa"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Biomedical Signal Processing and Control",
+      "title": "Federated deep multiple instance learning for histopathological whole-slide image classification",
+      "paper_url": "https://www.sciencedirect.com/science/article/abs/pii/S1746809425015708",
+      "doi": "10.1016/j.bspc.2025.109059",
+      "pmid": null,
+      "verified_first_pub_date": "2025-11-17",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "cr_created_elsevier_oa"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Cancer Cell",
+      "title": "Spatial omics at the forefront: emerging technologies, analytical innovations, and clinical applications",
+      "paper_url": "https://doi.org/10.1016/j.ccell.2025.12.009",
+      "doi": "10.1016/j.ccell.2025.12.009",
+      "pmid": "41478277",
+      "verified_first_pub_date": "2025-12-31",
+      "print_issue_date": "2026-01-12",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Cancer Research",
+      "title": "A Deep Learning Framework Integrating Tumor Microenvironmental Features Accurately Predicts Multiple Driver Gene Mutations in Lung Cancer Pathology Images",
+      "paper_url": "https://doi.org/10.1158/0008-5472.can-25-0582",
+      "doi": "10.1158/0008-5472.can-25-0582",
+      "pmid": "41289566",
+      "verified_first_pub_date": "2025-11-25",
+      "print_issue_date": "2026-03-02",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Cancer Research",
+      "title": "CanSig Benchmarks Methods for Reproducible Cancer Cell State Discovery from Single-Cell Transcriptomic Data",
+      "paper_url": "https://doi.org/10.1158/0008-5472.can-25-0940",
+      "doi": "10.1158/0008-5472.can-25-0940",
+      "pmid": "41231245",
+      "verified_first_pub_date": "2025-11-13",
+      "print_issue_date": "2026-02-16",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Cancer Research",
+      "title": "Distinct Tumor-Immune Ecologies in Patients with Lung Cancer Predict Progression and Define a Clinical Biomarker of Therapy Response",
+      "paper_url": "https://doi.org/10.1158/0008-5472.can-25-1594",
+      "doi": "10.1158/0008-5472.can-25-1594",
+      "pmid": "41418101",
+      "verified_first_pub_date": "2025-12-19",
+      "print_issue_date": "2026-03-02",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Cell",
+      "title": "Multimodal AI generates virtual population for tumor microenvironment modeling",
+      "paper_url": "https://doi.org/10.1016/j.cell.2025.11.016",
+      "doi": "10.1016/j.cell.2025.11.016",
+      "pmid": "41371214",
+      "verified_first_pub_date": "2025-12-09",
+      "print_issue_date": "2026-01-22",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Clinical Cancer Research",
+      "title": "A Computational Pathology Model to Predict Docetaxel Benefit in Localized High-Risk and Metastatic Prostate Cancer",
+      "paper_url": "https://doi.org/10.1158/1078-0432.ccr-25-3327",
+      "doi": "10.1158/1078-0432.ccr-25-3327",
+      "pmid": "41324555",
+      "verified_first_pub_date": "2025-12-01",
+      "print_issue_date": "2026-02-04",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Clinical Cancer Research",
+      "title": "A Generative Foundation Model for Scalable Cytology Image Synthesis in AI-Powered Diagnostics",
+      "paper_url": "https://doi.org/10.1158/1078-0432.ccr-25-2445",
+      "doi": "10.1158/1078-0432.ccr-25-2445",
+      "pmid": "41342884",
+      "verified_first_pub_date": "2025-12-04",
+      "print_issue_date": "2026-02-17",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Computer Methods and Programs in Biomedicine",
+      "title": "A novel multimodal diagnostic framework integrating hyperspectral imaging and deep learning for predicting RET gene mutations in medullary thyroid carcinoma",
+      "paper_url": "https://doi.org/10.1016/j.cmpb.2025.109207",
+      "doi": "10.1016/j.cmpb.2025.109207",
+      "pmid": "41411775",
+      "verified_first_pub_date": "2025-12-13",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Computer Methods and Programs in Biomedicine",
+      "title": "Detection-driven two-stage framework for intraoperative ROSE WSI classification",
+      "paper_url": "https://doi.org/10.1016/j.cmpb.2025.109084",
+      "doi": "10.1016/j.cmpb.2025.109084",
+      "pmid": "41061378",
+      "verified_first_pub_date": "2025-10-06",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Computer Methods and Programs in Biomedicine",
+      "title": "Predictive model of Ki67 expression level in osteosarcoma based on weakly supervised segmentation and multi-type feature fusion",
+      "paper_url": "https://doi.org/10.1016/j.cmpb.2025.109098",
+      "doi": "10.1016/j.cmpb.2025.109098",
+      "pmid": "41067093",
+      "verified_first_pub_date": "2025-10-08",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Computer Methods and Programs in Biomedicine",
+      "title": "Renal Cell Carcinoma subtyping: Learning from multi-resolution localization",
+      "paper_url": "https://doi.org/10.1016/j.cmpb.2025.109155",
+      "doi": "10.1016/j.cmpb.2025.109155",
+      "pmid": "41207171",
+      "verified_first_pub_date": "2025-11-07",
+      "print_issue_date": "2026-02-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Computerized Medical Imaging and Graphics",
+      "title": "Benchmarking pathology foundation models for predicting microsatellite instability in colorectal cancer histopathology",
+      "paper_url": "https://doi.org/10.1016/j.compmedimag.2025.102680",
+      "doi": "10.1016/j.compmedimag.2025.102680",
+      "pmid": "41352179",
+      "verified_first_pub_date": "2025-12-02",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Genomics, Proteomics & Bioinformatics",
+      "title": "HyperSTAR: Unveiling Tissue Structure and Tumor Microenvironment from Spatial Omics by Hypergraph Learning",
+      "paper_url": "https://doi.org/10.1093/gpbjnl/qzaf128",
+      "doi": "10.1093/gpbjnl/qzaf128",
+      "pmid": "41453080",
+      "verified_first_pub_date": "2025-12-26",
+      "print_issue_date": "2026-03-27",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Hepatology (Baltimore, Md.)",
+      "title": "Spatial single-cell proteomics landscape decodes the tumor microenvironmental ecosystem of intrahepatic cholangiocarcinoma",
+      "paper_url": "https://doi.org/10.1097/hep.0000000000001283",
+      "doi": "10.1097/hep.0000000000001283",
+      "pmid": "39999448",
+      "verified_first_pub_date": "2025-02-25",
+      "print_issue_date": "2026-01-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Histopathology",
+      "title": "Artificial intelligence in genitourinary pathology",
+      "paper_url": "https://doi.org/10.1111/his.70020",
+      "doi": "10.1111/his.70020",
+      "pmid": "41384695",
+      "verified_first_pub_date": "2025-12-12",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Cluster-Guided Contrastive Learning With Masked Autoencoder for Spatial Domain Identification Based on Spatial Transcriptomics",
+      "paper_url": "https://doi.org/10.1109/jbhi.2025.3586483",
+      "doi": "10.1109/jbhi.2025.3586483",
+      "pmid": "40622835",
+      "verified_first_pub_date": "2025-07-07",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Enhancing Deep Learning Inference of Gene Regulatory Networks via Construction of Image Representation of Cell-Cell Interactions From scRNA-Seq Data",
+      "paper_url": "https://doi.org/10.1109/jbhi.2025.3617167",
+      "doi": "10.1109/jbhi.2025.3617167",
+      "pmid": "41052197",
+      "verified_first_pub_date": "2025-10-06",
+      "print_issue_date": "2026-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Evaluation of Self-Supervised Representation Learning for Mitosis Detection in Histopathological Images",
+      "paper_url": "https://doi.org/10.1109/jbhi.2025.3629587",
+      "doi": "10.1109/jbhi.2025.3629587",
+      "pmid": "41284437",
+      "verified_first_pub_date": "2025-11-24",
+      "print_issue_date": "2026-08",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Image-Enhanced Multi-Modal Contrastive Transformer for Subcellular Spatial Transcriptomics",
+      "paper_url": "https://doi.org/10.1109/jbhi.2025.3630325",
+      "doi": "10.1109/jbhi.2025.3630325",
+      "pmid": "41247893",
+      "verified_first_pub_date": "2025-11-17",
+      "print_issue_date": "2026-06",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "KAFSTExp: Kernel Adaptive Filtering With Nyström Approximation for Predicting Spatial Gene Expression From Histology Images",
+      "paper_url": "https://doi.org/10.1109/jbhi.2025.3595101",
+      "doi": "10.1109/jbhi.2025.3595101",
+      "pmid": "40758493",
+      "verified_first_pub_date": "2025-08-04",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Knowledge-Driven Multiple Instance Learning With Hierarchical Cluster-Incorporated Aware Filtering for Larynx Pathological Grading",
+      "paper_url": "https://doi.org/10.1109/jbhi.2025.3609838",
+      "doi": "10.1109/jbhi.2025.3609838",
+      "pmid": "40953411",
+      "verified_first_pub_date": "2025-09-15",
+      "print_issue_date": "2026-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Leveraging Vision-Language Embeddings for Zero-Shot Learning in Histopathology Images",
+      "paper_url": "https://doi.org/10.1109/JBHI.2025.3584802",
+      "doi": "10.1109/jbhi.2025.3584802",
+      "pmid": "40601464",
+      "verified_first_pub_date": "2025-07-02",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "MPT-MIL: Multimodal Aware Prompt Tuning for Prediction of Cancer Survival",
+      "paper_url": "https://doi.org/10.1109/jbhi.2025.3640398",
+      "doi": "10.1109/jbhi.2025.3640398",
+      "pmid": "41343309",
+      "verified_first_pub_date": "2025-12-04",
+      "print_issue_date": "2026-06",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Privacy-Preserving Data Augmentation for Digital Pathology Using Improved DCGAN",
+      "paper_url": "https://doi.org/10.1109/jbhi.2025.3551720",
+      "doi": "10.1109/jbhi.2025.3551720",
+      "pmid": "40100674",
+      "verified_first_pub_date": "2025-03-18",
+      "print_issue_date": "2026-05",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Reliable Multimodal Cancer Survival Prediction With Confidence-Aware Risk Modeling",
+      "paper_url": "https://doi.org/10.1109/jbhi.2025.3613406",
+      "doi": "10.1109/jbhi.2025.3613406",
+      "pmid": "40991606",
+      "verified_first_pub_date": "2025-09-24",
+      "print_issue_date": "2026-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Structure-Aware Consensus Representation Learning With Dual-Channel Attention for Multi-Omics Cancer Subtype Clustering",
+      "paper_url": "https://doi.org/10.1109/jbhi.2025.3649227",
+      "doi": "10.1109/jbhi.2025.3649227",
+      "pmid": "41468344",
+      "verified_first_pub_date": "2025-12-30",
+      "print_issue_date": "2026-07",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "TransGRN: A Transfer Learning-Based Framework for Inferring Gene Regulatory Networks Across Cell Lines",
+      "paper_url": "https://doi.org/10.1109/jbhi.2025.3628564",
+      "doi": "10.1109/jbhi.2025.3628564",
+      "pmid": "41191474",
+      "verified_first_pub_date": "2025-11-05",
+      "print_issue_date": "2026-05",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "scProca: A Cross-Attention-Enhanced Deep Generative Model for Single-Cell Transcriptomics and Proteomics Integration and Imputation",
+      "paper_url": "https://doi.org/10.1109/jbhi.2025.3615771",
+      "doi": "10.1109/jbhi.2025.3615771",
+      "pmid": "41021958",
+      "verified_first_pub_date": "2025-09-29",
+      "print_issue_date": "2026-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Reviews in Biomedical Engineering",
+      "title": "Content Generation Models in Computational Pathology: A Comprehensive Survey on Methods, Applications, and Challenges",
+      "paper_url": "https://doi.org/10.1109/rbme.2025.3619086",
+      "doi": "10.1109/rbme.2025.3619086",
+      "pmid": "41150234",
+      "verified_first_pub_date": "2025-10-28",
+      "print_issue_date": "2026",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+      "title": "SeCoMIL: Semantic Anchor-Based Context-Aware Multiple Instance Learning for Whole Slide Image Classification",
+      "paper_url": "https://doi.org/10.1109/tcsvt.2025.3621757",
+      "doi": "10.1109/tcsvt.2025.3621757",
+      "pmid": null,
+      "verified_first_pub_date": "2025-10-15",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Image Processing",
+      "title": "AGAFNet: Adaptive Gated Attention Fusion Network for Accurate Nuclei Segmentation and Classification in Histology Images",
+      "paper_url": "https://doi.org/10.1109/tip.2025.3646471",
+      "doi": "10.1109/tip.2025.3646471",
+      "pmid": "41447491",
+      "verified_first_pub_date": "2025-12-25",
+      "print_issue_date": "2026",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "A Deep Learning Multimodal Fusion-Based Method for Cell and Nucleus Segmentation",
+      "paper_url": "https://doi.org/10.1109/tmi.2025.3592625",
+      "doi": "10.1109/tmi.2025.3592625",
+      "pmid": "40711898",
+      "verified_first_pub_date": "2025-07-25",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Intervention-Based Mixup Augmentation for Multiple Instance Learning in Whole-Slide Image Survival Analysis",
+      "paper_url": "https://doi.org/10.1109/tmi.2025.3592359",
+      "doi": "10.1109/tmi.2025.3592359",
+      "pmid": "40705592",
+      "verified_first_pub_date": "2025-07-24",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "MCS-Stain: Boosting FFPE-to-HE Virtual Staining With Multiple Cell Semantics",
+      "paper_url": "https://doi.org/10.1109/tmi.2025.3628174",
+      "doi": "10.1109/tmi.2025.3628174",
+      "pmid": "41182920",
+      "verified_first_pub_date": "2025-11-03",
+      "print_issue_date": "2026-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "MetaSSL: A General Heterogeneous Loss for Semi-Supervised Medical Image Segmentation",
+      "paper_url": "https://doi.org/10.1109/tmi.2025.3605617",
+      "doi": "10.1109/tmi.2025.3605617",
+      "pmid": "40902055",
+      "verified_first_pub_date": "2025-09-03",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Open-Set Active Learning for Nucleus Detection From the Histopathological Images",
+      "paper_url": "https://doi.org/10.1109/tmi.2025.3617073",
+      "doi": "10.1109/tmi.2025.3617073",
+      "pmid": "41052167",
+      "verified_first_pub_date": "2025-10-06",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "ProGIS: Prototype-Guided Interactive Segmentation for Pathological Images",
+      "paper_url": "https://doi.org/10.1109/tmi.2025.3611123",
+      "doi": "10.1109/tmi.2025.3611123",
+      "pmid": "40960964",
+      "verified_first_pub_date": "2025-09-17",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "ProtoMTG: Prototypical Multi-Task Learning for the Generation of Multiple Stained Immunohistochemical Images",
+      "paper_url": "https://doi.org/10.1109/tmi.2025.3618446",
+      "doi": "10.1109/tmi.2025.3618446",
+      "pmid": "41052165",
+      "verified_first_pub_date": "2025-10-06",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "SIB-MIL: Sparsity-Induced Bayesian Neural Network for Robust Multiple Instance Learning on Whole Slide Image Analysis",
+      "paper_url": "https://doi.org/10.1109/tmi.2025.3638243",
+      "doi": "10.1109/tmi.2025.3638243",
+      "pmid": "41308103",
+      "verified_first_pub_date": "2025-11-27",
+      "print_issue_date": "2026-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Self-Paced Learning for Images of Antinuclear Antibodies",
+      "paper_url": "https://doi.org/10.1109/tmi.2025.3637237",
+      "doi": "10.1109/tmi.2025.3637237",
+      "pmid": "41296939",
+      "verified_first_pub_date": "2025-11-26",
+      "print_issue_date": "2026-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "StainExpert: A Unified Multi-Expert Diffusion Framework for Multi-Target Pathological Stain Translation",
+      "paper_url": "https://doi.org/10.1109/tmi.2025.3641562",
+      "doi": "10.1109/tmi.2025.3641562",
+      "pmid": "41359740",
+      "verified_first_pub_date": "2025-12-08",
+      "print_issue_date": "2026-05",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Uncertainty-Aware Survival Analysis With Dirichlet Distribution for Multi-Scale Pathology and Genomics",
+      "paper_url": "https://doi.org/10.1109/tmi.2025.3601892",
+      "doi": "10.1109/tmi.2025.3601892",
+      "pmid": "40844938",
+      "verified_first_pub_date": "2025-08-22",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "VGFA: Variation-Robust Graph-Level Feature Alignment for Domain Adaptive Nuclei Detection",
+      "paper_url": "https://doi.org/10.1109/tmi.2025.3645860",
+      "doi": "10.1109/tmi.2025.3645860",
+      "pmid": "41411352",
+      "verified_first_pub_date": "2025-12-18",
+      "print_issue_date": "2026-05",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Wave-Aware Weakly Supervised Histopathological Tissue Segmentation With Cross-Scale Logits Distillation",
+      "paper_url": "https://doi.org/10.1109/tmi.2025.3637119",
+      "doi": "10.1109/tmi.2025.3637119",
+      "pmid": "41289130",
+      "verified_first_pub_date": "2025-11-25",
+      "print_issue_date": "2026-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "title": "Pathway-Aware Multimodal Transformer (PAMT): Integrating Pathological Image and Gene Expression for Interpretable Cancer Survival Analysis",
+      "paper_url": "https://doi.org/10.1109/tpami.2025.3611531",
+      "doi": "10.1109/tpami.2025.3611531",
+      "pmid": "40966149",
+      "verified_first_pub_date": "2025-09-18",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "title": "Zero-Shot Learning for Limited Photon Budget Denoising in Structured Illumination Microscopy",
+      "paper_url": "https://doi.org/10.1109/tpami.2025.3612886",
+      "doi": "10.1109/tpami.2025.3612886",
+      "pmid": "40982520",
+      "verified_first_pub_date": "2025-09-22",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "International Journal of Computer Vision",
+      "title": "FourierMIL: Fourier Filtering-based Multiple Instance Learning for Whole Slide Image Analysis",
+      "paper_url": "https://doi.org/10.1007/s11263-025-02679-x",
+      "doi": "10.1007/s11263-025-02679-x",
+      "pmid": "41472916",
+      "verified_first_pub_date": "2025-12-28",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "cr_online",
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Journal Of Advanced Research",
+      "title": "scMapNet: Marker-based cell type annotation of scRNA-seq data via vision transfer learning with tabular-to-image transformations",
+      "paper_url": "https://doi.org/10.1016/j.jare.2025.10.056",
+      "doi": "10.1016/j.jare.2025.10.056",
+      "pmid": "41161490",
+      "verified_first_pub_date": "2025-10-27",
+      "print_issue_date": "2026-07",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Laboratory Investigation",
+      "title": "Pathologist-Artificial Intelligence Concordance in HER2 Interpretation for Advanced Biliary Tract Cancer: Intraobserver, Interobserver, and Human-Artificial Intelligence Variability",
+      "paper_url": "https://doi.org/10.1016/j.labinv.2025.104259",
+      "doi": "10.1016/j.labinv.2025.104259",
+      "pmid": "41232833",
+      "verified_first_pub_date": "2025-11-12",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Laboratory Investigation",
+      "title": "Using Consensus-Based Reasoning and Large Language Models to Extract Structured Data From Surgical Pathology Reports",
+      "paper_url": "https://doi.org/10.1016/j.labinv.2025.104272",
+      "doi": "10.1016/j.labinv.2025.104272",
+      "pmid": "41412350",
+      "verified_first_pub_date": "2025-12-16",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "A Multi-instance Learning Network with Prototype-instance Adversarial Contrastive for Cervix Pathology Grading",
+      "paper_url": "https://doi.org/10.1016/j.media.2025.103880",
+      "doi": "10.1016/j.media.2025.103880",
+      "pmid": "41412020",
+      "verified_first_pub_date": "2025-11-17",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "A systematic analysis of the impact of data variation on AI-based histopathological grading of prostate cancer",
+      "paper_url": "https://doi.org/10.1016/j.media.2025.103884",
+      "doi": "10.1016/j.media.2025.103884",
+      "pmid": "41308537",
+      "verified_first_pub_date": "2025-11-20",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "An interactive and explainable AI approach to improve human-machine teaming in cancer subtyping from digital cytopathology",
+      "paper_url": "https://doi.org/10.1016/j.media.2025.103856",
+      "doi": "10.1016/j.media.2025.103856",
+      "pmid": "41205246",
+      "verified_first_pub_date": "2025-10-31",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "CLIP-Guided Generative network for pathology nuclei image augmentation",
+      "paper_url": "https://linkinghub.elsevier.com/retrieve/pii/S1361841525004542",
+      "doi": "10.1016/j.media.2025.103908",
+      "pmid": "41421266",
+      "verified_first_pub_date": "2025-12-14",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Deep learning based label-free virtual staining and classification of human tissues using digital slide scanner",
+      "paper_url": "https://doi.org/10.1016/j.media.2025.103865",
+      "doi": "10.1016/j.media.2025.103865",
+      "pmid": "41237448",
+      "verified_first_pub_date": "2025-11-05",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Diagnostic text-guided representation learning in hierarchical classification for pathological whole slide image",
+      "paper_url": "https://linkinghub.elsevier.com/retrieve/pii/S1361841525004402",
+      "doi": "10.1016/j.media.2025.103894",
+      "pmid": "41386185",
+      "verified_first_pub_date": "2025-12-07",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "HSFSurv: A hybrid supervision framework at individual and feature levels for multimodal cancer survival analysis",
+      "paper_url": "https://doi.org/10.1016/j.media.2025.103810",
+      "doi": "10.1016/j.media.2025.103810",
+      "pmid": "41016346",
+      "verified_first_pub_date": "2025-09-24",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Immunocto: A massive immune cell database auto-generated for histopathology",
+      "paper_url": "https://doi.org/10.1016/j.media.2025.103905",
+      "doi": "10.1016/j.media.2025.103905",
+      "pmid": "41401636",
+      "verified_first_pub_date": "2025-12-07",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Measuring and predicting where and when pathologists focus their visual attention while grading whole slide images of cancer",
+      "paper_url": "https://doi.org/10.1016/j.media.2025.103752",
+      "doi": "10.1016/j.media.2025.103752",
+      "pmid": "40945176",
+      "verified_first_pub_date": "2025-08-28",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Multi-cancer framework with cancer-aware attention and adversarial mutual-information minimization for whole slide image classification",
+      "paper_url": "https://doi.org/10.1016/j.media.2025.103927",
+      "doi": "10.1016/j.media.2025.103927",
+      "pmid": "41494313",
+      "verified_first_pub_date": "2025-12-29",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "M³Surv: Fusing Multi-slide and Multi-omics for Memory-augmented robust Survival prediction",
+      "paper_url": "https://doi.org/10.1016/j.media.2025.103846",
+      "doi": "10.1016/j.media.2025.103846",
+      "pmid": "41124887",
+      "verified_first_pub_date": "2025-10-16",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "PASB: Pathology-aware Schrödinger bridge for virtual immunohistochemical staining",
+      "paper_url": "https://doi.org/10.1016/j.media.2025.103869",
+      "doi": "10.1016/j.media.2025.103869",
+      "pmid": "41308536",
+      "verified_first_pub_date": "2025-11-13",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Patherea: Cell detection and classification for the 2020s",
+      "paper_url": "https://doi.org/10.1016/j.media.2025.103868",
+      "doi": "10.1016/j.media.2025.103868",
+      "pmid": "41314006",
+      "verified_first_pub_date": "2025-11-15",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Spatial transcriptomics expression prediction from histopathology based on cross-modal mask reconstruction and contrastive learning",
+      "paper_url": "https://doi.org/10.1016/j.media.2025.103889",
+      "doi": "10.1016/j.media.2025.103889",
+      "pmid": "41330094",
+      "verified_first_pub_date": "2025-11-25",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "SuperDiff: A diffusion super-resolution method for digital pathology with comprehensive quality assessment",
+      "paper_url": "https://doi.org/10.1016/j.media.2025.103808",
+      "doi": "10.1016/j.media.2025.103808",
+      "pmid": "41027251",
+      "verified_first_pub_date": "2025-09-20",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Clinical-Grade Interpretable Artificial Intelligence Tool for Automated Detection of Lymph Node Metastasis in Prostate Cancer",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2025.100934",
+      "doi": "10.1016/j.modpat.2025.100934",
+      "pmid": "41223994",
+      "verified_first_pub_date": "2025-11-10",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Development of an Artificial Intelligence Model to Aid in Measurement of Invasion, Comprehensive Histologic Subtyping, and Grading of Pulmonary Adenocarcinoma",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2025.100923",
+      "doi": "10.1016/j.modpat.2025.100923",
+      "pmid": "41591950",
+      "verified_first_pub_date": "2025-10-25",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "MSAI-Path: Predicting Microsatellite Instability From Routine Histology Slides Without Reinventing the Wheel",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2025.100932",
+      "doi": "10.1016/j.modpat.2025.100932",
+      "pmid": "41207630",
+      "verified_first_pub_date": "2025-11-07",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Nature Biomedical Engineering",
+      "title": "A Generalizable Pathology Foundation Model Using a Unified Knowledge Distillation Pretraining Framework",
+      "paper_url": "https://www.nature.com/articles/s41551-025-01488-4",
+      "doi": "10.1038/s41551-025-01488-4",
+      "pmid": "40897898",
+      "verified_first_pub_date": "2025-09-02",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Nature Biomedical Engineering",
+      "title": "A pre-trained large generative model for translating single-cell transcriptomes to proteomes",
+      "paper_url": "https://doi.org/10.1038/s41551-025-01528-z",
+      "doi": "10.1038/s41551-025-01528-z",
+      "pmid": "41193888",
+      "verified_first_pub_date": "2025-11-05",
+      "print_issue_date": "2026-08",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Nature Biomedical Engineering",
+      "title": "Benchmarking foundation models as feature extractors for weakly supervised computational pathology",
+      "paper_url": "https://doi.org/10.1038/s41551-025-01516-3",
+      "doi": "10.1038/s41551-025-01516-3",
+      "pmid": "41034516",
+      "verified_first_pub_date": "2025-10-01",
+      "print_issue_date": "2026-06",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Nature Biomedical Engineering",
+      "title": "Multiparametric cellular and spatial organization in cancer tissue lesions with a streamlined pipeline",
+      "paper_url": "https://doi.org/10.1038/s41551-025-01475-9",
+      "doi": "10.1038/s41551-025-01475-9",
+      "pmid": "40855123",
+      "verified_first_pub_date": "2025-08-25",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Nature Communications",
+      "title": "CASSIA: a multi-agent large language model for automated and interpretable cell annotation",
+      "paper_url": "https://doi.org/10.1038/s41467-025-67084-x",
+      "doi": "10.1038/s41467-025-67084-x",
+      "pmid": "41354665",
+      "verified_first_pub_date": "2025-12-07",
+      "print_issue_date": "2025-12-07",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_issue",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Nature Computational Science",
+      "title": "AUTOENCODIX: a generalized and versatile framework to train and evaluate autoencoders for biological representation learning and beyond",
+      "paper_url": "https://doi.org/10.1038/s43588-025-00916-4",
+      "doi": "10.1038/s43588-025-00916-4",
+      "pmid": "41366150",
+      "verified_first_pub_date": "2025-12-09",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Nature Computational Science",
+      "title": "Predicting drug responses of unseen cell types through transfer learning with foundation models",
+      "paper_url": "https://doi.org/10.1038/s43588-025-00887-6",
+      "doi": "10.1038/s43588-025-00887-6",
+      "pmid": "41044387",
+      "verified_first_pub_date": "2025-10-03",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Nature Machine Intelligence",
+      "title": "Inferring spatial single-cell-level interactions through interpreting cell state and niche correlations learned by self-supervised graph transformer",
+      "paper_url": "https://doi.org/10.1038/s42256-025-01161-0",
+      "doi": "10.1038/s42256-025-01161-0",
+      "pmid": "42529556",
+      "verified_first_pub_date": "2025-12-31",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Nature Methods",
+      "title": "Benchmarking algorithms for generalizable single-cell perturbation response prediction",
+      "paper_url": "https://doi.org/10.1038/s41592-025-02980-0",
+      "doi": "10.1038/s41592-025-02980-0",
+      "pmid": "41381899",
+      "verified_first_pub_date": "2025-12-11",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Nature Methods",
+      "title": "High-parameter spatial multi-omics through histology-anchored integration",
+      "paper_url": "https://doi.org/10.1038/s41592-025-02926-6",
+      "doi": "10.1038/s41592-025-02926-6",
+      "pmid": "41407925",
+      "verified_first_pub_date": "2025-12-17",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Nature Methods",
+      "title": "Multimodal foundation transformer models for multiscale genomics",
+      "paper_url": "https://doi.org/10.1038/s41592-025-02918-6",
+      "doi": "10.1038/s41592-025-02918-6",
+      "pmid": "41326819",
+      "verified_first_pub_date": "2025-12-01",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Nature Methods",
+      "title": "STORIES: learning cell fate landscapes from spatial transcriptomics using optimal transport",
+      "paper_url": "https://doi.org/10.1038/s41592-025-02855-4",
+      "doi": "10.1038/s41592-025-02855-4",
+      "pmid": "41184554",
+      "verified_first_pub_date": "2025-11-03",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Pattern Recognition",
+      "title": "A novel weakly supervised immunohistochemical cell segmentation method via counting labels",
+      "paper_url": "https://doi.org/10.1016/j.patcog.2025.112684",
+      "doi": "10.1016/j.patcog.2025.112684",
+      "pmid": null,
+      "verified_first_pub_date": "2025-11-04",
+      "print_issue_date": "2026-04",
+      "sources_corroborated": [
+        "cr_created_elsevier_oa"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Pattern Recognition",
+      "title": "An adaptive multi-graph fusion for tumor grading in pathology images",
+      "paper_url": "https://doi.org/10.1016/j.patcog.2025.112214",
+      "doi": "10.1016/j.patcog.2025.112214",
+      "pmid": null,
+      "verified_first_pub_date": "2025-07-28",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "cr_created_elsevier_oa"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Pattern Recognition",
+      "title": "Cross-modal generalizable visual-language models via inter-modal bidirectional supervision for enhanced pathology image recognition",
+      "paper_url": "https://doi.org/10.1016/j.patcog.2025.112240",
+      "doi": "10.1016/j.patcog.2025.112240",
+      "pmid": null,
+      "verified_first_pub_date": "2025-08-06",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "cr_created_elsevier_oa"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Pattern Recognition",
+      "title": "Domain-invariant representation learning via SAM for blood cell classification",
+      "paper_url": "https://doi.org/10.1016/j.patcog.2025.112000",
+      "doi": "10.1016/j.patcog.2025.112000",
+      "pmid": null,
+      "verified_first_pub_date": "2025-06-25",
+      "print_issue_date": "2026-02",
+      "sources_corroborated": [
+        "cr_created_elsevier_oa"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Pattern Recognition",
+      "title": "Dual-masked contrastive learning based hypergraph foundation model for whole slide images",
+      "paper_url": "https://doi.org/10.1016/j.patcog.2025.111995",
+      "doi": "10.1016/j.patcog.2025.111995",
+      "pmid": null,
+      "verified_first_pub_date": "2025-06-10",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "cr_created_elsevier_oa"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Pattern Recognition",
+      "title": "GrEp: Graph-based epithelial cell classification refinement in histopathology H&E images",
+      "paper_url": "https://doi.org/10.1016/j.patcog.2025.112197",
+      "doi": "10.1016/j.patcog.2025.112197",
+      "pmid": null,
+      "verified_first_pub_date": "2025-07-24",
+      "print_issue_date": "2026-03",
+      "sources_corroborated": [
+        "cr_created_elsevier_oa"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Pattern Recognition",
+      "title": "Towards unified molecule-enhanced pathology image representation learning via integrating spatial transcriptomics",
+      "paper_url": "https://linkinghub.elsevier.com/retrieve/pii/S0031320325011215",
+      "doi": "10.1016/j.patcog.2025.112458",
+      "pmid": null,
+      "verified_first_pub_date": "2025-09-24",
+      "print_issue_date": "2026-04",
+      "sources_corroborated": [
+        "cr_created_elsevier_oa"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "The Journal of Pathology",
+      "title": "Contrastive virtual staining enhances deep learning-based PDAC subtyping from H&E-stained tissue cores",
+      "paper_url": "https://doi.org/10.1002/path.6491",
+      "doi": "10.1002/path.6491",
+      "pmid": "41188199",
+      "verified_first_pub_date": "2025-11-04",
+      "print_issue_date": "2026-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Theranostics",
+      "title": "DeepLuAd: Semantic-guided virtual histopathology of lung adenocarcinoma via stimulated Raman scattering",
+      "paper_url": "https://doi.org/10.7150/thno.125443",
+      "doi": "10.7150/thno.125443",
+      "pmid": "41424851",
+      "verified_first_pub_date": "2025-12-22",
+      "print_issue_date": "2026-01-01",
+      "sources_corroborated": [
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Virchows Archiv",
+      "title": "Deep learning for classification of aggressive versus non-aggressive central giant cell granuloma using whole-slide histopathology images",
+      "paper_url": "https://doi.org/10.1007/s00428-025-04160-z",
+      "doi": "10.1007/s00428-025-04160-z",
+      "pmid": "40576733",
+      "verified_first_pub_date": "2025-06-27",
+      "print_issue_date": "2026-08",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Virchows Archiv",
+      "title": "Development of an automated artificial intelligence-based tool for reticulin fibrosis assessment in bone marrow biopsies",
+      "paper_url": "https://doi.org/10.1007/s00428-025-04122-5",
+      "doi": "10.1007/s00428-025-04122-5",
+      "pmid": "40358741",
+      "verified_first_pub_date": "2025-05-13",
+      "print_issue_date": "2026-08",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2026,
+      "new_year": 2025,
+      "direction": "move_earlier",
+      "venue": "Virchows Archiv",
+      "title": "FigATree: a novel framework for histological subtyping and grading of lung adenocarcinoma",
+      "paper_url": "https://doi.org/10.1007/s00428-025-04355-4",
+      "doi": "10.1007/s00428-025-04355-4",
+      "pmid": "41307585",
+      "verified_first_pub_date": "2025-11-27",
+      "print_issue_date": "2026-07",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Advanced Science",
+      "title": "Accurate Spatial Heterogeneity Dissection and Gene Regulation Interpretation for Spatial Transcriptomics using Dual Graph Contrastive Learning",
+      "paper_url": "https://doi.org/10.1002/advs.202410081",
+      "doi": "10.1002/advs.202410081",
+      "pmid": "39605202",
+      "verified_first_pub_date": "2024-11-28",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Advanced Science",
+      "title": "Integrating Prior Knowledge Using Transformer for Gene Regulatory Network Inference",
+      "paper_url": "https://doi.org/10.1002/advs.202409990",
+      "doi": "10.1002/advs.202409990",
+      "pmid": "39605181",
+      "verified_first_pub_date": "2024-11-28",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Annual Review of Pathology",
+      "title": "Challenges and Opportunities in the Clinical Translation of High-Resolution Spatial Transcriptomics",
+      "paper_url": "https://doi.org/10.1146/annurev-pathmechdis-111523-023417",
+      "doi": "10.1146/annurev-pathmechdis-111523-023417",
+      "pmid": "39476415",
+      "verified_first_pub_date": "2024-10-30",
+      "print_issue_date": "2025-01-24",
+      "sources_corroborated": [
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Biosensors & Bioelectronics",
+      "title": "Antigen-independent single-cell circulating tumor cell detection using deep-learning-assisted biolasers",
+      "paper_url": "https://doi.org/10.1016/j.bios.2024.116984",
+      "doi": "10.1016/j.bios.2024.116984",
+      "pmid": "39615221",
+      "verified_first_pub_date": "2024-11-22",
+      "print_issue_date": "2025-03-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Briefings in Bioinformatics",
+      "title": "MCGAE: unraveling tumor invasion through integrated multimodal spatial transcriptomics",
+      "paper_url": "https://doi.org/10.1093/bib/bbae608",
+      "doi": "10.1093/bib/bbae608",
+      "pmid": "39576225",
+      "verified_first_pub_date": "2024-11-22",
+      "print_issue_date": "2024-11-22",
+      "sources_corroborated": [
+        "cr_online",
+        "cr_print",
+        "pm_entrez_corrob",
+        "pm_issue"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Cancer Research",
+      "title": "BEEx Is an Open-Source Tool That Evaluates Batch Effects in Medical Images to Enable Multicenter Studies",
+      "paper_url": "https://doi.org/10.1158/0008-5472.can-23-3846",
+      "doi": "10.1158/0008-5472.can-23-3846",
+      "pmid": "39661030",
+      "verified_first_pub_date": "2024-12-04",
+      "print_issue_date": "2025-01-15",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Computer Methods and Programs in Biomedicine",
+      "title": "CIMIL-CRC: A clinically-informed multiple instance learning framework for patient-level colorectal cancer molecular subtypes classification from H&E stained images",
+      "paper_url": "https://doi.org/10.1016/j.cmpb.2024.108513",
+      "doi": "10.1016/j.cmpb.2024.108513",
+      "pmid": "39581068",
+      "verified_first_pub_date": "2024-11-19",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Computer Methods and Programs in Biomedicine",
+      "title": "Positional encoding-guided transformer-based multiple instance learning for histopathology whole slide images classification",
+      "paper_url": "https://doi.org/10.1016/j.cmpb.2024.108491",
+      "doi": "10.1016/j.cmpb.2024.108491",
+      "pmid": "39549395",
+      "verified_first_pub_date": "2024-11-09",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Computerized Medical Imaging and Graphics",
+      "title": "Inspect quantitative signals in placental histopathology: Computer-assisted multiple functional tissues identification through multi-model fusion and distillation framework",
+      "paper_url": "https://doi.org/10.1016/j.compmedimag.2024.102482",
+      "doi": "10.1016/j.compmedimag.2024.102482",
+      "pmid": "39746224",
+      "verified_first_pub_date": "2024-12-28",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "European Journal of Cancer",
+      "title": "Predicting benefit from PARP inhibitors using deep learning on H&E-stained ovarian cancer slides",
+      "paper_url": "https://doi.org/10.1016/j.ejca.2024.115199",
+      "doi": "10.1016/j.ejca.2024.115199",
+      "pmid": "39742559",
+      "verified_first_pub_date": "2024-12-26",
+      "print_issue_date": "2025-02-05",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Genome Research",
+      "title": "Inferring disease progression stages in single-cell transcriptomics using a weakly supervised deep learning approach",
+      "paper_url": "https://doi.org/10.1101/gr.278812.123",
+      "doi": "10.1101/gr.278812.123",
+      "pmid": "39622637",
+      "verified_first_pub_date": "2024-12-02",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Hepatology (Baltimore, Md.)",
+      "title": "Digital pathology and spatial omics in steatohepatitis: Clinical applications and discovery potentials",
+      "paper_url": "https://doi.org/10.1097/hep.0000000000000866",
+      "doi": "10.1097/hep.0000000000000866",
+      "pmid": "38517078",
+      "verified_first_pub_date": "2024-03-22",
+      "print_issue_date": "2025-12-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Histopathology",
+      "title": "A deep learning approach to case prioritisation of colorectal biopsies",
+      "paper_url": "https://doi.org/10.1111/his.15331",
+      "doi": "10.1111/his.15331",
+      "pmid": "39360579",
+      "verified_first_pub_date": "2024-10-03",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Histopathology",
+      "title": "Advancing Ki67 hotspot detection in breast cancer: a comparative analysis of automated digital image analysis algorithms",
+      "paper_url": "https://doi.org/10.1111/his.15294",
+      "doi": "10.1111/his.15294",
+      "pmid": "39104219",
+      "verified_first_pub_date": "2024-08-05",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Histopathology",
+      "title": "Proof of concept that melanoma nuclear count compares favourably with the benchmark histological prognostic feature, Breslow thickness",
+      "paper_url": "https://doi.org/10.1111/his.15300",
+      "doi": "10.1111/his.15300",
+      "pmid": "39138753",
+      "verified_first_pub_date": "2024-08-13",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "A Nuclei-Focused Strategy for Automated Histopathology Grading of Renal Cell Carcinoma",
+      "paper_url": "https://doi.org/10.1109/jbhi.2024.3487004",
+      "doi": "10.1109/jbhi.2024.3487004",
+      "pmid": "39466875",
+      "verified_first_pub_date": "2024-10-28",
+      "print_issue_date": "2025-09",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "MHKD: Multi-Step Hybrid Knowledge Distillation for Low-Resolution Whole Slide Images Glomerulus Detection",
+      "paper_url": "https://doi.org/10.1109/jbhi.2024.3513716",
+      "doi": "10.1109/jbhi.2024.3513716",
+      "pmid": "40030426",
+      "verified_first_pub_date": "2024-12-09",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "SCKansformer: Fine-Grained Classification of Bone Marrow Cells via Kansformer Backbone and Hierarchical Attention Mechanisms",
+      "paper_url": "https://doi.org/10.1109/jbhi.2024.3471928",
+      "doi": "10.1109/jbhi.2024.3471928",
+      "pmid": "39388322",
+      "verified_first_pub_date": "2024-10-10",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Transformer-Based Weakly Supervised Learning for Whole Slide Lung Cancer Image Classification",
+      "paper_url": "https://doi.org/10.1109/jbhi.2024.3425434",
+      "doi": "10.1109/jbhi.2024.3425434",
+      "pmid": "38980777",
+      "verified_first_pub_date": "2024-07-09",
+      "print_issue_date": "2025-12",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "pscAdapt: Pre-Trained Domain Adaptation Network Based on Structural Similarity for Cell Type Annotation in Single Cell RNA-seq Data",
+      "paper_url": "https://doi.org/10.1109/jbhi.2024.3468310",
+      "doi": "10.1109/jbhi.2024.3468310",
+      "pmid": "39325614",
+      "verified_first_pub_date": "2024-09-26",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "scIDPMs: Single-Cell RNA-Seq Imputation Using Diffusion Probabilistic Models",
+      "paper_url": "https://doi.org/10.1109/jbhi.2024.3430554",
+      "doi": "10.1109/jbhi.2024.3430554",
+      "pmid": "39093668",
+      "verified_first_pub_date": "2024-08-02",
+      "print_issue_date": "2025-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "scSwinTNet: A Cell Type Annotation Method for Large-Scale Single-Cell RNA-Seq Data Based on Shifted Window Attention",
+      "paper_url": "https://doi.org/10.1109/jbhi.2024.3487174",
+      "doi": "10.1109/jbhi.2024.3487174",
+      "pmid": "39466872",
+      "verified_first_pub_date": "2024-10-28",
+      "print_issue_date": "2025-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Reviews in Biomedical Engineering",
+      "title": "Analysis and Validation of Image Search Engines in Histopathology",
+      "paper_url": "https://doi.org/10.1109/rbme.2024.3425769",
+      "doi": "10.1109/rbme.2024.3425769",
+      "pmid": "38995713",
+      "verified_first_pub_date": "2024-07-12",
+      "print_issue_date": "2025",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Reviews in Biomedical Engineering",
+      "title": "Deep Learning in Breast Cancer Imaging: A Decade of Progress and Future Directions",
+      "paper_url": "https://doi.org/10.1109/rbme.2024.3357877",
+      "doi": "10.1109/rbme.2024.3357877",
+      "pmid": "38265911",
+      "verified_first_pub_date": "2024-01-24",
+      "print_issue_date": "2025",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+      "title": "DAWN: Domain-Adaptive Weakly Supervised Nuclei Segmentation via Cross-Task Interactions",
+      "paper_url": "https://doi.org/10.1109/tcsvt.2024.3515467",
+      "doi": "10.1109/tcsvt.2024.3515467",
+      "pmid": null,
+      "verified_first_pub_date": "2024-12-13",
+      "print_issue_date": "2025-05",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Fuzzy Systems",
+      "title": "A Reconstructed UNet Model With Hybrid Fuzzy Pooling for Gastric Cancer Segmentation in Tissue Pathology Images",
+      "paper_url": "https://doi.org/10.1109/tfuzz.2024.3474699",
+      "doi": "10.1109/tfuzz.2024.3474699",
+      "pmid": null,
+      "verified_first_pub_date": "2024-10-04",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "AttriPrompter: Auto-Prompting With Attribute Semantics for Zero-Shot Nuclei Detection via Visual-Language Pre-Trained Models",
+      "paper_url": "https://doi.org/10.1109/tmi.2024.3473745",
+      "doi": "10.1109/tmi.2024.3473745",
+      "pmid": "39361456",
+      "verified_first_pub_date": "2024-10-03",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "CoD-MIL: Chain-of-Diagnosis Prompting Multiple Instance Learning for Whole Slide Image Classification",
+      "paper_url": "https://doi.org/10.1109/tmi.2024.3485120",
+      "doi": "10.1109/tmi.2024.3485120",
+      "pmid": "39441683",
+      "verified_first_pub_date": "2024-10-23",
+      "print_issue_date": "2025-03",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Cohort-Individual Cooperative Learning for Multimodal Cancer Survival Analysis",
+      "paper_url": "https://doi.org/10.1109/tmi.2024.3455931",
+      "doi": "10.1109/tmi.2024.3455931",
+      "pmid": "39240739",
+      "verified_first_pub_date": "2024-09-06",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "FR-MIL: Distribution Re-Calibration-Based Multiple Instance Learning With Transformer for Whole Slide Image Classification",
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/39163176/",
+      "doi": "10.1109/tmi.2024.3446716",
+      "pmid": "39163176",
+      "verified_first_pub_date": "2024-08-20",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "GenSelfDiff-HIS: Generative Self-Supervision Using Diffusion for Histopathological Image Segmentation",
+      "paper_url": "https://doi.org/10.1109/tmi.2024.3453492",
+      "doi": "10.1109/tmi.2024.3453492",
+      "pmid": "39222449",
+      "verified_first_pub_date": "2024-09-02",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "GlandSAM: Injecting Morphology Knowledge Into Segment Anything Model for Label-Free Gland Segmentation",
+      "paper_url": "https://doi.org/10.1109/tmi.2024.3476176",
+      "doi": "10.1109/tmi.2024.3476176",
+      "pmid": "39378253",
+      "verified_first_pub_date": "2024-10-08",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "HMIL: Hierarchical Multi-Instance Learning for Fine-Grained Whole Slide Image Classification",
+      "paper_url": "https://doi.org/10.1109/tmi.2024.3520602",
+      "doi": "10.1109/tmi.2024.3520602",
+      "pmid": "40030670",
+      "verified_first_pub_date": "2024-12-20",
+      "print_issue_date": "2025-04",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "HisynSeg: Weakly-Supervised Histopathological Image Segmentation via Image-Mixing Synthesis and Consistency Regularization",
+      "paper_url": "https://doi.org/10.1109/tmi.2024.3520129",
+      "doi": "10.1109/tmi.2024.3520129",
+      "pmid": "40030589",
+      "verified_first_pub_date": "2024-12-19",
+      "print_issue_date": "2025-04",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Multi-Modal Federated Learning for Cancer Staging Over Non-IID Datasets With Unbalanced Modalities",
+      "paper_url": "https://doi.org/10.1109/tmi.2024.3450855",
+      "doi": "10.1109/tmi.2024.3450855",
+      "pmid": "39196746",
+      "verified_first_pub_date": "2024-08-28",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Pan-Cancer Histopathology WSI Pre-Training With Position-Aware Masked Autoencoder",
+      "paper_url": "https://doi.org/10.1109/tmi.2024.3513358",
+      "doi": "10.1109/tmi.2024.3513358",
+      "pmid": "40030469",
+      "verified_first_pub_date": "2024-12-11",
+      "print_issue_date": "2025-04",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "SegAnyPath: A Foundation Model for Multi- Resolution Stain-Variant and Multi-Task Pathology Image Segmentation",
+      "paper_url": "https://doi.org/10.1109/tmi.2024.3501352",
+      "doi": "10.1109/tmi.2024.3501352",
+      "pmid": "40030236",
+      "verified_first_pub_date": "2024-11-18",
+      "print_issue_date": "2025-10",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Self-Supervised Representation Distribution Learning for Reliable Data Augmentation in Histopathology WSI Classification",
+      "paper_url": "https://doi.org/10.1109/tmi.2024.3447672",
+      "doi": "10.1109/tmi.2024.3447672",
+      "pmid": "39172602",
+      "verified_first_pub_date": "2024-08-22",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Shapley Values-Enabled Progressive Pseudo Bag Augmentation for Whole-Slide Image Classification",
+      "paper_url": "https://doi.org/10.1109/tmi.2024.3453386",
+      "doi": "10.1109/tmi.2024.3453386",
+      "pmid": "39222451",
+      "verified_first_pub_date": "2024-09-02",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Spatially-Constrained and -Unconstrained Bi-Graph Interaction Network for Multi-Organ Pathology Image Classification",
+      "paper_url": "https://doi.org/10.1109/tmi.2024.3436080",
+      "doi": "10.1109/tmi.2024.3436080",
+      "pmid": "39083386",
+      "verified_first_pub_date": "2024-07-31",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Unleash the Power of State Space Model for Whole Slide Image With Local Aware Scanning and Importance Resampling",
+      "paper_url": "https://doi.org/10.1109/tmi.2024.3475587",
+      "doi": "10.1109/tmi.2024.3475587",
+      "pmid": "39374278",
+      "verified_first_pub_date": "2024-10-07",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Unsupervised Non-Rigid Histological Image Registration Guided by Keypoint Correspondences Based on Learnable Deep Features With Iterative Training",
+      "paper_url": "https://doi.org/10.1109/tmi.2024.3447214",
+      "doi": "10.1109/tmi.2024.3447214",
+      "pmid": "39167523",
+      "verified_first_pub_date": "2024-08-21",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "title": "GRACE: Unveiling Gene Regulatory Networks With Causal Mechanistic Graph Neural Networks in Single-Cell RNA-Sequencing Data",
+      "paper_url": "https://doi.org/10.1109/tnnls.2024.3412753",
+      "doi": "10.1109/tnnls.2024.3412753",
+      "pmid": "38896510",
+      "verified_first_pub_date": "2024-06-19",
+      "print_issue_date": "2025-05",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "title": "High-Performance Real-World Optical Computing Trained by in Situ Gradient-Based Model-Free Optimization",
+      "paper_url": "https://doi.org/10.1109/tpami.2024.3466853",
+      "doi": "10.1109/tpami.2024.3466853",
+      "pmid": "39316490",
+      "verified_first_pub_date": "2024-09-24",
+      "print_issue_date": "2025-09",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "JAMA Oncology",
+      "title": "Deep Learning Model for Predicting Immunotherapy Response in Advanced Non-Small Cell Lung Cancer",
+      "paper_url": "https://doi.org/10.1001/jamaoncol.2024.5356",
+      "doi": "10.1001/jamaoncol.2024.5356",
+      "pmid": "39724105",
+      "verified_first_pub_date": "2024-12-26",
+      "print_issue_date": "2025-02-01",
+      "sources_corroborated": [
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Journal Of Genetics And Genomics = Yi Chuan Xue Bao",
+      "title": "KanCell: dissecting cellular heterogeneity in biological tissues through integrated single-cell and spatial transcriptomics",
+      "paper_url": "https://doi.org/10.1016/j.jgg.2024.11.009",
+      "doi": "10.1016/j.jgg.2024.11.009",
+      "pmid": "39577768",
+      "verified_first_pub_date": "2024-11-22",
+      "print_issue_date": "2025-05",
+      "sources_corroborated": [
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Laboratory Investigation",
+      "title": "Cell Segmentation With Globally Optimized Boundaries (CSGO): A Deep Learning Pipeline for Whole-Cell Segmentation in Hematoxylin-and-Eosin-Stained Tissues",
+      "paper_url": "https://doi.org/10.1016/j.labinv.2024.102184",
+      "doi": "10.1016/j.labinv.2024.102184",
+      "pmid": "39528162",
+      "verified_first_pub_date": "2024-11-09",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Laboratory Investigation",
+      "title": "Lymph Node Metastasis Prediction From In Situ Lung Squamous Cell Carcinoma Histopathology Images Using Deep Learning",
+      "paper_url": "https://doi.org/10.1016/j.labinv.2024.102187",
+      "doi": "10.1016/j.labinv.2024.102187",
+      "pmid": "39542104",
+      "verified_first_pub_date": "2024-11-13",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Laboratory Investigation",
+      "title": "Prognostic Impact of Tumor Cell Nuclear Size Assessed by Artificial Intelligence in Esophageal Squamous Cell Carcinoma",
+      "paper_url": "https://doi.org/10.1016/j.labinv.2024.102221",
+      "doi": "10.1016/j.labinv.2024.102221",
+      "pmid": "39732367",
+      "verified_first_pub_date": "2024-12-26",
+      "print_issue_date": "2025-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Laboratory Investigation",
+      "title": "The Future of Surgical Diagnostics: Artificial Intelligence-Enhanced Detection of Ganglion Cells for Hirschsprung Disease",
+      "paper_url": "https://doi.org/10.1016/j.labinv.2024.102189",
+      "doi": "10.1016/j.labinv.2024.102189",
+      "pmid": "39577743",
+      "verified_first_pub_date": "2024-11-20",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "A robust image segmentation and synthesis pipeline for histopathology",
+      "paper_url": "https://doi.org/10.1016/j.media.2024.103344",
+      "doi": "10.1016/j.media.2024.103344",
+      "pmid": "39265361",
+      "verified_first_pub_date": "2024-09-11",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "A survey on cell nuclei instance segmentation and classification: Leveraging context and attention",
+      "paper_url": "https://doi.org/10.1016/j.media.2024.103360",
+      "doi": "10.1016/j.media.2024.103360",
+      "pmid": "39383642",
+      "verified_first_pub_date": "2024-10-05",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "ATEC23 Challenge: Automated prediction of treatment effectiveness in ovarian cancer using histopathological images",
+      "paper_url": "https://doi.org/10.1016/j.media.2024.103342",
+      "doi": "10.1016/j.media.2024.103342",
+      "pmid": "39260034",
+      "verified_first_pub_date": "2024-09-05",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Ensemble transformer-based multiple instance learning to predict pathological subtypes and tumor mutational burden from histopathological whole slide images of endometrial and colorectal cancer",
+      "paper_url": "https://doi.org/10.1016/j.media.2024.103372",
+      "doi": "10.1016/j.media.2024.103372",
+      "pmid": "39461079",
+      "verified_first_pub_date": "2024-10-21",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Learnable color space conversion and fusion for stain normalization in pathology images",
+      "paper_url": "https://doi.org/10.1016/j.media.2024.103424",
+      "doi": "10.1016/j.media.2024.103424",
+      "pmid": "39740473",
+      "verified_first_pub_date": "2024-12-24",
+      "print_issue_date": "2025-04",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "MoMA: Momentum contrastive learning with multi-head attention-based knowledge distillation for histopathology image analysis",
+      "paper_url": "https://doi.org/10.1016/j.media.2024.103421",
+      "doi": "10.1016/j.media.2024.103421",
+      "pmid": "39671769",
+      "verified_first_pub_date": "2024-12-09",
+      "print_issue_date": "2025-04",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "PViT-AIR: Puzzling vision transformer-based affine image registration for multi histopathology and faxitron images of breast tissue",
+      "paper_url": "https://doi.org/10.1016/j.media.2024.103356",
+      "doi": "10.1016/j.media.2024.103356",
+      "pmid": "39378568",
+      "verified_first_pub_date": "2024-09-30",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Re-identification from histopathology images",
+      "paper_url": "https://doi.org/10.1016/j.media.2024.103335",
+      "doi": "10.1016/j.media.2024.103335",
+      "pmid": "39316996",
+      "verified_first_pub_date": "2024-09-19",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Semi-supervised ViT knowledge distillation network with style transfer normalization for colorectal liver metastases survival prediction",
+      "paper_url": "https://doi.org/10.1016/j.media.2024.103346",
+      "doi": "10.1016/j.media.2024.103346",
+      "pmid": "39423564",
+      "verified_first_pub_date": "2024-09-16",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Computational Pathology-Enabled Residual Tumor Estimation Is a Prognostic Factor for Overall Survival in Anal Squamous Cell Carcinoma",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2024.100692",
+      "doi": "10.1016/j.modpat.2024.100692",
+      "pmid": "39709147",
+      "verified_first_pub_date": "2024-12-19",
+      "print_issue_date": "2025-04",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Digital and Computational Pathology Applications in Bladder Cancer: Novel Tools Addressing Clinically Pressing Needs",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2024.100631",
+      "doi": "10.1016/j.modpat.2024.100631",
+      "pmid": "39401682",
+      "verified_first_pub_date": "2024-10-12",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Efficient and Generalizable Prediction of Molecular Alterations in Multiple-Cancer Cohorts Using Hematoxylin and Eosin Whole Slide Images",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2024.100691",
+      "doi": "10.1016/j.modpat.2024.100691",
+      "pmid": "39706295",
+      "verified_first_pub_date": "2024-12-18",
+      "print_issue_date": "2025-04",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Evaluation of a Task-Specific Self-Supervised Learning Framework in Digital Pathology Relative to Transfer Learning Approaches and Existing Foundation Models",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2024.100636",
+      "doi": "10.1016/j.modpat.2024.100636",
+      "pmid": "39455029",
+      "verified_first_pub_date": "2024-10-23",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Exploring Intratumoral Budding in Colorectal Cancer Using Computational Pathology: A Biopsy-Based Evaluation",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2024.100655",
+      "doi": "10.1016/j.modpat.2024.100655",
+      "pmid": "39522647",
+      "verified_first_pub_date": "2024-11-09",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Rapid On-Site Histology of Lung and Pleural Biopsies Using Higher Harmonic Generation Microscopy and Artificial Intelligence Analysis",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2024.100633",
+      "doi": "10.1016/j.modpat.2024.100633",
+      "pmid": "39424227",
+      "verified_first_pub_date": "2024-10-16",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Weakly Supervised Classification of Mohs Surgical Sections Using Artificial Intelligence",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2024.100653",
+      "doi": "10.1016/j.modpat.2024.100653",
+      "pmid": "39522646",
+      "verified_first_pub_date": "2024-11-09",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Weakly Supervised Multiple Instance Learning Model With Generalization Ability for Clinical Adenocarcinoma Screening on Serous Cavity Effusion Pathology",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2024.100648",
+      "doi": "10.1016/j.modpat.2024.100648",
+      "pmid": "39515585",
+      "verified_first_pub_date": "2024-11-06",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "National Science Review",
+      "title": "A deep learning framework for in silico screening of anticancer drugs at the single-cell level",
+      "paper_url": "https://doi.org/10.1093/nsr/nwae451",
+      "doi": "10.1093/nsr/nwae451",
+      "pmid": "39872221",
+      "verified_first_pub_date": "2024-12-10",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Nature",
+      "title": "A cell atlas foundation model for scalable search of similar human cells",
+      "paper_url": "https://doi.org/10.1038/s41586-024-08411-y",
+      "doi": "10.1038/s41586-024-08411-y",
+      "pmid": "39566551",
+      "verified_first_pub_date": "2024-11-20",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Nature",
+      "title": "Foundation models for fast, label-free detection of glioma infiltration",
+      "paper_url": "https://doi.org/10.1038/s41586-024-08169-3",
+      "doi": "10.1038/s41586-024-08169-3",
+      "pmid": "39537921",
+      "verified_first_pub_date": "2024-11-13",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Nature",
+      "title": "Spatial transcriptomic clocks reveal cell proximity effects in brain ageing",
+      "paper_url": "https://doi.org/10.1038/s41586-024-08334-8",
+      "doi": "10.1038/s41586-024-08334-8",
+      "pmid": "39695234",
+      "verified_first_pub_date": "2024-12-18",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Nature Biomedical Engineering",
+      "title": "A pathologist-AI collaboration framework for enhancing diagnostic accuracies and efficiencies",
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/38898173/",
+      "doi": "10.1038/s41551-024-01223-5",
+      "pmid": "38898173",
+      "verified_first_pub_date": "2024-06-19",
+      "print_issue_date": "2025-04",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Nature Biomedical Engineering",
+      "title": "Generation of synthetic whole-slide image tiles of tumours from RNA-sequencing data via cascaded diffusion models",
+      "paper_url": "https://www.nature.com/articles/s41551-024-01193-8",
+      "doi": "10.1038/s41551-024-01193-8",
+      "pmid": "38514775",
+      "verified_first_pub_date": "2024-03-21",
+      "print_issue_date": "2025-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Nature Medicine",
+      "title": "Clinical validation of an AI-based pathology tool for scoring of metabolic dysfunction-associated steatohepatitis",
+      "paper_url": "https://doi.org/10.1038/s41591-024-03301-2",
+      "doi": "10.1038/s41591-024-03301-2",
+      "pmid": "39496972",
+      "verified_first_pub_date": "2024-11-04",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Nature Methods",
+      "title": "Deep learning-based models for preimplantation mouse and human embryos based on single-cell RNA sequencing",
+      "paper_url": "https://doi.org/10.1038/s41592-024-02511-3",
+      "doi": "10.1038/s41592-024-02511-3",
+      "pmid": "39543284",
+      "verified_first_pub_date": "2024-11-14",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Nature Reviews. Molecular Cell Biology",
+      "title": "Profiling cell identity and tissue architecture with single-cell and spatial transcriptomics",
+      "paper_url": "https://doi.org/10.1038/s41580-024-00768-2",
+      "doi": "10.1038/s41580-024-00768-2",
+      "pmid": "39169166",
+      "verified_first_pub_date": "2024-08-21",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Pattern Recognition",
+      "title": "Distilling heterogeneous knowledge with aligned biological entities for histological image classification",
+      "paper_url": "https://doi.org/10.1016/j.patcog.2024.111173",
+      "doi": "10.1016/j.patcog.2024.111173",
+      "pmid": null,
+      "verified_first_pub_date": "2024-11-20",
+      "print_issue_date": "2025-04",
+      "sources_corroborated": [
+        "cr_created_elsevier_oa"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Pattern Recognition",
+      "title": "Stain-adaptive self-supervised learning for histopathology image analysis",
+      "paper_url": "https://doi.org/10.1016/j.patcog.2024.111242",
+      "doi": "10.1016/j.patcog.2024.111242",
+      "pmid": null,
+      "verified_first_pub_date": "2024-12-06",
+      "print_issue_date": "2025-05",
+      "sources_corroborated": [
+        "cr_created_elsevier_oa"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Protein & Cell",
+      "title": "MultiKano: an automatic cell type annotation tool for single-cell multi-omics data based on Kolmogorov-Arnold network and data augmentation",
+      "paper_url": "https://doi.org/10.1093/procel/pwae069",
+      "doi": "10.1093/procel/pwae069",
+      "pmid": "39658105",
+      "verified_first_pub_date": "2024-12-10",
+      "print_issue_date": "2025-05-28",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "The Journal of Pathology",
+      "title": "Stress testing deep learning models for prostate cancer detection on biopsies and surgical specimens",
+      "paper_url": "https://doi.org/10.1002/path.6373",
+      "doi": "10.1002/path.6373",
+      "pmid": "39660731",
+      "verified_first_pub_date": "2024-12-11",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "The Journal of Pathology",
+      "title": "Tumour purity assessment with deep learning in colorectal cancer and impact on molecular analysis",
+      "paper_url": "https://doi.org/10.1002/path.6376",
+      "doi": "10.1002/path.6376",
+      "pmid": "39710952",
+      "verified_first_pub_date": "2024-12-22",
+      "print_issue_date": "2025-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "The Lancet Oncology",
+      "title": "Deep learning using histological images for gene mutation prediction in lung cancer: a multicentre retrospective study",
+      "paper_url": "https://doi.org/10.1016/s1470-2045%2824%2900599-0",
+      "doi": "10.1016/s1470-2045(24)00599-0",
+      "pmid": "39653054",
+      "verified_first_pub_date": "2024-12-06",
+      "print_issue_date": "2025-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2025,
+      "new_year": 2024,
+      "direction": "move_earlier",
+      "venue": "Virchows Archiv",
+      "title": "Using artificial intelligence to prioritize pathology samples: report of a test drive",
+      "paper_url": "https://doi.org/10.1007/s00428-024-03988-1",
+      "doi": "10.1007/s00428-024-03988-1",
+      "pmid": "39627613",
+      "verified_first_pub_date": "2024-12-03",
+      "print_issue_date": "2025-07",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2025,
+      "direction": "move_forward",
+      "venue": "Briefings in Bioinformatics",
+      "title": "DECA: harnessing interpretable transformer model for cellular deconvolution of chromatin accessibility profile",
+      "paper_url": "https://doi.org/10.1093/bib/bbaf069",
+      "doi": "10.1093/bib/bbaf069",
+      "pmid": "39987573",
+      "verified_first_pub_date": "2025-02-23",
+      "print_issue_date": "2024-11-22",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_oup",
+        "oup_continuous_issue_override"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2025,
+      "direction": "move_forward",
+      "venue": "Briefings in Bioinformatics",
+      "title": "Deciphering progressive lesion areas in breast cancer spatial transcriptomics via TGR-NMF",
+      "paper_url": "https://doi.org/10.1093/bib/bbae707",
+      "doi": "10.1093/bib/bbae707",
+      "pmid": "39780487",
+      "verified_first_pub_date": "2025-01-08",
+      "print_issue_date": "2024-11-22",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_oup",
+        "oup_continuous_issue_override"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2025,
+      "direction": "move_forward",
+      "venue": "Briefings in Bioinformatics",
+      "title": "Deconvolution of spatial transcriptomics data via graph contrastive learning and partial least square regression",
+      "paper_url": "https://doi.org/10.1093/bib/bbaf052",
+      "doi": "10.1093/bib/bbaf052",
+      "pmid": "39924717",
+      "verified_first_pub_date": "2025-02-10",
+      "print_issue_date": "2024-11-22",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_oup",
+        "oup_continuous_issue_override"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2025,
+      "direction": "move_forward",
+      "venue": "Briefings in Bioinformatics",
+      "title": "Graph contrastive learning of subcellular-resolution spatial transcriptomics improves cell type annotation and reveals critical molecular pathways",
+      "paper_url": "https://doi.org/10.1093/bib/bbaf020",
+      "doi": "10.1093/bib/bbaf020",
+      "pmid": "39883515",
+      "verified_first_pub_date": "2025-01-30",
+      "print_issue_date": "2024-11-22",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_oup",
+        "oup_continuous_issue_override"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2025,
+      "direction": "move_forward",
+      "venue": "Briefings in Bioinformatics",
+      "title": "scHiClassifier: a deep learning framework for cell type prediction by fusing multiple feature sets from single-cell Hi-C data",
+      "paper_url": "https://doi.org/10.1093/bib/bbaf009",
+      "doi": "10.1093/bib/bbaf009",
+      "pmid": "39831891",
+      "verified_first_pub_date": "2025-01-20",
+      "print_issue_date": "2024-11-22",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_oup",
+        "oup_continuous_issue_override"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Advanced Science",
+      "title": "Noninvasive Nonlinear Optical Computational Histology",
+      "paper_url": "https://doi.org/10.1002/advs.202308630",
+      "doi": "10.1002/advs.202308630",
+      "pmid": "38095543",
+      "verified_first_pub_date": "2023-12-14",
+      "print_issue_date": "2024-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Annual Review of Pathology",
+      "title": "Toward Explainable Artificial Intelligence for Precision Pathology",
+      "paper_url": "https://www.annualreviews.org/content/journals/10.1146/annurev-pathmechdis-051222-113147",
+      "doi": "10.1146/annurev-pathmechdis-051222-113147",
+      "pmid": "37871132",
+      "verified_first_pub_date": "2023-10-23",
+      "print_issue_date": "2024-01-24",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Biomedical Signal Processing and Control",
+      "title": "A novel dataset and a two-stage mitosis nuclei detection method based on hybrid anchor branch",
+      "paper_url": "https://doi.org/10.1016/j.bspc.2023.105374",
+      "doi": "10.1016/j.bspc.2023.105374",
+      "pmid": null,
+      "verified_first_pub_date": "2023-08-25",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "cr_created_elsevier_oa"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Briefings in Bioinformatics",
+      "title": "THItoGene: a deep learning method for predicting spatial transcriptomics from histological images",
+      "paper_url": "https://doi.org/10.1093/bib/bbad464",
+      "doi": "10.1093/bib/bbad464",
+      "pmid": "38145948",
+      "verified_first_pub_date": "2023-11-22",
+      "print_issue_date": "2023-11-22",
+      "sources_corroborated": [
+        "cr_online",
+        "cr_print",
+        "pm_entrez_corrob",
+        "pm_issue"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Cancer Research",
+      "title": "Deep Learning-Based 3D Single-Cell Imaging Analysis Pipeline Enables Quantification of Cell-Cell Interaction Dynamics in the Tumor Microenvironment",
+      "paper_url": "https://doi.org/10.1158/0008-5472.can-23-1100",
+      "doi": "10.1158/0008-5472.can-23-1100",
+      "pmid": "38085180",
+      "verified_first_pub_date": "2023-12-08",
+      "print_issue_date": "2024-02-15",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Cell Systems",
+      "title": "Inference of differentiation trajectories by transfer learning across biological processes",
+      "paper_url": "https://doi.org/10.1016/j.cels.2023.12.002",
+      "doi": "10.1016/j.cels.2023.12.002",
+      "pmid": "38128536",
+      "verified_first_pub_date": "2023-12-20",
+      "print_issue_date": "2024-01-17",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Computer Methods and Programs in Biomedicine",
+      "title": "Evaluation of deep learning training strategies for the classification of bone marrow cell images",
+      "paper_url": "https://doi.org/10.1016/j.cmpb.2023.107924",
+      "doi": "10.1016/j.cmpb.2023.107924",
+      "pmid": "37979517",
+      "verified_first_pub_date": "2023-11-13",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Computer Methods and Programs in Biomedicine",
+      "title": "Masked autoencoders with handcrafted feature predictions: Transformer for weakly supervised esophageal cancer classification",
+      "paper_url": "https://doi.org/10.1016/j.cmpb.2023.107936",
+      "doi": "10.1016/j.cmpb.2023.107936",
+      "pmid": "38016392",
+      "verified_first_pub_date": "2023-11-22",
+      "print_issue_date": "2024-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Computer Methods and Programs in Biomedicine",
+      "title": "SI-ViT: Shuffle instance-based Vision Transformer for pancreatic cancer ROSE image classification",
+      "paper_url": "https://doi.org/10.1016/j.cmpb.2023.107969",
+      "doi": "10.1016/j.cmpb.2023.107969",
+      "pmid": "38064958",
+      "verified_first_pub_date": "2023-12-08",
+      "print_issue_date": "2024-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Computerized Medical Imaging and Graphics",
+      "title": "Are you sure it's an artifact? Artifact detection and uncertainty quantification in histological images",
+      "paper_url": "https://doi.org/10.1016/j.compmedimag.2023.102321",
+      "doi": "10.1016/j.compmedimag.2023.102321",
+      "pmid": "38199127",
+      "verified_first_pub_date": "2023-12-20",
+      "print_issue_date": "2024-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Genome Research",
+      "title": "Data integration and inference of gene regulation using single-cell temporal multimodal data with scTIE",
+      "paper_url": "https://doi.org/10.1101/gr.277960.123",
+      "doi": "10.1101/gr.277960.123",
+      "pmid": "38190633",
+      "verified_first_pub_date": "2023-12-15",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "cr_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Histopathology",
+      "title": "Bridging bytes and biopsies: A comparative analysis of ChatGPT and histopathologists in pathology diagnosis and collaborative potential",
+      "paper_url": "https://doi.org/10.1111/his.15100",
+      "doi": "10.1111/his.15100",
+      "pmid": "38032062",
+      "verified_first_pub_date": "2023-11-30",
+      "print_issue_date": "2024-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Histopathology",
+      "title": "Diagnosis with confidence: deep learning for reliable classification of laryngeal dysplasia",
+      "paper_url": "https://doi.org/10.1111/his.15067",
+      "doi": "10.1111/his.15067",
+      "pmid": "37872676",
+      "verified_first_pub_date": "2023-10-23",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Histopathology",
+      "title": "Why do errors arise in artificial intelligence diagnostic tools in histopathology and how can we minimize them?",
+      "paper_url": "https://doi.org/10.1111/his.15071",
+      "doi": "10.1111/his.15071",
+      "pmid": "37921030",
+      "verified_first_pub_date": "2023-11-03",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "A Weakly Supervised Segmentation Network Embedding Cross-Scale Attention Guidance and Noise-Sensitive Constraint for Detecting Tertiary Lymphoid Structures of Pancreatic Tumors",
+      "paper_url": "https://doi.org/10.1109/jbhi.2023.3340686",
+      "doi": "10.1109/jbhi.2023.3340686",
+      "pmid": "38064334",
+      "verified_first_pub_date": "2023-12-08",
+      "print_issue_date": "2024-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Center-Focused Affinity Loss for Class Imbalance Histology Image Classification",
+      "paper_url": "https://doi.org/10.1109/jbhi.2023.3336372",
+      "doi": "10.1109/jbhi.2023.3336372",
+      "pmid": "37999960",
+      "verified_first_pub_date": "2023-11-24",
+      "print_issue_date": "2024-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "DCNNLFS: A Dilated Convolutional Neural Network With Late Fusion Strategy for Intelligent Classification of Gastric Histopathology Images",
+      "paper_url": "https://doi.org/10.1109/jbhi.2023.3334709",
+      "doi": "10.1109/jbhi.2023.3334709",
+      "pmid": "37983160",
+      "verified_first_pub_date": "2023-11-20",
+      "print_issue_date": "2024-08",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Federated Fusion of Magnified Histopathological Images for Breast Tumor Classification in the Internet of Medical Things",
+      "paper_url": "https://doi.org/10.1109/jbhi.2023.3256974",
+      "doi": "10.1109/jbhi.2023.3256974",
+      "pmid": "37028353",
+      "verified_first_pub_date": "2023-04-07",
+      "print_issue_date": "2024-06",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "LYSTO: The Lymphocyte Assessment Hackathon and Benchmark Dataset",
+      "paper_url": "https://doi.org/10.1109/jbhi.2023.3327489",
+      "doi": "10.1109/jbhi.2023.3327489",
+      "pmid": "37878422",
+      "verified_first_pub_date": "2023-10-25",
+      "print_issue_date": "2024-03",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Negative Instance Guided Self-Distillation Framework for Whole Slide Image Analysis",
+      "paper_url": "https://doi.org/10.1109/jbhi.2023.3298798",
+      "doi": "10.1109/jbhi.2023.3298798",
+      "pmid": "37494153",
+      "verified_first_pub_date": "2023-07-26",
+      "print_issue_date": "2024-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Sketch-Supervised Histopathology Tumour Segmentation: Dual CNN-Transformer With Global Normalised CAM",
+      "paper_url": "https://doi.org/10.1109/jbhi.2023.3289984",
+      "doi": "10.1109/jbhi.2023.3289984",
+      "pmid": "37368799",
+      "verified_first_pub_date": "2023-06-27",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Reviews in Biomedical Engineering",
+      "title": "Vision Transformers for Computational Histopathology",
+      "paper_url": "https://doi.org/10.1109/rbme.2023.3297604",
+      "doi": "10.1109/rbme.2023.3297604",
+      "pmid": "37478035",
+      "verified_first_pub_date": "2023-07-21",
+      "print_issue_date": "2024",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+      "title": "ERDUnet: An Efficient Residual Double-Coding Unet for Medical Image Segmentation",
+      "paper_url": "https://doi.org/10.1109/tcsvt.2023.3300846",
+      "doi": "10.1109/tcsvt.2023.3300846",
+      "pmid": null,
+      "verified_first_pub_date": "2023-08-01",
+      "print_issue_date": "2024-04",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+      "title": "Error-Robust and Label-Efficient Deep Learning for Understanding Tumor Microenvironment From Spatial Transcriptomics",
+      "paper_url": "https://doi.org/10.1109/tcsvt.2023.3301677",
+      "doi": "10.1109/tcsvt.2023.3301677",
+      "pmid": null,
+      "verified_first_pub_date": "2023-08-03",
+      "print_issue_date": "2024-08",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+      "title": "SAC-Net: Enhancing Spatiotemporal Aggregation in Cervical Histological Image Classification via Label-Efficient Weakly Supervised Learning",
+      "paper_url": "https://doi.org/10.1109/tcsvt.2023.3294938",
+      "doi": "10.1109/tcsvt.2023.3294938",
+      "pmid": null,
+      "verified_first_pub_date": "2023-07-13",
+      "print_issue_date": "2024-08",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+      "title": "SpecTr: Spectral Transformer for Microscopic Hyperspectral Pathology Image Segmentation",
+      "paper_url": "https://doi.org/10.1109/tcsvt.2023.3326196",
+      "doi": "10.1109/tcsvt.2023.3326196",
+      "pmid": null,
+      "verified_first_pub_date": "2023-10-20",
+      "print_issue_date": "2024-06",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Image Processing",
+      "title": "Neural Graph Refinement for Robust Recognition of Nuclei Communities in Histopathological Landscape",
+      "paper_url": "https://doi.org/10.1109/tip.2023.3337666",
+      "doi": "10.1109/tip.2023.3337666",
+      "pmid": "38064329",
+      "verified_first_pub_date": "2023-12-08",
+      "print_issue_date": "2024",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_ieee",
+        "pm_online",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "A Graph-Based Multi-Scale Approach With Knowledge Distillation for WSI Classification",
+      "paper_url": "https://doi.org/10.1109/tmi.2023.3337549",
+      "doi": "10.1109/tmi.2023.3337549",
+      "pmid": "38015690",
+      "verified_first_pub_date": "2023-11-28",
+      "print_issue_date": "2024-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "A Laplacian Pyramid Based Generative H&E Stain Augmentation Network",
+      "paper_url": "https://doi.org/10.1109/tmi.2023.3317239",
+      "doi": "10.1109/tmi.2023.3317239",
+      "pmid": "37725720",
+      "verified_first_pub_date": "2023-09-19",
+      "print_issue_date": "2024-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "DeepTree: Pathological Image Classification Through Imitating Tree-Like Strategies of Pathologists",
+      "paper_url": "https://doi.org/10.1109/tmi.2023.3341846",
+      "doi": "10.1109/tmi.2023.3341846",
+      "pmid": "38090840",
+      "verified_first_pub_date": "2023-12-13",
+      "print_issue_date": "2024-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Efficient Supervised Pretraining of Swin-Transformer for Virtual Staining of Microscopy Images",
+      "paper_url": "https://doi.org/10.1109/tmi.2023.3337253",
+      "doi": "10.1109/tmi.2023.3337253",
+      "pmid": "38010933",
+      "verified_first_pub_date": "2023-11-27",
+      "print_issue_date": "2024-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Learning From Incorrectness: Active Learning With Negative Pre-Training and Curriculum Querying for Histological Tissue Classification",
+      "paper_url": "https://doi.org/10.1109/tmi.2023.3313509",
+      "doi": "10.1109/tmi.2023.3313509",
+      "pmid": "37682642",
+      "verified_first_pub_date": "2023-09-08",
+      "print_issue_date": "2024-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Nucleus-Aware Self-Supervised Pretraining Using Unpaired Image-to-Image Translation for Histopathology Images",
+      "paper_url": "https://doi.org/10.1109/tmi.2023.3309971",
+      "doi": "10.1109/tmi.2023.3309971",
+      "pmid": "37647175",
+      "verified_first_pub_date": "2023-08-30",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Pseudo-Data Based Self-Supervised Federated Learning for Classification of Histopathological Images",
+      "paper_url": "https://doi.org/10.1109/tmi.2023.3323540",
+      "doi": "10.1109/tmi.2023.3323540",
+      "pmid": "37815963",
+      "verified_first_pub_date": "2023-10-10",
+      "print_issue_date": "2024-03",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "title": "Single-Cell RNA-Seq Debiased Clustering via Batch Effect Disentanglement",
+      "paper_url": "https://doi.org/10.1109/tnnls.2023.3260003",
+      "doi": "10.1109/tnnls.2023.3260003",
+      "pmid": "37030864",
+      "verified_first_pub_date": "2023-04-08",
+      "print_issue_date": "2024-08",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "title": "Realize Generative Yet Complete Latent Representation for Incomplete Multi-View Learning",
+      "paper_url": "https://doi.org/10.1109/tpami.2023.3346869",
+      "doi": "10.1109/tpami.2023.3346869",
+      "pmid": "38145535",
+      "verified_first_pub_date": "2023-12-25",
+      "print_issue_date": "2024-05",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "AdvMIL: Adversarial multiple instance learning for the survival analysis on whole-slide images",
+      "paper_url": "https://doi.org/10.1016/j.media.2023.103020",
+      "doi": "10.1016/j.media.2023.103020",
+      "pmid": "37926034",
+      "verified_first_pub_date": "2023-11-02",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Attention De-sparsification Matters: Inducing diversity in digital pathology representation learning",
+      "paper_url": "https://doi.org/10.1016/j.media.2023.103070",
+      "doi": "10.1016/j.media.2023.103070",
+      "pmid": "38176354",
+      "verified_first_pub_date": "2023-12-28",
+      "print_issue_date": "2024-04",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "CartiMorph: A framework for automated knee articular cartilage morphometrics",
+      "paper_url": "https://doi.org/10.1016/j.media.2023.103035",
+      "doi": "10.1016/j.media.2023.103035",
+      "pmid": "37992496",
+      "verified_first_pub_date": "2023-11-14",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "CoNIC Challenge: Pushing the frontiers of nuclear detection, segmentation, classification and counting",
+      "paper_url": "https://doi.org/10.1016/j.media.2023.103047",
+      "doi": "10.1016/j.media.2023.103047",
+      "pmid": "38157647",
+      "verified_first_pub_date": "2023-12-13",
+      "print_issue_date": "2024-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Consistency regularisation in varying contexts and feature perturbations for semi-supervised semantic segmentation of histology images",
+      "paper_url": "https://doi.org/10.1016/j.media.2023.102997",
+      "doi": "10.1016/j.media.2023.102997",
+      "pmid": "37866169",
+      "verified_first_pub_date": "2023-10-11",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Detection and subtyping of basal cell carcinoma in whole-slide histopathology using weakly-supervised learning",
+      "paper_url": "https://doi.org/10.1016/j.media.2023.103063",
+      "doi": "10.1016/j.media.2023.103063",
+      "pmid": "38194735",
+      "verified_first_pub_date": "2023-12-17",
+      "print_issue_date": "2024-04",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "FFPE++: Improving the quality of formalin-fixed paraffin-embedded tissue imaging via contrastive unpaired image-to-image translation",
+      "paper_url": "https://doi.org/10.1016/j.media.2023.102992",
+      "doi": "10.1016/j.media.2023.102992",
+      "pmid": "37852162",
+      "verified_first_pub_date": "2023-10-12",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Learning image representations for anomaly detection: Application to discovery of histological alterations in drug development",
+      "paper_url": "https://doi.org/10.1016/j.media.2023.103067",
+      "doi": "10.1016/j.media.2023.103067",
+      "pmid": "38141454",
+      "verified_first_pub_date": "2023-12-21",
+      "print_issue_date": "2024-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "SynCLay: Interactive synthesis of histology images from bespoke cellular layouts",
+      "paper_url": "https://doi.org/10.1016/j.media.2023.102995",
+      "doi": "10.1016/j.media.2023.102995",
+      "pmid": "37898050",
+      "verified_first_pub_date": "2023-10-11",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Transformer with convolution and graph-node co-embedding: An accurate and interpretable vision backbone for predicting gene expressions from local histopathological image",
+      "paper_url": "https://doi.org/10.1016/j.media.2023.103040",
+      "doi": "10.1016/j.media.2023.103040",
+      "pmid": "38007979",
+      "verified_first_pub_date": "2023-11-20",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "A Preliminary Investigation into Search and Matching for Tumor Discrimination in World Health Organization Breast Taxonomy Using Deep Networks",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2023.100381",
+      "doi": "10.1016/j.modpat.2023.100381",
+      "pmid": "37939901",
+      "verified_first_pub_date": "2023-11-07",
+      "print_issue_date": "2024-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "An End-to-End Platform for Digital Pathology Using Hyperspectral Autofluorescence Microscopy and Deep Learning-Based Virtual Histology",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2023.100377",
+      "doi": "10.1016/j.modpat.2023.100377",
+      "pmid": "37926422",
+      "verified_first_pub_date": "2023-11-04",
+      "print_issue_date": "2024-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Artificial Intelligence-Based Mitosis Scoring in Breast Cancer: Clinical Application",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2023.100416",
+      "doi": "10.1016/j.modpat.2023.100416",
+      "pmid": "38154653",
+      "verified_first_pub_date": "2023-12-27",
+      "print_issue_date": "2024-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Built to Last? Reproducibility and Reusability of Deep Learning Algorithms in Computational Pathology",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2023.100350",
+      "doi": "10.1016/j.modpat.2023.100350",
+      "pmid": "37827448",
+      "verified_first_pub_date": "2023-10-10",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Deep Learning-Based H-Score Quantification of Immunohistochemistry-Stained Images",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2023.100398",
+      "doi": "10.1016/j.modpat.2023.100398",
+      "pmid": "38043788",
+      "verified_first_pub_date": "2023-12-01",
+      "print_issue_date": "2024-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Endometrial Pipelle Biopsy Computer-Aided Diagnosis: A Feasibility Study",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2023.100417",
+      "doi": "10.1016/j.modpat.2023.100417",
+      "pmid": "38154654",
+      "verified_first_pub_date": "2023-12-27",
+      "print_issue_date": "2024-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Generative Adversarial Networks in Digital Histopathology: Current Applications, Limitations, Ethical Considerations, and Future Directions",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2023.100369",
+      "doi": "10.1016/j.modpat.2023.100369",
+      "pmid": "37890670",
+      "verified_first_pub_date": "2023-10-27",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Nature Medicine",
+      "title": "A population-level digital histologic biomarker for enhanced prognosis of invasive breast cancer",
+      "paper_url": "https://doi.org/10.1038/s41591-023-02643-7",
+      "doi": "10.1038/s41591-023-02643-7",
+      "pmid": "38012314",
+      "verified_first_pub_date": "2023-11-27",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Pattern Recognition",
+      "title": "Introducing instance label correlation in multiple instance learning. Application to cancer detection on histopathological images",
+      "paper_url": "https://doi.org/10.1016/j.patcog.2023.110057",
+      "doi": "10.1016/j.patcog.2023.110057",
+      "pmid": null,
+      "verified_first_pub_date": "2023-10-17",
+      "print_issue_date": "2024-02",
+      "sources_corroborated": [
+        "cr_created_elsevier_oa"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "Pattern Recognition",
+      "title": "Spatial transcriptomics analysis of gene expression prediction using exemplar guided graph neural network",
+      "paper_url": "https://doi.org/10.1016/j.patcog.2023.109966",
+      "doi": "10.1016/j.patcog.2023.109966",
+      "pmid": null,
+      "verified_first_pub_date": "2023-09-15",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "cr_created_elsevier_oa"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "The Journal of Pathology",
+      "title": "Extracting structured information from unstructured histopathology reports using generative pre-trained transformer 4 (GPT-4)",
+      "paper_url": "https://doi.org/10.1002/path.6232",
+      "doi": "10.1002/path.6232",
+      "pmid": "38098169",
+      "verified_first_pub_date": "2023-12-14",
+      "print_issue_date": "2024-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "The Lancet Digital Health",
+      "title": "End-to-end prognostication in colorectal cancer by deep learning: a retrospective, multicentre study",
+      "paper_url": "https://doi.org/10.1016/s2589-7500(23)00208-x",
+      "doi": "10.1016/s2589-7500(23)00208-x",
+      "pmid": "38123254",
+      "verified_first_pub_date": "2023-12-20",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "The Lancet Digital Health",
+      "title": "Operational greenhouse-gas emissions of deep learning in digital pathology: A modelling study",
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/37996339/",
+      "doi": "10.1016/s2589-7500(23)00219-4",
+      "pmid": "37996339",
+      "verified_first_pub_date": "2023-11-22",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2023,
+      "direction": "move_earlier",
+      "venue": "eBioMedicine",
+      "title": "SAMPLER: unsupervised representations for rapid analysis of whole slide tissue images",
+      "paper_url": "https://doi.org/10.1016/j.ebiom.2023.104908",
+      "doi": "10.1016/j.ebiom.2023.104908",
+      "pmid": "38101298",
+      "verified_first_pub_date": "2023-12-14",
+      "print_issue_date": "2024-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "DEBCM: Deep Learning-Based Enhanced Breast Invasive Ductal Carcinoma Classification Model in IoMT Healthcare Systems",
+      "paper_url": "https://doi.org/10.1109/jbhi.2022.3228577",
+      "doi": "10.1109/jbhi.2022.3228577",
+      "pmid": "37015704",
+      "verified_first_pub_date": "2022-12-12",
+      "print_issue_date": "2024-03",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "title": "A New Graph Autoencoder-Based Consensus-Guided Model for scRNA-seq Cell Type Detection",
+      "paper_url": "https://doi.org/10.1109/tnnls.2022.3190289",
+      "doi": "10.1109/tnnls.2022.3190289",
+      "pmid": "35857730",
+      "verified_first_pub_date": "2022-07-20",
+      "print_issue_date": "2024-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2024,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "title": "A Review of Nuclei Detection and Segmentation on Microscopy Images Using Deep Learning With Applications to Unbiased Stereology Counting",
+      "paper_url": "https://doi.org/10.1109/tnnls.2022.3213407",
+      "doi": "10.1109/tnnls.2022.3213407",
+      "pmid": "36327184",
+      "verified_first_pub_date": "2022-11-03",
+      "print_issue_date": "2024-06",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2024,
+      "direction": "move_forward",
+      "venue": "Briefings in Bioinformatics",
+      "title": "SGCAST: symmetric graph convolutional auto-encoder for scalable and accurate study of spatial transcriptomics",
+      "paper_url": "https://doi.org/10.1093/bib/bbad490",
+      "doi": "10.1093/bib/bbad490",
+      "pmid": "38171928",
+      "verified_first_pub_date": "2024-01-03",
+      "print_issue_date": "2023-11-22",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_oup",
+        "oup_continuous_issue_override"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2024,
+      "direction": "move_forward",
+      "venue": "Briefings in Bioinformatics",
+      "title": "stAA: adversarial graph autoencoder for spatial clustering task of spatially resolved transcriptomics",
+      "paper_url": "https://doi.org/10.1093/bib/bbad500",
+      "doi": "10.1093/bib/bbad500",
+      "pmid": "38189544",
+      "verified_first_pub_date": "2024-01-06",
+      "print_issue_date": "2023-11-22",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_oup",
+        "oup_continuous_issue_override"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Artificial Intelligence in Medicine",
+      "title": "ReCasNet: Improving consistency within the two-stage mitosis detection framework",
+      "paper_url": "https://doi.org/10.1016/j.artmed.2022.102462",
+      "doi": "10.1016/j.artmed.2022.102462",
+      "pmid": "36628784",
+      "verified_first_pub_date": "2022-11-25",
+      "print_issue_date": "2023-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Briefings in Bioinformatics",
+      "title": "Bubble: a fast single-cell RNA-seq imputation using an autoencoder constrained by bulk RNA-seq data",
+      "paper_url": "https://doi.org/10.1093/bib/bbac580",
+      "doi": "10.1093/bib/bbac580",
+      "pmid": "36567258",
+      "verified_first_pub_date": "2022-12-24",
+      "print_issue_date": "2023-01-19",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Briefings in Bioinformatics",
+      "title": "Multi-view spectral clustering with latent representation learning for applications on multi-omics cancer subtyping",
+      "paper_url": "https://doi.org/10.1093/bib/bbac500",
+      "doi": "10.1093/bib/bbac500",
+      "pmid": "36445207",
+      "verified_first_pub_date": "2022-11-29",
+      "print_issue_date": "2023-01-19",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Clinical Cancer Research",
+      "title": "Facts and Hopes on the Use of Artificial Intelligence for Predictive Immunotherapy Biomarkers in Cancer",
+      "paper_url": "https://doi.org/10.1158/1078-0432.ccr-22-0390",
+      "doi": "10.1158/1078-0432.ccr-22-0390",
+      "pmid": "36083132",
+      "verified_first_pub_date": "2022-09-09",
+      "print_issue_date": "2023-01-17",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Clinical Cancer Research",
+      "title": "Predicting Molecular Subtype and Survival of Rhabdomyosarcoma Patients Using Deep Learning of H&E Images: A Report from the Children's Oncology Group",
+      "paper_url": "https://doi.org/10.1158/1078-0432.ccr-22-1663",
+      "doi": "10.1158/1078-0432.ccr-22-1663",
+      "pmid": "36346688",
+      "verified_first_pub_date": "2022-11-08",
+      "print_issue_date": "2023-01-17",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Computer Methods and Programs in Biomedicine",
+      "title": "Automatic generation of artificial images of leukocytes and leukemic cells using generative adversarial networks (syntheticcellgan)",
+      "paper_url": "https://doi.org/10.1016/j.cmpb.2022.107314",
+      "doi": "10.1016/j.cmpb.2022.107314",
+      "pmid": "36565666",
+      "verified_first_pub_date": "2022-12-15",
+      "print_issue_date": "2023-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Computer Methods and Programs in Biomedicine",
+      "title": "Interpretable classification of pathology whole-slide images using attention based context-aware graph convolutional neural network",
+      "paper_url": "https://doi.org/10.1016/j.cmpb.2022.107268",
+      "doi": "10.1016/j.cmpb.2022.107268",
+      "pmid": "36495811",
+      "verified_first_pub_date": "2022-11-24",
+      "print_issue_date": "2023-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Computerized Medical Imaging and Graphics",
+      "title": "Deep feature based cross-slide registration",
+      "paper_url": "https://doi.org/10.1016/j.compmedimag.2022.102162",
+      "doi": "10.1016/j.compmedimag.2022.102162",
+      "pmid": "36584537",
+      "verified_first_pub_date": "2022-12-19",
+      "print_issue_date": "2023-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Histopathology",
+      "title": "Artificial intelligence in breast cancer histopathology",
+      "paper_url": "https://doi.org/10.1111/his.14820",
+      "doi": "10.1111/his.14820",
+      "pmid": "36482271",
+      "verified_first_pub_date": "2022-12-08",
+      "print_issue_date": "2023-01",
+      "sources_corroborated": [
+        "cr_online",
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Classification of Cervical Precursor Lesions via Local Histogram and Cell Morphometric Features",
+      "paper_url": "https://doi.org/10.1109/jbhi.2022.3218293",
+      "doi": "10.1109/jbhi.2022.3218293",
+      "pmid": "36318553",
+      "verified_first_pub_date": "2022-11-01",
+      "print_issue_date": "2023-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "Vision-Language Transformer for Interpretable Pathology Visual Question Answering",
+      "paper_url": "https://doi.org/10.1109/JBHI.2022.3163751",
+      "doi": "10.1109/jbhi.2022.3163751",
+      "pmid": "35358054",
+      "verified_first_pub_date": "2022-03-31",
+      "print_issue_date": "2023-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Evolutionary Computation",
+      "title": "Evolutionary Computation in Action: Hyperdimensional Deep Embedding Spaces of Gigapixel Pathology Images",
+      "paper_url": "https://doi.org/10.1109/tevc.2022.3178299",
+      "doi": "10.1109/tevc.2022.3178299",
+      "pmid": null,
+      "verified_first_pub_date": "2022-05-26",
+      "print_issue_date": "2023-02",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "A Federated Learning System for Histopathology Image Analysis With an Orchestral Stain-Normalization GAN",
+      "paper_url": "https://doi.org/10.1109/tmi.2022.3221724",
+      "doi": "10.1109/tmi.2022.3221724",
+      "pmid": "36374876",
+      "verified_first_pub_date": "2022-11-14",
+      "print_issue_date": "2023-07",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "A ViT-AMC Network With Adaptive Model Fusion and Multiobjective Optimization for Interpretable Laryngeal Tumor Grading From Histopathological Images",
+      "paper_url": "https://doi.org/10.1109/tmi.2022.3202248",
+      "doi": "10.1109/tmi.2022.3202248",
+      "pmid": "36018875",
+      "verified_first_pub_date": "2022-08-26",
+      "print_issue_date": "2023-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_ieee",
+        "pm_online",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Cancer Survival Prediction From Whole Slide Images With Self-Supervised Learning and Slide Consistency",
+      "paper_url": "https://doi.org/10.1109/tmi.2022.3228275",
+      "doi": "10.1109/tmi.2022.3228275",
+      "pmid": "37015696",
+      "verified_first_pub_date": "2022-12-12",
+      "print_issue_date": "2023-05",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Dual Polarization Modality Fusion Network for Assisting Pathological Diagnosis",
+      "paper_url": "https://doi.org/10.1109/tmi.2022.3210113",
+      "doi": "10.1109/tmi.2022.3210113",
+      "pmid": "36155433",
+      "verified_first_pub_date": "2022-09-26",
+      "print_issue_date": "2023-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_ieee",
+        "pm_online",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "MuRCL: Multi-Instance Reinforcement Contrastive Learning for Whole Slide Image Classification",
+      "paper_url": "https://doi.org/10.1109/tmi.2022.3227066",
+      "doi": "10.1109/tmi.2022.3227066",
+      "pmid": "37015475",
+      "verified_first_pub_date": "2022-12-07",
+      "print_issue_date": "2023-05",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Which Pixel to Annotate: A Label-Efficient Nuclei Segmentation Framework",
+      "paper_url": "https://doi.org/10.1109/tmi.2022.3221666",
+      "doi": "10.1109/tmi.2022.3221666",
+      "pmid": "36355729",
+      "verified_first_pub_date": "2022-11-10",
+      "print_issue_date": "2023-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "title": "Continuous Conditional Generative Adversarial Networks: Novel Empirical Losses and Label Input Mechanisms",
+      "paper_url": "https://doi.org/10.1109/tpami.2022.3228915",
+      "doi": "10.1109/tpami.2022.3228915",
+      "pmid": "37015376",
+      "verified_first_pub_date": "2022-12-13",
+      "print_issue_date": "2023-07-01",
+      "sources_corroborated": [
+        "cr_created_ieee"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "title": "Generating Hypergraph-Based High-Order Representations of Whole-Slide Histopathological Images for Survival Prediction",
+      "paper_url": "https://doi.org/10.1109/tpami.2022.3209652",
+      "doi": "10.1109/tpami.2022.3209652",
+      "pmid": "36155478",
+      "verified_first_pub_date": "2022-09-26",
+      "print_issue_date": "2022",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "title": "Optimal Transport for Unsupervised Denoising Learning",
+      "paper_url": "https://doi.org/10.1109/tpami.2022.3170155",
+      "doi": "10.1109/tpami.2022.3170155",
+      "pmid": "35471875",
+      "verified_first_pub_date": "2022-04-26",
+      "print_issue_date": "2023-02-01",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "JAMA Oncology",
+      "title": "Association of Machine Learning-Based Assessment of Tumor-Infiltrating Lymphocytes on Standard Histologic Images With Outcomes of Immunotherapy in Patients With NSCLC",
+      "paper_url": "https://doi.org/10.1001/jamaoncol.2022.4933",
+      "doi": "10.1001/jamaoncol.2022.4933",
+      "pmid": "36394839",
+      "verified_first_pub_date": "2022-11-17",
+      "print_issue_date": "2023-01-01",
+      "sources_corroborated": [
+        "pm_entrez_corrob"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Leukemia",
+      "title": "Continuous Indexing of Fibrosis (CIF): improving the assessment and classification of MPN patients",
+      "paper_url": "https://doi.org/10.1038/s41375-022-01773-0",
+      "doi": "10.1038/s41375-022-01773-0",
+      "pmid": "36470992",
+      "verified_first_pub_date": "2022-12-05",
+      "print_issue_date": "2023-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "A generalizable and robust deep learning algorithm for mitosis detection in multicenter breast histopathological images",
+      "paper_url": "https://doi.org/10.1016/j.media.2022.102703",
+      "doi": "10.1016/j.media.2022.102703",
+      "pmid": "36481608",
+      "verified_first_pub_date": "2022-11-23",
+      "print_issue_date": "2023-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "A semi-supervised multi-task learning framework for cancer classification with weak annotation in whole-slide images",
+      "paper_url": "https://doi.org/10.1016/j.media.2022.102652",
+      "doi": "10.1016/j.media.2022.102652",
+      "pmid": "36327654",
+      "verified_first_pub_date": "2022-10-14",
+      "print_issue_date": "2023-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Deep learning for computational cytology: A survey",
+      "paper_url": "https://doi.org/10.1016/j.media.2022.102691",
+      "doi": "10.1016/j.media.2022.102691",
+      "pmid": "36455333",
+      "verified_first_pub_date": "2022-11-14",
+      "print_issue_date": "2023-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Merging nucleus datasets by correlation-based cross-training",
+      "paper_url": "https://doi.org/10.1016/j.media.2022.102705",
+      "doi": "10.1016/j.media.2022.102705",
+      "pmid": "36525843",
+      "verified_first_pub_date": "2022-12-07",
+      "print_issue_date": "2023-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Mitosis domain generalization in histopathology images - The MIDOG challenge",
+      "paper_url": "https://doi.org/10.1016/j.media.2022.102699",
+      "doi": "10.1016/j.media.2022.102699",
+      "pmid": "36463832",
+      "verified_first_pub_date": "2022-11-23",
+      "print_issue_date": "2023-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Multi-channel auto-encoders for learning domain invariant representations enabling superior classification of histopathology images",
+      "paper_url": "https://doi.org/10.1016/j.media.2022.102640",
+      "doi": "10.1016/j.media.2022.102640",
+      "pmid": "36260951",
+      "verified_first_pub_date": "2022-09-27",
+      "print_issue_date": "2023-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Multi-site cross-organ calibrated deep learning (MuSClD): Automated diagnosis of non-melanoma skin cancer",
+      "paper_url": "https://doi.org/10.1016/j.media.2022.102702",
+      "doi": "10.1016/j.media.2022.102702",
+      "pmid": "36516556",
+      "verified_first_pub_date": "2022-11-24",
+      "print_issue_date": "2023-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "One model is all you need: Multi-task learning enables simultaneous histology image segmentation and classification",
+      "paper_url": "https://doi.org/10.1016/j.media.2022.102685",
+      "doi": "10.1016/j.media.2022.102685",
+      "pmid": "36410209",
+      "verified_first_pub_date": "2022-11-11",
+      "print_issue_date": "2023-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Predictive uncertainty estimation for out-of-distribution detection in digital pathology",
+      "paper_url": "https://doi.org/10.1016/j.media.2022.102655",
+      "doi": "10.1016/j.media.2022.102655",
+      "pmid": "36306568",
+      "verified_first_pub_date": "2022-10-17",
+      "print_issue_date": "2023-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "RetCCL: Clustering-guided contrastive learning for whole-slide image retrieval",
+      "paper_url": "https://doi.org/10.1016/j.media.2022.102645",
+      "doi": "10.1016/j.media.2022.102645",
+      "pmid": "36270093",
+      "verified_first_pub_date": "2022-10-01",
+      "print_issue_date": "2023-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "SegPC-2021: A challenge & dataset on segmentation of Multiple Myeloma plasma cells from microscopic images",
+      "paper_url": "https://doi.org/10.1016/j.media.2022.102677",
+      "doi": "10.1016/j.media.2022.102677",
+      "pmid": "36403309",
+      "verified_first_pub_date": "2022-11-02",
+      "print_issue_date": "2023-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "Nature Biomedical Engineering",
+      "title": "Label-free intraoperative histology of bone tissue via deep-learning-assisted ultraviolet photoacoustic microscopy",
+      "paper_url": "https://doi.org/10.1038/s41551-022-00940-z",
+      "doi": "10.1038/s41551-022-00940-z",
+      "pmid": "36123403",
+      "verified_first_pub_date": "2022-09-19",
+      "print_issue_date": "2023-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "The Journal of Pathology",
+      "title": "MIST: multiple instance learning network based on Swin Transformer for whole slide image classification of colorectal adenomas",
+      "paper_url": "https://doi.org/10.1002/path.6027",
+      "doi": "10.1002/path.6027",
+      "pmid": "36318158",
+      "verified_first_pub_date": "2022-11-01",
+      "print_issue_date": "2023-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "The Lancet Digital Health",
+      "title": "Interpretable deep learning model to predict the molecular classification of endometrial cancer from haematoxylin and eosin-stained whole-slide images: a combined analysis of the PORTEC randomised trials and clinical cohorts",
+      "paper_url": "https://doi.org/10.1016/s2589-7500%2822%2900210-2",
+      "doi": "10.1016/s2589-7500(22)00210-2",
+      "pmid": "36496303",
+      "verified_first_pub_date": "2022-12-07",
+      "print_issue_date": "2023-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2023,
+      "new_year": 2022,
+      "direction": "move_earlier",
+      "venue": "eBioMedicine",
+      "title": "An accurate prediction of the origin for bone metastatic cancer using deep learning on digital pathological images",
+      "paper_url": "https://doi.org/10.1016/j.ebiom.2022.104426",
+      "doi": "10.1016/j.ebiom.2022.104426",
+      "pmid": "36577348",
+      "verified_first_pub_date": "2022-12-26",
+      "print_issue_date": "2023-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2022,
+      "new_year": 2021,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Image Processing",
+      "title": "Intra- and Inter-Pair Consistency for Semi-Supervised Gland Segmentation",
+      "paper_url": "https://doi.org/10.1109/tip.2021.3136716",
+      "doi": "10.1109/tip.2021.3136716",
+      "pmid": "34951847",
+      "verified_first_pub_date": "2021-12-24",
+      "print_issue_date": "2022",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2022,
+      "new_year": 2021,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "title": "PolarMask++: Enhanced Polar Representation for Single-Shot Instance Segmentation and Beyond",
+      "paper_url": "https://doi.org/10.1109/tpami.2021.3080324",
+      "doi": "10.1109/tpami.2021.3080324",
+      "pmid": "33989151",
+      "verified_first_pub_date": "2021-05-14",
+      "print_issue_date": "2022-09-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_ieee",
+        "pm_online",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2022,
+      "new_year": 2021,
+      "direction": "move_earlier",
+      "venue": "Journal of the American Medical Informatics Association",
+      "title": "Building Tools for Machine Learning and Artificial Intelligence in Cancer Research: Best Practices and a Case Study with the PathML Toolkit for Computational Pathology",
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/34880124/",
+      "doi": "10.1158/1541-7786.mcr-21-0665",
+      "pmid": "34880124",
+      "verified_first_pub_date": "2021-12-08",
+      "print_issue_date": "2022-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2022,
+      "new_year": 2021,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Federated Learning for Computational Pathology on Gigapixel Whole Slide Images",
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S1361841521003431",
+      "doi": "10.1016/j.media.2021.102298",
+      "pmid": "34911013",
+      "verified_first_pub_date": "2021-11-25",
+      "print_issue_date": "2022-02",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2022,
+      "new_year": 2021,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Digital pathology and artificial intelligence in translational medicine and clinical practice",
+      "paper_url": "https://www.nature.com/articles/s41379-021-00919-2",
+      "doi": "10.1038/s41379-021-00919-2",
+      "pmid": "34611303",
+      "verified_first_pub_date": "2021-10-05",
+      "print_issue_date": "2022-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2022,
+      "new_year": 2021,
+      "direction": "move_earlier",
+      "venue": "Nature Biotechnology",
+      "title": "Whole-cell segmentation of tissue images with human-level performance using large-scale data annotation and deep learning",
+      "paper_url": "https://doi.org/10.1038/s41587-021-01094-0",
+      "doi": "10.1038/s41587-021-01094-0",
+      "pmid": "34795433",
+      "verified_first_pub_date": "2021-11-18",
+      "print_issue_date": "2022-04",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2022,
+      "new_year": 2020,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "Pathomic Fusion: An Integrated Framework for Fusing Histopathology and Genomic Features for Cancer Diagnosis and Prognosis",
+      "paper_url": "https://doi.org/10.1109/TMI.2020.3021387",
+      "doi": "10.1109/tmi.2020.3021387",
+      "pmid": "32881682",
+      "verified_first_pub_date": "2020-09-04",
+      "print_issue_date": "2022-04",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2021,
+      "new_year": 2020,
+      "direction": "move_earlier",
+      "venue": "International Journal of Computer Vision",
+      "title": "A Comprehensive Analysis of Weakly-Supervised Semantic Segmentation in Different Image Domains",
+      "paper_url": "https://doi.org/10.1007/s11263-020-01373-4",
+      "doi": "10.1007/s11263-020-01373-4",
+      "pmid": null,
+      "verified_first_pub_date": "2020-09-14",
+      "print_issue_date": "2021-02",
+      "sources_corroborated": [
+        "cr_online"
+      ]
+    },
+    {
+      "old_year": 2021,
+      "new_year": 2020,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "PAIP 2019: Liver cancer segmentation challenge",
+      "paper_url": "https://doi.org/10.1016/j.media.2020.101854",
+      "doi": "10.1016/j.media.2020.101854",
+      "pmid": "33091742",
+      "verified_first_pub_date": "2020-10-08",
+      "print_issue_date": "2021-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2021,
+      "new_year": 2020,
+      "direction": "move_earlier",
+      "venue": "Modern Pathology",
+      "title": "Artificial intelligence assistance significantly improves Gleason grading of prostate biopsies by pathologists",
+      "paper_url": "https://www.nature.com/articles/s41379-020-0640-y",
+      "doi": "10.1038/s41379-020-0640-y",
+      "pmid": "32759979",
+      "verified_first_pub_date": "2020-08-05",
+      "print_issue_date": "2021-03",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2021,
+      "new_year": 2020,
+      "direction": "move_earlier",
+      "venue": "Nature Methods",
+      "title": "Cellpose: a generalist algorithm for cellular segmentation",
+      "paper_url": "https://www.nature.com/articles/s41592-020-01018-x",
+      "doi": "10.1038/s41592-020-01018-x",
+      "pmid": "33318659",
+      "verified_first_pub_date": "2020-12-14",
+      "print_issue_date": "2021-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2021,
+      "new_year": 2019,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "title": "Neural Image Compression for Gigapixel Histopathology Image Analysis",
+      "paper_url": "https://doi.org/10.1109/tpami.2019.2936841",
+      "doi": "10.1109/tpami.2019.2936841",
+      "pmid": "31442971",
+      "verified_first_pub_date": "2019-08-24",
+      "print_issue_date": "2021-02",
+      "sources_corroborated": [
+        "pm_entrez_ieee",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2020,
+      "new_year": 2019,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Image Processing",
+      "title": "High-Resolution Encoder-Decoder Networks for Low-Contrast Medical Image Segmentation",
+      "paper_url": "https://doi.org/10.1109/tip.2019.2919937",
+      "doi": "10.1109/tip.2019.2919937",
+      "pmid": "31226074",
+      "verified_first_pub_date": "2019-06-19",
+      "print_issue_date": "2019-06-19",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_ieee",
+        "pm_online",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2020,
+      "new_year": 2019,
+      "direction": "move_earlier",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "A Multi-Organ Nucleus Segmentation Challenge",
+      "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10439521/",
+      "doi": "10.1109/tmi.2019.2947628",
+      "pmid": "31647422",
+      "verified_first_pub_date": "2019-10-23",
+      "print_issue_date": "2020-05",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_ieee",
+        "pm_online",
+        "pm_pubmed_ieee"
+      ]
+    },
+    {
+      "old_year": 2019,
+      "new_year": 2020,
+      "direction": "move_forward",
+      "venue": "Nature Medicine",
+      "title": "Near real-time intraoperative brain tumor diagnosis using stimulated Raman histology and deep neural networks",
+      "paper_url": "https://www.nature.com/articles/s41591-019-0715-9",
+      "doi": "10.1038/s41591-019-0715-9",
+      "pmid": "31907460",
+      "verified_first_pub_date": "2020-01",
+      "print_issue_date": "2020-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_issue",
+        "pm_online"
+      ]
+    },
+    {
+      "old_year": 2017,
+      "new_year": 2016,
+      "direction": "move_earlier",
+      "venue": "Medical Image Analysis",
+      "title": "Gland segmentation in colon histology images: The glas challenge contest",
+      "paper_url": "https://doi.org/10.1016/j.media.2016.08.008",
+      "doi": "10.1016/j.media.2016.08.008",
+      "pmid": "27614792",
+      "verified_first_pub_date": "2016-09-03",
+      "print_issue_date": "2017-01",
+      "sources_corroborated": [
+        "ep_epub",
+        "pm_entrez_corrob",
+        "pm_online"
+      ]
+    }
+  ]
+}
