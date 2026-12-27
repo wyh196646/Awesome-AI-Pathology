@@ -31,6 +31,8 @@ def validate_scope(root=ROOT):
                 raise ValueError(f"Repeated evidence title in {path}: {entry['title']}")
             evidence[key] = entry
     exclusions = json.loads((root / "data/excluded-method-identities.json").read_text(encoding="utf-8"))
+    topic_excl_path = root / "data/excluded-topic-identities.json"
+    topic_exclusions = json.loads(topic_excl_path.read_text(encoding="utf-8")) if topic_excl_path.exists() else None
     withdrawal_path = root / "data/withdrawn-preprints.json"
     withdrawals = json.loads(withdrawal_path.read_text(encoding="utf-8")) if withdrawal_path.exists() else None
     seen = set()
@@ -48,6 +50,8 @@ def validate_scope(root=ROOT):
         record = {"title": title, "id": urls[0], "linked_publication_dois": urls[1:]}
         if matches_exclusion_identities(record, exclusions):
             errors.append(f"{path.relative_to(root)}:{number}: prior scope removal/pending identity")
+        if topic_exclusions and matches_exclusion_identities(record, topic_exclusions):
+            errors.append(f"{path.relative_to(root)}:{number}: prior non-pathology topic exclusion identity")
         if withdrawals and matches_exclusion_identities(record, withdrawals):
             errors.append(f"{path.relative_to(root)}:{number}: known withdrawn preprint identity")
         entry = evidence.get(key)

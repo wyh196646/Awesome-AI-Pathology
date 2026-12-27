@@ -50,13 +50,20 @@ def term_matches(term, text):
 
 def topic_matches(record, config):
     text = searchable(record["title"] + " " + record.get("abstract", ""))
-    groups = {g: [t for t in terms if term_matches(t, text)]
-              for g, terms in config["topic_groups"].items()}
+    image_requiring = set(config.get("image_requiring_groups", []))
+    image_terms = config.get("image_modality_terms", [])
+    has_image_modality = (not image_terms) or any(term_matches(t, text) for t in image_terms)
+    groups = {}
+    for g, terms in config["topic_groups"].items():
+        if g in image_requiring and not has_image_modality:
+            groups[g] = []
+        else:
+            groups[g] = [t for t in terms if term_matches(t, text)]
     methods = [t for t in config["method_terms"] if term_matches(t, text)]
     biological = any(term_matches(t, text) for t in config["biological_context_terms"])
     # These rules are candidate retrieval, not final inclusion decisions.
     # Method words prioritize review; their absence must not silently discard a
-    # relevant cell atlas, clinical workflow, or less conventionally titled method.
+    # relevant clinical workflow or less conventionally titled pathology method.
     eligible = biological and any(groups.values())
     return eligible, {g: values for g, values in groups.items() if values}, methods
 
@@ -199,6 +206,13 @@ def withdrawal_status_exclusion(record, exclusions):
     return None
 
 
+def topic_scope_exclusion(record, exclusions):
+    """Flag known removed non-pathology scope identities (e.g. pure single-cell or image-free omics)."""
+    if exclusions and matches_exclusion_identities(record, exclusions):
+        return "Previously removed non-pathology scope entry; verify explicit pathology or tissue-imaging evidence before admission"
+    return None
+
+
 def request(url, cache, source, allow_html=False, validator=None, refresh=False):
     destination = cache / (hashlib.sha256(url.encode()).hexdigest() + ".response")
     if destination.exists() and not refresh:
@@ -240,10 +254,15 @@ def arxiv_queries(config):
     if not isinstance(batch_size, int) or batch_size < 1:
         raise ValueError("arxiv_query_terms_per_batch must be a positive integer")
     for group, terms in config["topic_groups"].items():
-        for batch, start in enumerate(range(0, len(terms), batch_size)):
+        clean_terms = []
+        for term in terms:
+            cleaned = " ".join(term.replace("*", "").split())
+            if cleaned and cleaned not in clean_terms:
+                clean_terms.append(cleaned)
+        for batch, start in enumerate(range(0, len(clean_terms), batch_size)):
             clauses = []
-            for term in terms[start:start + batch_size]:
-                value = term if " " not in term else '"' + term + '"'
+            for term in clean_terms[start:start + batch_size]:
+                value = '"' + term + '"' if (" " in term or "&" in term) else term
                 clauses.append(f"ti:{value} OR abs:{value}")
             yield group, batch, "(" + " OR ".join(clauses) + ")"
 
@@ -252,53 +271,55 @@ def arxiv_records(config, since, until, cache, log, refresh_cache=False, partial
     records = {} if partial_records is None else partial_records
     page_size = config["arxiv_page_size"]
     for group, batch, query in arxiv_queries(config):
-        complete = False
-        for page in range(config["arxiv_max_pages_per_group"]):
-            params = {"search_query": query, "start": page * page_size, "max_results": page_size,
-                      "sortBy": "lastUpdatedDate", "sortOrder": "descending"}
-            url = "https://export.arxiv.org/api/query?" + urllib.parse.urlencode(params)
-            feed = ET.fromstring(request(url, cache, "arxiv", refresh=refresh_cache))
-            total_node = feed.find("o:totalResults", NS)
-            if total_node is None:
-                raise ValueError("arXiv response missing totalResults")
-            total = int(total_node.text)
-            entries = feed.findall("a:entry", NS)
-            if total > page * page_size and not entries:
-                raise ValueError("arXiv returned an empty page before the advertised total")
-            log.append({"source": "arxiv", "group": group, "batch": batch, "url": url, "total": total,
-                        "page": page, "retrieved": len(entries)})
-            reached_since = False
-            for node in entries:
-                value = lambda name: " ".join((node.findtext(name, "", NS) or "").split())
-                identifier = value("a:id").rsplit("/abs/", 1)[-1]
-                if identifier.endswith("errors") or identifier.startswith("http"):
-                    raise ValueError("arXiv returned an error entry")
-                updated = value("a:updated")[:10]
-                published = value("a:published")[:10]
-                if not updated or not published:
-                    raise ValueError("arXiv entry has no publication/update date")
-                if updated < since:
-                    reached_since = True
-                    continue
-                if updated > until:
-                    continue
-                base_id = re.sub(r"v\d+$", "", identifier)
-                version = re.search(r"v(\d+)$", identifier)
-                record = {"source": "arxiv", "id": base_id, "version": int(version.group(1)) if version else 1,
-                          "title": value("a:title"), "abstract": value("a:summary"),
-                          "authors": [" ".join((n.text or "").split()) for n in node.findall("a:author/a:name", NS)],
-                          "first_posted": published, "updated": updated, "year": int(published[:4]),
-                          "paper_url": "https://arxiv.org/abs/" + base_id, "doi": value("x:doi"),
-                          "journal_ref": value("x:journal_ref"), "comment": value("x:comment"),
-                          "categories": [n.get("term") for n in node.findall("a:category", NS)], "retrieval_url": url}
-                old = records.get(base_id)
-                if old is None or (record["version"], updated) > (old["version"], old["updated"]):
-                    records[base_id] = record
-            if reached_since or (page + 1) * page_size >= total:
-                complete = True
-                break
-        if not complete:
-            raise RuntimeError(f"arXiv pagination cap reached for {group} batch {batch}; split query/window and rerun")
+        for sort_by in ("submittedDate", "lastUpdatedDate"):
+            complete = False
+            for page in range(config["arxiv_max_pages_per_group"]):
+                params = {"search_query": query, "start": page * page_size, "max_results": page_size,
+                          "sortBy": sort_by, "sortOrder": "descending"}
+                url = "https://export.arxiv.org/api/query?" + urllib.parse.urlencode(params)
+                feed = ET.fromstring(request(url, cache, "arxiv", refresh=refresh_cache))
+                total_node = feed.find("o:totalResults", NS)
+                if total_node is None:
+                    raise ValueError("arXiv response missing totalResults")
+                total = int(total_node.text)
+                entries = feed.findall("a:entry", NS)
+                if total > page * page_size and not entries:
+                    raise ValueError("arXiv returned an empty page before the advertised total")
+                log.append({"source": "arxiv", "group": group, "batch": batch, "sort_by": sort_by,
+                            "url": url, "total": total, "page": page, "retrieved": len(entries)})
+                reached_since = False
+                for node in entries:
+                    value = lambda name: " ".join((node.findtext(name, "", NS) or "").split())
+                    identifier = value("a:id").rsplit("/abs/", 1)[-1]
+                    if identifier.endswith("errors") or identifier.startswith("http"):
+                        raise ValueError("arXiv returned an error entry")
+                    updated = value("a:updated")[:10]
+                    published = value("a:published")[:10]
+                    if not updated or not published:
+                        raise ValueError("arXiv entry has no publication/update date")
+                    target_date = published if sort_by == "submittedDate" else updated
+                    if target_date < since:
+                        reached_since = True
+                        continue
+                    if target_date > until:
+                        continue
+                    base_id = re.sub(r"v\d+$", "", identifier)
+                    version = re.search(r"v(\d+)$", identifier)
+                    record = {"source": "arxiv", "id": base_id, "version": int(version.group(1)) if version else 1,
+                              "title": value("a:title"), "abstract": value("a:summary"),
+                              "authors": [" ".join((n.text or "").split()) for n in node.findall("a:author/a:name", NS)],
+                              "first_posted": published, "updated": updated, "year": int(published[:4]),
+                              "paper_url": "https://arxiv.org/abs/" + base_id, "doi": value("x:doi"),
+                              "journal_ref": value("x:journal_ref"), "comment": value("x:comment"),
+                              "categories": [n.get("term") for n in node.findall("a:category", NS)], "retrieval_url": url}
+                    old = records.get(base_id)
+                    if old is None or (record["version"], updated) > (old["version"], old["updated"]):
+                        records[base_id] = record
+                if reached_since or (page + 1) * page_size >= total:
+                    complete = True
+                    break
+            if not complete:
+                raise RuntimeError(f"arXiv pagination cap reached for {group} batch {batch} ({sort_by}); split query/window and rerun")
     return list(records.values())
 
 
@@ -392,6 +413,8 @@ def main():
     exclusions = {"title_sha256": set(exclusions["title_sha256"]),
                   "identifiers": set(exclusions["identifiers"])}
     method_exclusions = json.loads((ROOT / "data/excluded-method-identities.json").read_text(encoding="utf-8"))
+    topic_excl_path = ROOT / "data/excluded-topic-identities.json"
+    topic_exclusions = json.loads(topic_excl_path.read_text(encoding="utf-8")) if topic_excl_path.exists() else {}
     withdrawal_path = ROOT / "data/withdrawn-preprints.json"
     withdrawals = json.loads(withdrawal_path.read_text(encoding="utf-8")) if withdrawal_path.exists() else {}
     candidates, retrievals, source_status = [], [], {}
@@ -429,6 +452,7 @@ def main():
             record["existing_matches"] = matching_existing(record, previous)
             record["journal_policy_exclusion"] = journal_policy_exclusion(record, exclusions)
             record["method_scope_exclusion"] = method_scope_exclusion(record, method_exclusions)
+            record["topic_scope_exclusion"] = topic_scope_exclusion(record, topic_exclusions)
             record["withdrawal_status_exclusion"] = withdrawal_status_exclusion(record, withdrawals)
             candidates.append(record)
             count += 1

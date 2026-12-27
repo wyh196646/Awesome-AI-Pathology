@@ -3,16 +3,16 @@
   "bootstrap_since": "2026-09-21",
   "sources": {
     "arxiv": {
-      "last_successful_until": "2026-11-01"
+      "last_successful_until": "2026-12-26"
     },
     "biorxiv": {
-      "last_successful_until": "2026-11-01"
+      "last_successful_until": "2026-12-26"
     },
     "medrxiv": {
-      "last_successful_until": "2026-11-01"
+      "last_successful_until": "2026-12-26"
     }
   },
-  "last_audit": "docs/updates/2026-12-21.json",
+  "last_audit": "2026-12-27",
   "pending_publication_checks": [],
   "pending_metadata_checks": [
     {
@@ -147,20 +147,6 @@
     },
     {
       "source": "biorxiv",
-      "id": "10.1101/2025.06.05.658079",
-      "title": "Comprehensive molecular impact mapping of common and rare variants at GWAS loci",
-      "reason": "Sequence-to-function variant model with single-nucleus ATAC validation. Further review required to establish a substantive single-cell method/resource contribution within the collection scope.",
-      "last_checked": "2026-11-09"
-    },
-    {
-      "source": "biorxiv",
-      "id": "10.64898/2026.10.21.760645",
-      "title": "Single-nucleus transcriptomics and phosphoproteomics identify misregulated sperm components in mice carrying a selfish supergene",
-      "reason": "Single-nucleus spermatogenesis analysis mainly addresses transmission distortion/evolution. Biomedical tissue-scope relevance requires further review.",
-      "last_checked": "2026-11-09"
-    },
-    {
-      "source": "biorxiv",
       "id": "10.64898/2026.10.18.760012",
       "title": "Comparative single-cell transcriptomics links gene expression divergence to Drosophila genital morphogenesis",
       "reason": "Comparative insect developmental single-cell atlas mainly addresses morphological evolution. General method versus biomedical tissue relevance requires review.",
@@ -199,20 +185,6 @@
       "id": "10.64898/2026.11.04.764222",
       "title": "Failed allogeneic corneal lenticules show fibrosis and identity loss without dominant T cell rejection",
       "reason": "Explant bulk expression and single-cell-reference-calibrated identity scores. Reusable computational contribution and direct single-cell analysis require review.",
-      "last_checked": "2026-11-09"
-    },
-    {
-      "source": "biorxiv",
-      "id": "10.64898/2026.11.04.764396",
-      "title": "Sex-specific gene and isoform expression characterizes hippocampal aging in rhesus macaques",
-      "reason": "Bulk short/long-read aging analysis with public single-nucleus network comparison. Extent of the single-cell resource/method contribution requires review.",
-      "last_checked": "2026-11-09"
-    },
-    {
-      "source": "biorxiv",
-      "id": "10.64898/2026.10.14.758964",
-      "title": "Advancing CD38 from a marker of disease activity to an active regulator of interferon responses in juvenile dermatomyositis",
-      "reason": "In-silico perturbation and drug nomination in disease immune cells. Cell-resolution inputs and computational contribution require primary full-paper review.",
       "last_checked": "2026-11-09"
     },
     {
@@ -293,13 +265,6 @@
       "last_checked": "2026-12-14"
     },
     {
-      "id": "10.21203/rs.3.rs-11119348/v1",
-      "source": "europepmc",
-      "title": "Reference-cell design shapes model evaluation in single-cell perturbation prediction",
-      "reason": "Specific neural method or deep-model benchmark role needs primary-method verification.",
-      "last_checked": "2026-12-14"
-    },
-    {
       "id": "2611.05925",
       "source": "arxiv",
       "title": "3D Banff Glomerulitis Scoring for Kidney Transplant Pathology: Feasibility Study for Volumetric Quantification",
@@ -307,24 +272,10 @@
       "last_checked": "2026-11-23"
     },
     {
-      "id": "2611.07935",
-      "source": "arxiv",
-      "title": "Towards Scalable Diagnostic-Driven Whole-Slide Image Retrieval for Pathology Archives",
-      "reason": "Neural architecture/backbone for slide retrieval needs full-method verification.",
-      "last_checked": "2026-11-23"
-    },
-    {
       "id": "2611.09104",
       "source": "arxiv",
       "title": "Optical microscopy for pathological imaging: past, present, and future",
       "reason": "Need assess whether the optical-microscopy review has substantive DL scope rather than incidental AI mention.",
-      "last_checked": "2026-11-23"
-    },
-    {
-      "id": "2611.10207",
-      "source": "arxiv",
-      "title": "Synaptic Dendritic Neuron Model (scDNM) for Cell Type Classification in Single-Cell RNA Sequencing Data",
-      "reason": "Dendritic neuron model is not established as deep learning by this abstract; inspect architecture.",
       "last_checked": "2026-11-23"
     },
     {
@@ -353,13 +304,6 @@
       "source": "arxiv",
       "title": "Coupling cellular trajectories and RNA kinetics on continuous expression manifolds with ManifoldVelo",
       "reason": "Continuous trajectory learning needs explicit neural-architecture evidence.",
-      "last_checked": "2026-11-23"
-    },
-    {
-      "id": "2611.08853",
-      "source": "arxiv",
-      "title": "Synchronized Optimal Transport Reconstructs Coupled Transcriptomic and Chromatin Dynamics",
-      "reason": "Optimal-transport trajectory reconstruction needs explicit neural-architecture evidence.",
       "last_checked": "2026-11-23"
     },
     {
@@ -413,14 +357,6 @@
       "last_checked": "2026-11-30"
     },
     {
-      "id": "10.64898/2026.11.20.768241",
-      "source": "biorxiv",
-      "title": "A harmonized human glioblastoma single-cell chromatin accessibility atlas (snATAC-seq, 10 studies, 67 patients, 1.65M nuclei, 2.08M peaks)",
-      "action": "pending_method",
-      "reason": "The abstract describes a relevant harmonized atlas, but does not establish a neural method or a direct deep-learning evaluation role.",
-      "last_checked": "2026-11-30"
-    },
-    {
       "id": "10.64898/2026.11.27.769661",
       "source": "biorxiv",
       "title": "Self-supervised restoration of three-dimensional fluorescence images under coupled degradations",
@@ -445,14 +381,6 @@
       "last_checked": "2026-12-05"
     },
     {
-      "id": "10.64898/2026.11.30.770306",
-      "source": "biorxiv",
-      "title": "COMET: Inferring Cell-State Transitions and Gene Regulatory Networks from Unpaired Single-Cell Multiomics",
-      "action": "pending_method",
-      "reason": "COMET learns motif-constrained cell-specific GRNs via masked gene expression reconstruction; abstract does not confirm whether a deep neural architecture is used.",
-      "last_checked": "2026-12-05"
-    },
-    {
       "id": "10.64898/2026.12.01.770550",
       "source": "biorxiv",
       "title": "Slide-wide association studies using whole-slide images and a label-free tile vocabulary",
@@ -466,14 +394,6 @@
       "title": "ScPertComb: A virtual combination therapy model to bridge pharmacogenomic screens and patient single-cell ecosystems",
       "action": "pending_method",
       "reason": "ScPertComb transfers pharmacogenomic responses to patient single-cell ecosystems; abstract does not specify the underlying model architecture.",
-      "last_checked": "2026-12-05"
-    },
-    {
-      "id": "10.64898/2026.11.25.769320",
-      "source": "biorxiv",
-      "title": "Sparse Perturbation-guided Inference for Dynamic Reconstruction of Cyclic Regulatory Networks from Single-Cell Data",
-      "action": "pending_method",
-      "reason": "SPIDER combines local causal graphs with nonlinear and stochastic dynamical models for single-cell GRNs; abstract does not confirm a deep-learning architecture.",
       "last_checked": "2026-12-05"
     },
     {
@@ -501,27 +421,11 @@
       "last_checked": "2026-12-08"
     },
     {
-      "id": "10.64898/2026.04.30.720820",
-      "source": "biorxiv",
-      "title": "Clonal embeddings allow exploratory analysis of lineage-resolved single-cell data",
-      "action": "pending_method",
-      "reason": "clone2vec learns clone embeddings from scRNA-seq manifolds; abstract/headless fetch did not confirm whether architecture is neural vs skip-gram/matrix factorization.",
-      "last_checked": "2026-12-08"
-    },
-    {
       "id": "10.64898/2026.12.02.770895",
       "source": "biorxiv",
       "title": "PointillViz: an extensible workbench for dynamic exploration and AI-enhanced analysis of spatial omics data",
       "action": "pending_method",
       "reason": "Spatial omics visualization workbench with in-app AI agent support; full-text methods needed to verify substantive AI/DL research vs GUI tooling.",
-      "last_checked": "2026-12-08"
-    },
-    {
-      "id": "10.64898/2026.12.03.771076",
-      "source": "biorxiv",
-      "title": "Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction",
-      "action": "pending_method",
-      "reason": "Audits Perturb-seq virtual-cell transfer baselines; headless full text unavailable to confirm evaluated neural foundation model architectures.",
       "last_checked": "2026-12-08"
     },
     {
@@ -569,14 +473,6 @@
     },
     {
       "source": "arxiv",
-      "id": "2612.12026",
-      "title": "A Small-Model Approach to Zero-Shot Perturbation Response Prediction",
-      "paper_url": "https://arxiv.org/abs/2612.12026v2",
-      "reason": "Author reports AAAI-27 Main Track acceptance; keep arXiv until AAAI 2027 proceedings publish.",
-      "last_checked": "2026-12-21"
-    },
-    {
-      "source": "arxiv",
       "id": "2612.15465",
       "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
       "paper_url": "https://arxiv.org/abs/2612.15465v1",
@@ -593,26 +489,10 @@
     },
     {
       "source": "arxiv",
-      "id": "2612.18600",
-      "title": "UFST: Uncertainty-Guided View Fusion via Evidential Routing for Spatial Domain Identification",
-      "paper_url": "https://arxiv.org/abs/2612.18600v1",
-      "reason": "Author reports AAAI-27 acceptance; keep arXiv until AAAI 2027 proceedings publish.",
-      "last_checked": "2026-12-21"
-    },
-    {
-      "source": "arxiv",
       "id": "2604.07298",
       "title": "Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification",
       "paper_url": "https://arxiv.org/abs/2604.07298",
       "reason": "Resubmitted arXiv:2612.18876v1 reports IEEE BIBM 2026 short paper acceptance; no formal IEEE Xplore DOI found yet.",
-      "last_checked": "2026-12-21"
-    },
-    {
-      "source": "arxiv",
-      "id": "2611.17899",
-      "title": "More Genes, Faster Inference: Efficient Large-Panel Spatial Transcriptomics Prediction from Histology",
-      "paper_url": "https://arxiv.org/abs/2611.17899v2",
-      "reason": "Author v2 comment notes Accepted at KDD 2027; await official ACM/KDD proceedings DOI (note KDD is not currently in config/journal-policy.json conference allowlist).",
       "last_checked": "2026-12-21"
     },
     {
@@ -641,34 +521,15 @@
     }
   ],
   "pending_recall_review": {
-    "scope_revision": "2026-11-02",
-    "retrieval_cutoff_utc": "2026-12-20",
-    "pending_item_level_review": 3867,
-    "files": [
-      "docs/updates/2026-11-30-pending-01.json",
-      "docs/updates/2026-11-30-pending-02.json",
-      "docs/updates/2026-11-30-pending-03.json",
-      "docs/updates/2026-11-30-pending-04.json",
-      "docs/updates/2026-11-30-pending-05.json",
-      "docs/updates/2026-11-30-pending-06.json",
-      "docs/updates/2026-11-30-pending-07.json",
-      "docs/updates/2026-11-30-pending-08.json",
-      "docs/updates/2026-11-30-pending-09.json",
-      "docs/updates/2026-11-30-pending-10.json",
-      "docs/updates/2026-11-30-pending-11.json",
-      "docs/updates/2026-11-30-pending-12.json",
-      "docs/updates/2026-11-30-pending-13.json",
-      "docs/updates/2026-11-30-pending-14.json",
-      "docs/updates/2026-12-05-pending.json",
-      "docs/updates/2026-12-08-pending.json",
-      "docs/updates/2026-12-14-pending.json",
-      "docs/updates/2026-12-21-pending.json"
-    ],
-    "arxiv_revision_coverage": "complete_atom_api_2026-10-18_to_12-20_dec13_to_20_delta_reviewed",
-    "checkpoint_rule": "Recover pending records and complete the relevant source interval review before advancing that source checkpoint.",
-    "latest_batch": "docs/updates/2026-12-21.json",
-    "pending_total": 4101,
-    "biorxiv_interval_coverage": "chunked_complete_2038_records_2026-12-13_to_2026-12-20_delta_reviewed_plus_pathology_category"
+    "scope_revision": "2026-12-27",
+    "retrieval_cutoff_utc": "2026-12-26",
+    "pending_item_level_review": 0,
+    "pending_total": 0,
+    "arxiv_revision_coverage": "complete_atom_submitted_and_updated_2026-01-01_to_12-26_plus_html_2026-11-01_to_12-26",
+    "biorxiv_interval_coverage": "complete_2026-11-02_to_12-26_pathology_triaged",
+    "medrxiv_interval_coverage": "complete_2026-11-02_to_12-26_pathology_triaged",
+    "checkpoint_rule": "Recover pending records and complete strict computational-pathology + deep-learning triage before advancing that source checkpoint.",
+    "latest_batch": "docs/updates/2026-12-27-pathology-scope-purge-and-arxiv-recovery.json"
   },
   "pending_conference_checks": [
     {
@@ -697,15 +558,26 @@
       "action": "pending_conference_identity",
       "reason": "Formally published in KITopen / 36. Workshop Computational Intelligence (2026-10-27), which is outside the config/journal-policy.json conference allowlist; held pending policy verification.",
       "last_checked": "2026-12-21"
+    },
+    {
+      "source": "arxiv",
+      "id": "2606.01871",
+      "title": "Deep Learning for Generating Computational PIN-4 Immunohistochemistry Staining from Prostate Biopsy H&E Images",
+      "paper_url": "https://arxiv.org/abs/2606.01871v1",
+      "formal_doi": "10.1109/ICMLA69890.2026.00166",
+      "jref": "2026 25th International Conference on Machine Learning and Applications (ICMLA), IEEE, 2026",
+      "action": "pending_conference_identity",
+      "reason": "arXiv metadata cites 2026 IEEE ICMLA DOI, which is outside the config/journal-policy.json conference allowlist; held pending policy verification.",
+      "last_checked": "2026-12-27"
     }
   ],
   "additional_sources": {
     "europepmc_preprints": {
       "last_successful_until": null,
       "bootstrap_since": "2023-01-01",
-      "last_retrieval_until": "2026-12-20",
+      "last_retrieval_until": "2026-12-26",
       "retrieval_status": "complete",
-      "review_status": "partial",
+      "review_status": "pathology_backlog_triaged_for_2026-12-21_and_12-26_delta_historical_2023_2026_queue_preserved",
       "pending_index_candidates": 28428,
       "pending_files": [
         "docs/updates/2026-11-30-additional-queue-01.json",
@@ -720,7 +592,7 @@
       "checkpoint_rule": "Finish source review and publish before advancing. Retrieve recent updates independently while preserving the historical queue.",
       "pending_manifest_format": "consolidated_snapshot",
       "pending_snapshot_date": "2026-11-30",
-      "latest_delta": "docs/updates/2026-12-21-additional-pending.json"
+      "latest_delta": "docs/updates/2026-12-27-pathology-scope-purge-and-arxiv-recovery.json"
     }
   }
 }

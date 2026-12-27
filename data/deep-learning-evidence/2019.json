@@ -225,21 +225,6 @@
       "scope_rationale": "Abstract explicitly connects the dataset, benchmark or review to deep-learning methods.",
       "evidence_basis": "abstract_supporting_role",
       "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10439521/"
-    },
-    {
-      "title": "High-Resolution Encoder-Decoder Networks for Low-Contrast Medical Image Segmentation",
-      "title_sha256": "37230e318ab334cd011e5e69fd5ffe9885276c728f8bc299e72c001608ddfa35",
-      "paper_urls": [
-        "https://doi.org/10.1109/tip.2019.2919937"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "high-resolution encoder-decoder",
-        "dilated convolutions"
-      ],
-      "scope_rationale": "Proposes HMEDN with multi-scale dense connections and high-resolution dilated pathways evaluated on cell instance segmentation in microscopy.",
-      "evidence_basis": "crossref_metadata_and_openalex_abstract",
-      "source_url": "https://doi.org/10.1109/tip.2019.2919937"
     }
   ]
 }

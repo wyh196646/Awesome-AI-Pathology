@@ -262,89 +262,6 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/38438615/"
     },
     {
-      "title": "Benchmarking algorithms for single-cell multi-omics prediction and integration",
-      "title_sha256": "33177d8d08e1ffc07daafa4017879bc2214e5545decd4ebc9c45147949e7bd80",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41592-024-02429-w"
-      ],
-      "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Item-level scientific classification of the published task, model family and available method/resource description identifies a deep-learning model, deep-feature pipeline or direct supporting dataset/benchmark/review. Literal keyword absence did not determine admission.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39322753/"
-    },
-    {
-      "title": "Deciphering spatial domains from spatial multi-omics with SpatialGlue",
-      "title_sha256": "631ae51255d11a68cba54151b68d6b10adeca25a3960fef0bb2a277cd38e6564",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41592-024-02316-4"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "graph neural network"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38907114/"
-    },
-    {
-      "title": "Dependency-aware deep generative models for multitasking analysis of spatial omics data",
-      "title_sha256": "eec1b2b1d6b503014371306f3c222be973b4eaee34ac9ac73ca851f97b81214d",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41592-024-02257-y"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep generative"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38783067/"
-    },
-    {
-      "title": "Large-scale foundation model on single-cell transcriptomics",
-      "title_sha256": "e01a44bdd93a8129901ac6edc80d5ad91bec489790b9b4d0b9c8da40fd9fde96",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41592-024-02305-7"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "foundation model"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38844628/"
-    },
-    {
-      "title": "scGPT: toward building a foundation model for single-cell multi-omics using generative AI",
-      "title_sha256": "bd715c3360a9aee928748a87a0fd2b9b2bcb508a37031e72aca7c8ce293701de",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41592-024-02201-0"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "foundation model",
-        "scGPT"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38409223/"
-    },
-    {
-      "title": "Search and match across spatial omics samples at single-cell resolution",
-      "title_sha256": "4aba23eddfbf9f64d9674db0c12fbc9a4b7bb150637a63921ef7b1224743c160",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41592-024-02410-7"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "graph neural network"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39294367/"
-    },
-    {
       "title": "Artificial intelligence enables precision diagnosis of cervical cytology grades and cervical cancer",
       "title_sha256": "ac9b22be0c0a4c67dbd0a5a940e8118abf144167fd63869f26c195404cfa8cd7",
       "paper_urls": [
@@ -670,48 +587,6 @@
       "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10761896/fullTextXML"
     },
     {
-      "title": "Deciphering cell-cell communication at single-cell resolution for spatial transcriptomics with subgraph-based graph attention network",
-      "title_sha256": "0b9f5f05db5713320b0d75b71b97fcec756997c0de03736188cfcf28716179ad",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-024-51329-2"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "graph attention network"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39155292/"
-    },
-    {
-      "title": "Detecting anomalous anatomic regions in spatial transcriptomics with STANDS",
-      "title_sha256": "164196feef14bf39c1f815179aed3772ca85b4277fe5e9a9aa70da9fd7e1ab42",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-024-52445-9"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Generative Adversarial Networks"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39300113/"
-    },
-    {
-      "title": "Domain generalization enables general cancer cell annotation in single-cell and spatial transcriptomics",
-      "title_sha256": "a3bb1486d301ded05d65e9384712cdbb267562a3594ac5e2e4e93b83ee8ff931",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-024-46413-6"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep-learning"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38431724/"
-    },
-    {
       "title": "Graph Fourier transform for spatial omics representation and analyses of complex organs",
       "title_sha256": "65210244f5e9d56277a093f72ec5d761cedeeed7e7565c3e378b1d135b6fd900",
       "paper_urls": [
@@ -726,49 +601,6 @@
       "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11362340/fullTextXML"
     },
     {
-      "title": "HiDDEN: a machine learning method for detection of disease-relevant populations in case-control single-cell transcriptomics data",
-      "title_sha256": "1a1fca65397da859e72b336ace9b79c4433ea1f1fee31b6c15e792dad9443db7",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-024-53666-8"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "autoencoder",
-        "scVI"
-      ],
-      "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
-      "evidence_basis": "primary_method_section",
-      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11530671/fullTextXML"
-    },
-    {
-      "title": "MarsGT: Multi-omics analysis for rare population inference using single-cell graph transformer",
-      "title_sha256": "ed59f1f40c9874c7ca070564f106d73a986d2a9c94df03172689ef8bc9a03a2f",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-023-44570-8"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "transformer"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37645917/"
-    },
-    {
-      "title": "MATES: a deep learning-based model for locus-specific quantification of transposable elements in single cell",
-      "title_sha256": "cef780e0605e7e60e0e7c4d440f7aa9ac076a8da110dd31773c94474b6e33860",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-024-53114-7"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39394211/"
-    },
-    {
       "title": "METI: deep profiling of tumor ecosystems by integrating cell morphology and spatial transcriptomics",
       "title_sha256": "1570aacf5247a04b06b9543ea8bbad66dabaa0ac451b36627bdc749500f3956d",
       "paper_urls": [
@@ -779,92 +611,6 @@
       "scope_rationale": "Context review confirms direct research on deep pathology/cellular models, pretrained neural features, neural clinical assistance, or supporting model evaluation/data/tooling. Statistical, graph or Bayesian terminology does not negate a substantive neural component.",
       "evidence_basis": "item_level_context_review",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/39181865/"
-    },
-    {
-      "title": "multiDGD: A versatile deep generative model for multi-omics data",
-      "title_sha256": "115a0106902964a2665be9997af77e1c26419f10dcb68f8b4ae7aa97c089cd5c",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-024-53340-z"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep generative"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39567490/"
-    },
-    {
-      "title": "Pianno: a probabilistic framework automating semantic annotation for spatial transcriptomics",
-      "title_sha256": "3a8e321612da7d21b4cd140415f6d67b0681c668f9c53b7c2707c4ef18b3ffd1",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-024-47152-4"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Neural Network"
-      ],
-      "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
-      "evidence_basis": "primary_method_section",
-      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11271244/fullTextXML"
-    },
-    {
-      "title": "Predicting transcriptional responses to novel chemical perturbations using deep generative model for drug discovery",
-      "title_sha256": "754c7dddda6115449ec243bc10e75b412d208cf3d0e42a1027c673eb606d7967",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-024-53457-1"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep generative"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39462106/"
-    },
-    {
-      "title": "PROST: quantitative identification of spatially variable genes and domain detection in spatial transcriptomics",
-      "title_sha256": "518bb0aac5c35c233b3f1919b585cec973aa40b7d7d181b79186c0627716f426",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-024-44835-w"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "self-attention"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38238417/"
-    },
-    {
-      "title": "scConfluence: single-cell diagonal integration with regularized Inverse Optimal Transport on weakly connected features",
-      "title_sha256": "458264c763e9595ed7467ec6b47a9b39fb51e08df781e4182c04e012c651c9d1",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-024-51382-x"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "multi-layer perceptron",
-        "scVI"
-      ],
-      "scope_rationale": "Reviewed model description or supporting evaluation concerns deep encoders, attention/transformer models, deep image synthesis/segmentation, or direct deep-learning benchmarks/reviews.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11377776/fullTextXML"
-    },
-    {
-      "title": "scTab: Scaling cross-tissue single-cell annotation models",
-      "title_sha256": "97b59d2ee18c1d0294844a91d0109364234570af94812c953620af3b17b5e606",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-024-51059-5"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning",
-        "neural networks"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39098889/"
     },
     {
       "title": "SpiDe-Sr: blind super-resolution network for precise cell segmentation and clustering in spatial proteomics imaging",
@@ -879,63 +625,6 @@
       "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
       "evidence_basis": "primary_method_section",
       "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10978886/fullTextXML"
-    },
-    {
-      "title": "The impacts of active and self-supervised learning on efficient annotation of single-cell expression data",
-      "title_sha256": "7e773ef665814fabb5c68d1109621269d9df4130105a4ad85bdaf389e33b430d",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-024-45198-y"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "self-supervised learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38307875/"
-    },
-    {
-      "title": "Tissue characterization at an enhanced resolution across spatial omics platforms with deep generative model",
-      "title_sha256": "f3615890b9f8af18fd2b2eee6bf568570e168fb03d10a7da0361d8866d0c6aae",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-024-50837-5"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep generative"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39095360/"
-    },
-    {
-      "title": "Using deep learning to quantify neuronal activation from single-cell and spatial transcriptomic data",
-      "title_sha256": "94e8727949f57708e7777f347862a715d47b8420f23ce3d079ef2bcb8cd9c324",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-023-44503-5"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38278804/"
-    },
-    {
-      "title": "Whole brain alignment of spatial transcriptomics between humans and mice with BrainAlign",
-      "title_sha256": "dbecfc8911723f8ff9ea8d8ecf95bfb1f9c2c61fd4195472b514e22ca2d99ad7",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41467-024-50608-2"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "graph neural network",
-        "self-supervised learning"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39080277/"
     },
     {
       "title": "PatchSorter: A high throughput deep learning digital pathology tool for object labeling",
@@ -1471,63 +1160,6 @@
       "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
       "evidence_basis": "primary_method_section",
       "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11401902/fullTextXML"
-    },
-    {
-      "title": "CIRI-Deep Enables Single-Cell and Spatial Transcriptomic Analysis of Circular RNAs with Deep Learning",
-      "title_sha256": "fc2502d0f848f7cc4426a7bb16a76678451fca3ac039659814fbffa2520dec22",
-      "paper_urls": [
-        "https://doi.org/10.1002/advs.202308115"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Deep Learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38308181/"
-    },
-    {
-      "title": "Distribution-Agnostic Deep Learning Enables Accurate Single-Cell Data Recovery and Transcriptional Regulation Interpretation",
-      "title_sha256": "9277b65a15b09b0c56d1078b58add58bc22a290413d9b1ea625aa84d9fb491c8",
-      "paper_urls": [
-        "https://doi.org/10.1002/advs.202307280"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Deep Learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38380499/"
-    },
-    {
-      "title": "scmFormer Integrates Large-Scale Single-Cell Proteomics and Transcriptomics Data by Multi-Task Transformer",
-      "title_sha256": "42de3656a6d70fa9b92b9a108fea997ca2edffe958a3bf9451d0729e04194e75",
-      "paper_urls": [
-        "https://doi.org/10.1002/advs.202307835"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Transformer"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38483032/"
-    },
-    {
-      "title": "Spatially Informed Graph Structure Learning Extracts Insights from Spatial Transcriptomics",
-      "title_sha256": "c87fd5aa047a0a882ded93b1f9193cf93a4e3d276fb1d213a1abb9ed0c1c97a4",
-      "paper_urls": [
-        "https://doi.org/10.1002/advs.202403572"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "autoencoder",
-        "contrastive learning"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://doi.org/10.1002/advs.202403572"
     },
     {
       "title": "LESS: Label-efficient multi-scale learning for cytological whole slide image screening",
@@ -2151,34 +1783,6 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/38754367/"
     },
     {
-      "title": "Single-cell colocalization analysis using a deep generative model",
-      "title_sha256": "22ba4b94fd9ffd3276eccb4d6593b32f9a56e2c42aed8e931f4eb8ebbbb02cc0",
-      "paper_urls": [
-        "https://doi.org/10.1016/j.cels.2024.01.007"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep generative"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38387441/"
-    },
-    {
-      "title": "Tissue module discovery in single-cell-resolution spatial transcriptomics data via cell-cell interaction-aware cell embedding",
-      "title_sha256": "8c0e7446b2dc7ad007e632dfc4c7593baec66145318276c340eb6070ad7fd270",
-      "paper_urls": [
-        "https://doi.org/10.1016/j.cels.2024.05.001"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep-learning"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38823396/"
-    },
-    {
       "title": "An Immunofluorescence-Guided Segmentation Model in Hematoxylin and Eosin Images Is Enabled by Tissue Artifact Correction Using a Cycle-Consistent Generative Adversarial Network",
       "title_sha256": "2179da07109e8f92ecef606102fa6637510c94639c69e6254f0b112c493796fa",
       "paper_urls": [
@@ -2603,20 +2207,6 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/39413732/"
     },
     {
-      "title": "Modeling type 1 diabetes progression using machine learning and single-cell transcriptomic measurements in human islets",
-      "title_sha256": "0063820fdcec6c448c70ed081db0c4255b7e7ce7413543298969a03409045909",
-      "paper_urls": [
-        "https://doi.org/10.1016/j.xcrm.2024.101535"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "convolutional neural networks"
-      ],
-      "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
-      "evidence_basis": "primary_method_section",
-      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11148720/fullTextXML"
-    },
-    {
       "title": "Artificial Intelligence-Powered Spatial Analysis of Tumor-Infiltrating Lymphocytes as a Potential Biomarker for Immune Checkpoint Inhibitors in Patients with Biliary Tract Cancer",
       "title_sha256": "40492a1f95e3f8e2fb649a53722146f43e962328eb2e8dbe189b38fb5843607e",
       "paper_urls": [
@@ -2671,60 +2261,6 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/39439006/"
     },
     {
-      "title": "Benchmarking clustering, alignment, and integration methods for spatial transcriptomics",
-      "title_sha256": "821340795579a50f9438075f6461da34857b304b4f345d60d3de07c400e30188",
-      "paper_urls": [
-        "https://doi.org/10.1186/s13059-024-03361-0"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
-      "evidence_basis": "primary_method_section",
-      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11312151/fullTextXML"
-    },
-    {
-      "title": "Benchmarking computational methods for single-cell chromatin data analysis",
-      "title_sha256": "88bbe475219da2cbfd93d344fee4a83e4a907fe67d9c69b64a377703de163d61",
-      "paper_urls": [
-        "https://doi.org/10.1186/s13059-024-03356-x"
-      ],
-      "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://doi.org/10.1186/s13059-024-03356-x"
-    },
-    {
-      "title": "DANCE: a deep learning library and benchmark platform for single-cell analysis",
-      "title_sha256": "02bb1336a13ce9b53a096ddd7059a3b9395d73228f3489007aa19e6e396f4185",
-      "paper_urls": [
-        "https://doi.org/10.1186/s13059-024-03211-z"
-      ],
-      "relation": "supporting_resource",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38504331/"
-    },
-    {
-      "title": "DeepKINET: a deep generative model for estimating single-cell RNA splicing and degradation rates",
-      "title_sha256": "c115b203d3c661de6de6821d3b8ae700ae5438717ef5d5e696587a79ad247b8e",
-      "paper_urls": [
-        "https://doi.org/10.1186/s13059-024-03367-8"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep generative"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39237934/"
-    },
-    {
       "title": "iIMPACT: integrating image and molecular profiles for spatial transcriptomics analysis",
       "title_sha256": "d033bd41aa830cc84659dc9d609d3ba8c741b6c8fafababf99e7f49b8fb6f83e",
       "paper_urls": [
@@ -2739,90 +2275,6 @@
       "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
       "evidence_basis": "primary_method_section",
       "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11514947/fullTextXML"
-    },
-    {
-      "title": "scCross: a deep generative model for unifying single-cell multi-omics with seamless integration, cross-modal generation, and in silico exploration",
-      "title_sha256": "f347c6cfcb06ec08ae475f2ceb31a5d156b30a00bd79eca4a84a822079a2f5de",
-      "paper_urls": [
-        "https://doi.org/10.1186/s13059-024-03338-z"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep generative"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39075536/"
-    },
-    {
-      "title": "scGIST: gene panel design for spatial transcriptomics with prioritized gene sets",
-      "title_sha256": "b898ed9572b999bed91698c466bff57578c3c03617a22a83a3b98f6ca511b03c",
-      "paper_urls": [
-        "https://doi.org/10.1186/s13059-024-03185-y"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
-      "evidence_basis": "primary_method_section",
-      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10895727/fullTextXML"
-    },
-    {
-      "title": "scHolography: a computational method for single-cell spatial neighborhood reconstruction and analysis",
-      "title_sha256": "c59d1177af6409e636e8e41027b26e9fece9e101fbe9f569033cf4fb94aeaa60",
-      "paper_urls": [
-        "https://doi.org/10.1186/s13059-024-03299-3"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "neural network"
-      ],
-      "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
-      "evidence_basis": "primary_method_section",
-      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11197379/fullTextXML"
-    },
-    {
-      "title": "scPriorGraph: constructing biosemantic cell-cell graphs with prior gene set selection for cell type identification from scRNA-seq data",
-      "title_sha256": "d5ffc4a8f1f96684e59ad8041f44006200947b0c28a286a09dfb39b683106309",
-      "paper_urls": [
-        "https://doi.org/10.1186/s13059-024-03357-w"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "graph neural network"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39103856/"
-    },
-    {
-      "title": "STdGCN: spatial transcriptomic cell-type deconvolution using graph convolutional networks",
-      "title_sha256": "ba2b2d47edef5fe42c95d73e80c8ee405353a115440e6faa2242dc7d882b90aa",
-      "paper_urls": [
-        "https://doi.org/10.1186/s13059-024-03353-0"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "convolutional"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39103939/"
-    },
-    {
-      "title": "DeepMulticut: Deep Learning of Multicut Problem for Neuron Segmentation From Electron Microscopy Volume",
-      "title_sha256": "74ff09e9f3641746ab5cc2d502a76adfa90073ca44f8b685d880a93b2d54dee3",
-      "paper_urls": [
-        "https://doi.org/10.1109/tpami.2024.3409634"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Deep Learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38833401/"
     },
     {
       "title": "Federated Learning for Decentralized Artificial Intelligence in Melanoma Diagnostics",
@@ -2924,75 +2376,6 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/38985503/"
     },
     {
-      "title": "From Genotype to Phenotype: Raman Spectroscopy and Machine Learning for Label-Free Single-Cell Analysis",
-      "title_sha256": "62d1a3d14b4f758b88dc5e0186b257adec3df44af6803c8d8c4d189294740657",
-      "paper_urls": [
-        "https://doi.org/10.1021/acsnano.4c04282"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "neural networks"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38950145/"
-    },
-    {
-      "title": "Fragment-Fusion Transformer: Deep Learning-Based Discretization Method for Continuous Single-Cell Raman Spectral Analysis",
-      "title_sha256": "b6b12c5743766e809270fef903a31baea7dec56cedb587efbeefad6cb1a0271e",
-      "paper_urls": [
-        "https://doi.org/10.1021/acssensors.4c00149"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Deep Learning",
-        "Transformer"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38934798/"
-    },
-    {
-      "title": "Accurate isoform quantification in bulk and single-cell RNA-seq by integrating multi-platform sequencing data and sequence-to-expression models",
-      "title_sha256": "c94d15c1f6a9071d95e99b835e70e9536d97788ff1a347e244575f2c65a8b635",
-      "paper_urls": [
-        "https://www.biorxiv.org/content/10.1101/2024.07.11.603067v2"
-      ],
-      "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://doi.org/10.1101/2024.07.11.603067"
-    },
-    {
-      "title": "CellDiffusion: Enhancing scRNA-seq data integration with accurate inference of cell-cell association",
-      "title_sha256": "aff32ac0267c449a3f338b92c37c40195bf323c56d4ceebdcaa13608bfcd77dd",
-      "paper_urls": [
-        "https://www.biorxiv.org/content/10.1101/2024.01.28.577667v2"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
-      "evidence_basis": "primary_method_section",
-      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13674473/fullTextXML"
-    },
-    {
-      "title": "CNN-based learning of single-cell transcriptomes reveals a blood-detectable multi-cancer signature of brain metastasis",
-      "title_sha256": "45859798640b69918993301d15dc704fe9efb8cf34b889c255e8ea4caa0687c3",
-      "paper_urls": [
-        "https://www.biorxiv.org/content/10.1101/2024.03.08.584083v6"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "CNN"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://doi.org/10.1101/2024.03.08.584083"
-    },
-    {
       "title": "ComPRePS: Unlocking Scalable AI Analysis for Computational Renal Pathology",
       "title_sha256": "6fa81d285637e0784953bff26ddb5150c1d8a73e8c2005b7b9e028d03c84537d",
       "paper_urls": [
@@ -3031,20 +2414,6 @@
       "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
       "evidence_basis": "abstract_method_component",
       "source_url": "https://doi.org/10.1101/2024.11.13.623494"
-    },
-    {
-      "title": "GeneCompass: deciphering universal gene regulatory mechanisms with a knowledge-informed cross-species foundation model",
-      "title_sha256": "b8869a9e277422bb40bdfa356348e2549113e56209e844bf0caaf38575af6f9c",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41422-024-01034-y"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "foundation model"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39375485/"
     },
     {
       "title": "A graph self-supervised residual learning framework for domain identification and data integration of spatial transcriptomics",
@@ -3089,20 +2458,6 @@
       "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11569261/fullTextXML"
     },
     {
-      "title": "Graph attention automatic encoder based on contrastive learning for domain recognition of spatial transcriptomics",
-      "title_sha256": "55a77334f49a25720379718b7b62a6815c9ed70c82f54a0b22a02ac9c874f678",
-      "paper_urls": [
-        "https://doi.org/10.1038/s42003-024-07037-0"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "contrastive learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39424696/"
-    },
-    {
       "title": "Imputing spatial transcriptomics through gene network constructed from protein language model",
       "title_sha256": "71b8b6d94510ab99721e137ecfff4b58da2a3cbe2c74854a0f5b484a300e50a5",
       "paper_urls": [
@@ -3117,175 +2472,6 @@
       "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
       "evidence_basis": "abstract_method_component",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/39369061/"
-    },
-    {
-      "title": "scGraphformer: unveiling cellular heterogeneity and interactions in scRNA-seq data using a scalable graph transformer network",
-      "title_sha256": "022b2bf3cfd5e35a6c73ccf352aef4458b24e1d565609bef651b3df2ff9ac07f",
-      "paper_urls": [
-        "https://doi.org/10.1038/s42003-024-07154-w"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "transformer"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39511415/"
-    },
-    {
-      "title": "scHiCyclePred: a deep learning framework for predicting cell cycle phases from single-cell Hi-C data using multi-scale interaction information",
-      "title_sha256": "dce3b5f82199ee4e062dd923078fa030b6bdaa42aec242486079b5c97341cacf",
-      "paper_urls": [
-        "https://doi.org/10.1038/s42003-024-06626-3"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39085477/"
-    },
-    {
-      "title": "SpatialPrompt: spatially aware scalable and accurate tool for spot deconvolution and domain identification in spatial transcriptomics",
-      "title_sha256": "cbb312957f61ebb17a29cf989599d9754c680117eb67ea9adb9297de4f1d1cd4",
-      "paper_urls": [
-        "https://doi.org/10.1038/s42003-024-06349-5"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "graph neural network"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://doi.org/10.21203/rs.3.rs-3582903"
-    },
-    {
-      "title": "STEM enables mapping of single-cell and spatial transcriptomics data with transfer learning",
-      "title_sha256": "4483fedef56b333be86bc825b4fc8736365c9f0ace54d0a18edf027fca7685dc",
-      "paper_urls": [
-        "https://doi.org/10.1038/s42003-023-05640-1"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "MLP"
-      ],
-      "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
-      "evidence_basis": "primary_method_section",
-      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10771471/fullTextXML"
-    },
-    {
-      "title": "Circumventing drug resistance in gastric cancer: A spatial multi-omics exploration of chemo and immuno-therapeutic response dynamics",
-      "title_sha256": "c1591dde40990ccecb96e2f1bf2863938a5223cf77b0f6b8a16971c810e7f70d",
-      "paper_urls": [
-        "https://doi.org/10.1016/j.drup.2024.101080"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38579635/"
-    },
-    {
-      "title": "Unsupervised spatially embedded deep representation of spatial transcriptomics",
-      "title_sha256": "d99701d65af3c8a90b68f3c66096fe578103077af899c6c648593531d6c1b6f1",
-      "paper_urls": [
-        "https://doi.org/10.1186/s13073-024-01283-x"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "autoencoder"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://doi.org/10.21203/rs.3.rs-665505/v1"
-    },
-    {
-      "title": "A gene regulatory network-aware graph learning method for cell identity annotation in single-cell RNA-seq data",
-      "title_sha256": "656ab4ffef33a0cdd5c46104a3e8e453f4721c55e881389de7da705412a40877",
-      "paper_urls": [
-        "https://doi.org/10.1101/gr.278439.123"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
-      "evidence_basis": "primary_method_section",
-      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11368180/fullTextXML"
-    },
-    {
-      "title": "Single-cell spatial multi-omics and deep learning dissect enhancer-driven gene regulatory networks in liver zonation",
-      "title_sha256": "62812f08c8ef1ff6f56f2255da6a672431a32dd611a7985fc6ec047a96b952db",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41556-023-01316-4"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38182825/"
-    },
-    {
-      "title": "Deep learning training dynamics analysis for single-cell data",
-      "title_sha256": "ca6ead3375c4b5651ffeffcd918d52400908b28cc2b094d05629dd6f0d6addc0",
-      "paper_urls": [
-        "https://doi.org/10.1038/s43588-024-00728-y"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Deep learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://doi.org/10.1038/s43588-024-00728-y"
-    },
-    {
-      "title": "Interpreting single-cell and spatial omics data using deep neural network training dynamics",
-      "title_sha256": "a721d2c852453d5af64ca490086c3bdf3b2af3b6a491bce3ae62d58b91902510",
-      "paper_urls": [
-        "https://doi.org/10.1038/s43588-024-00721-5"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep neural"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39633094/"
-    },
-    {
-      "title": "BANKSY unifies cell typing and tissue domain segmentation for scalable spatial omics data analysis",
-      "title_sha256": "9e3544353b414a7a3c9cc5d7e9d03e1a3a6c4fa40224e80f8e3bcba202ec749a",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41588-024-01664-3"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Deep-learning",
-        "deep-learning"
-      ],
-      "scope_rationale": "Primary method section or official paper discussion identifies a substantive neural/deep-learning component.",
-      "evidence_basis": "primary_method_section",
-      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10937399/fullTextXML"
-    },
-    {
-      "title": "Joint trajectory inference for single-cell genomics using deep learning with a mixture prior",
-      "title_sha256": "b51eec18f14209f187314d6436984d1ff04c2fc3e014b4d80f82560004dbd04d",
-      "paper_urls": [
-        "https://doi.org/10.1073/pnas.2316256121"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39226366/"
     },
     {
       "title": "Dissecting Spatiotemporal Structures in Spatial Transcriptomics via Diffusion-Based Adversarial Learning",
@@ -3303,20 +2489,6 @@
       "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
       "evidence_basis": "abstract_method_component",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/38812530/"
-    },
-    {
-      "title": "eMCI: An Explainable Multimodal Correlation Integration Model for Unveiling Spatial Transcriptomics and Intercellular Signaling",
-      "title_sha256": "b4b5a7611f8d977f273468876fec8acd817db9ed47a28667351c3d95c64c4a4e",
-      "paper_urls": [
-        "https://doi.org/10.34133/research.0522"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep neural"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39494219/"
     },
     {
       "title": "Accurate Spatial Gene Expression Prediction by Integrating Multi-Resolution Features",
@@ -3980,158 +3152,6 @@
       "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
       "evidence_basis": "abstract_method_component",
       "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/765871e77d2ca65126d3d64d31aa6908-Abstract-Conference.html"
-    },
-    {
-      "title": "A benchmark for prediction of transcriptomic responses to chemical perturbations across cell types",
-      "title_sha256": "eae3afd17388a0efdf88516f79579665df7515f844e0a99fc2084dae3793a03f",
-      "paper_urls": [
-        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/24c4d51f3ef48dd2dbab78243ecb26a1-Abstract-Datasets_and_Benchmarks_Track.html"
-      ],
-      "relation": "supporting_resource",
-      "method_terms": [],
-      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/24c4d51f3ef48dd2dbab78243ecb26a1-Abstract-Datasets_and_Benchmarks_Track.html"
-    },
-    {
-      "title": "A versatile informative diffusion model for single-cell ATAC-seq data generation and analysis",
-      "title_sha256": "65b8278c92b18695dec32240bef09d82b0addbda8f94db5b10883f241da17107",
-      "paper_urls": [
-        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/50d277e84b2bcbaadcd84548a87e8cc4-Abstract-Conference.html"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "diffusion model"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/50d277e84b2bcbaadcd84548a87e8cc4-Abstract-Conference.html"
-    },
-    {
-      "title": "Amortized Active Causal Induction with Deep Reinforcement Learning",
-      "title_sha256": "902b31df50576c3ea00d6ec455f3d9b3e38e625127afb5436b41aeb0befe3df8",
-      "paper_urls": [
-        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/4e2c6423d724370b36c3a7612f25b78c-Abstract-Conference.html"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Deep Reinforcement"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/4e2c6423d724370b36c3a7612f25b78c-Abstract-Conference.html"
-    },
-    {
-      "title": "Approximating mutual information of high-dimensional variables using learned representations",
-      "title_sha256": "4728ebc3ce1715ffe8fd149bc5fa776fccc7bad3cd8de943a734b25db5b1d8be",
-      "paper_urls": [
-        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/efa9e3ed9c411aeb53d7bfe38a19d884-Abstract-Conference.html"
-      ],
-      "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/efa9e3ed9c411aeb53d7bfe38a19d884-Abstract-Conference.html"
-    },
-    {
-      "title": "Cell ontology guided transcriptome foundation model",
-      "title_sha256": "28cc5ac72648dc546b94e72edb3af8d7eae2ba51508e2858f7f760641e763393",
-      "paper_urls": [
-        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/0be40478ab6ee0006ee3b38b158bbc8f-Abstract-Conference.html"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "foundation model"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/0be40478ab6ee0006ee3b38b158bbc8f-Abstract-Conference.html"
-    },
-    {
-      "title": "Disentangling Interpretable Factors with Supervised Independent Subspace Principal Component Analysis",
-      "title_sha256": "2d86c071816a95d60264145f927ea4e858ede3da018dc0ca2fc9433a1155316e",
-      "paper_urls": [
-        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/41ca8a0eb2bc4927a499b910934b9b81-Abstract-Conference.html"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "autoencoders",
-        "deep learning"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/41ca8a0eb2bc4927a499b910934b9b81-Abstract-Conference.html"
-    },
-    {
-      "title": "GENOT: Entropic (Gromov) Wasserstein Flow Matching with Applications to Single-Cell Genomics",
-      "title_sha256": "0aa6a4c2d93c00edce1d5285915500215c66d853e001d2a8de47a59da5993375",
-      "paper_urls": [
-        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/bc46e29f91e676747c584ca181cb0ea1-Abstract-Conference.html"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Flow Matching"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/bc46e29f91e676747c584ca181cb0ea1-Abstract-Conference.html"
-    },
-    {
-      "title": "Learning Identifiable Factorized Causal Representations of Cellular Responses",
-      "title_sha256": "9706251ff894caf3f678f674a0cbe680adb5cabf7c65a5f3536c91dab44d0d30",
-      "paper_urls": [
-        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/dc4f891373d19087d1ddda33e81e00e4-Abstract-Conference.html"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep generative"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/dc4f891373d19087d1ddda33e81e00e4-Abstract-Conference.html"
-    },
-    {
-      "title": "Metric Flow Matching for Smooth Interpolations on the Data Manifold",
-      "title_sha256": "34abcab827e63767a70901e9dadb07bf789a0fdc0f12a7d877eb62bb5f9456bf",
-      "paper_urls": [
-        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/f381114cf5aba4e45552869863deaaa7-Abstract-Conference.html"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Flow Matching"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/f381114cf5aba4e45552869863deaaa7-Abstract-Conference.html"
-    },
-    {
-      "title": "Propensity Score Alignment of Unpaired Multimodal Data",
-      "title_sha256": "b3e106b09158b9862af3b219802de0c6aedebeb622d3d70630a10637fe9e8a26",
-      "paper_urls": [
-        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/ff56c8dc4c61017eab9771481b7fda0d-Abstract-Conference.html"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "CNN",
-        "MLP",
-        "masked autoencoder",
-        "scVI"
-      ],
-      "scope_rationale": "Propensity-score alignment trains CNN/MLP classifiers and uses scVI plus masked-autoencoder cell-image features.",
-      "evidence_basis": "primary_full_text_context_review",
-      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/ff56c8dc4c61017eab9771481b7fda0d-Paper-Conference.pdf"
-    },
-    {
-      "title": "Semi-supervised Knowledge Transfer Across Multi-omic Single-cell Data",
-      "title_sha256": "9aaf186bc3dc7c4619ec2fd8582797b200465afb8b522ac3a686834715ff584e",
-      "paper_urls": [
-        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/47f30d67bce3e9824928267e9355420f-Abstract-Conference.html"
-      ],
-      "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/47f30d67bce3e9824928267e9355420f-Abstract-Conference.html"
     },
     {
       "title": "A Large-scale Multi Domain Leukemia Dataset for the White Blood Cells Detection with Morphological Attributes for Explainability",
@@ -5132,20 +4152,6 @@
       "source_url": "https://arxiv.org/abs/2409.03106v1"
     },
     {
-      "title": "Spatial Transcriptomics Analysis of Zero-shot Gene Expression Prediction",
-      "title_sha256": "ed3bbfbe34fcb80b5c180335559094203201ae71f73f035070d8089a99511bca",
-      "paper_urls": [
-        "https://papers.miccai.org/miccai-2024/718-Paper2573.html"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "large language model"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://papers.miccai.org/miccai-2024/718-Paper2573.html"
-    },
-    {
       "title": "Survival analysis of histopathological image based on a pretrained hypergraph model of spatial transcriptomics data",
       "title_sha256": "3774c08c891074aff4c6b1b95ca75c29e3dfd624577a210670e214d3188e99cb",
       "paper_urls": [
@@ -5612,20 +4618,6 @@
       "source_url": "https://doi.org/10.1609/aaai.v38i3.28009"
     },
     {
-      "title": "Comprehensive View Embedding Learning for Single-Cell Multimodal Integration",
-      "title_sha256": "d3860e16959a3a722eab9ee00325e3982bbe477b50fabbcf73ebab6d3db23519",
-      "paper_urls": [
-        "https://doi.org/10.1609/aaai.v38i14.29453"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://doi.org/10.1609/aaai.v38i14.29453"
-    },
-    {
       "title": "PathLDM: Text conditioned Latent Diffusion Model for Histopathology",
       "title_sha256": "10c714822cab93f2fc61cbe4ef3c0d83a0f9084ac2839cd379b1402696fdc121",
       "paper_urls": [
@@ -5735,51 +4727,6 @@
       "source_url": "https://openreview.net/forum?id=AZW3qlCGTe"
     },
     {
-      "title": "CellPLM: Pre-training of Cell Language Model Beyond Single Cells",
-      "title_sha256": "dc95911d0d89cde47139e15e160ad1c24317e91265852201b129c18bfaa9bd7f",
-      "paper_urls": [
-        "https://openreview.net/forum?id=BKXvPDekud"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "large language models",
-        "transformer",
-        "transformers"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://openreview.net/forum?id=BKXvPDekud"
-    },
-    {
-      "title": "Let's do the time-warp-attend: Learning topological invariants of dynamical systems",
-      "title_sha256": "07135a42de6b1b9c830538bf20cdfa01a9a37dbe0ef3e0f670fdd641e9fec2c8",
-      "paper_urls": [
-        "https://openreview.net/forum?id=Fj7Fzm5lWL"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "convolutional",
-        "deep-learning"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://openreview.net/forum?id=Fj7Fzm5lWL"
-    },
-    {
-      "title": "Unbalancedness in Neural Monge Maps Improves Unpaired Domain Translation",
-      "title_sha256": "616cd2a1e1f00a580a6a003a02323ed5ef7099e81743ef54f38f87c324faec2e",
-      "paper_urls": [
-        "https://openreview.net/forum?id=2UnCj3jeao"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "flow matching"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://openreview.net/forum?id=2UnCj3jeao"
-    },
-    {
       "title": "Agent Aggregator with Mask Denoise Mechanism for Histopathology Whole Slide Image Analysis",
       "title_sha256": "597e0a7c865a4aad3a48c2fb49a684d43974def2fa00f55c3916ea0bfce713b2",
       "paper_urls": [
@@ -5821,86 +4768,6 @@
       "scope_rationale": "Reviewed model description or supporting evaluation concerns deep encoders, attention/transformer models, deep image synthesis/segmentation, or direct deep-learning benchmarks/reviews.",
       "evidence_basis": "item_level_context_review",
       "source_url": "https://proceedings.mlr.press/v235/song24b.html"
-    },
-    {
-      "title": "A Computational Framework for Solving Wasserstein Lagrangian Flows",
-      "title_sha256": "19181d7c7eb080f3d5babd3df6cc7f8789da6abba804340eac73c4d40fe8d9e7",
-      "paper_urls": [
-        "https://proceedings.mlr.press/v235/neklyudov24a.html"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://proceedings.mlr.press/v235/neklyudov24a.html"
-    },
-    {
-      "title": "Cell2Sentence: Teaching Large Language Models the Language of Biology",
-      "title_sha256": "cc7ba136f23e3eaf88cf2597eddbb49a601ef3560c159722e7b9b7638b476af9",
-      "paper_urls": [
-        "https://proceedings.mlr.press/v235/levine24a.html"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Large Language Models"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://proceedings.mlr.press/v235/levine24a.html"
-    },
-    {
-      "title": "Estimating Unknown Population Sizes Using the Hypergeometric Distribution",
-      "title_sha256": "9866c5a13b29dcabf7b030317ca521094f05760e4e2e66387a3b0854929f3b27",
-      "paper_urls": [
-        "https://proceedings.mlr.press/v235/hodgson24a.html"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "variational autoencoder"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://proceedings.mlr.press/v235/hodgson24a.html"
-    },
-    {
-      "title": "Fine-grained Classes and How to Find Them",
-      "title_sha256": "3ab4ba43235d3ad83bc684fff6459295049143e33a3873d896dfee5374509548",
-      "paper_urls": [
-        "https://proceedings.mlr.press/v235/grcic24a.html"
-      ],
-      "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://proceedings.mlr.press/v235/grcic24a.html"
-    },
-    {
-      "title": "LangCell: Language-Cell Pre-training for Cell Identity Understanding",
-      "title_sha256": "3ad1bc4d16b7d1286dbd69ce1c73bb5aebdcc813762bcf858ec800329a14086b",
-      "paper_urls": [
-        "https://proceedings.mlr.press/v235/zhao24u.html"
-      ],
-      "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://proceedings.mlr.press/v235/zhao24u.html"
-    },
-    {
-      "title": "Wasserstein Wormhole: Scalable Optimal Transport Distance with Transformer",
-      "title_sha256": "b4d33302d8306da694cf9c785396ad2fdb5a3fa62f79e89daee70467f1a45346",
-      "paper_urls": [
-        "https://proceedings.mlr.press/v235/haviv24a.html"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Transformer"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://proceedings.mlr.press/v235/haviv24a.html"
     },
     {
       "title": "VIMs: Virtual Immunohistochemistry Multiplex staining via Text-to-Stain Diffusion Trained on Uniplex Stains",
@@ -8941,20 +7808,6 @@
       "source_url": "https://arxiv.org/pdf/2404.07208"
     },
     {
-      "title": "iMIRACLE: an Iterative Multi-View Graph Neural Network to Model Intercellular Gene Regulation from Spatial Transcriptomic Data",
-      "title_sha256": "34e363ff49c2cb77d89a5ef46b7723689dfb752a0c26d0e533443cf4a89679a8",
-      "paper_urls": [
-        "https://doi.org/10.1145/3627673.3679574"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Graph Neural Network"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39679382/"
-    },
-    {
       "title": "STFormer: Learning to Explore Spot Relationships for Spatial Transcriptomics Prediction from Histology of Colorectal Cancer",
       "title_sha256": "8b89aa6aba786058c53f023694802a790db1ad1e68ee7da8e0785c168a4e1d32",
       "paper_urls": [
@@ -9709,17 +8562,6 @@
       "source_url": "https://doi.org/10.21203/rs.3.rs-5244032"
     },
     {
-      "title": "CoDi: Contrastive distance cell type annotation for spatially resolved transcriptomics",
-      "title_sha256": "5347ed75624a543f048441aa004c6dcd77995fdc47390eca1c53e0594497c6ff",
-      "paper_urls": [
-        "https://doi.org/10.21203/rs.3.rs-4495419/v1"
-      ],
-      "relation": "research",
-      "scope_rationale": "Primary author code documents a four-layer contrastive MLP encoder and two-layer classifier for spatial-transcriptomic reference annotation.",
-      "evidence_basis": "full abstract plus author code architecture",
-      "source_url": "https://github.com/STOmics/CoDi"
-    },
-    {
       "title": "Multi-Scale Feature Alignment for Continual Learning of Unlabeled Domains",
       "title_sha256": "2f0d98eeb22e54184d2f390ee747dec7a5b1ae738df291a4f0e16d184fcef9fa",
       "paper_urls": [
@@ -9775,25 +8617,11 @@
       "source_url": "https://doi.org/10.1038/s42256-024-00868-w"
     },
     {
-      "title": "Model-Based Explainable Deep Learning for Light-Field Microscopy Imaging",
-      "title_sha256": "b39b7864b985fcd8d5e12075978c7e11353747531178f384e746d1857e4818c4",
-      "paper_urls": [
-        "https://doi.org/10.1109/tip.2024.3387297"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "model-based neural network",
-        "knowledge distillation"
-      ],
-      "scope_rationale": "Integrates wave-optics physics with neural architectures and layer-wise knowledge distillation for 3D cellular neuron localization in light-field microscopy.",
-      "evidence_basis": "crossref_metadata_and_openalex_abstract",
-      "source_url": "https://doi.org/10.1109/tip.2024.3387297"
-    },
-    {
       "title": "Rethinking Multiple Instance Learning for Whole Slide Image Classification: A Good Instance Classifier Is All You Need",
       "title_sha256": "29be40a548a89f1ad710283b87e53e909e41d2d6fb55cfd6983d7b8bd602a35b",
       "paper_urls": [
-        "https://doi.org/10.1109/tcsvt.2024.3400876"
+        "https://doi.org/10.1109/tcsvt.2024.3400876",
+        "https://arxiv.org/abs/2307.02249v2"
       ],
       "relation": "research",
       "method_terms": [
@@ -9809,7 +8637,8 @@
       "title": "FedDBL: Communication and Data Efficient Federated Deep-Broad Learning for Histopathological Tissue Classification",
       "title_sha256": "e0825e1ed2002617b24748613973e10f68f94c6a63fb21c34d4227c259307f5f",
       "paper_urls": [
-        "https://doi.org/10.1109/tcyb.2024.3403927"
+        "https://doi.org/10.1109/tcyb.2024.3403927",
+        "https://arxiv.org/abs/2302.12662v2"
       ],
       "relation": "research",
       "method_terms": [
@@ -9819,36 +8648,6 @@
       "scope_rationale": "Proposes FedDBL combining pretrained deep histopathology feature extractors with single-round federated broad learning for tissue classification.",
       "evidence_basis": "crossref_metadata_and_openalex_abstract",
       "source_url": "https://doi.org/10.1109/tcyb.2024.3403927"
-    },
-    {
-      "title": "Multi-View Adaptive Fusion Network for Spatially Resolved Transcriptomics Data Clustering",
-      "title_sha256": "835b78a356fca8b91d5254aaf9cd9d46092a865a71640a6a602d34f259e72350",
-      "paper_urls": [
-        "https://doi.org/10.1109/tkde.2024.3450333"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "end-to-end deep learning",
-        "multi-view adaptive fusion"
-      ],
-      "scope_rationale": "Proposes MAFN, an end-to-end deep multi-view adaptive fusion network integrating spatial locations and gene expression for SRT clustering.",
-      "evidence_basis": "crossref_metadata_and_openalex_abstract",
-      "source_url": "https://doi.org/10.1109/tkde.2024.3450333"
-    },
-    {
-      "title": "High-order Topology for Deep Single-Cell Multiview Fuzzy Clustering",
-      "title_sha256": "e125240f4f72f3d8456e632802ca16f6b18a63d29603fd4ad17f2e6b934f75ce",
-      "paper_urls": [
-        "https://doi.org/10.1109/tfuzz.2024.3399740"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep multi-view clustering",
-        "single-cell RNA-seq"
-      ],
-      "scope_rationale": "Proposes scMFC, a high-order random-walk deep single-cell multi-view fuzzy clustering network for scRNA-seq cell subtyping.",
-      "evidence_basis": "crossref_metadata_and_openalex_abstract",
-      "source_url": "https://doi.org/10.1109/tfuzz.2024.3399740"
     },
     {
       "title": "SLIDE-Net: A Sequential Modeling Approach With Adaptive Fuzzy C-Mean Empowered Data Balancing Policy for IDC Detection",
@@ -9870,7 +8669,8 @@
       "title": "FMDNN: A Fuzzy-Guided Multigranular Deep Neural Network for Histopathological Image Classification",
       "title_sha256": "93c861d1119d53922465a14a2e5081fa5341e4064cc5c992e0ac418d66c828f7",
       "paper_urls": [
-        "https://doi.org/10.1109/tfuzz.2024.3410929"
+        "https://doi.org/10.1109/tfuzz.2024.3410929",
+        "https://arxiv.org/abs/2407.15312v1"
       ],
       "relation": "research",
       "method_terms": [
@@ -9880,37 +8680,6 @@
       "scope_rationale": "Proposes FMDNN integrating coarse-to-fine cellular morphological granularity with fuzzy representation in a deep network for histopathology classification.",
       "evidence_basis": "crossref_metadata_and_openalex_abstract",
       "source_url": "https://doi.org/10.1109/tfuzz.2024.3410929"
-    },
-    {
-      "title": "Exploring Adversarial Attacks in Federated Learning for Medical Imaging",
-      "title_sha256": "d7092fa9a1fe68f2f33804a20857346a53563646055ae6d6a3433ab100268e5f",
-      "paper_urls": [
-        "https://doi.org/10.1109/tii.2024.3423457"
-      ],
-      "relation": "supporting_resource",
-      "method_terms": [
-        "federated learning",
-        "adversarial attacks"
-      ],
-      "scope_rationale": "Evaluates adversarial attack transferability across federated deep-learning models directly on computational pathology and MRI tumor datasets.",
-      "evidence_basis": "crossref_metadata_and_openalex_abstract",
-      "source_url": "https://doi.org/10.1109/tii.2024.3423457"
-    },
-    {
-      "title": "Domain Generalization with Small Data",
-      "title_sha256": "279fcce203652938b907841958c80c6a4ec277ce70c3bc47a498871508ee8dc3",
-      "paper_urls": [
-        "https://doi.org/10.1007/s11263-024-02028-4"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "probabilistic embeddings",
-        "domain generalization",
-        "contrastive semantic alignment"
-      ],
-      "scope_rationale": "Proposes a probabilistic embedding neural framework with probabilistic MMD and contrastive semantic alignment losses for small-sample domain generalization, validated on multi-center breast histopathology epithelium-stroma classification (NKI, VGH, IHC).",
-      "evidence_basis": "springer_article_page_and_abstract",
-      "source_url": "https://doi.org/10.1007/s11263-024-02028-4"
     },
     {
       "title": "Learning to Generalize over Subpartitions for Heterogeneity-Aware Domain Adaptive Nuclei Segmentation",
@@ -10295,124 +9064,6 @@
       "source_url": "https://doi.org/10.1093/bib/bbad528"
     },
     {
-      "title": "Attention-guided variational graph autoencoders reveal heterogeneity in spatial transcriptomics",
-      "title_sha256": "76725ca6d0728c332894e146a36d8f1b17c89925ec8574cbe32374d03334c727",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae173"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "autoencoder",
-        "graph neural"
-      ],
-      "scope_rationale": "In this study, we introduce AttentionVGAE (AVGN), which integrates slice images, spatial information and raw gene expression while calibrating low-quality gene expression.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae173"
-    },
-    {
-      "title": "Accurately deciphering spatial domains for spatially resolved transcriptomics with stCluster",
-      "title_sha256": "60ea8f85b703a0521d793a3eba1c3d40e7ab40f1b737d0fe641a387a3edb2c53",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae329"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "contrastive learning"
-      ],
-      "scope_rationale": "We introduce stCluster, a novel method that integrates graph contrastive learning with multi-task learning to refine informative representations for spatial transcriptomic data, consequently improving spatial domain identification.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae329"
-    },
-    {
-      "title": "Continually adapting pre-trained language model to universal annotation of single-cell RNA-seq data",
-      "title_sha256": "11f1b4d6f3d25ffc0e4e60a1908631d554b32162d593d94e28a610bbac34bc1b",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae047"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "pre-trained",
-        "transformer",
-        "knowledge distillation"
-      ],
-      "scope_rationale": "In addition, by their powerful ability of information integration and model interpretability, transformer-based pre-trained language models have led to breakthroughs in single-cell biology research.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae047"
-    },
-    {
-      "title": "CoT: a transformer-based method for inferring tumor clonal copy number substructure from scDNA-seq data",
-      "title_sha256": "e4a0903c68a759ad923c40211d7f6551e2b9d2b1bbf04684451065efcc943759",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae187"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "transformer"
-      ],
-      "scope_rationale": "Verified Briefings in Bioinformatics deep-learning study (CoT: a transformer-based method for inferring tumor clonal copy number substructure from scDNA-seq data) in computational pathology, cell imaging, or spatial/single-cell omics.",
-      "evidence_basis": "landmark_title_and_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae187"
-    },
-    {
-      "title": "CPARI: a novel approach combining cell partitioning with absolute and relative imputation to address dropout in single-cell RNA-seq data",
-      "title_sha256": "ae2f781160aaf9b0c6d3dd2fd99502b4586fe844bc7a4da44249fad7eaf60775",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae668"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "autoencoder"
-      ],
-      "scope_rationale": "To address this challenge, we propose a novel imputation model called CPARI, which combines cell partitioning with our designed absolute and relative imputation methods.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae668"
-    },
-    {
-      "title": "DeepKEGG: a multi-omics data integration framework with biological insights for cancer recurrence prediction and biomarker discovery",
-      "title_sha256": "b8f63e3d38db06c377eaaac1aadc4ee6279f648ac2d03405a3d013b4932a9678",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae185"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Deep learning"
-      ],
-      "scope_rationale": "Deep learning-based multi-omics data integration methods have the capability to reveal the mechanisms of cancer development, discover cancer biomarkers and identify pathogenic targets.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae185"
-    },
-    {
-      "title": "GAADE: identification spatially variable genes based on adaptive graph attention network",
-      "title_sha256": "99eff313e1c813281d55a934c3e9e4f56cfd264ec9627c6077711ad34e526a96",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae669"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "graph attention",
-        "neural network",
-        "representation learning"
-      ],
-      "scope_rationale": "To address these issues, we present GAADE, an unsupervised neural network architecture based on graph-structured data representation learning.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae669"
-    },
-    {
-      "title": "HyGAnno: hybrid graph neural network-based cell type annotation for single-cell ATAC sequencing data",
-      "title_sha256": "83e0dba9478dbb693b51d435a9e311c0568fb1dd5486477f38700bd331749977",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae152"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "graph neural",
-        "semi-supervised"
-      ],
-      "scope_rationale": "Here, we present a novel automated cell annotation method that transfers cell type information from a well-labeled scRNA-seq reference to an unlabeled scATAC-seq target, via a parallel graph neural network, in a semi-supervised manner.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae152"
-    },
-    {
       "title": "Innovative super-resolution in spatial transcriptomics: a transformer model exploiting histology images and spatial gene expression",
       "title_sha256": "0c47a565ec450856421bd554525331681e353785ed110eb365e766f008fac351",
       "paper_urls": [
@@ -10425,291 +9076,6 @@
       "scope_rationale": "Verified Briefings in Bioinformatics deep-learning study (Innovative super-resolution in spatial transcriptomics: a transformer model exploiting histology images and spatial gene expression) in computational pathology, cell imaging, or spatial/single-cell omics.",
       "evidence_basis": "landmark_title_and_abstract_review",
       "source_url": "https://doi.org/10.1093/bib/bbae052"
-    },
-    {
-      "title": "MultiSC: a deep learning pipeline for analyzing multiomics single-cell data",
-      "title_sha256": "7a3e879430c8d860f58c42a19247c3badfea1662355dc152f0e36b26a72dcb27",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae492"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning",
-        "autoencoder"
-      ],
-      "scope_rationale": "To address this gap, we propose a novel pipeline called MultiSC for the analysis of MULTIomic Single-Cell data.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae492"
-    },
-    {
-      "title": "PAGE-based transfer learning from single-cell to bulk sequencing enhances model generalization for sepsis diagnosis",
-      "title_sha256": "f2071499db8715363060b3a92f1e51ff46483e5cf676498cd97242db1b9e6a75",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae661"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning",
-        "computational pathology"
-      ],
-      "scope_rationale": "Verified Briefings in Bioinformatics deep-learning study (PAGE-based transfer learning from single-cell to bulk sequencing enhances model generalization for sepsis diagnosis) in computational pathology, cell imaging, or spatial/single-cell omics.",
-      "evidence_basis": "landmark_title_and_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae661"
-    },
-    {
-      "title": "Prior knowledge-guided multilevel graph neural network for tumor risk prediction and interpretation via multi-omics data integration",
-      "title_sha256": "3bed365aae05b290a367c32930c590866d3ee788edb897a79e7d51f2c474a1eb",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae184"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "graph neural",
-        "GNN",
-        "deep learning"
-      ],
-      "scope_rationale": "To effectively integrate multi-omics data and make full use of the prior knowledge, here, we propose a Multilevel-graph neural network (GNN): a hierarchically designed deep learning algorithm that sequentially leverages multi-omics data, gene regulatory networks and pathway information to extract features and enhance a",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae184"
-    },
-    {
-      "title": "scBOL: a universal cell type identification framework for single-cell and spatial transcriptomics data",
-      "title_sha256": "7d1e9436f5d6f52ebcb442c10f816b1095aff1bf1b990f5a93688c74e1538160",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae188"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "autoencoder",
-        "neural network"
-      ],
-      "scope_rationale": "Additionally, emerging spatial transcriptomic technologies, such as in situ hybridization, sequencing and multiplexed imaging, present a novel challenge to current cell type identification strategies that predominantly neglect spatial organization.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae188"
-    },
-    {
-      "title": "scDTL: enhancing single-cell RNA-seq imputation through deep transfer learning with bulk cell information",
-      "title_sha256": "4dc5b6183068a5a554df78436d0d21e67313ade3b900f07dc44556d3a7b7ded7",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae555"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "autoencoder",
-        "domain adaptation",
-        "U-Net"
-      ],
-      "scope_rationale": "However, the dropout events, which are often present in scRNA-seq data, remaining challenges for downstream analysis.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae555"
-    },
-    {
-      "title": "scMMT: a multi-use deep learning approach for cell annotation, protein prediction and embedding in single-cell RNA-seq data",
-      "title_sha256": "556ada579874a11644ada59a35b9a365554eabebc8344886215ada7cb91883fd",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbad523"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Additionally, we constructed a multi-task learning framework based on the GradNorm method to enhance the recognition of challenging immune cells and reduce the impact of label noise by facilitating mutual reinforcement between cell type annotation and protein prediction tasks.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbad523"
-    },
-    {
-      "title": "scNovel: a scalable deep learning-based network for novel rare cell discovery in single-cell transcriptomics",
-      "title_sha256": "befc8b46020fc53e3ec0123a9f38c3f7e3756b6e700468301300d1a9ec78db5f",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae112"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning",
-        "neural network"
-      ],
-      "scope_rationale": "In this work, we introduce scNovel, a powerful deep learning-based neural network that specifically focuses on novel rare cell discovery.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae112"
-    },
-    {
-      "title": "scRGCL: a cell type annotation method for single-cell RNA-seq data using residual graph convolutional neural network with contrastive learning",
-      "title_sha256": "cc5abacc75577404e0bec4fb9f2c3df00c3ffc3c4c1f8bdae7be7c53218bc63d",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae662"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "graph convolutional",
-        "neural network",
-        "contrastive learning"
-      ],
-      "scope_rationale": "A large number of deep learning (DL)-based methods have been proposed to annotate cell types of scRNA-seq data and have achieved impressive results.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae662"
-    },
-    {
-      "title": "scTCA: a hybrid Transformer-CNN architecture for imputation and denoising of scDNA-seq data",
-      "title_sha256": "4e064cc87fa39cdbeac0464957f11530e8dfe46b0acc46d85423cafb5d3fc590",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae577"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Transformer",
-        "CNN"
-      ],
-      "scope_rationale": "Verified Briefings in Bioinformatics deep-learning study (scTCA: a hybrid Transformer-CNN architecture for imputation and denoising of scDNA-seq data) in computational pathology, cell imaging, or spatial/single-cell omics.",
-      "evidence_basis": "landmark_title_and_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae577"
-    },
-    {
-      "title": "SELF-Former: multi-scale gene filtration transformer for single-cell spatial reconstruction",
-      "title_sha256": "1e1cb5832c62039a70a439780404923d75e13ad89d345b424de891d1bf4460a1",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae523"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "transformer"
-      ],
-      "scope_rationale": "To address these challenges, we developed SELF-Former, a transformer-based framework that utilizes multi-scale structures to learn gene representations, while designing spatial correlation constraints for the reconstruction of corresponding ST data.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae523"
-    },
-    {
-      "title": "SpaDiT: diffusion transformer for spatial gene expression prediction using scRNA-seq",
-      "title_sha256": "b1ca07e965c1091105f26da158ca068b1f724a9e37d73f6371bcb96f9d313171",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae571"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "transformer",
-        "deep learning"
-      ],
-      "scope_rationale": "To address the challenge, we develop SpaDiT, a deep learning framework for spatial reconstruction and gene expression prediction using scRNA-seq data.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae571"
-    },
-    {
-      "title": "SpaGIC: graph-informed clustering in spatial transcriptomics via self-supervised contrastive learning",
-      "title_sha256": "440a8d503d758a4089483f164fc0c424a98d826772ef84ffee793d5643b96b78",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae578"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "self-supervised",
-        "contrastive learning",
-        "deep learning"
-      ],
-      "scope_rationale": "To address this issue, we introduce SpaGIC, a novel graph-based deep learning framework integrating graph convolutional networks and self-supervised contrastive learning techniques.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae578"
-    },
-    {
-      "title": "SpaNCMG: improving spatial domains identification of spatial transcriptomics using neighborhood-complementary mixed-view graph convolutional network",
-      "title_sha256": "c2ff22fa14a629963cb773d2168db47eb98ca5df44cef1064a72edd57d5c6db0",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae259"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "graph convolutional",
-        "attention mechanism"
-      ],
-      "scope_rationale": "This paper proposes a SpaNCMG algorithm for the purpose of achieving precise spatial domain description and localization based on a neighborhood-complementary mixed-view graph convolutional network.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae259"
-    },
-    {
-      "title": "SpatialcoGCN: deconvolution and spatial information-aware simulation of spatial transcriptomics data via deep graph co-embedding",
-      "title_sha256": "307190f206be06c95b67744c648b9a63f6e3c5f4da14a73daf5a91b68c4c8d0f",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae130"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "self-supervised",
-        "deep learning"
-      ],
-      "scope_rationale": "In this study, we propose that both of the above issues can be significantly improved by introducing a deep graph co-embedding framework.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae130"
-    },
-    {
-      "title": "Species-agnostic transfer learning for cross-species transcriptomics data integration without gene orthology",
-      "title_sha256": "a136aec35e239e47577fbd2cf8222cd86b4ec760e696982499e324cc3da6e01a",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae004"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning",
-        "computational pathology"
-      ],
-      "scope_rationale": "Verified Briefings in Bioinformatics deep-learning study (Species-agnostic transfer learning for cross-species transcriptomics data integration without gene orthology) in computational pathology, cell imaging, or spatial/single-cell omics.",
-      "evidence_basis": "landmark_title_and_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae004"
-    },
-    {
-      "title": "STCGAN: a novel cycle-consistent generative adversarial network for spatial transcriptomics cellular deconvolution",
-      "title_sha256": "5a14117b45d9c2c4f79a89d5939324fcc9ebbaec583a79224d37467129997bb8",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae670"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "generative adversarial"
-      ],
-      "scope_rationale": "To this end, we propose a novel cycle-consistent generative adversarial network named STCGAN for cellular deconvolution in spatial transcriptomic.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae670"
-    },
-    {
-      "title": "stDiff: a diffusion model for imputing spatial transcriptomics through single-cell transcriptomics",
-      "title_sha256": "910853b708f6ed1c852410094f24883592c49c45ce36e084a8398493da8bb515",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae171"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "diffusion model"
-      ],
-      "scope_rationale": "In contrast, we introduce stDiff, which leverages relationships between gene expression abundance in scRNA-seq data to enhance ST.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae171"
-    },
-    {
-      "title": "Structure-preserved integration of scRNA-seq data using heterogeneous graph neural network",
-      "title_sha256": "67a676278e852f897d623635139f3a45833610aedb3c241de174a52763c0ec30",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae538"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "graph neural",
-        "contrastive learning"
-      ],
-      "scope_rationale": "Given that existing methods disregard the structural information between cells and genes, we proposed a structure-preserved scRNA-seq data integration approach using heterogeneous graph neural network (scHetG).",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae538"
-    },
-    {
-      "title": "VGAE-CCI: variational graph autoencoder-based construction of 3D spatial cell-cell communication network",
-      "title_sha256": "49d7214fe5d9c56c184fa5840c24d508929f244b2b7397e548197449a7f77d9b",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbae619"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "autoencoder",
-        "deep learning"
-      ],
-      "scope_rationale": "To address the aforementioned issues, we propose VGAE-CCI, a deep learning framework based on the Variational Graph Autoencoder, capable of identifying cell-cell communication across multiple tissue layers.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbae619"
     },
     {
       "title": "RegWSI: Whole slide image registration using combined deep feature- and intensity-based methods: Winner of the ACROBAT 2023 challenge",
@@ -10905,20 +9271,6 @@
       "scope_rationale": "Existing computer-aided methods for predicting WSI are mainly based on multiple instance learning (MIL) and its variants.",
       "evidence_basis": "local_archive_abstract_review",
       "source_url": "https://doi.org/10.1016/j.cmpb.2024.108099"
-    },
-    {
-      "title": "STGAT: Graph attention networks for deconvolving spatial transcriptomics data",
-      "title_sha256": "69f9d313800f814df27f8a584fa9aa27f70600729c94893d09093d64067786b7",
-      "paper_urls": [
-        "https://doi.org/10.1016/j.cmpb.2024.108431"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Graph attention"
-      ],
-      "scope_rationale": "However, the lack of single-cell resolution in these profiles demands their integration with single-cell RNA sequencing data for accurate dataset deconvolution.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1016/j.cmpb.2024.108431"
     },
     {
       "title": "Improving diagnosis and outcome prediction of gastric cancer via multimodal learning using whole slide pathological images and gene expression",
@@ -11438,22 +9790,6 @@
       "source_url": "https://doi.org/10.1371/journal.pcbi.1012409"
     },
     {
-      "title": "STGIC: A graph and image convolution-based method for spatial transcriptomic clustering",
-      "title_sha256": "d7c4be6886babaa00b4be1d8e91ddef39b5fda45db810292ac073f04a7f90f43",
-      "paper_urls": [
-        "https://doi.org/10.1371/journal.pcbi.1011935"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "GCN",
-        "graph attention",
-        "GAT"
-      ],
-      "scope_rationale": "Graph convolution network (GCN) and graph attention network (GAT), fed with spatial coordinates derived adjacency and transcription profile derived feature matrix are often used to solve the problem.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1371/journal.pcbi.1011935"
-    },
-    {
       "title": "AI-guided histopathology predicts brain metastasis in lung cancer patients",
       "title_sha256": "4655fff66becd00bbb2fa757045ef5579a13f4e39fe6975de6b235edf530dca7",
       "paper_urls": [
@@ -11513,51 +9849,6 @@
       "source_url": "https://doi.org/10.1007/s00428-024-03841-5"
     },
     {
-      "title": "Deciphering spatial domains from spatially resolved transcriptomics with Siamese graph autoencoder",
-      "title_sha256": "ef882fab790bc0d1e1a0e0bad9e7e8b6f8aa4726a043f9ae3adc9e1a0688f132",
-      "paper_urls": [
-        "https://doi.org/10.1093/gigascience/giae003"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "autoencoder",
-        "graph neural",
-        "GNN"
-      ],
-      "scope_rationale": "Recent advances in spatial domain identification have leveraged graph neural network (GNN) approaches in conjunction with spatial transcriptomics data.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/gigascience/giae003"
-    },
-    {
-      "title": "scGraph2Vec: a deep generative model for gene embedding augmented by graph neural network and single-cell omics data",
-      "title_sha256": "be0b2d997e1537bf224e531b6744a3841986d431bdd8fda9b1b5e13ee5c71686",
-      "paper_urls": [
-        "https://doi.org/10.1093/gigascience/giae108"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep generative",
-        "graph neural"
-      ],
-      "scope_rationale": "Verified GigaScience deep-learning study (scGraph2Vec: a deep generative model for gene embedding augmented by graph neural network and single-cell omics data) in computational pathology, cell imaging, or spatial/single-cell omics.",
-      "evidence_basis": "landmark_title_and_abstract_review",
-      "source_url": "https://doi.org/10.1093/gigascience/giae108"
-    },
-    {
-      "title": "spatiAlign: an unsupervised contrastive learning model for data integration of spatially resolved transcriptomics",
-      "title_sha256": "66815937f0585ee399ffd88f5b24c288e75947899251293bc2f99558a7d082c4",
-      "paper_urls": [
-        "https://doi.org/10.1093/gigascience/giae042"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "contrastive learning"
-      ],
-      "scope_rationale": "We propose spatiAlign, an unsupervised contrastive learning model that employs the expression of all measured genes and the spatial location of cells, to integrate multiple tissue sections.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/gigascience/giae042"
-    },
-    {
       "title": "Graph Perceiver Network for Lung Tumor and Bronchial Premalignant Lesion Stratification from Histopathology",
       "title_sha256": "ddbfd27a518924c6942ca6ea08f42853cbdde2440ab4a178ee0e2550d0933520",
       "paper_urls": [
@@ -11574,35 +9865,6 @@
       "source_url": "https://doi.org/10.1016/j.ajpath.2024.03.009"
     },
     {
-      "title": "SGCAST: symmetric graph convolutional auto-encoder for scalable and accurate study of spatial transcriptomics",
-      "title_sha256": "71d991d197b8ece549e8d3be0aa58c981f427ed7c666bf62ad618ecb5e66f4c6",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbad490"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "graph convolutional"
-      ],
-      "scope_rationale": "Here, we develop SGCAST, an efficient auto-encoder framework to identify spatial domains.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbad490"
-    },
-    {
-      "title": "stAA: adversarial graph autoencoder for spatial clustering task of spatially resolved transcriptomics",
-      "title_sha256": "1f805b1606e155fd190084f334218c80e4c0642e120034f423798aa15d5308db",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbad500"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "autoencoder",
-        "graph neural"
-      ],
-      "scope_rationale": "In the past 2 years, several graph neural network-based methods have emerged, which significantly improved the accuracy of spatial clustering.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbad500"
-    },
-    {
       "title": "Foundation models for fast, label-free detection of glioma infiltration",
       "title_sha256": "98ecd044bfcdc8dc9e35292e2f40657ccc82e77f1139ea658601aa5fe029170c",
       "paper_urls": [
@@ -11617,35 +9879,6 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/39537921/"
     },
     {
-      "title": "A cell atlas foundation model for scalable search of similar human cells",
-      "title_sha256": "c26b51a7dbc2aa7a819daddf41c4509bed3d7b6e02f60ee1f833c41a8d4c3343",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41586-024-08411-y"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "foundation model"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39566551/"
-    },
-    {
-      "title": "Spatial transcriptomic clocks reveal cell proximity effects in brain ageing",
-      "title_sha256": "86cbc55bb4b03451f737a93a06e9e7ca96dc374182ccbed1bd24d103e5ef470e",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41586-024-08334-8"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "GNN",
-        "graph neural network"
-      ],
-      "scope_rationale": "Reviewed evidence supports a substantive deep image/multimodal model, neural spatial analysis, or direct evaluation/resource/review of deep-learning systems.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11798877/fullTextXML"
-    },
-    {
       "title": "Clinical validation of an AI-based pathology tool for scoring of metabolic dysfunction-associated steatohepatitis",
       "title_sha256": "10c6dd81d1ac5756cb9dccb30b8e2e47457fc4a9c598ead599af471519a873f7",
       "paper_urls": [
@@ -11657,20 +9890,6 @@
       "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
       "evidence_basis": "item_level_context_review",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/39496972/"
-    },
-    {
-      "title": "Deep learning-based models for preimplantation mouse and human embryos based on single-cell RNA sequencing",
-      "title_sha256": "e01563489fc0c282aa018e1ea39ea5a6911cc63bf017fa8fd440b648710f713b",
-      "paper_urls": [
-        "https://doi.org/10.1038/s41592-024-02511-3"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Deep learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39543284/"
     },
     {
       "title": "A pathologist-AI collaboration framework for enhancing diagnostic accuracies and efficiencies",
@@ -11697,34 +9916,6 @@
       "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
       "evidence_basis": "explicit_method_in_title_and_metadata",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/38514775/"
-    },
-    {
-      "title": "Accurate Spatial Heterogeneity Dissection and Gene Regulation Interpretation for Spatial Transcriptomics using Dual Graph Contrastive Learning",
-      "title_sha256": "8342a8859fbd83a219d62f09f8b52d3118eb169c2bbf595148abe4bba27d5e26",
-      "paper_urls": [
-        "https://doi.org/10.1002/advs.202410081"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Contrastive Learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39605202/"
-    },
-    {
-      "title": "Integrating Prior Knowledge Using Transformer for Gene Regulatory Network Inference",
-      "title_sha256": "4cd82f6494a46f762a8126410f89facd8fc6087fdd43c097a394c41bc2f2df34",
-      "paper_urls": [
-        "https://doi.org/10.1002/advs.202409990"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Transformer"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39605181/"
     },
     {
       "title": "A robust image segmentation and synthesis pipeline for histopathology",
@@ -12238,32 +10429,6 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/39661030/"
     },
     {
-      "title": "GRACE: Unveiling Gene Regulatory Networks With Causal Mechanistic Graph Neural Networks in Single-Cell RNA-Sequencing Data",
-      "title_sha256": "4eff92455a7b1b40ed9b709d8e5c5905d4c8a02178b31f44b3e570fa0988340b",
-      "paper_urls": [
-        "https://doi.org/10.1109/tnnls.2024.3412753"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Graph Neural Networks"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://europepmc.org/article/MED/38896510"
-    },
-    {
-      "title": "High-Performance Real-World Optical Computing Trained by in Situ Gradient-Based Model-Free Optimization",
-      "title_sha256": "24cb05817ece8abf417c3b6e13c0828ab86d019ed7c3c6bad0ef41e0ab0848f8",
-      "paper_urls": [
-        "https://doi.org/10.1109/tpami.2024.3466853"
-      ],
-      "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39316490/"
-    },
-    {
       "title": "Deep Learning Model for Predicting Immunotherapy Response in Advanced Non-Small Cell Lung Cancer",
       "title_sha256": "081650dd79a01be5c346b8703b88e834a509290c2f96aedab091537c44e8bf35",
       "paper_urls": [
@@ -12306,20 +10471,6 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/39476415/"
     },
     {
-      "title": "Antigen-independent single-cell circulating tumor cell detection using deep-learning-assisted biolasers",
-      "title_sha256": "53e016fe260d8f938c608f1bc954ed5b6b8b08fffb28ab1a079284590c5866bc",
-      "paper_urls": [
-        "https://doi.org/10.1016/j.bios.2024.116984"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep-learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39615221/"
-    },
-    {
       "title": "Inferring disease progression stages in single-cell transcriptomics using a weakly supervised deep learning approach",
       "title_sha256": "eca9c65bf6c449f3e85bfa6b5f4ea9fab2d593f1ed57f8bcdf86ef9ef374d781",
       "paper_urls": [
@@ -12346,34 +10497,6 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/38517078/"
     },
     {
-      "title": "KanCell: dissecting cellular heterogeneity in biological tissues through integrated single-cell and spatial transcriptomics",
-      "title_sha256": "7a3dce3956ec090770c9fc90572580f3a5f128bb46b75b1b080148254bee4c49",
-      "paper_urls": [
-        "https://doi.org/10.1016/j.jgg.2024.11.009"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39577768/"
-    },
-    {
-      "title": "A deep learning framework for in silico screening of anticancer drugs at the single-cell level",
-      "title_sha256": "713ae3d10877a40af4989d9a3f107bf79e9fdd789344b20af569df82c86a526b",
-      "paper_urls": [
-        "https://doi.org/10.1093/nsr/nwae451"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39872221/"
-    },
-    {
       "title": "Profiling cell identity and tissue architecture with single-cell and spatial transcriptomics",
       "title_sha256": "bd3cd1d4a574034594ef4a7857aef1443bb09b0aff4e4ea2aac18b6956f5d7b2",
       "paper_urls": [
@@ -12387,20 +10510,6 @@
       "scope_rationale": "Reviewed evidence supports a substantive deep image/multimodal model, neural spatial analysis, or direct evaluation/resource/review of deep-learning systems.",
       "evidence_basis": "item_level_context_review",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/39169166/"
-    },
-    {
-      "title": "MultiKano: an automatic cell type annotation tool for single-cell multi-omics data based on Kolmogorov-Arnold network and data augmentation",
-      "title_sha256": "71f08fdc5e516bfe0f0f09a542950fa59c7fc94ecac39ab1aa271c47fa9e93ef",
-      "paper_urls": [
-        "https://doi.org/10.1093/procel/pwae069"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Kolmogorov-Arnold network"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://doi.org/10.1093/procel/pwae069"
     },
     {
       "title": "DAWN: Domain-Adaptive Weakly Supervised Nuclei Segmentation via Cross-Task Interactions",
@@ -12436,7 +10545,8 @@
       "title": "Analysis and Validation of Image Search Engines in Histopathology",
       "title_sha256": "5e85e26d8bc9f27c59335cafc8b702b85f970c581a5242b7e7848fd180693387",
       "paper_urls": [
-        "https://doi.org/10.1109/rbme.2024.3425769"
+        "https://doi.org/10.1109/rbme.2024.3425769",
+        "https://arxiv.org/abs/2401.03271v2"
       ],
       "relation": "supporting_resource",
       "method_terms": [
@@ -12599,36 +10709,6 @@
       "source_url": "https://doi.org/10.1109/jbhi.2024.3513716"
     },
     {
-      "title": "pscAdapt: Pre-Trained Domain Adaptation Network Based on Structural Similarity for Cell Type Annotation in Single Cell RNA-seq Data",
-      "title_sha256": "fcc0bde6cda3841ee86613a31b53c981ee4a7973d5824dc3047b1713e59e2d26",
-      "paper_urls": [
-        "https://doi.org/10.1109/jbhi.2024.3468310"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Pre-Trained",
-        "Domain Adaptation"
-      ],
-      "scope_rationale": "To address batch effects, in this study, a pre-trained domain adaptation model based on structural similarity, named pscAdapt, is proposed for cell type annotation.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1109/jbhi.2024.3468310"
-    },
-    {
-      "title": "scIDPMs: Single-Cell RNA-Seq Imputation Using Diffusion Probabilistic Models",
-      "title_sha256": "d72dd9f756541c4968d9a251a53eb9dd111f932541f866837d00727773c9e22b",
-      "paper_urls": [
-        "https://doi.org/10.1109/jbhi.2024.3430554"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "deep neural",
-        "attention mechanism"
-      ],
-      "scope_rationale": "In this study, we present a novel method called scIDPMs that utilizes conditional diffusion probabilistic models to impute scRNA-seq data.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1109/jbhi.2024.3430554"
-    },
-    {
       "title": "SCKansformer: Fine-Grained Classification of Bone Marrow Cells via Kansformer Backbone and Hierarchical Attention Mechanisms",
       "title_sha256": "b4cecd868dade088db70912873d20f756576074a0867be3c8d31a8d31e1df8ab",
       "paper_urls": [
@@ -12641,21 +10721,6 @@
       "scope_rationale": "We propose a novel fine-grained classification model, SCKansformer, for bone marrow blood cells, which addresses these challenges and enhances classification accuracy and efficiency.",
       "evidence_basis": "local_archive_abstract_review",
       "source_url": "https://doi.org/10.1109/jbhi.2024.3471928"
-    },
-    {
-      "title": "scSwinTNet: A Cell Type Annotation Method for Large-Scale Single-Cell RNA-Seq Data Based on Shifted Window Attention",
-      "title_sha256": "8f74c7325143df34aae6fd7554d550e0df47e51da189d49e8e937eac9d54e5d4",
-      "paper_urls": [
-        "https://doi.org/10.1109/jbhi.2024.3487174"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "pre-trained",
-        "attention-based"
-      ],
-      "scope_rationale": "It is a pre-trained tool for annotating cell types in scRNA-seq data, which uses self-attention based on shifted windows and enables intelligent information extraction from gene data.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1109/jbhi.2024.3487174"
     },
     {
       "title": "Transformer-Based Weakly Supervised Learning for Whole Slide Lung Cancer Image Classification",
@@ -12779,6 +10844,17 @@
       "scope_rationale": "This study evaluates Paige Pan Cancer, a novel artificial intelligence tool based on the Virchow foundation model, designed to flag invasive cancer in haematoxylin and eosin-stained slides from 16 primary tissue types.",
       "evidence_basis": "local_archive_abstract_review",
       "source_url": "https://doi.org/10.1007/s00428-024-03988-1"
+    },
+    {
+      "title": "Lung and Colon Cancer Detection Using Deep AI Model",
+      "title_sha256": "68fc3d8b63f64fb069fadbdca53a21f798b8686d5c5272d50ceefdd6ed15d2b3",
+      "paper_urls": [
+        "https://doi.org/10.20944/preprints202409.1042.v1"
+      ],
+      "relation": "research",
+      "scope_rationale": "While analyzing tissue samples is complicated and time-consuming, deep learning techniques have made it possible to complete this process more efficiently and accurately.",
+      "evidence_basis": "Primary paper abstract",
+      "source_url": "https://doi.org/10.20944/preprints202409.1042.v1"
     }
   ]
 }

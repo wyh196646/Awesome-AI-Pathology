@@ -58,7 +58,7 @@ def main():
     suffix = text[end.start():]
     totals += sum(l.startswith("- ") and "[[paper]" in l for l in suffix.splitlines())
     prefix = text[:start.start()]
-    prefix = re.sub(r"- 📚 [\d,]+\+? curated (?:papers|publication entries).*", f"- 📚 {totals:,} curated publication entries in computational pathology and tissue omics", prefix)
+    prefix = re.sub(r"- 📚 [\d,]+\+? curated (?:papers|publication entries).*", f"- 📚 {totals:,} curated publication entries in computational pathology and tissue imaging", prefix)
     prefix = re.sub(r"^- \[20\d\d\]\(papers/20\d\d.md\).*", "- " + " · ".join(f"[{y}](papers/{y}.md)" for y in years), prefix, count=1, flags=re.M)
     readme.write_text(prefix + "\n".join(sections) + "\n" + suffix, encoding="utf-8", newline="\n")
     print("Total publication entries:", totals)

@@ -84,6 +84,18 @@ class DeepLearningScopeTests(unittest.TestCase):
             {"id": "10.21203/rs.3.rs-12345/v1", "title": "Another title",
              "linked_publication_dois": ["10.48550/arxiv.2610.12345"]}, registry))
 
+    def test_excluded_topic_identity_cannot_return(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.make_collection(root)
+            (root / "data/excluded-topic-identities.json").write_text(
+                json.dumps({"identifiers": ["arxiv:2610.12345"], "title_sha256": []})
+            )
+            with self.assertRaisesRegex(ValueError, "prior non-pathology topic exclusion identity"):
+                scope.validate_scope(root)
+        real_excl = json.loads((ROOT / "data/excluded-topic-identities.json").read_text(encoding="utf-8"))
+        self.assertIn("arxiv:2611.24763", real_excl["identifiers"])
+
 
 if __name__ == "__main__":
     unittest.main()

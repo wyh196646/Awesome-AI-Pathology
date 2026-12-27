@@ -44,8 +44,16 @@ class PreprintSearchTests(unittest.TestCase):
 
     def test_cell_tissue_analysis_does_not_require_a_method_buzzword(self):
         config = json.loads((ROOT / "config/literature-keywords.json").read_text())
-        record = {"title": "Single-nucleus states in the kidney", "abstract": "Renal populations differ."}
-        self.assertTrue(module.topic_matches(record, config)[0])
+        for positive in [
+            {"title": "Histological grading of renal biopsy slides", "abstract": "Inter-observer scoring across whole-slide sections."},
+            {"title": "Cell segmentation in H&E tissue sections", "abstract": "Annotated nuclear boundaries in surgical specimens."},
+        ]:
+            self.assertTrue(module.topic_matches(positive, config)[0])
+        for negative in [
+            {"title": "Single-nucleus states in the kidney", "abstract": "Renal populations differ in transcriptomic clustering."},
+            {"title": "Elysium: Simulation-Free Unbalanced Schrödinger Bridges", "abstract": "Single-cell trajectory inference on scRNA-seq measurements."},
+        ]:
+            self.assertFalse(module.topic_matches(negative, config)[0])
 
     def test_promoted_paper_with_changed_title_matches_retained_preprint_id(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -78,10 +86,67 @@ class PreprintSearchTests(unittest.TestCase):
         for record in [
             {"title": "Improving Representation Learning with Cluster Constraints",
              "abstract": "We learn representations from histopathologic tissue images."},
+            {"title": "Spatial transcriptomics domain clustering with H&E histology",
+             "abstract": "We fuse spot gene expression with whole-slide H&E histology images."},
+            {"title": "Pivot: Pathology Vision Ontology Text Alignment",
+             "abstract": "Pathology images contain richer ontological structure than captions typically express."},
+        ]:
+            self.assertTrue(module.topic_matches(record, config)[0])
+        for excluded in [
             {"title": "Spatial transcriptomics domain clustering with graphs", "abstract": "No images are required."},
             {"title": "Cross-modal cell annotation", "abstract": "Integration of single-cell RNA and ATAC data."},
         ]:
-            self.assertTrue(module.topic_matches(record, config)[0])
+            self.assertFalse(module.topic_matches(excluded, config)[0])
+
+    def test_arxiv_queries_sanitize_wildcards_and_quotes_and_pivot_matches(self):
+        config = json.loads((ROOT / "config/literature-keywords.json").read_text())
+        queries = list(module.arxiv_queries(config))
+        self.assertTrue(queries)
+        for _group, _batch, query in queries:
+            self.assertNotIn("*", query)
+            self.assertNotIn("ti:H&E OR", query)
+            self.assertLessEqual(query.count("ti:"), 12)
+        pivot = {"title": "Pivot: Pathology Vision Ontology Text Alignment",
+                 "abstract": "Pathology images contain richer ontological structure."}
+        eligible, groups, _methods = module.topic_matches(pivot, config)
+        self.assertTrue(eligible)
+        self.assertIn("histology_cytology", groups)
+
+    def test_arxiv_records_dual_sort_recovers_weekend_submissions(self):
+        config = {"topic_groups": {"histology": ["pathology"]}, "arxiv_page_size": 5, "arxiv_max_pages_per_group": 2}
+        weekend_feed = b"""<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <entry>
+    <id>http://arxiv.org/abs/2612.31811v1</id>
+    <updated>2026-12-21T01:08:27Z</updated>
+    <published>2026-12-19T01:08:27Z</published>
+    <title>Pivot: Pathology Vision Ontology Text Alignment</title>
+    <summary>Pathology images with ontology alignment.</summary>
+  </entry>
+</feed>"""
+        seen_sorts = []
+        def fake_request(url, cache, source, **kwargs):
+            qs = dict(part.split("=", 1) for part in url.split("?", 1)[1].split("&"))
+            seen_sorts.append(qs.get("sortBy"))
+            if qs.get("sortBy") == "submittedDate":
+                return weekend_feed
+            return b"""<?xml version="1.0" encoding="UTF-8"?><feed xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/"><opensearch:totalResults>0</opensearch:totalResults></feed>"""
+        original = module.request
+        module.request = fake_request
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                rows = module.arxiv_records(config, "2026-12-18", "2026-12-20", Path(tmp), [])
+        finally:
+            module.request = original
+        self.assertEqual(seen_sorts, ["submittedDate", "lastUpdatedDate"])
+        self.assertEqual([r["id"] for r in rows], ["2612.31811"])
+
+    def test_topic_scope_exclusion_blocks_elysium(self):
+        exclusions = json.loads((ROOT / "data/excluded-topic-identities.json").read_text(encoding="utf-8"))
+        rec = {"id": "https://arxiv.org/abs/2611.24763v1",
+               "title": "Elysium: Simulation-Free Unbalanced Schrödinger Bridges"}
+        self.assertIsNotNone(module.topic_scope_exclusion(rec, exclusions))
 
     def test_generic_spatial_and_single_cell_meanings_are_not_candidates(self):
         config = json.loads((ROOT / "config/literature-keywords.json").read_text())
