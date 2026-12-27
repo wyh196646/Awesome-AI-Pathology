@@ -192,36 +192,6 @@
       "source_url": "https://doi.org/10.1109/tip.2020.3023795"
     },
     {
-      "title": "Spatially-Variant CNN-Based Point Spread Function Estimation for Blind Deconvolution and Depth Estimation in Optical Microscopy",
-      "title_sha256": "16aa796fd16ef65d678ba38ce7368c95bb59d320ab36a10e5b8ecd2968531041",
-      "paper_urls": [
-        "https://doi.org/10.1109/tip.2020.2986880"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "convolutional neural network",
-        "blind deconvolution"
-      ],
-      "scope_rationale": "Estimates spatially-variant optical microscopy PSF parameters via CNNs for blind deconvolution and focal-plane depth recovery.",
-      "evidence_basis": "crossref_metadata_and_openalex_abstract",
-      "source_url": "https://doi.org/10.1109/tip.2020.2986880"
-    },
-    {
-      "title": "A Recurrent Neural Network for Particle Tracking in Microscopy Images Using Future Information, Track Hypotheses, and Multiple Detections",
-      "title_sha256": "d2529a3eb024f2fa0a49064dc7e1c0b917e53b88fd8e164cd3cccdebfa6e92f4",
-      "paper_urls": [
-        "https://doi.org/10.1109/tip.2020.2964515"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "recurrent neural network",
-        "particle tracking"
-      ],
-      "scope_rationale": "Introduces a bidirectional deep recurrent neural network for label-free tracking of subcellular and viral particles in time-lapse fluorescence microscopy.",
-      "evidence_basis": "crossref_metadata_and_openalex_abstract",
-      "source_url": "https://doi.org/10.1109/tip.2020.2964515"
-    },
-    {
       "title": "Going deeper through the Gleason scoring scale: An automatic end-to-end system for histology prostate grading and cribriform pattern detection",
       "title_sha256": "cd7c0dc1ef7adec330f4af623d86fa4e96b10ffe5894f3df97279baed9608976",
       "paper_urls": [

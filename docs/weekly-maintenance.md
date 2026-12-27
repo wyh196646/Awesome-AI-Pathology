@@ -1,12 +1,15 @@
 # Scope and weekly maintenance
 
-Scope and recall safeguards updated **2026-11-16**. This policy supersedes the image-input restriction
-used in the [2023–2026 search audit](literature-search-2023-2026.md).
-The first expanded search is documented in the [2026-10-05 update](updates/2026-10-05.md).
-The collection covers deep-learning research in computational pathology, tissue/cell
-imaging, spatial and single-cell omics, and cancer multimodal omics. Each admitted paper
-needs evidence of a substantive deep-learning contribution or a direct supporting role.
-Spatial/single-cell methods can qualify without a histopathology image input.
+Scope and recall safeguards updated **2026-12-27**. This policy supersedes the
+2026-11-16 image-free single-cell/spatial expansion and enforces strict
+computational pathology boundaries across the entire collection.
+The collection covers deep-learning research in computational pathology,
+histopathology, cytopathology, tissue and cellular microscopy, pathology
+vision-language/agent workflows, and histopathology- or tissue-image-coupled
+spatial omics and cancer multimodal modeling. Each admitted paper needs
+evidence of a substantive deep-learning contribution or a direct supporting
+role. Pure single-cell sequencing, Cell Painting drug screens, radiology-only
+models without pathology images, and image-free spatial omics are excluded.
 The [Chinese search-method explanation](search-method.md) describes source roles,
 keyword families, admission rules and coverage limits.
 
@@ -18,11 +21,9 @@ alone miss methods evaluated on tissue or cell data.
 
 | Family | Representative keywords |
 | --- | --- |
-| Histology and cytology | pathology, pathologist*, histopath*, histologic, cytology, pathomics, WSI, whole slide, H&E, virtual staining, nuclei, glands, mitoses, blood smear, bone marrow, slide navigation, gaze, diagnostic copilots, pathology agents |
-| Spatial omics | spatial transcriptomics/proteomics/multiomics, spatially variable genes, spatial domains, deconvolution, spatial chromatin, MERFISH, seqFISH, Visium, Xenium, CosMx, Stereo-seq |
-| Single-cell methods | scRNA-seq, snRNA-seq, scATAC-seq, snATAC-seq, single-nucleus, multiome, cell type annotation, cell atlas, cross-modal annotation, representation learning, cell-state mapping, CellProfiler, Cell Painting, cell phenotyping |
-| Tissue microenvironment | tumor/tumour microenvironment, spatial niches, tissue architecture, cell-cell communication, ligand-receptor, tumor-stroma |
-| Cancer multimodal omics | multiomics, radiogenomics, genomics-guided imaging, molecular prediction, cross-modal imputation, missing modality, survival, pan-cancer |
+| Histology and cytology | pathology, pathologist*, histopath*, histologic, cytology, pathomics, WSI, whole slide, H&E, IHC, virtual staining, nuclei segmentation, glands, mitotic figures, blood smear, bone marrow, Pap smear, slide navigation, gaze, diagnostic copilots, pathology agents, mIF, imaging mass cytometry |
+| Image-coupled spatial omics | spatial transcriptomics/proteomics/multiomics paired with histology, H&E, immunofluorescence, DAPI/nuclear morphology or tissue microscopy (Visium, Xenium, CosMx, Stereo-seq, CODEX, MIBI, t-CyCIF) |
+| Cancer multimodal pathology | pathogenomics, histogenomics, pathology-genomics, radiology-pathology, multimodal survival and molecular biomarker prediction combining pathology WSIs with omics/radiology |
 
 Method terms include machine/deep learning, foundation models, graph models,
 contrastive/self-supervised learning, diffusion, flows, optimal transport,
@@ -44,9 +45,9 @@ research contribution. Routine neural preprocessing alone needs further evidence
 Exclude pure statistical, Bayesian, kernel and traditional-machine-learning methods,
 descriptive atlases and wet-lab studies that lack a direct deep-learning research or
 supporting role. Apply this rule to every publication year and source. Cancer multimodal
-omics includes deep-learning genomics-guided imaging and survival modeling. Exclude
-unrelated radiology-only, drug/protein-sequence-only studies, editorials, comments,
-retractions and duplicate versions. Plant-only applications and unrelated microbial studies are
+omics includes deep-learning genomics-guided imaging and survival modeling. Unrelated radiology-only, drug/protein-sequence-only, pure single-cell sequencing,
+Cell Painting perturbation screens, and image-free spatial-omics studies are
+outside the computational pathology scope. Plant-only, speech-only, and unrelated microbial studies are
 outside the biomedical tissue scope, although general methods can use them as
 additional benchmarks. New backfill entries start in 2023; revisions of older
 papers already in the collection can still be checked and updated. The targeted
@@ -63,8 +64,11 @@ record listing both verified publication identities. Match the actual neural
 component or direct supporting role. Broad AI wording alone needs contextual
 review. Frozen encoders, model calibration and human–AI evaluation can qualify.
 
-The collectors retain broad retrieval and add `method_scope_exclusion` when a
-candidate matches `data/excluded-method-identities.json`. Consult the recorded
+The collectors retain broad pathology-image retrieval and add `method_scope_exclusion`
+when a candidate matches `data/excluded-method-identities.json`, and
+`topic_scope_exclusion` when a candidate matches `data/excluded-topic-identities.json`
+(for previously removed image-free single-cell/spatial or non-pathology items such as
+`arXiv:2611.24763`). Consult the recorded
 removal or pending decision and original entry in the
 [whole-collection scope audit](updates/2026-11-16-deep-learning-scope.md).
 Readmission requires new source evidence and a corresponding registry/evidence
@@ -119,7 +123,7 @@ Resolve linked Europe PMC formal DOIs and PMID/source references. Linked DOI
 identities participate in exclusion checks and existing-entry matching. Index
 links can be inferred from title/first-author agreement and require primary
 identity confirmation before admission or automatic merging.
-Keep Fuji and SSRN BRIGHT as source-coverage sentinels and preserve all unresolved
+Keep Pivot (`arXiv:2612.31811`), PathCowork (`arXiv:2610.39441`), Fuji, and SSRN BRIGHT as source-coverage sentinels and preserve all unresolved
 candidates. Dated maintenance announcements belong only in `docs/updates/`.
 
 ## Targeted journal backfills
@@ -199,7 +203,8 @@ unavailable future proceedings.
 
 ## Weekly preprint workflow
 
-The local scheduled task runs **Mondays at 09:00 Asia/Shanghai** and returns to
+The local scheduled task runs **Mondays at 14:00 Asia/Shanghai** (06:00 UTC) so
+weekend arXiv announcements are indexed in the Atom API before collection, and returns to
 the maintenance chat. It searches **arXiv, bioRxiv and medRxiv**. It is configured
 in the desktop app; this repository documents its workflow, not its scheduler.
 For local scheduled work, the computer must be on, the desktop app running and
@@ -280,7 +285,7 @@ this checkout available. See the [official scheduling documentation](https://lea
    Distinguish automatic full-abstract triage, item-level abstract review,
    publication verification and unresolved candidates in the audit. Never count
    an unreviewed candidate as excluded, admitted or a completed source review.
-   Check the known sentinel arXiv:2610.39441 against both query construction and
+   Check the known sentinels `arXiv:2612.31811` (Pivot) and `arXiv:2610.39441` (PathCowork) against both query construction (`submittedDate` + `lastUpdatedDate`) and `search_arxiv_html.py` cross-checking, alongside
    candidate filtering; investigate any future user-reported omission similarly.
 7. Publish a focused commit and push to the owned GitHub repository. Follow the
    existing branch/PR review-and-merge workflow, attach any created PR to the

@@ -1,0 +1,757 @@
+{
+  "date": "2026-12-27",
+  "utc_cutoff": "2026-12-26",
+  "before_count": 5251,
+  "purged_count": 1085,
+  "purged_by_category": {
+    "PURGE_NON_PATHOLOGY_MODALITY_OR_GENERIC": 342,
+    "PURGE_PURE_SINGLE_CELL": 392,
+    "PURGE_IMAGE_FREE_SPATIAL": 351
+  },
+  "purged_by_file": {
+    "README.md": 11,
+    "papers/2023.md": 82,
+    "papers/2024.md": 136,
+    "papers/2025.md": 237,
+    "papers/2026.md": 619
+  },
+  "recovered_added_count": 84,
+  "recovered_skipped_existing_count": 2,
+  "recovered_by_year": {
+    "2023": 1,
+    "2024": 1,
+    "2025": 2,
+    "2026": 80
+  },
+  "recovered_by_venue": {
+    "Research Square": 6,
+    "Preprints.org": 5,
+    "arXiv": 66,
+    "ISBI 2026": 1,
+    "bioRxiv": 4,
+    "medRxiv": 2
+  },
+  "after_count": 4250,
+  "after_by_year": {
+    "2016": 1,
+    "2017": 2,
+    "2018": 5,
+    "2019": 16,
+    "2020": 21,
+    "2021": 35,
+    "2022": 72,
+    "2023": 519,
+    "2024": 768,
+    "2025": 1015,
+    "2026": 1796
+  },
+  "sentinels_verified": {
+    "excluded_non_pathology_example": {
+      "id": "arXiv:2611.24763v1",
+      "title": "Elysium: Simulation-Free Unbalanced Schrödinger Bridges",
+      "action": "removed_and_added_to_data/excluded-topic-identities.json"
+    },
+    "recovered_arxiv_examples": [
+      {
+        "id": "arXiv:2612.31811v1",
+        "title": "Pivot: Pathology Vision Ontology Text Alignment",
+        "first_posted": "2026-12-19"
+      },
+      {
+        "id": "arXiv:2612.31818v1",
+        "title": "LACONIC: Scaling Up Pathology Visual-Language Pretraining Data with Numerous Images and Limited Captions",
+        "first_posted": "2026-12-19"
+      }
+    ],
+    "excluded_journal_example": {
+      "title": "A clinically conditional deep learning model for predicting histological subtypes of pituitary neuroendocrine tumors from hematoxylin-eosin whole-slide images",
+      "title_sha256": "87c1e69aa62faee8210501b0bf95e4db1a494a40d03dac390c1b3bfa2a7c79af",
+      "identifiers": [
+        "arxiv:2612.34294",
+        "doi:10.1186/s12911-026-03918-y"
+      ],
+      "journal": "BMC Medical Informatics and Decision Making"
+    }
+  },
+  "pipeline_and_cron_fixes": [
+    "Moved scheduled weekly sidecar run from Monday 09:00 Asia/Shanghai (01:00 UTC) to Monday 14:00 Asia/Shanghai (06:00 UTC) to eliminate weekend arXiv Atom announcement lag.",
+    "Updated scripts/search_preprints.py arxiv_records() to query both submittedDate and lastUpdatedDate, and arxiv_queries() to strip unsupported wildcards and quote H&E / multi-word clauses safely.",
+    "Removed single_cell topic group from config/literature-keywords.json and enforced image_requiring_groups + image_modality_terms for spatial omics and cancer multimodal papers.",
+    "Added data/excluded-topic-identities.json enforcement across scripts/deep_learning_scope.py, scripts/search_preprints.py, and scripts/search_additional_preprints.py.",
+    "Updated scripts/weekly checkpoints: arxiv, biorxiv, medrxiv advanced to 2026-12-26 after full pathology triage; europepmc_preprints last_retrieval_until advanced to 2026-12-26 while keeping last_successful_until null until historical 2023-2026 queue triage finishes."
+  ],
+  "sample_recovered_titles": [
+    {
+      "year": "2023",
+      "venue": "Research Square",
+      "id": "10.21203/rs.3.rs-2988347/v1",
+      "first_posted": "2023-06-02",
+      "title": "SEA-NET: Medical image segmentation network based on spiral squeeze-and-excitation and attention modules",
+      "url": "https://doi.org/10.21203/rs.3.rs-2988347/v1"
+    },
+    {
+      "year": "2024",
+      "venue": "Preprints.org",
+      "id": "10.20944/preprints202409.1042.v1",
+      "first_posted": "2024-09-13",
+      "title": "Lung and Colon Cancer Detection Using Deep AI Model",
+      "url": "https://doi.org/10.20944/preprints202409.1042.v1"
+    },
+    {
+      "year": "2025",
+      "venue": "Preprints.org",
+      "id": "10.20944/preprints202509.1352.v1",
+      "first_posted": "2025-09-16",
+      "title": "Federated Learning for Multi-Institutional AI in Healthcare via Digital Pathology",
+      "url": "https://doi.org/10.20944/preprints202509.1352.v1"
+    },
+    {
+      "year": "2025",
+      "venue": "arXiv",
+      "id": "2511.07560",
+      "first_posted": "2025-11-10",
+      "title": "EvoPS: Evolutionary Patch Selection for Whole Slide Image Analysis in Computational Pathology",
+      "url": "https://arxiv.org/abs/2511.07560v2"
+    },
+    {
+      "year": "2026",
+      "venue": "ISBI 2026",
+      "id": "2602.23557",
+      "first_posted": "2026-02-26",
+      "title": "Hierarchical Multi-Scale Graph Learning with Knowledge-Guided Attention for Whole-Slide Image Survival Analysis",
+      "url": "https://doi.org/10.1109/ISBI61048.2026.11515563"
+    },
+    {
+      "year": "2026",
+      "venue": "Preprints.org",
+      "id": "10.20944/preprints202606.0693.v1",
+      "first_posted": "2026-06-09",
+      "title": "Systematic Evaluation of Vision Transformers for Automated Cervical Cancer Classification: Optimization, Statistical Validation, and Clinical Interpretability",
+      "url": "https://doi.org/10.20944/preprints202606.0693.v1"
+    },
+    {
+      "year": "2026",
+      "venue": "Preprints.org",
+      "id": "10.20944/preprints202609.1273.v1",
+      "first_posted": "2026-09-16",
+      "title": "Reliability-Aware Multi-Magnification Aggregation for Patient-Level Breast Histopathology Classification",
+      "url": "https://doi.org/10.20944/preprints202609.1273.v1"
+    },
+    {
+      "year": "2026",
+      "venue": "Preprints.org",
+      "id": "10.20944/preprints202612.2491.v1",
+      "first_posted": "2026-12-23",
+      "title": "Low-MagnificationWeakly Supervised Classification of Canine Cutaneous Tumors: Dual-View Attention, Calibrated Deferral, and Scanner Shift",
+      "url": "https://doi.org/10.20944/preprints202612.2491.v1"
+    },
+    {
+      "year": "2026",
+      "venue": "Research Square",
+      "id": "10.21203/rs.3.rs-11673383/v1",
+      "first_posted": "2026-12-21",
+      "title": "Deploying AI pathology models at new hospitals",
+      "url": "https://doi.org/10.21203/rs.3.rs-11673383/v1"
+    },
+    {
+      "year": "2026",
+      "venue": "Research Square",
+      "id": "10.21203/rs.3.rs-12125482/v1",
+      "first_posted": "2026-12-21",
+      "title": "Sampling across sources improves patient ranking more than cell ranking in virtual staining",
+      "url": "https://doi.org/10.21203/rs.3.rs-12125482/v1"
+    },
+    {
+      "year": "2026",
+      "venue": "Research Square",
+      "id": "10.21203/rs.3.rs-12025785/v1",
+      "first_posted": "2026-12-24",
+      "title": "Risk-based review prioritisation of AI classifier–reference mismatches in digital pathology: a PatchCamelyon benchmark study",
+      "url": "https://doi.org/10.21203/rs.3.rs-12025785/v1"
+    },
+    {
+      "year": "2026",
+      "venue": "Research Square",
+      "id": "10.21203/rs.3.rs-11996600/v1",
+      "first_posted": "2026-12-24",
+      "title": "Weakly Supervised Multiple Instance Learning for Benign–Malignant Classification of Parotid Gland Tumors on Whole-Slide Images",
+      "url": "https://doi.org/10.21203/rs.3.rs-11996600/v1"
+    },
+    {
+      "year": "2026",
+      "venue": "Research Square",
+      "id": "10.21203/rs.3.rs-12082290/v1",
+      "first_posted": "2026-12-25",
+      "title": "Multimodal Multiscale Attention Learning for Postoperative STAS Prediction in Lung Cancer from Multicenter CT and Histopathology Images: A Multicenter Study",
+      "url": "https://doi.org/10.21203/rs.3.rs-12082290/v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2601.02543",
+      "first_posted": "2026-01-05",
+      "title": "Normalized Conditional Mutual Information Surrogate Loss for Deep Neural Classifiers",
+      "url": "https://arxiv.org/abs/2601.02543v3"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2601.11691",
+      "first_posted": "2026-01-16",
+      "title": "Explainable histomorphology-based survival prediction of glioblastoma, IDH-wildtype",
+      "url": "https://arxiv.org/abs/2601.11691v3"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2601.20729",
+      "first_posted": "2026-01-28",
+      "title": "Deep Semi-Supervised Survival Analysis for Predicting Cancer Prognosis",
+      "url": "https://arxiv.org/abs/2601.20729v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2602.04585",
+      "first_posted": "2026-02-04",
+      "title": "ImmuVis: Hyperconvolutional Foundation Model for Imaging Mass Cytometry",
+      "url": "https://arxiv.org/abs/2602.04585v3"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2602.09318",
+      "first_posted": "2026-02-10",
+      "title": "GAFR-Net: A Graph Attention and Fuzzy-Rule Network for Interpretable Breast Cancer Image Classification",
+      "url": "https://arxiv.org/abs/2602.09318v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2602.17402",
+      "first_posted": "2026-02-19",
+      "title": "A Contrastive Variational AutoEncoder for NSCLC Survival Prediction with Missing Modalities",
+      "url": "https://arxiv.org/abs/2602.17402v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2603.04947",
+      "first_posted": "2026-03-05",
+      "title": "Adaptive Prototype-based Interpretable Grading of Prostate Cancer",
+      "url": "https://arxiv.org/abs/2603.04947v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2603.08143",
+      "first_posted": "2026-03-09",
+      "title": "Fourier Transform Infrared microspectroscopy-based super-resolution virtual staining of unlabeled tissues by pixel Diffusion Transformer",
+      "url": "https://arxiv.org/abs/2603.08143v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2603.08605",
+      "first_posted": "2026-03-09",
+      "title": "Weakly Supervised Teacher-Student Framework with Progressive Pseudo-mask Refinement for Gland Segmentation",
+      "url": "https://arxiv.org/abs/2603.08605v3"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2603.15980",
+      "first_posted": "2026-03-16",
+      "title": "Standardizing Medical Images at Scale for AI",
+      "url": "https://arxiv.org/abs/2603.15980v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2603.19925",
+      "first_posted": "2026-03-20",
+      "title": "ReconMIL: Synergizing Latent Space Reconstruction with Bi-Stream Mamba for Whole Slide Image Analysis",
+      "url": "https://arxiv.org/abs/2603.19925v2"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2603.29977",
+      "first_posted": "2026-03-31",
+      "title": "Quantifying Cross-Modal Interactions in Multimodal Glioma Survival Prediction via InterSHAP: Evidence for Additive Signal Integration",
+      "url": "https://arxiv.org/abs/2603.29977v2"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2604.04239",
+      "first_posted": "2026-04-05",
+      "title": "Good Rankings, Wrong Probabilities: A Calibration Audit of Multimodal Cancer Survival Models",
+      "url": "https://arxiv.org/abs/2604.04239v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2604.08469",
+      "first_posted": "2026-04-09",
+      "title": "Persistence-Augmented Neural Networks",
+      "url": "https://arxiv.org/abs/2604.08469v2"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2604.13795",
+      "first_posted": "2026-04-15",
+      "title": "Artificial intelligence application in lymphoma diagnosis with Vision Transformer using weakly supervised training",
+      "url": "https://arxiv.org/abs/2604.13795v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2605.02660",
+      "first_posted": "2026-05-04",
+      "title": "Biological Spatial Priors Regularize Foundation Model Representations for Cross-Site MSI Generalization in Colorectal Cancer",
+      "url": "https://arxiv.org/abs/2605.02660v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2605.12575",
+      "first_posted": "2026-05-12",
+      "title": "Are Compact Rationales Free? Measuring Tile Selection Headroom in Frozen WSI-MIL",
+      "url": "https://arxiv.org/abs/2605.12575v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2605.12650",
+      "first_posted": "2026-05-12",
+      "title": "CRAFT: Clinical Reward-Aligned Finetuning for Medical Image Synthesis",
+      "url": "https://arxiv.org/abs/2605.12650v2"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2605.16834",
+      "first_posted": "2026-05-16",
+      "title": "ReLATE: Learning Relative Representations for Post-Hoc Multimodal Alignment",
+      "url": "https://arxiv.org/abs/2605.16834v2"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2605.21454",
+      "first_posted": "2026-05-20",
+      "title": "ProtoPathway: Biologically Structured Prototype-Pathway Fusion for Multimodal Cancer Survival Prediction",
+      "url": "https://arxiv.org/abs/2605.21454v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2606.14568",
+      "first_posted": "2026-06-12",
+      "title": "Trimodal Glioma Representation Alignment via Volumetric Contrastive Learning",
+      "url": "https://arxiv.org/abs/2606.14568v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2606.20738",
+      "first_posted": "2026-06-17",
+      "title": "An approach with Visual and Tabular Mamba to multimodal medical data using Mixed Fusion",
+      "url": "https://arxiv.org/abs/2606.20738v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2606.28419",
+      "first_posted": "2026-06-25",
+      "title": "MedDiffuseMix: Preserving Diagnostic Evidence with Saliency-Aware Diffusion Medical Image Data Augmentation",
+      "url": "https://arxiv.org/abs/2606.28419v2"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2607.21343",
+      "first_posted": "2026-07-23",
+      "title": "M$^3$-Gen: Interpretable Multimodal Generation of Gene Expression Profiles Using Clinical and Imaging Data",
+      "url": "https://arxiv.org/abs/2607.21343v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2607.23594",
+      "first_posted": "2026-07-26",
+      "title": "Weakly Supervised Instance-Level Gleason Pattern Estimation Using Primary and Secondary Labels",
+      "url": "https://arxiv.org/abs/2607.23594v2"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2608.00544",
+      "first_posted": "2026-08-01",
+      "title": "Zero-Cost Virtual RNA: Approximating Immunotherapy Signatures via Cross-Modal WSI Retrieval",
+      "url": "https://arxiv.org/abs/2608.00544v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2608.05074",
+      "first_posted": "2026-08-05",
+      "title": "Bag-of-Visual-Words for Spatial Mapping of Lung Adenocarcinoma Growth Patterns",
+      "url": "https://arxiv.org/abs/2608.05074v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2608.10002",
+      "first_posted": "2026-08-07",
+      "title": "LoRCA: LoRA Cycle Adaptation for Histology to HiP-CT Translation with DINOv3",
+      "url": "https://arxiv.org/abs/2608.10002v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2609.01146",
+      "first_posted": "2026-09-01",
+      "title": "StainPresetNet: Stain Preset Network for Fast Multi-to-Multi Stain Normalization",
+      "url": "https://arxiv.org/abs/2609.01146v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2610.08944",
+      "first_posted": "2026-10-06",
+      "title": "One-Slide Calibration of Pathology Foundation Models",
+      "url": "https://arxiv.org/abs/2610.08944v2"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2611.07935",
+      "first_posted": "2026-11-05",
+      "title": "Towards Scalable Diagnostic-Driven Whole-Slide Image Retrieval for Pathology Archives",
+      "url": "https://arxiv.org/abs/2611.07935v2"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2611.11359",
+      "first_posted": "2026-11-08",
+      "title": "NuJEV: Structured Visual Judgments for Consistent Nuclei Quantification",
+      "url": "https://arxiv.org/abs/2611.11359v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.08152",
+      "first_posted": "2026-12-01",
+      "title": "Closing Equivariance Shortcuts: Per-Channel Normalized Regularization, Cross-Architecture Symmetry Transfer, and Modular Equivariance Buffering",
+      "url": "https://arxiv.org/abs/2612.08152v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.19138",
+      "first_posted": "2026-12-06",
+      "title": "Same Glass, Different Risk: Scanner Shift Destabilises Foundation-Model Survival Risk Groups",
+      "url": "https://arxiv.org/abs/2612.19138v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.19160",
+      "first_posted": "2026-12-08",
+      "title": "Cross-Marker Correlation Improves Masked Autoencoding of Multiplexed Images",
+      "url": "https://arxiv.org/abs/2612.19160v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.14475",
+      "first_posted": "2026-12-09",
+      "title": "FociAgent: A Vision-Language Agent that Answers Whole-Slide Requests with Pixel-Grounded Programs",
+      "url": "https://arxiv.org/abs/2612.14475v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.19181",
+      "first_posted": "2026-12-10",
+      "title": "A Generalizable Cell Segmentation Foundation Model Enables Cell-resolved Profiling across Microscopy Modalities",
+      "url": "https://arxiv.org/abs/2612.19181v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.16184",
+      "first_posted": "2026-12-10",
+      "title": "Morphology-Guided Conditional Autoregressive Negative Binomial Models for Predicting Spatial Gene Expression from Histology",
+      "url": "https://arxiv.org/abs/2612.16184v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.16298",
+      "first_posted": "2026-12-10",
+      "title": "Your OOD Monitor Has Seen These Patients: Group Overlap Miscalibrates Deployment Monitors in Medical Imaging",
+      "url": "https://arxiv.org/abs/2612.16298v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.19220",
+      "first_posted": "2026-12-11",
+      "title": "AI-based classification and prioritization of melanocytic skin lesions from histopathology images",
+      "url": "https://arxiv.org/abs/2612.19220v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.18471",
+      "first_posted": "2026-12-11",
+      "title": "HistoGym: Benchmarking Whole-Slide Navigation Agents Against Pathologists under an Observation Budget",
+      "url": "https://arxiv.org/abs/2612.18471v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.19332",
+      "first_posted": "2026-12-11",
+      "title": "Ixtli: Thumbnail-Guided Tile Selection for Efficient Whole-Slide Image Classification",
+      "url": "https://arxiv.org/abs/2612.19332v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.32789",
+      "first_posted": "2026-12-12",
+      "title": "Do XAI Metrics Agree in Digital Pathology? A Cross-Dataset Study of Explainer Evaluation in Clinically Relevant Histology Models",
+      "url": "https://arxiv.org/abs/2612.32789v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.19635",
+      "first_posted": "2026-12-12",
+      "title": "Registers Are More Valuable Than You Think: Out-of-Distribution Robustness in Pathology Foundation Models",
+      "url": "https://arxiv.org/abs/2612.19635v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.32765",
+      "first_posted": "2026-12-17",
+      "title": "PathoPrime: Priming a compact encoder with pathology features for semi-supervised colorectal gland instance segmentation",
+      "url": "https://arxiv.org/abs/2612.32765v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.31431",
+      "first_posted": "2026-12-18",
+      "title": "When Good Classification Is Not Enough: Evaluating Calibration and Predictive Reliability of Frozen Pathology Foundation-Model Features Under Cohort Shift for ILC vs IDC Classification",
+      "url": "https://arxiv.org/abs/2612.31431v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.32435",
+      "first_posted": "2026-12-19",
+      "title": "A Concept-Based Interpretability Benchmark for Pathology Foundation Models",
+      "url": "https://arxiv.org/abs/2612.32435v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.31846",
+      "first_posted": "2026-12-19",
+      "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes",
+      "url": "https://arxiv.org/abs/2612.31846v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.31818",
+      "first_posted": "2026-12-19",
+      "title": "LACONIC: Scaling Up Pathology Visual-Language Pretraining Data with Numerous Images and Limited Captions",
+      "url": "https://arxiv.org/abs/2612.31818v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.31811",
+      "first_posted": "2026-12-19",
+      "title": "Pivot: Pathology Vision Ontology Text Alignment",
+      "url": "https://arxiv.org/abs/2612.31811v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.37403",
+      "first_posted": "2026-12-20",
+      "title": "CoFUSE-MIL: Consensus-Guided Multi-Foundation Model Fusion for Reliable Whole-Slide Classification",
+      "url": "https://arxiv.org/abs/2612.37403v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.32705",
+      "first_posted": "2026-12-20",
+      "title": "PathMambaVLM: Mamba-Driven Token Compression for Whole-Slide Pathology Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.32705v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.32954",
+      "first_posted": "2026-12-20",
+      "title": "RADAR-Fuse: Beyond Ensemble Consensus via Disagreement-Aware Fusion of Pathology Foundation Models",
+      "url": "https://arxiv.org/abs/2612.32954v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.34391",
+      "first_posted": "2026-12-21",
+      "title": "Blind at Gigapixel Scale: Visual Information Utilization in MLLMs for Whole-Slide Images",
+      "url": "https://arxiv.org/abs/2612.34391v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.34670",
+      "first_posted": "2026-12-21",
+      "title": "BridgeJEV: Decoupling Causal Bias and Bridging Pathology Vision for Unified Histopathology Classification",
+      "url": "https://arxiv.org/abs/2612.34670v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.33832",
+      "first_posted": "2026-12-21",
+      "title": "Learning When to Stop: Adaptive Depth for Spatial Gene Expression Prediction from Histology",
+      "url": "https://arxiv.org/abs/2612.33832v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.35774",
+      "first_posted": "2026-12-21",
+      "title": "PathGrow: Learning from Report Errors for Whole-Slide Pathology Reporting",
+      "url": "https://arxiv.org/abs/2612.35774v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.34526",
+      "first_posted": "2026-12-21",
+      "title": "Robust prediction of colorectal cancer death from histopathology images using deep learning",
+      "url": "https://arxiv.org/abs/2612.34526v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.36374",
+      "first_posted": "2026-12-22",
+      "title": "Benchmark accuracy conceals visual and textual vulnerabilities in vision-language models for pathology",
+      "url": "https://arxiv.org/abs/2612.36374v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.36881",
+      "first_posted": "2026-12-22",
+      "title": "Temporal stability limits of AI-based pathology: A longitudinal stress test of Gleason grading models",
+      "url": "https://arxiv.org/abs/2612.36881v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.37636",
+      "first_posted": "2026-12-22",
+      "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+      "url": "https://arxiv.org/abs/2612.37636v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.38098",
+      "first_posted": "2026-12-23",
+      "title": "MIMIR: Self-Supervised Whole-Slide Image Registration in Foundation-Model Feature Space",
+      "url": "https://arxiv.org/abs/2612.38098v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.39023",
+      "first_posted": "2026-12-23",
+      "title": "Radiology-Pathology Fusion for Multi-Task Glioma Characterization",
+      "url": "https://arxiv.org/abs/2612.39023v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.40915",
+      "first_posted": "2026-12-24",
+      "title": "Gromov-Wasserstein Geometric Flow for Whole Slide Image Prognosis Prediction",
+      "url": "https://arxiv.org/abs/2612.40915v1"
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv",
+      "id": "2612.41145",
+      "first_posted": "2026-12-24",
+      "title": "H&E Meets IHC: A Registered Breast Cancer Dataset and Correspondence-Guided Multi-Stain Learning",
+      "url": "https://arxiv.org/abs/2612.41145v1"
+    },
+    {
+      "year": "2026",
+      "venue": "bioRxiv",
+      "id": "10.64898/2026.01.14.699505",
+      "first_posted": "2026-01-15",
+      "title": "Leveraging spatial proteomics and novel machine learning pipelines to identify disease-specific renal damage states in histological sections",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.01.14.699505v2"
+    },
+    {
+      "year": "2026",
+      "venue": "bioRxiv",
+      "id": "10.64898/2026.11.12.766082",
+      "first_posted": "2026-11-17",
+      "title": "Segment Anything for Microscopy 2",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766082v2"
+    },
+    {
+      "year": "2026",
+      "venue": "bioRxiv",
+      "id": "10.64898/2026.12.18.775223",
+      "first_posted": "2026-12-21",
+      "title": "OsteoVision: an open-source AI toolkit for automated bone cell identification in human histology images",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775223v1"
+    },
+    {
+      "year": "2026",
+      "venue": "bioRxiv",
+      "id": "10.64898/2026.12.18.775346",
+      "first_posted": "2026-12-22",
+      "title": "DinoMORPH: A Hematopathology Foundation Model Trained on over 30,000 Diverse Whole Slide Images",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775346v1"
+    },
+    {
+      "year": "2026",
+      "venue": "medRxiv",
+      "id": "10.64898/2026.12.18.26370668",
+      "first_posted": "2026-12-21",
+      "title": "Cell-oriented virtual spatial transcriptomics from hematoxylin and eosin stained slides and matched bulk RNA in a pan-cancer real-world cohort",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370668v1"
+    },
+    {
+      "year": "2026",
+      "venue": "medRxiv",
+      "id": "10.64898/2026.12.21.26371181",
+      "first_posted": "2026-12-22",
+      "title": "Development and external validation of deep learning models that predict breast cancer receptor status from routine histology: performance, calibration and domain shift in a Nepali archive",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371181v1"
+    }
+  ]
+}

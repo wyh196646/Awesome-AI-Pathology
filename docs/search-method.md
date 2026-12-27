@@ -15,8 +15,8 @@
 | 视觉基础模型 | 自监督预训练、蒸馏、域适应、表征探针、切片级预训练、推理成本 |
 | VLM / MLLM | 图文表征、问答、临床报告、区域定位、语言引导分割、幻觉和事实一致性 |
 | Agent 和工作流 | 自主或医师主导阅片、多倍率导航、工具调用、证据追踪、人工复核与协作 |
-| 空间组学与多模态 | H&E–RNA/蛋白、空间配准与重建、分子预测、跨模态检索、缺失模态、组织微环境 |
-| 单细胞与组织结构 | 单细胞/单核组学、注释和状态表征、细胞互作、细胞图、空间区域与组织层级 |
+| 空间组学与多模态 | 需配对 H&E / 组织荧光图像的多模态空间转录组、空间蛋白组、虚拟空间转录组与组织微环境 |
+| 组织结构与定量病理 | 组织切片细胞邻域结构、腺体/丝状核裂象/肿瘤浸润淋巴细胞表征（无图像纯单细胞测序除外） |
 | 细胞、成像及染色 | 细胞与核检测分割、细胞学、组织分割、虚拟染色、跨染料配准、扫描与图像质量 |
 | 分子分型与临床结局 | 诊断亚型与分子指标、预后、复发、治疗反应、多模态生存分析 |
 | 验证、数据及转化 | 明确基准和数据来源、跨中心／扫描仪泛化、模型校准、读者研究、前瞻与监测 |
@@ -33,7 +33,7 @@ MLLM、空间组学和检索，入库只记一次。记录检索覆盖的年份�
 | 来源 | 实际用途 |
 | --- | --- |
 | [arXiv](https://arxiv.org/) | 标题和摘要检索；官方摘要页核实题名、首次提交、版本、DOI 和撤回状态 |
-| [arXiv Atom API](https://info.arxiv.org/help/api/user-manual.html) | 按最后更新时间检索修订；分批查询并检查分页；失败必须单独报告 |
+| [arXiv Atom API](https://info.arxiv.org/help/api/user-manual.html) | 同时按 `submittedDate`（防周末提交公告延迟漏检）与 `lastUpdatedDate`（追踪修订）分批查询并校验分页；配合 `search_arxiv_html.py` 交叉核查；失败必须单独报告 |
 | [bioRxiv / medRxiv API](https://api.biorxiv.org/) | 分页拉取指定日期内各分类的完整元数据，再筛标题和摘要；逐年补查 Pathology 分类；按 DOI 核实版本历史 |
 | [Crossref](https://www.crossref.org/) | 核对 DOI、作者、正式发表关系、出版社、卷期和年份；辅助发现改题名的正式版本 |
 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/) | 补充生物医学摘要和出版身份；不能单独证明中科院分区 |
@@ -69,10 +69,9 @@ Zenodo、OSF 的数据集、项目主页和代码存档须先区分文献类型�
 | --- | --- |
 | 病理与组织/细胞图像 | pathology, pathologist*, histopath*, histology, cytology, WSI, whole slide, H&E, virtual staining, nuclei, glands, mitosis, blood smear, bone marrow |
 | 阅片和诊断流程 | diagnostic/pathology copilot, pathology agent, slide navigation, slide review, gaze, eye tracking, visual grounding, pathology report |
-| 空间组学 | spatial transcriptomics/proteomics/multiomics, spatial gene expression, spatial domains, deconvolution, cell neighborhoods, deep visual proteomics, spatial glycomics |
-| 单细胞与跨模态 | single-cell, single-nucleus, scRNA-seq, snRNA-seq, scATAC-seq, snATAC-seq, multiome, cell annotation, Perturb-seq, Cell Painting, morphological profiling |
-| 微环境和癌症多模态 | tumor/tumour microenvironment, cell-cell communication, ligand-receptor, tissue niche, radiogenomics, pathology-genomics, missing modality, multimodal survival |
-| 平台与数据集别名 | Visium, Xenium, CosMx, MERFISH, Stereo-seq, CODEX, IMC, CAMELYON, PanNuke, MoNuSeg, MoNuSAC, CoNSeP, BRACS, NCT-CRC-HE, JUMP-CP |
+| 图像耦合空间组学 | 需与 H&E / DAPI / 荧光组织图像耦合的 spatial transcriptomics/proteomics/multiomics, virtual spatial transcriptomics, Visium, Xenium, CosMx, Stereo-seq, CODEX, MIBI, t-CyCIF |
+| 微环境和癌症多模态病理 | 需包含病理图像输入的 tumor/tumour microenvironment, pathogenomics, histogenomics, pathology-genomics, radiology-pathology, multimodal survival |
+| 平台与数据集别名 | CAMELYON, PanNuke, MoNuSeg, MoNuSAC, CoNSeP, BRACS, BreakHis, DigestPath, Lizard, PUMA, NCT-CRC-HE, TCGA |
 
 machine learning、foundation model、MIL、graph、diffusion、integration 等方法词用于排序和
 发现相关方法，**不作为必须同时出现的过滤条件**。裸词 pathology 必须保留，即使它会带来
@@ -80,9 +79,7 @@ machine learning、foundation model、MIL、graph、diffusion、integration 等�
 
 ## 准入标准
 
-1. **主题**：计算病理、组织/细胞显微图像、病理阅片与报告工作流；空间转录组、蛋白组和
-   多组学；单细胞/单核分子组学、跨模态注释；组织微环境、细胞互作和癌症多模态组学。
-   空间与单细胞方法不要求输入病理图像。
+1. **主题（严格计算病理与病理/细胞图像范围）**：计算病理、组织病理（H&E/IHC/FFPE/冰冻切片/虚拟染色）、临床细胞病理（宫颈涂片/血涂片/骨髓显微图像）、多重免疫荧光/组织成像质谱、病理报告与阅片 Agent/VLM 工作流，以及**明确包含病理/组织显微图像输入**的空间组学与癌症多模态研究。纯单细胞测序（scRNA-seq/snRNA-seq/scATAC-seq/Perturb-seq 等，如已移出的 `arXiv:2611.24763v1`）、Cell Painting 药物扰动筛选、无病理图像的空间转录组/多组学、无病理图像的纯放射影像（CT/MRI/超声/OCT/眼底等）及通用非病理算法一概排除，并通过 `data/excluded-topic-identities.json` 与 `topic_scope_exclusion` 阻止回流。
 2. **深度学习贡献**：研究论文提出或实质研究神经网络、深度学习、基础模型及相关学习方法。
    数据集、基准和综述须以深度学习为主要研究对象、提供明确深度学习基线，或直接支撑相关任务。
    每篇记录具体模型、方法或支持任务，以及原始摘要或方法段落的证据。摘要含糊时继续核查方法。

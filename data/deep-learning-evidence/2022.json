@@ -214,18 +214,6 @@
       "source_url": "https://doi.org/10.1007/978-3-031-16434-7_4"
     },
     {
-      "title": "FLamby: Datasets and Benchmarks for Cross-Silo Federated Learning in Realistic Healthcare Settings",
-      "title_sha256": "63ba1d97d4c1aef2c77c8f68c6d2f3b1df2851d4388f33012dc90cfd194962b3",
-      "paper_urls": [
-        "https://proceedings.neurips.cc/paper_files/paper/2022/file/232eee8ef411a0a316efa298d7be3c2b-Paper-Datasets_and_Benchmarks.pdf"
-      ],
-      "relation": "supporting_resource",
-      "method_terms": [],
-      "scope_rationale": "Item-level scientific classification of the published task, model family and available method/resource description identifies a deep-learning model, deep-feature pipeline or direct supporting dataset/benchmark/review. Literal keyword absence did not determine admission.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/232eee8ef411a0a316efa298d7be3c2b-Paper-Datasets_and_Benchmarks.pdf"
-    },
-    {
       "title": "Pan-cancer integrative histology-genomic analysis via multimodal deep learning",
       "title_sha256": "e9feb1f1972ea3bf4786ccf5f01d5293d1c8597fff1b8917332ba97ea8e7fe21",
       "paper_urls": [
@@ -809,20 +797,6 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/36346688/"
     },
     {
-      "title": "Continuous Conditional Generative Adversarial Networks: Novel Empirical Losses and Label Input Mechanisms",
-      "title_sha256": "a18db161c04e8ed9e8dfe39f122c54d05f20343335867508f0a8918b7ba054f1",
-      "paper_urls": [
-        "https://doi.org/10.1109/tpami.2022.3228915"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Generative Adversarial Networks"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37015376/"
-    },
-    {
       "title": "Generating Hypergraph-Based High-Order Representations of Whole-Slide Histopathological Images for Survival Prediction",
       "title_sha256": "10769e132e88d228c9706d0be34f746bd02221f54552479d5a141f0c95e2a54a",
       "paper_urls": [
@@ -833,18 +807,6 @@
       "scope_rationale": "Item-level scientific classification of the published task, model family and available method/resource description identifies a deep-learning model, deep-feature pipeline or direct supporting dataset/benchmark/review. Literal keyword absence did not determine admission.",
       "evidence_basis": "item_level_context_review",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/36155478/"
-    },
-    {
-      "title": "Optimal Transport for Unsupervised Denoising Learning",
-      "title_sha256": "1cc46e4f8ce898d06673f4fdfb3250a9399049e87e1e21247a917236aae0a59d",
-      "paper_urls": [
-        "https://doi.org/10.1109/tpami.2022.3170155"
-      ],
-      "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Context review confirms direct research on deep pathology/cellular models, pretrained neural features, neural clinical assistance, or supporting model evaluation/data/tooling. Statistical, graph or Bayesian terminology does not negate a substantive neural component.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35471875/"
     },
     {
       "title": "Association of Machine Learning-Based Assessment of Tumor-Infiltrating Lymphocytes on Standard Histologic Images With Outcomes of Immunotherapy in Patients With NSCLC",
@@ -877,7 +839,8 @@
       "title": "Evolutionary Computation in Action: Hyperdimensional Deep Embedding Spaces of Gigapixel Pathology Images",
       "title_sha256": "d8b85283b2850eff9e3f3fd3f044c9e5e38a1b94a701eecdff52aad51e1455ea",
       "paper_urls": [
-        "https://doi.org/10.1109/tevc.2022.3178299"
+        "https://doi.org/10.1109/tevc.2022.3178299",
+        "https://arxiv.org/abs/2303.00943v2"
       ],
       "relation": "research",
       "method_terms": [
@@ -901,35 +864,6 @@
       "scope_rationale": "Therefore, deep learning models have been proposed to facilitate this process.",
       "evidence_basis": "local_archive_abstract_review",
       "source_url": "https://doi.org/10.1016/j.artmed.2022.102462"
-    },
-    {
-      "title": "Bubble: a fast single-cell RNA-seq imputation using an autoencoder constrained by bulk RNA-seq data",
-      "title_sha256": "6b000589dde167476e954d8070b632eeba81fe73a28d84c0e36ace2a83e854e2",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbac580"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "autoencoder",
-        "deep learning"
-      ],
-      "scope_rationale": "Therefore, there is a need to develop a method to identify and impute these dropout events.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbac580"
-    },
-    {
-      "title": "Multi-view spectral clustering with latent representation learning for applications on multi-omics cancer subtyping",
-      "title_sha256": "4b6358c465f164b89757525a57b326c59d1986a56cc5a753e118b74a7a8ef5af",
-      "paper_urls": [
-        "https://doi.org/10.1093/bib/bbac500"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "representation learning"
-      ],
-      "scope_rationale": "This paper proposes multi-view spectral clustering with latent representation learning (MSCLRL) method to alleviate the above problems.",
-      "evidence_basis": "local_archive_abstract_review",
-      "source_url": "https://doi.org/10.1093/bib/bbac500"
     },
     {
       "title": "Automatic generation of artificial images of leukocytes and leukemic cells using generative adversarial networks (syntheticcellgan)",
@@ -1053,20 +987,6 @@
       "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
       "evidence_basis": "explicit_method_in_title_and_metadata",
       "source_url": "https://europepmc.org/article/MED/36327184"
-    },
-    {
-      "title": "A New Graph Autoencoder-Based Consensus-Guided Model for scRNA-seq Cell Type Detection",
-      "title_sha256": "a55988078ede657e68000e61874ef5a8b92951642b748d8ce98f848203e6bfb2",
-      "paper_urls": [
-        "https://doi.org/10.1109/tnnls.2022.3190289"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Autoencoder"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://europepmc.org/article/MED/35857730"
     },
     {
       "title": "DEBCM: Deep Learning-Based Enhanced Breast Invasive Ductal Carcinoma Classification Model in IoMT Healthcare Systems",

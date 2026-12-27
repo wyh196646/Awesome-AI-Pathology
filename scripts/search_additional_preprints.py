@@ -244,6 +244,8 @@ def main():
                 by_identity.setdefault(identity, []).append(entry)
     exclusions = json.loads((ROOT / "data/excluded-journal-identities.json").read_text(encoding="utf-8"))
     method_exclusions = json.loads((ROOT / "data/excluded-method-identities.json").read_text(encoding="utf-8"))
+    topic_excl_path = ROOT / "data/excluded-topic-identities.json"
+    topic_exclusions = json.loads(topic_excl_path.read_text(encoding="utf-8")) if topic_excl_path.exists() else {}
     withdrawal_path = ROOT / "data/withdrawn-preprints.json"
     withdrawals = json.loads(withdrawal_path.read_text(encoding="utf-8")) if withdrawal_path.exists() else {}
     candidates = []
@@ -264,6 +266,7 @@ def main():
                       existing_matches=sp.matching_existing(record, unique_matches),
                       journal_policy_exclusion=sp.journal_policy_exclusion(record, exclusions),
                       method_scope_exclusion=sp.method_scope_exclusion(record, method_exclusions),
+                      topic_scope_exclusion=sp.topic_scope_exclusion(record, topic_exclusions),
                       withdrawal_status_exclusion=sp.withdrawal_status_exclusion(record, withdrawals))
         candidates.append(record)
     status = {"status": "failed" if errors else "complete", "since": since, "until": args.until,

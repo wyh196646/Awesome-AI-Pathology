@@ -1,9 +1,7 @@
 
-
 <p align="center">
   <img src="AI4P.png" alt="Awesome AI Pathology" width="100%" style="border-radius: 15px; box-shadow: 0 4px 24px rgba(0,0,0,.1); margin: 5px 0;">
 </p>
-
 
 # Awesome-AI-Pathology
 Awesome AI Pathology papers, including top AI conferences and journals such as CVPR, ICCV,
@@ -12,10 +10,11 @@ Nature Biomedical Engineering, npj Digital Medicine, The Lancet Digital Health, 
 Image Analysis, IEEE Transactions on Medical Imaging, IEEE Transactions on Image Processing (TIP),
 IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), and International Journal of Computer Vision (IJCV).
 
-Scope focuses on deep-learning research in computational pathology, tissue/cell imaging,
-spatial transcriptomics/proteomics, single-cell methods and cancer multimodal omics.
+Scope focuses on deep-learning research in computational pathology, histopathology,
+cytopathology, tissue/cellular microscopy, pathology VLMs/agents, and histopathology-
+or tissue-image-coupled spatial omics and cancer multimodal modeling.
 Datasets, benchmarks and reviews qualify through direct support for deep-learning research.
-Spatial and single-cell methods can qualify without histopathology-image input.
+Image-free pure single-cell sequencing, image-free spatial omics, and radiology-only studies without pathology images are excluded.
 See the [keyword set and weekly maintenance policy](docs/weekly-maintenance.md).
 
 Journal entries require **SCIE indexing and CAS 2025 upgraded major-category zone 1 or 2** (zones 3–4 and non-SCIE journals are excluded),
@@ -24,8 +23,8 @@ See the [verified journal policy](config/journal-policy.json).
 
 ## Highlights
 
-- 📚 5,251 curated publication entries in computational pathology and tissue omics
-- 🧠 Foundation models, WSI analysis, VLMs, agents, and spatial omics
+- 📚 4,250 curated publication entries in computational pathology and tissue imaging
+- 🧠 Foundation models, WSI analysis, VLMs, agents, and image-coupled spatial omics
 - 🏛️ Top conferences and journals: CVPR, ICCV, NeurIPS, ICML, ICLR, MICCAI, MIDL, Nature, Cell, Lancet, IEEE TPAMI, IEEE TMI, IEEE TIP, IEEE JBHI, IEEE TCSVT, IEEE TMM, IJCV, MedIA
 - 📊 Year-by-year and venue-by-venue paper tracking
 - 🔎 DOI links, official proceedings, and reproducible search records
@@ -132,109 +131,98 @@ Earlier years remain on this page.
 
 # 2026
 
-**2,335 publications** · [Browse the complete 2026 list](papers/2026.md)
+**1,796 publications** · [Browse the complete 2026 list](papers/2026.md)
 
-- [Nature](papers/2026.md#nature) (3)
+- [Nature](papers/2026.md#nature) (2)
 - [Nature Medicine](papers/2026.md#nature-medicine) (6)
 - [Nature Cancer](papers/2026.md#nature-cancer) (5)
-- [Nature Methods](papers/2026.md#nature-methods) (10)
-- [Nature Communications](papers/2026.md#nature-communications) (36)
+- [Nature Methods](papers/2026.md#nature-methods) (3)
+- [Nature Communications](papers/2026.md#nature-communications) (18)
 - [Nature Biomedical Engineering](papers/2026.md#nature-biomedical-engineering) (9)
 - [npj Digital Medicine](papers/2026.md#npj-digital-medicine) (28)
 - [The Lancet Digital Health](papers/2026.md#the-lancet-digital-health) (5)
-- [npj Precision Oncology](papers/2026.md#npj-precision-oncology) (26)
+- [npj Precision Oncology](papers/2026.md#npj-precision-oncology) (24)
 - [Cancer Cell](papers/2026.md#cancer-cell) (3)
-- [Cell](papers/2026.md#cell) (3)
+- [Cell](papers/2026.md#cell) (2)
 - [Light: Science & Applications](papers/2026.md#light-science--applications) (2)
-- [Advanced Science](papers/2026.md#advanced-science) (25)
+- [Advanced Science](papers/2026.md#advanced-science) (12)
 - [Medical Image Analysis](papers/2026.md#medical-image-analysis) (57)
-- [IEEE Transactions on Medical Imaging](papers/2026.md#ieee-transactions-on-medical-imaging) (26)
-- [Pattern Recognition](papers/2026.md#pattern-recognition) (6)
+- [IEEE Transactions on Medical Imaging](papers/2026.md#ieee-transactions-on-medical-imaging) (25)
+- [Pattern Recognition](papers/2026.md#pattern-recognition) (5)
 - [eBioMedicine](papers/2026.md#ebiomedicine) (1)
-- [Nature Computational Science](papers/2026.md#nature-computational-science) (9)
+- [Nature Computational Science](papers/2026.md#nature-computational-science) (4)
 - [Journal of Clinical Oncology](papers/2026.md#journal-of-clinical-oncology) (2)
 - [Modern Pathology](papers/2026.md#modern-pathology) (8)
 - [BMC Medicine](papers/2026.md#bmc-medicine) (1)
-- [Cancer Research](papers/2026.md#cancer-research) (6)
+- [Cancer Research](papers/2026.md#cancer-research) (5)
 - [Cell Reports Medicine](papers/2026.md#cell-reports-medicine) (2)
 - [Clinical Cancer Research](papers/2026.md#clinical-cancer-research) (4)
-- [Genome Biology](papers/2026.md#genome-biology) (18)
-- [IEEE Transactions on Pattern Analysis and Machine Intelligence](papers/2026.md#ieee-transactions-on-pattern-analysis-and-machine-intelligence) (6)
+- [Genome Biology](papers/2026.md#genome-biology) (5)
+- [IEEE Transactions on Pattern Analysis and Machine Intelligence](papers/2026.md#ieee-transactions-on-pattern-analysis-and-machine-intelligence) (3)
 - [JAMA Oncology](papers/2026.md#jama-oncology) (1)
 - [Leukemia](papers/2026.md#leukemia) (2)
 - [The Lancet Oncology](papers/2026.md#the-lancet-oncology) (3)
-- [Theranostics](papers/2026.md#theranostics) (2)
-- [Analytical Chemistry](papers/2026.md#analytical-chemistry) (5)
-- [Biotechnology Advances](papers/2026.md#biotechnology-advances) (1)
-- [Cell Systems](papers/2026.md#cell-systems) (4)
-- [Communications Biology](papers/2026.md#communications-biology) (6)
-- [Cyborg And Bionic Systems (Washington, D.C.)](papers/2026.md#cyborg-and-bionic-systems-washington-dc) (1)
-- [Genome Medicine](papers/2026.md#genome-medicine) (4)
-- [Genome Research](papers/2026.md#genome-research) (5)
-- [Imeta](papers/2026.md#imeta) (1)
+- [Theranostics](papers/2026.md#theranostics) (1)
+- [Analytical Chemistry](papers/2026.md#analytical-chemistry) (1)
+- [Cell Systems](papers/2026.md#cell-systems) (1)
+- [Genome Medicine](papers/2026.md#genome-medicine) (1)
+- [Genome Research](papers/2026.md#genome-research) (1)
 - [JCI Insight](papers/2026.md#jci-insight) (1)
 - [Jhep Reports : Innovation In Hepatology](papers/2026.md#jhep-reports--innovation-in-hepatology) (1)
 - [Journal Of Biomedical Science](papers/2026.md#journal-of-biomedical-science) (1)
-- [National Science Review](papers/2026.md#national-science-review) (1)
-- [Nature Cell Biology](papers/2026.md#nature-cell-biology) (2)
-- [Nature Genetics](papers/2026.md#nature-genetics) (3)
+- [Nature Cell Biology](papers/2026.md#nature-cell-biology) (1)
 - [PLOS Biology](papers/2026.md#plos-biology) (1)
 - [Proceedings Of The National Academy Of Sciences Of The United States Of America](papers/2026.md#proceedings-of-the-national-academy-of-sciences-of-the-united-states-of-america) (2)
-- [Research](papers/2026.md#research) (1)
-- [Science Advances](papers/2026.md#science-advances) (1)
-- [Science Bulletin](papers/2026.md#science-bulletin) (2)
-- [CVPR 2026](papers/2026.md#cvpr-2026) (38)
-- [ICLR 2026](papers/2026.md#iclr-2026) (30)
-- [ICML 2026](papers/2026.md#icml-2026) (48)
-- [NeurIPS 2026](papers/2026.md#neurips-2026) (41)
+- [Science Bulletin](papers/2026.md#science-bulletin) (1)
+- [CVPR 2026](papers/2026.md#cvpr-2026) (37)
+- [ICLR 2026](papers/2026.md#iclr-2026) (12)
+- [ICML 2026](papers/2026.md#icml-2026) (15)
+- [NeurIPS 2026](papers/2026.md#neurips-2026) (30)
 - [NeurIPS 2026 Workshops](papers/2026.md#neurips-2026-workshops) (2)
-- [MICCAI 2026](papers/2026.md#miccai-2026) (103)
-- [MICCAI 2026 Workshops](papers/2026.md#miccai-2026-workshops) (76)
-- [AAAI 2026](papers/2026.md#aaai-2026) (38)
+- [MICCAI 2026](papers/2026.md#miccai-2026) (98)
+- [MICCAI 2026 Workshops](papers/2026.md#miccai-2026-workshops) (75)
+- [AAAI 2026](papers/2026.md#aaai-2026) (21)
 - [The Web Conference 2026](papers/2026.md#the-web-conference-2026) (1)
 - [MIDL 2026](papers/2026.md#midl-2026) (23)
 - [ECCV 2026](papers/2026.md#eccv-2026) (20)
-- [IJCAI 2026](papers/2026.md#ijcai-2026) (7)
+- [IJCAI 2026](papers/2026.md#ijcai-2026) (4)
 - [WACV 2026](papers/2026.md#wacv-2026) (13)
-- [arXiv](papers/2026.md#arxiv) (741)
-- [bioRxiv](papers/2026.md#biorxiv) (365)
-- [medRxiv](papers/2026.md#medrxiv) (96)
+- [arXiv](papers/2026.md#arxiv) (683)
+- [bioRxiv](papers/2026.md#biorxiv) (160)
+- [medRxiv](papers/2026.md#medrxiv) (94)
 - [TechRxiv](papers/2026.md#techrxiv) (1)
-- [BMVC 2026](papers/2026.md#bmvc-2026) (1)
 - [BMVC 2026 Workshops](papers/2026.md#bmvc-2026-workshops) (1)
-- [ISBI 2026](papers/2026.md#isbi-2026) (11)
+- [ISBI 2026](papers/2026.md#isbi-2026) (12)
 - [CVPR Findings 2026](papers/2026.md#cvpr-findings-2026) (2)
 - [WACV 2026 Workshops](papers/2026.md#wacv-2026-workshops) (1)
 - [ICASSP 2026](papers/2026.md#icassp-2026) (1)
 - [CBMS 2026](papers/2026.md#cbms-2026) (1)
 - [ICETCI 2026](papers/2026.md#icetci-2026) (1)
 - [ICIP 2026](papers/2026.md#icip-2026) (1)
-- [Research Square](papers/2026.md#research-square) (83)
-- [Preprints.org](papers/2026.md#preprintsorg) (15)
-- [ScienceOpen Preprints](papers/2026.md#scienceopen-preprints) (2)
+- [Research Square](papers/2026.md#research-square) (69)
+- [Preprints.org](papers/2026.md#preprintsorg) (10)
+- [ScienceOpen Preprints](papers/2026.md#scienceopen-preprints) (1)
 - [SSRN](papers/2026.md#ssrn) (5)
 - [Gastroenterology](papers/2026.md#gastroenterology) (2)
 - [EMNLP Findings 2026](papers/2026.md#emnlp-findings-2026) (1)
-- [IEEE Transactions on Image Processing](papers/2026.md#ieee-transactions-on-image-processing) (11)
+- [IEEE Transactions on Image Processing](papers/2026.md#ieee-transactions-on-image-processing) (10)
 - [Journal of Dental Research](papers/2026.md#journal-of-dental-research) (1)
 - [IEEE Transactions on Systems, Man, and Cybernetics: Systems](papers/2026.md#ieee-transactions-on-systems-man-and-cybernetics-systems) (1)
 - [IEEE Transactions on Circuits and Systems for Video Technology](papers/2026.md#ieee-transactions-on-circuits-and-systems-for-video-technology) (2)
 - [IEEE Transactions on Multimedia](papers/2026.md#ieee-transactions-on-multimedia) (7)
-- [IEEE Transactions on Knowledge and Data Engineering](papers/2026.md#ieee-transactions-on-knowledge-and-data-engineering) (4)
+- [IEEE Transactions on Knowledge and Data Engineering](papers/2026.md#ieee-transactions-on-knowledge-and-data-engineering) (1)
 - [IEEE Transactions on Fuzzy Systems](papers/2026.md#ieee-transactions-on-fuzzy-systems) (1)
 - [International Journal of Computer Vision](papers/2026.md#international-journal-of-computer-vision) (3)
 - [Artificial Intelligence in Medicine](papers/2026.md#artificial-intelligence-in-medicine) (6)
-- [Briefings in Bioinformatics](papers/2026.md#briefings-in-bioinformatics) (47)
+- [Briefings in Bioinformatics](papers/2026.md#briefings-in-bioinformatics) (12)
 - [Computer Methods and Programs in Biomedicine](papers/2026.md#computer-methods-and-programs-in-biomedicine) (14)
 - [Computerized Medical Imaging and Graphics](papers/2026.md#computerized-medical-imaging-and-graphics) (8)
-- [Genomics, Proteomics & Bioinformatics](papers/2026.md#genomics-proteomics--bioinformatics) (4)
 - [Histopathology](papers/2026.md#histopathology) (7)
-- [IEEE Journal of Biomedical and Health Informatics](papers/2026.md#ieee-journal-of-biomedical-and-health-informatics) (19)
-- [IEEE Transactions on Biomedical Engineering](papers/2026.md#ieee-transactions-on-biomedical-engineering) (2)
-- [Journal of Biomedical Informatics](papers/2026.md#journal-of-biomedical-informatics) (4)
+- [IEEE Journal of Biomedical and Health Informatics](papers/2026.md#ieee-journal-of-biomedical-and-health-informatics) (14)
+- [IEEE Transactions on Biomedical Engineering](papers/2026.md#ieee-transactions-on-biomedical-engineering) (1)
+- [Journal of Biomedical Informatics](papers/2026.md#journal-of-biomedical-informatics) (2)
 - [Laboratory Investigation](papers/2026.md#laboratory-investigation) (7)
-- [Nucleic Acids Research](papers/2026.md#nucleic-acids-research) (3)
-- [PLOS Computational Biology](papers/2026.md#plos-computational-biology) (20)
+- [PLOS Computational Biology](papers/2026.md#plos-computational-biology) (7)
 - [Scientific Data](papers/2026.md#scientific-data) (11)
 - [The American Journal of Pathology](papers/2026.md#the-american-journal-of-pathology) (2)
 - [The Journal of Pathology](papers/2026.md#the-journal-of-pathology) (6)
@@ -244,74 +232,61 @@ Earlier years remain on this page.
 
 # 2025
 
-**1,250 publications** · [Browse the complete 2025 list](papers/2025.md)
+**1,015 publications** · [Browse the complete 2025 list](papers/2025.md)
 
 - [Nature](papers/2025.md#nature) (1)
 - [Nature Medicine](papers/2025.md#nature-medicine) (2)
 - [Nature Cancer](papers/2025.md#nature-cancer) (3)
-- [Nature Methods](papers/2025.md#nature-methods) (15)
-- [Nature Communications](papers/2025.md#nature-communications) (46)
-- [Nature Biomedical Engineering](papers/2025.md#nature-biomedical-engineering) (7)
+- [Nature Methods](papers/2025.md#nature-methods) (5)
+- [Nature Communications](papers/2025.md#nature-communications) (29)
+- [Nature Biomedical Engineering](papers/2025.md#nature-biomedical-engineering) (6)
 - [npj Digital Medicine](papers/2025.md#npj-digital-medicine) (32)
 - [The Lancet Digital Health](papers/2025.md#the-lancet-digital-health) (5)
 - [npj Precision Oncology](papers/2025.md#npj-precision-oncology) (29)
-- [Advanced Science](papers/2025.md#advanced-science) (19)
-- [Medical Image Analysis](papers/2025.md#medical-image-analysis) (46)
-- [IEEE Transactions on Medical Imaging](papers/2025.md#ieee-transactions-on-medical-imaging) (33)
-- [Pattern Recognition](papers/2025.md#pattern-recognition) (9)
+- [Advanced Science](papers/2025.md#advanced-science) (10)
+- [Medical Image Analysis](papers/2025.md#medical-image-analysis) (45)
+- [IEEE Transactions on Medical Imaging](papers/2025.md#ieee-transactions-on-medical-imaging) (32)
+- [Pattern Recognition](papers/2025.md#pattern-recognition) (8)
 - [eBioMedicine](papers/2025.md#ebiomedicine) (4)
 - [Harvard Thesis](papers/2025.md#harvard-thesis) (1)
-- [Nature Computational Science](papers/2025.md#nature-computational-science) (5)
+- [Nature Computational Science](papers/2025.md#nature-computational-science) (1)
 - [Artificial Intelligence Review](papers/2025.md#artificial-intelligence-review) (1)
-- [Nature Machine Intelligence](papers/2025.md#nature-machine-intelligence) (3)
+- [Nature Machine Intelligence](papers/2025.md#nature-machine-intelligence) (2)
 - [Journal of Clinical Oncology](papers/2025.md#journal-of-clinical-oncology) (2)
-- [Cell Systems](papers/2025.md#cell-systems) (3)
+- [Cell Systems](papers/2025.md#cell-systems) (1)
 - [Modern Pathology](papers/2025.md#modern-pathology) (22)
 - [Acta Neuropathologica Communications](papers/2025.md#acta-neuropathologica-communications) (1)
 - [BMC Medicine](papers/2025.md#bmc-medicine) (1)
-- [Cancer Research](papers/2025.md#cancer-research) (5)
+- [Cancer Research](papers/2025.md#cancer-research) (4)
 - [Cell Reports Medicine](papers/2025.md#cell-reports-medicine) (1)
 - [Clinical Cancer Research](papers/2025.md#clinical-cancer-research) (5)
-- [Genome Biology](papers/2025.md#genome-biology) (17)
+- [Genome Biology](papers/2025.md#genome-biology) (2)
 - [IEEE Transactions on Neural Networks and Learning Systems](papers/2025.md#ieee-transactions-on-neural-networks-and-learning-systems) (2)
 - [IEEE Transactions on Pattern Analysis and Machine Intelligence](papers/2025.md#ieee-transactions-on-pattern-analysis-and-machine-intelligence) (3)
 - [JAMA Oncology](papers/2025.md#jama-oncology) (1)
 - [Leukemia](papers/2025.md#leukemia) (1)
 - [Science Advances](papers/2025.md#science-advances) (4)
-- [Analytical Chemistry](papers/2025.md#analytical-chemistry) (3)
 - [Cell](papers/2025.md#cell) (2)
-- [Cell Discovery](papers/2025.md#cell-discovery) (1)
-- [Communications Biology](papers/2025.md#communications-biology) (6)
-- [Genome Medicine](papers/2025.md#genome-medicine) (3)
-- [Genome Research](papers/2025.md#genome-research) (3)
-- [Hepatology (Baltimore, Md.)](papers/2025.md#hepatology-baltimore-md) (1)
-- [Imeta](papers/2025.md#imeta) (1)
+- [Genome Medicine](papers/2025.md#genome-medicine) (1)
 - [International Journal Of Oral Science](papers/2025.md#international-journal-of-oral-science) (1)
-- [National Science Review](papers/2025.md#national-science-review) (2)
-- [Nature Biotechnology](papers/2025.md#nature-biotechnology) (1)
-- [Nature Cell Biology](papers/2025.md#nature-cell-biology) (1)
-- [Nature Genetics](papers/2025.md#nature-genetics) (2)
-- [Nature Reviews. Genetics](papers/2025.md#nature-reviews-genetics) (1)
+- [Nature Genetics](papers/2025.md#nature-genetics) (1)
 - [PLOS Biology](papers/2025.md#plos-biology) (1)
-- [CVPR 2025](papers/2025.md#cvpr-2025) (23)
-- [ICCV 2025](papers/2025.md#iccv-2025) (23)
-- [NeurIPS 2025](papers/2025.md#neurips-2025) (44)
-- [ICLR 2025](papers/2025.md#iclr-2025) (11)
-- [MICCAI 2025](papers/2025.md#miccai-2025) (91)
-- [AAAI 2025](papers/2025.md#aaai-2025) (19)
-- [IJCAI 2025](papers/2025.md#ijcai-2025) (10)
-- [ACM MM 2025](papers/2025.md#acm-mm-2025) (11)
-- [ICML 2025](papers/2025.md#icml-2025) (25)
+- [CVPR 2025](papers/2025.md#cvpr-2025) (22)
+- [ICCV 2025](papers/2025.md#iccv-2025) (22)
+- [NeurIPS 2025](papers/2025.md#neurips-2025) (20)
+- [ICLR 2025](papers/2025.md#iclr-2025) (5)
+- [MICCAI 2025](papers/2025.md#miccai-2025) (88)
+- [AAAI 2025](papers/2025.md#aaai-2025) (13)
+- [IJCAI 2025](papers/2025.md#ijcai-2025) (9)
+- [ACM MM 2025](papers/2025.md#acm-mm-2025) (10)
+- [ICML 2025](papers/2025.md#icml-2025) (10)
 - [WACV 2025](papers/2025.md#wacv-2025) (8)
 - [EMNLP 2025](papers/2025.md#emnlp-2025) (2)
-- [MIDL 2025](papers/2025.md#midl-2025) (13)
+- [MIDL 2025](papers/2025.md#midl-2025) (12)
 - [ML4H 2025](papers/2025.md#ml4h-2025) (3)
-- [arXiv](papers/2025.md#arxiv) (339)
-- [bioRxiv](papers/2025.md#biorxiv) (21)
+- [arXiv](papers/2025.md#arxiv) (334)
+- [bioRxiv](papers/2025.md#biorxiv) (10)
 - [medRxiv](papers/2025.md#medrxiv) (12)
-- [CIKM 2025](papers/2025.md#cikm-2025) (1)
-- [COMPLEX NETWORKS 2025](papers/2025.md#complex-networks-2025) (1)
-- [ICIP 2025](papers/2025.md#icip-2025) (1)
 - [ISBI 2025](papers/2025.md#isbi-2025) (7)
 - [CVPR 2025 Workshops](papers/2025.md#cvpr-2025-workshops) (1)
 - [ICIP 2025 Workshops](papers/2025.md#icip-2025-workshops) (1)
@@ -326,45 +301,42 @@ Earlier years remain on this page.
 - [IEEE Transactions on Circuits and Systems for Video Technology](papers/2025.md#ieee-transactions-on-circuits-and-systems-for-video-technology) (3)
 - [IEEE Transactions on Fuzzy Systems](papers/2025.md#ieee-transactions-on-fuzzy-systems) (1)
 - [IEEE Reviews in Biomedical Engineering](papers/2025.md#ieee-reviews-in-biomedical-engineering) (1)
-- [International Journal of Computer Vision](papers/2025.md#international-journal-of-computer-vision) (3)
+- [International Journal of Computer Vision](papers/2025.md#international-journal-of-computer-vision) (2)
 - [Artificial Intelligence in Medicine](papers/2025.md#artificial-intelligence-in-medicine) (9)
 - [Biomedical Signal Processing and Control](papers/2025.md#biomedical-signal-processing-and-control) (5)
-- [Briefings in Bioinformatics](papers/2025.md#briefings-in-bioinformatics) (51)
-- [Computer Methods and Programs in Biomedicine](papers/2025.md#computer-methods-and-programs-in-biomedicine) (24)
+- [Briefings in Bioinformatics](papers/2025.md#briefings-in-bioinformatics) (12)
+- [Computer Methods and Programs in Biomedicine](papers/2025.md#computer-methods-and-programs-in-biomedicine) (22)
 - [Computerized Medical Imaging and Graphics](papers/2025.md#computerized-medical-imaging-and-graphics) (9)
-- [Genomics, Proteomics & Bioinformatics](papers/2025.md#genomics-proteomics--bioinformatics) (3)
-- [GigaScience](papers/2025.md#gigascience) (1)
+- [Genomics, Proteomics & Bioinformatics](papers/2025.md#genomics-proteomics--bioinformatics) (1)
 - [Histopathology](papers/2025.md#histopathology) (6)
-- [IEEE Journal of Biomedical and Health Informatics](papers/2025.md#ieee-journal-of-biomedical-and-health-informatics) (31)
+- [IEEE Journal of Biomedical and Health Informatics](papers/2025.md#ieee-journal-of-biomedical-and-health-informatics) (24)
 - [Journal of Biomedical Informatics](papers/2025.md#journal-of-biomedical-informatics) (2)
 - [Laboratory Investigation](papers/2025.md#laboratory-investigation) (10)
-- [Nucleic Acids Research](papers/2025.md#nucleic-acids-research) (7)
-- [PLOS Computational Biology](papers/2025.md#plos-computational-biology) (14)
-- [Scientific Data](papers/2025.md#scientific-data) (10)
+- [Nucleic Acids Research](papers/2025.md#nucleic-acids-research) (1)
+- [PLOS Computational Biology](papers/2025.md#plos-computational-biology) (3)
+- [Scientific Data](papers/2025.md#scientific-data) (9)
 - [The American Journal of Pathology](papers/2025.md#the-american-journal-of-pathology) (1)
 - [The Journal of Pathology](papers/2025.md#the-journal-of-pathology) (4)
 - [Virchows Archiv](papers/2025.md#virchows-archiv) (7)
-- [Cancer Cell](papers/2025.md#cancer-cell) (1)
 - [Theranostics](papers/2025.md#theranostics) (1)
-- [Journal Of Advanced Research](papers/2025.md#journal-of-advanced-research) (1)
+- [Preprints.org](papers/2025.md#preprintsorg) (1)
 
 ---
 
 # 2024
 
-**903 publications** · [Browse the complete 2024 list](papers/2024.md)
+**768 publications** · [Browse the complete 2024 list](papers/2024.md)
 
-- [Nature](papers/2024.md#nature) (6)
+- [Nature](papers/2024.md#nature) (4)
 - [Nature Medicine](papers/2024.md#nature-medicine) (10)
 - [Nature Cancer](papers/2024.md#nature-cancer) (4)
-- [Nature Methods](papers/2024.md#nature-methods) (9)
-- [Nature Communications](papers/2024.md#nature-communications) (43)
+- [Nature Methods](papers/2024.md#nature-methods) (2)
+- [Nature Communications](papers/2024.md#nature-communications) (27)
 - [npj Digital Medicine](papers/2024.md#npj-digital-medicine) (10)
 - [The Lancet Digital Health](papers/2024.md#the-lancet-digital-health) (4)
 - [npj Precision Oncology](papers/2024.md#npj-precision-oncology) (21)
 - [Cell](papers/2024.md#cell) (1)
 - [Light: Science & Applications](papers/2024.md#light-science--applications) (2)
-- [Advanced Science](papers/2024.md#advanced-science) (6)
 - [Medical Image Analysis](papers/2024.md#medical-image-analysis) (31)
 - [IEEE Transactions on Medical Imaging](papers/2024.md#ieee-transactions-on-medical-imaging) (33)
 - [Pattern Recognition](papers/2024.md#pattern-recognition) (5)
@@ -372,49 +344,37 @@ Earlier years remain on this page.
 - [Nature Machine Intelligence](papers/2024.md#nature-machine-intelligence) (2)
 - [Annual Review of Pathology](papers/2024.md#annual-review-of-pathology) (1)
 - [Journal of Clinical Oncology](papers/2024.md#journal-of-clinical-oncology) (1)
-- [Cell Systems](papers/2024.md#cell-systems) (3)
+- [Cell Systems](papers/2024.md#cell-systems) (1)
 - [Modern Pathology](papers/2024.md#modern-pathology) (25)
 - [Acta Neuropathologica](papers/2024.md#acta-neuropathologica) (1)
 - [Acta Neuropathologica Communications](papers/2024.md#acta-neuropathologica-communications) (2)
 - [BMC Medicine](papers/2024.md#bmc-medicine) (1)
 - [Cancer Research](papers/2024.md#cancer-research) (5)
-- [Cell Reports Medicine](papers/2024.md#cell-reports-medicine) (6)
+- [Cell Reports Medicine](papers/2024.md#cell-reports-medicine) (5)
 - [Clinical Cancer Research](papers/2024.md#clinical-cancer-research) (3)
-- [Genome Biology](papers/2024.md#genome-biology) (11)
-- [IEEE Transactions on Pattern Analysis and Machine Intelligence](papers/2024.md#ieee-transactions-on-pattern-analysis-and-machine-intelligence) (2)
-- [IEEE Transactions on Neural Networks and Learning Systems](papers/2024.md#ieee-transactions-on-neural-networks-and-learning-systems) (1)
+- [Genome Biology](papers/2024.md#genome-biology) (2)
 - [JAMA Dermatology](papers/2024.md#jama-dermatology) (1)
 - [Science Advances](papers/2024.md#science-advances) (3)
 - [The American Journal of Surgical Pathology](papers/2024.md#the-american-journal-of-surgical-pathology) (3)
-- [Acs Nano](papers/2024.md#acs-nano) (1)
-- [Acs Sensors](papers/2024.md#acs-sensors) (1)
-- [bioRxiv](papers/2024.md#biorxiv) (6)
-- [Cell Research](papers/2024.md#cell-research) (1)
-- [Communications Biology](papers/2024.md#communications-biology) (9)
-- [Drug Resistance Updates : Reviews And Commentaries In Antimicrobial And Anticancer Chemotherapy](papers/2024.md#drug-resistance-updates--reviews-and-commentaries-in-antimicrobial-and-anticancer-chemotherapy) (1)
-- [Genome Medicine](papers/2024.md#genome-medicine) (1)
-- [Genome Research](papers/2024.md#genome-research) (2)
-- [Nature Cell Biology](papers/2024.md#nature-cell-biology) (1)
-- [Nature Computational Science](papers/2024.md#nature-computational-science) (2)
-- [Nature Genetics](papers/2024.md#nature-genetics) (1)
-- [Proceedings Of The National Academy Of Sciences Of The United States Of America](papers/2024.md#proceedings-of-the-national-academy-of-sciences-of-the-united-states-of-america) (1)
-- [Research](papers/2024.md#research) (2)
+- [bioRxiv](papers/2024.md#biorxiv) (3)
+- [Communications Biology](papers/2024.md#communications-biology) (4)
+- [Genome Research](papers/2024.md#genome-research) (1)
+- [Research](papers/2024.md#research) (1)
 - [CVPR 2024](papers/2024.md#cvpr-2024) (21)
 - [ECCV 2024](papers/2024.md#eccv-2024) (17)
-- [NeurIPS 2024](papers/2024.md#neurips-2024) (22)
-- [MICCAI 2024](papers/2024.md#miccai-2024) (81)
+- [NeurIPS 2024](papers/2024.md#neurips-2024) (11)
+- [MICCAI 2024](papers/2024.md#miccai-2024) (80)
 - [MIDL 2024](papers/2024.md#midl-2024) (15)
-- [AAAI 2024](papers/2024.md#aaai-2024) (11)
+- [AAAI 2024](papers/2024.md#aaai-2024) (10)
 - [WACV 2024](papers/2024.md#wacv-2024) (5)
-- [ICLR 2024](papers/2024.md#iclr-2024) (6)
+- [ICLR 2024](papers/2024.md#iclr-2024) (3)
 - [ACM MM 2024](papers/2024.md#acm-mm-2024) (2)
-- [ICML 2024](papers/2024.md#icml-2024) (7)
+- [ICML 2024](papers/2024.md#icml-2024) (1)
 - [MLMI 2024](papers/2024.md#mlmi-2024) (1)
 - [INTERSPEECH 2024](papers/2024.md#interspeech-2024) (1)
 - [IJCAI 2024](papers/2024.md#ijcai-2024) (1)
 - [ML4H 2024](papers/2024.md#ml4h-2024) (3)
 - [arXiv](papers/2024.md#arxiv) (211)
-- [CIKM 2024](papers/2024.md#cikm-2024) (1)
 - [EMBC 2024](papers/2024.md#embc-2024) (1)
 - [PSB 2024](papers/2024.md#psb-2024) (2)
 - [ICASSP 2024](papers/2024.md#icassp-2024) (2)
@@ -430,26 +390,23 @@ Earlier years remain on this page.
 - [ICME 2024](papers/2024.md#icme-2024) (1)
 - [ICBME 2024](papers/2024.md#icbme-2024) (1)
 - [medRxiv](papers/2024.md#medrxiv) (7)
-- [Research Square](papers/2024.md#research-square) (4)
-- [IEEE Transactions on Image Processing](papers/2024.md#ieee-transactions-on-image-processing) (2)
+- [Research Square](papers/2024.md#research-square) (3)
+- [IEEE Transactions on Image Processing](papers/2024.md#ieee-transactions-on-image-processing) (1)
 - [IEEE Transactions on Circuits and Systems for Video Technology](papers/2024.md#ieee-transactions-on-circuits-and-systems-for-video-technology) (2)
 - [IEEE Transactions on Cybernetics](papers/2024.md#ieee-transactions-on-cybernetics) (1)
-- [IEEE Transactions on Knowledge and Data Engineering](papers/2024.md#ieee-transactions-on-knowledge-and-data-engineering) (1)
-- [IEEE Transactions on Fuzzy Systems](papers/2024.md#ieee-transactions-on-fuzzy-systems) (4)
-- [IEEE Transactions on Industrial Informatics](papers/2024.md#ieee-transactions-on-industrial-informatics) (1)
+- [IEEE Transactions on Fuzzy Systems](papers/2024.md#ieee-transactions-on-fuzzy-systems) (3)
 - [IEEE Reviews in Biomedical Engineering](papers/2024.md#ieee-reviews-in-biomedical-engineering) (2)
-- [International Journal of Computer Vision](papers/2024.md#international-journal-of-computer-vision) (2)
+- [International Journal of Computer Vision](papers/2024.md#international-journal-of-computer-vision) (1)
 - [Artificial Intelligence in Medicine](papers/2024.md#artificial-intelligence-in-medicine) (5)
-- [Briefings in Bioinformatics](papers/2024.md#briefings-in-bioinformatics) (37)
-- [Computer Methods and Programs in Biomedicine](papers/2024.md#computer-methods-and-programs-in-biomedicine) (16)
+- [Briefings in Bioinformatics](papers/2024.md#briefings-in-bioinformatics) (8)
+- [Computer Methods and Programs in Biomedicine](papers/2024.md#computer-methods-and-programs-in-biomedicine) (15)
 - [Computerized Medical Imaging and Graphics](papers/2024.md#computerized-medical-imaging-and-graphics) (13)
-- [GigaScience](papers/2024.md#gigascience) (3)
 - [Histopathology](papers/2024.md#histopathology) (10)
-- [IEEE Journal of Biomedical and Health Informatics](papers/2024.md#ieee-journal-of-biomedical-and-health-informatics) (15)
+- [IEEE Journal of Biomedical and Health Informatics](papers/2024.md#ieee-journal-of-biomedical-and-health-informatics) (12)
 - [Journal of Biomedical Informatics](papers/2024.md#journal-of-biomedical-informatics) (2)
 - [Laboratory Investigation](papers/2024.md#laboratory-investigation) (11)
 - [Neurocomputing](papers/2024.md#neurocomputing) (1)
-- [PLOS Computational Biology](papers/2024.md#plos-computational-biology) (2)
+- [PLOS Computational Biology](papers/2024.md#plos-computational-biology) (1)
 - [Scientific Data](papers/2024.md#scientific-data) (10)
 - [The American Journal of Pathology](papers/2024.md#the-american-journal-of-pathology) (1)
 - [The Journal of Pathology](papers/2024.md#the-journal-of-pathology) (4)
@@ -458,64 +415,54 @@ Earlier years remain on this page.
 - [European Journal of Cancer](papers/2024.md#european-journal-of-cancer) (1)
 - [JAMA Oncology](papers/2024.md#jama-oncology) (1)
 - [The Lancet Oncology](papers/2024.md#the-lancet-oncology) (1)
-- [Biosensors & Bioelectronics](papers/2024.md#biosensors--bioelectronics) (1)
 - [Hepatology (Baltimore, Md.)](papers/2024.md#hepatology-baltimore-md) (1)
-- [Journal Of Genetics And Genomics = Yi Chuan Xue Bao](papers/2024.md#journal-of-genetics-and-genomics--yi-chuan-xue-bao) (1)
-- [National Science Review](papers/2024.md#national-science-review) (1)
 - [Nature Reviews. Molecular Cell Biology](papers/2024.md#nature-reviews-molecular-cell-biology) (1)
-- [Protein & Cell](papers/2024.md#protein--cell) (1)
+- [Preprints.org](papers/2024.md#preprintsorg) (1)
 
 ---
 
 # 2023
 
-**600 publications** · [Browse the complete 2023 list](papers/2023.md)
+**519 publications** · [Browse the complete 2023 list](papers/2023.md)
 
 - [Nature Medicine](papers/2023.md#nature-medicine) (3)
-- [Nature Methods](papers/2023.md#nature-methods) (3)
-- [Nature Communications](papers/2023.md#nature-communications) (30)
+- [Nature Methods](papers/2023.md#nature-methods) (1)
+- [Nature Communications](papers/2023.md#nature-communications) (17)
 - [npj Digital Medicine](papers/2023.md#npj-digital-medicine) (1)
 - [The Lancet Digital Health](papers/2023.md#the-lancet-digital-health) (5)
 - [npj Precision Oncology](papers/2023.md#npj-precision-oncology) (12)
 - [Cancer Cell](papers/2023.md#cancer-cell) (1)
 - [Light: Science & Applications](papers/2023.md#light-science--applications) (1)
-- [Advanced Science](papers/2023.md#advanced-science) (3)
-- [Medical Image Analysis](papers/2023.md#medical-image-analysis) (33)
+- [Advanced Science](papers/2023.md#advanced-science) (2)
+- [Medical Image Analysis](papers/2023.md#medical-image-analysis) (31)
 - [IEEE Transactions on Medical Imaging](papers/2023.md#ieee-transactions-on-medical-imaging) (30)
-- [Pattern Recognition](papers/2023.md#pattern-recognition) (3)
+- [Pattern Recognition](papers/2023.md#pattern-recognition) (2)
 - [eBioMedicine](papers/2023.md#ebiomedicine) (6)
-- [Cell Systems](papers/2023.md#cell-systems) (2)
+- [Cell Systems](papers/2023.md#cell-systems) (1)
 - [Modern Pathology](papers/2023.md#modern-pathology) (35)
 - [Acta Neuropathologica](papers/2023.md#acta-neuropathologica) (1)
 - [Acta Neuropathologica Communications](papers/2023.md#acta-neuropathologica-communications) (1)
 - [Cancer Research](papers/2023.md#cancer-research) (3)
 - [Cell Reports Medicine](papers/2023.md#cell-reports-medicine) (8)
-- [IEEE Transactions on Pattern Analysis and Machine Intelligence](papers/2023.md#ieee-transactions-on-pattern-analysis-and-machine-intelligence) (3)
+- [IEEE Transactions on Pattern Analysis and Machine Intelligence](papers/2023.md#ieee-transactions-on-pattern-analysis-and-machine-intelligence) (1)
 - [The Lancet Oncology](papers/2023.md#the-lancet-oncology) (1)
 - [Theranostics](papers/2023.md#theranostics) (1)
-- [Acs Nano](papers/2023.md#acs-nano) (1)
-- [Communications Biology](papers/2023.md#communications-biology) (6)
-- [Genome Biology](papers/2023.md#genome-biology) (6)
-- [Genome Research](papers/2023.md#genome-research) (2)
+- [Communications Biology](papers/2023.md#communications-biology) (2)
 - [Journal Of Genetics And Genomics = Yi Chuan Xue Bao](papers/2023.md#journal-of-genetics-and-genomics--yi-chuan-xue-bao) (1)
-- [Nature](papers/2023.md#nature) (1)
-- [Nature Cell Biology](papers/2023.md#nature-cell-biology) (1)
-- [Nature Computational Science](papers/2023.md#nature-computational-science) (1)
-- [Research](papers/2023.md#research) (2)
+- [Research](papers/2023.md#research) (1)
 - [Science Advances](papers/2023.md#science-advances) (1)
-- [NeurIPS 2023](papers/2023.md#neurips-2023) (13)
+- [NeurIPS 2023](papers/2023.md#neurips-2023) (7)
 - [IJCAI 2023](papers/2023.md#ijcai-2023) (1)
-- [CVPR 2023](papers/2023.md#cvpr-2023) (14)
+- [CVPR 2023](papers/2023.md#cvpr-2023) (13)
 - [ICCV 2023](papers/2023.md#iccv-2023) (10)
-- [ICLR 2023](papers/2023.md#iclr-2023) (4)
-- [MICCAI 2023](papers/2023.md#miccai-2023) (66)
-- [AAAI 2023](papers/2023.md#aaai-2023) (7)
+- [ICLR 2023](papers/2023.md#iclr-2023) (3)
+- [MICCAI 2023](papers/2023.md#miccai-2023) (65)
+- [AAAI 2023](papers/2023.md#aaai-2023) (4)
 - [MIDL 2023](papers/2023.md#midl-2023) (16)
-- [WACV 2023](papers/2023.md#wacv-2023) (6)
+- [WACV 2023](papers/2023.md#wacv-2023) (5)
 - [arXiv](papers/2023.md#arxiv) (81)
 - [medRxiv](papers/2023.md#medrxiv) (6)
-- [ICML 2023](papers/2023.md#icml-2023) (3)
-- [bioRxiv](papers/2023.md#biorxiv) (5)
+- [bioRxiv](papers/2023.md#biorxiv) (3)
 - [ISBI 2023](papers/2023.md#isbi-2023) (8)
 - [EUSIPCO 2023](papers/2023.md#eusipco-2023) (3)
 - [EMBC 2023](papers/2023.md#embc-2023) (6)
@@ -528,24 +475,23 @@ Earlier years remain on this page.
 - [ICCV 2023 Workshops](papers/2023.md#iccv-2023-workshops) (1)
 - [BIBM 2023](papers/2023.md#bibm-2023) (3)
 - [TrustCom 2023](papers/2023.md#trustcom-2023) (1)
-- [Research Square](papers/2023.md#research-square) (1)
+- [Research Square](papers/2023.md#research-square) (2)
 - [Artificial Intelligence Review](papers/2023.md#artificial-intelligence-review) (1)
 - [IEEE Transactions on Image Processing](papers/2023.md#ieee-transactions-on-image-processing) (2)
 - [IEEE Transactions on Systems, Man, and Cybernetics: Systems](papers/2023.md#ieee-transactions-on-systems-man-and-cybernetics-systems) (1)
 - [Artificial Intelligence in Medicine](papers/2023.md#artificial-intelligence-in-medicine) (2)
-- [Briefings in Bioinformatics](papers/2023.md#briefings-in-bioinformatics) (23)
+- [Briefings in Bioinformatics](papers/2023.md#briefings-in-bioinformatics) (3)
 - [Computer Methods and Programs in Biomedicine](papers/2023.md#computer-methods-and-programs-in-biomedicine) (27)
 - [Computerized Medical Imaging and Graphics](papers/2023.md#computerized-medical-imaging-and-graphics) (12)
 - [Histopathology](papers/2023.md#histopathology) (7)
-- [IEEE Journal of Biomedical and Health Informatics](papers/2023.md#ieee-journal-of-biomedical-and-health-informatics) (20)
+- [IEEE Journal of Biomedical and Health Informatics](papers/2023.md#ieee-journal-of-biomedical-and-health-informatics) (18)
 - [Laboratory Investigation](papers/2023.md#laboratory-investigation) (10)
 - [Scientific Data](papers/2023.md#scientific-data) (5)
 - [The American Journal of Pathology](papers/2023.md#the-american-journal-of-pathology) (1)
 - [The Journal of Pathology](papers/2023.md#the-journal-of-pathology) (7)
 - [Virchows Archiv](papers/2023.md#virchows-archiv) (3)
 - [Annual Review of Pathology](papers/2023.md#annual-review-of-pathology) (1)
-- [IEEE Transactions on Neural Networks and Learning Systems](papers/2023.md#ieee-transactions-on-neural-networks-and-learning-systems) (1)
-- [IEEE Transactions on Circuits and Systems for Video Technology](papers/2023.md#ieee-transactions-on-circuits-and-systems-for-video-technology) (4)
+- [IEEE Transactions on Circuits and Systems for Video Technology](papers/2023.md#ieee-transactions-on-circuits-and-systems-for-video-technology) (2)
 - [IEEE Reviews in Biomedical Engineering](papers/2023.md#ieee-reviews-in-biomedical-engineering) (1)
 - [Biomedical Signal Processing and Control](papers/2023.md#biomedical-signal-processing-and-control) (1)
 
@@ -555,9 +501,7 @@ Earlier years remain on this page.
 
 **IEEE Transactions on Pattern Analysis and Machine Intelligence**
 
-- Continuous Conditional Generative Adversarial Networks: Novel Empirical Losses and Label Input Mechanisms [[paper](https://doi.org/10.1109/tpami.2022.3228915)] — *Cell/tissue image analysis*
 - Generating Hypergraph-Based High-Order Representations of Whole-Slide Histopathological Images for Survival Prediction [[paper](https://doi.org/10.1109/tpami.2022.3209652)]
-- Optimal Transport for Unsupervised Denoising Learning [[paper](https://doi.org/10.1109/tpami.2022.3170155)][[code](https://github.com/wangweiSJTU/OTUR)] — *Cell/tissue image analysis*
 
 **arXiv**
 
@@ -610,10 +554,6 @@ Earlier years remain on this page.
 - Online Easy Example Mining for Weakly-supervised Gland Segmentation from Histology Images [[paper](https://arxiv.org/abs/2206.06665)][[code](https://github.com/xmed-lab/OEEM)]
 - ReMix: A General and Efficient Framework for Multiple Instance Learning Based Whole Slide Image Classification [[paper](https://doi.org/10.1007/978-3-031-16434-7_4)][[code](https://github.com/Jiawei-Yang/ReMix)]
 
-**NeurIPS 2022**
-
-- FLamby: Datasets and Benchmarks for Cross-Silo Federated Learning in Realistic Healthcare Settings [[paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/232eee8ef411a0a316efa298d7be3c2b-Paper-Datasets_and_Benchmarks.pdf)][[code](https://github.com/owkin/FLamby)]
-
 **Cancer Cell**
 
 - Pan-cancer integrative histology-genomic analysis via multimodal deep learning [[paper](https://doi.org/10.1016/j.ccell.2022.07.004)][[code](https://github.com/mahmoodlab/PORPOISE)]
@@ -660,8 +600,6 @@ Earlier years remain on this page.
 **Briefings in Bioinformatics**
 
 - Spatial transcriptomics prediction from histology jointly through Transformer and graph neural networks [[paper](https://academic.oup.com/bib/article/23/5/bbac297/6645485)][[code](https://github.com/biomed-AI/Hist2ST)]
-- Bubble: a fast single-cell RNA-seq imputation using an autoencoder constrained by bulk RNA-seq data [[paper](https://doi.org/10.1093/bib/bbac580)] — *Single-cell methods*
-- Multi-view spectral clustering with latent representation learning for applications on multi-omics cancer subtyping [[paper](https://doi.org/10.1093/bib/bbac500)] — *Cancer multimodal omics*
 
 **GigaScience**
 
@@ -731,15 +669,10 @@ Earlier years remain on this page.
 **IEEE Transactions on Neural Networks and Learning Systems**
 
 - A Review of Nuclei Detection and Segmentation on Microscopy Images Using Deep Learning With Applications to Unbiased Stereology Counting [[paper](https://doi.org/10.1109/tnnls.2022.3213407)]
-- A New Graph Autoencoder-Based Consensus-Guided Model for scRNA-seq Cell Type Detection [[paper](https://doi.org/10.1109/tnnls.2022.3190289)] — *Single-cell methods*
 
 ---
 
 # 2021
-
-**IEEE Transactions on Pattern Analysis and Machine Intelligence**
-
-- PolarMask++: Enhanced Polar Representation for Single-Shot Instance Segmentation and Beyond [[paper](https://doi.org/10.1109/tpami.2021.3080324)][[code](https://github.com/xieenze/PolarMask)] — *Cell/tissue image analysis*
 
 **Nature**
 
@@ -803,7 +736,6 @@ Earlier years remain on this page.
 
 **IEEE Transactions on Image Processing**
 
-- Multi-Task Deep Learning for Image Segmentation Using Recursive Approximation Tasks [[paper](https://doi.org/10.1109/tip.2021.3062726)]
 - Intra- and Inter-Pair Consistency for Semi-Supervised Gland Segmentation [[paper](https://doi.org/10.1109/tip.2021.3136716)]
 
 **ECCV Workshop 2021**
@@ -910,8 +842,6 @@ Earlier years remain on this page.
 **IEEE Transactions on Image Processing**
 
 - Multiplex Cellular Communities in Multi-Gigapixel Colorectal Cancer Histology Images for Tissue Phenotyping [[paper](https://doi.org/10.1109/tip.2020.3023795)]
-- Spatially-Variant CNN-Based Point Spread Function Estimation for Blind Deconvolution and Depth Estimation in Optical Microscopy [[paper](https://doi.org/10.1109/tip.2020.2986880)]
-- A Recurrent Neural Network for Particle Tracking in Microscopy Images Using Future Information, Track Hypotheses, and Multiple Detections [[paper](https://doi.org/10.1109/tip.2020.2964515)]
 
 **Computer Methods and Programs in Biomedicine**
 
@@ -979,7 +909,6 @@ Earlier years remain on this page.
 **IEEE Transactions on Image Processing**
 
 - Bayesian Polytrees With Learned Deep Features for Multi-Class Cell Segmentation [[paper](https://doi.org/10.1109/tip.2019.2895455)]
-- High-Resolution Encoder-Decoder Networks for Low-Contrast Medical Image Segmentation [[paper](https://doi.org/10.1109/tip.2019.2919937)]
 
 **The Journal of Pathology**
 
