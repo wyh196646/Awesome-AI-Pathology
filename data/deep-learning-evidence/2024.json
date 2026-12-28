@@ -5927,7 +5927,8 @@
       "title": "HistoGym: A Reinforcement Learning Environment for Histopathological Image Analysis",
       "title_sha256": "9e8a8846999016f456b52fd38475a5565596516948536d154b5ccb7ded63cfa7",
       "paper_urls": [
-        "https://arxiv.org/abs/2408.08847"
+        "https://arxiv.org/abs/2408.08847",
+        "https://arxiv.org/abs/2408.08847v2"
       ],
       "relation": "research",
       "method_terms": [],

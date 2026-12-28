@@ -5127,7 +5127,8 @@
       "title": "DiagMIL: Uncertainty-Gated Coarse-to-Fine Multi-resolution MIL for WSI Diagnosis",
       "title_sha256": "d40473024b63639a24d7c8cfa1ba75f2ab69558705e5f88ecdef2341f54f46c2",
       "paper_urls": [
-        "https://papers.miccai.org/miccai-2026/0272-Paper4926.html"
+        "https://papers.miccai.org/miccai-2026/0272-Paper4926.html",
+        "https://arxiv.org/abs/2612.33087v1"
       ],
       "relation": "research",
       "method_terms": [],
@@ -13956,7 +13957,8 @@
       "title": "Decomposing scanner batch effects and their impact on pathology foundation models",
       "title_sha256": "575da2cc2988fef8c87797db182aa6bd77c1b618d60670d340fa71893f749b5a",
       "paper_urls": [
-        "https://www.biorxiv.org/content/10.64898/2026.10.07.757122v1"
+        "https://www.biorxiv.org/content/10.64898/2026.10.07.757122v1",
+        "https://www.biorxiv.org/content/10.64898/2026.10.07.757122v2"
       ],
       "relation": "research",
       "method_terms": [
@@ -18029,7 +18031,8 @@
       "title": "AI-based characterization of lymphoid structures and the tumor microenvironment reveals lower mature tertiary lymphoid structures, lymph-node follicles, and plasma cells after neoadjuvant therapy in lung squamous cell carcinoma",
       "title_sha256": "b73cbf1fb49763907873b4f3624d56e16b589e9616f38f7fd5ee55ea896a3b98",
       "paper_urls": [
-        "https://arxiv.org/abs/2611.12855v1"
+        "https://arxiv.org/abs/2611.12855v1",
+        "https://arxiv.org/abs/2611.12855v2"
       ],
       "relation": "research",
       "scope_rationale": "Dedicated DL model is validated for lymphoid-structure detection and maturity grading in lung cancer H&E.",
@@ -19530,7 +19533,8 @@
       "title": "MMDA-BCST: Micro-Scale Searching Multi-Agent Data Augmentation for Biologically Consistent Spatial Transcriptomics Prediction",
       "title_sha256": "a9c8374ca0a433eaeaf4917fb8900e6faeaa6ab932d60b69a904e5a0d29f858a",
       "paper_urls": [
-        "https://arxiv.org/abs/2611.39556v1"
+        "https://arxiv.org/abs/2611.39556v1",
+        "https://arxiv.org/abs/2611.39556v2"
       ],
       "relation": "research",
       "scope_rationale": "Proposes MMDA-BCST, a multi-agent micro-scale searching data augmentation framework optimizing biologically consistent H&E-to-spatial-transcriptomics deep prediction models.",
@@ -20693,7 +20697,8 @@
       "title": "PathDense: Dense Morphological Representation Learning for Histopathology Foundation Models",
       "title_sha256": "ef9d4f0b0ce8bd07aca5414ac3166a95ed61c7ee53cab6945f279bea87735a54",
       "paper_urls": [
-        "https://arxiv.org/abs/2612.30310v1"
+        "https://arxiv.org/abs/2612.30310v1",
+        "https://arxiv.org/abs/2612.30310v2"
       ],
       "relation": "research",
       "method_terms": [],
@@ -21077,7 +21082,8 @@
       "title": "Beyond the noisy ground truth: when do in silico predictions outperform spatial transcriptomics observations?",
       "title_sha256": "92b800717585ea076aaa4bee6de446917b03d978db43b78ff623aa36cb0442c3",
       "paper_urls": [
-        "https://www.biorxiv.org/content/10.64898/2026.12.11.773232v1"
+        "https://www.biorxiv.org/content/10.64898/2026.12.11.773232v1",
+        "https://www.biorxiv.org/content/10.64898/2026.12.11.773232v2"
       ],
       "relation": "supporting_resource",
       "method_terms": [],
@@ -21843,7 +21849,8 @@
       "title": "Towards Accurate and Lightweight Peripheral Neuroblastic Tumor Diagnosis via Contrastive Multi-scale Pathological Image Analysis",
       "title_sha256": "a50108f250ab1421946c6ccd130466bc46c1cef3449b05c3a883832cb56a2b0b",
       "paper_urls": [
-        "https://doi.org/10.1109/jbhi.2026.3727578"
+        "https://doi.org/10.1109/jbhi.2026.3727578",
+        "https://arxiv.org/abs/2504.13754v5"
       ],
       "relation": "research",
       "method_terms": [
@@ -23854,12 +23861,13 @@
       "title": "Do XAI Metrics Agree in Digital Pathology? A Cross-Dataset Study of Explainer Evaluation in Clinically Relevant Histology Models",
       "title_sha256": "7276eb873efda1668cbec6f81dc25cd53226eb108693456f337521727b070495",
       "paper_urls": [
-        "https://arxiv.org/abs/2612.32789v1"
+        "https://arxiv.org/abs/2612.32789v1",
+        "https://openaccess.thecvf.com/content/CVPR2026W/PHAROS-AIF-MIH/html/Budhkar_Do_XAI_Metrics_Agree_in_Digital_Pathology_A_Cross-Dataset_Study_CVPRW_2026_paper.html"
       ],
       "relation": "research",
       "scope_rationale": "In this paper, we present a cross-dataset comparison of four commonly used XAI metrics: faithfulness, robustness, fidelity, and sanity on histology classification models based on convolutional neural network (CNN) and modern foundation backbones.",
       "evidence_basis": "Primary paper abstract",
-      "source_url": "https://arxiv.org/abs/2612.32789v1"
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026W/PHAROS-AIF-MIH/html/Budhkar_Do_XAI_Metrics_Agree_in_Digital_Pathology_A_Cross-Dataset_Study_CVPRW_2026_paper.html"
     },
     {
       "title": "Registers Are More Valuable Than You Think: Out-of-Distribution Robustness in Pathology Foundation Models",
@@ -24168,6 +24176,270 @@
       "scope_rationale": "Deep learning models can predict these markers from routine hematoxylin and eosin (H&E) slides, but they are rarely tested outside the population and scanner they were trained on, and we found no such test in South Asia.",
       "evidence_basis": "Primary paper abstract",
       "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371181v1"
+    },
+    {
+      "title": "Multimodal Feature Prototype Learning for Interpretable and Discriminative Cancer Survival Prediction",
+      "title_sha256": "05e25bd3da58f8ec2fd5b8f7c238b5efb997b1b925c86dbdc033d27e8b3cc310",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3710553",
+        "https://arxiv.org/abs/2510.06113v3",
+        "https://arxiv.org/abs/2510.06113"
+      ],
+      "relation": "research",
+      "method_terms": [],
+      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
+      "evidence_basis": "item_level_context_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3710553"
+    },
+    {
+      "title": "CytoCrowd: A Multi-Annotator Benchmark Dataset for Cytology Image Analysis",
+      "paper_urls": [
+        "https://dl.acm.org/doi/10.1145/3774904.3792891",
+        "https://arxiv.org/abs/2602.06674v2"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "benchmark",
+        "dataset",
+        "VLM"
+      ],
+      "scope_rationale": "Public multi-annotator cytology benchmark dataset (446 images) with explicit deep learning segmentation (DeepEdit, Anytime) and VLM (Qwen-VL-MAX, Qwen2.5-VL-72B) baselines.",
+      "evidence_basis": "item_level_full_html_review",
+      "source_url": "https://arxiv.org/html/2602.06674v2",
+      "title_sha256": "9bb116241712df114af44f1e8a3d49113d6322bf4674271c613a96804c18e18a"
+    },
+    {
+      "title": "MicroDiffuse3D: A Foundation Model for 3D Microscopy Imaging Restoration",
+      "paper_urls": [
+        "https://arxiv.org/abs/2605.08566v2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "diffusion"
+      ],
+      "scope_rationale": "Pretrained 3D diffusion foundation model for volumetric chemical and tissue microscopy restoration supporting intraoperative diagnosis and cellular imaging.",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://arxiv.org/abs/2605.08566v2",
+      "title_sha256": "3c09e0443e5a91bd5211be03f9b6287501af73431e99f3f8d5f7d4043fdaa086"
+    },
+    {
+      "title": "Improving Richardson-Lucy Deconvolution with Diffusion Priors for Fluorescence Microscopy",
+      "paper_urls": [
+        "https://arxiv.org/abs/2606.25924v3"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "diffusion"
+      ],
+      "scope_rationale": "Trains an unconditional score-based diffusion model prior on fluorescence microscopy images of cellular morphologies to regularize Richardson-Lucy deconvolution.",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://arxiv.org/abs/2606.25924v3",
+      "title_sha256": "b92301d7ce23f76b49a276af0ab951e95fa76ffbd48099b95f90c30a5628a4f8"
+    },
+    {
+      "title": "On-chip anti-interference photonic convolution processor for microscopy images",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.20671v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "CNN"
+      ],
+      "scope_rationale": "Proposes a learnable photonic interference compensator within a photonic convolutional neural network evaluated on BloodMNIST blood-smear microscopy images.",
+      "evidence_basis": "item_level_full_pdf_review",
+      "source_url": "https://arxiv.org/abs/2612.20671v1",
+      "title_sha256": "779a657de2dbf349b19a7b874a63cfca313a424fb7cf009e1d53843756ec8658"
+    },
+    {
+      "title": "Rethinking Classical Priors in Deep Microscopy Super-Resolution: A Hypothesis-Driven Analysis",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.23905v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Benchmarks SRCNN and EDSR neural super-resolution architectures with classical restoration priors on SRCACO-2 confocal fluorescence cellular microscopy.",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://arxiv.org/abs/2612.23905v1",
+      "title_sha256": "af9ed60e88a96baf11c4cb8cf280bb87bd281e13603915be4a969157292ae961"
+    },
+    {
+      "title": "SODA: Learning from Annotation Disagreement for Reliable Automated Assistance in Sperm Morphology Assessment",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.24339v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "classification"
+      ],
+      "scope_rationale": "Deep disagreement-aware localization, head alignment, and Beta-Binomial classification pipeline for clinical sperm morphology microscopy assessment.",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://arxiv.org/abs/2612.24339v1",
+      "title_sha256": "e8f71d01f23369df4113b6ed553553c4b6143daa991fff0c3393173848d80e8a"
+    },
+    {
+      "title": "Fractal learning resolves tumor microenvironments across spatial scales",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.32586v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "self-supervised",
+        "generative"
+      ],
+      "scope_rationale": "Introduces FractalTME, a segmentation-free self-supervised generative neural model recursively reconstructing imaging mass cytometry and CODEX tumor microenvironment plates across 1,247 patients.",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://arxiv.org/abs/2612.32586v1",
+      "title_sha256": "f7e263447df6a8897ead8daba2553407d9f6efae438665eb8753632e49f9c8a8"
+    },
+    {
+      "title": "AI readers of medical images share more misses with each other than with human readers",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.35396v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "AI"
+      ],
+      "scope_rationale": "Evaluates 45 deep-learning AI readers against expert human annotators across medical imaging datasets explicitly including prostate histopathology (Gleason2019 and SICAPv2).",
+      "evidence_basis": "item_level_full_html_review",
+      "source_url": "https://arxiv.org/html/2612.35396v1",
+      "title_sha256": "f573c3e5f3ceb0fc9bc9983fb7ffe38f33d1500e61b64ad521489fbd7af34dd7"
+    },
+    {
+      "title": "In silico-trained lensless multi-core fiber endoscopy for label-free subcellular imaging",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.35066v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "neural network"
+      ],
+      "scope_rationale": "Introduces FiBREncoder(+), a neural reconstruction network trained in silico for label-free intraoperative optical biopsy across high-grade glioma and non-tumor tissue validated against H&E histology.",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://arxiv.org/abs/2612.35066v1",
+      "title_sha256": "b91fc4782cede4d7eed58b015b8ce0cf2aa475bdb87a48c7c4930e629956ca43"
+    },
+    {
+      "title": "mcDINO: Revisiting the Need for Domain-Specific Pretraining in Scientific Imaging",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.36713v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "ViT"
+      ],
+      "scope_rationale": "Adapts DINOv3 via mid-fusion (mcDINO) across multichannel cellular microscopy benchmarks and explicitly compares against specialized pathology foundation models on H&E histopathology (Camelyon).",
+      "evidence_basis": "item_level_full_html_review",
+      "source_url": "https://arxiv.org/html/2612.36713v1",
+      "title_sha256": "f59ac9781f26a8d5965cc02b5df3a0d00f6a8bf096cc176eeca1cb7ec29188d6"
+    },
+    {
+      "title": "Certifying Multiple Instance Learning under Sparse Attention Score Perturbations",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.40613v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiple instance",
+        "MIL"
+      ],
+      "scope_rationale": "Proposes Coalition-Constrained MIL (CoCoMIL) and Sparse Prefix certified invariance bounds evaluated across three computational pathology whole-slide datasets.",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://arxiv.org/abs/2612.40613v1",
+      "title_sha256": "41bf1ce48559ebcb16ae95105084447997136776c37efb237d990d58ea38a72f"
+    },
+    {
+      "title": "Towards Image-Oriented Supervision via Gene Expression Deconvolution",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.40632v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "ViT"
+      ],
+      "scope_rationale": "Trains a pathology foundation model encoder and proportion prediction head on H&E patches using spatial transcriptomics deconvolution supervision and PanNuke morphology alignment.",
+      "evidence_basis": "item_level_full_html_review",
+      "source_url": "https://arxiv.org/html/2612.40632v1",
+      "title_sha256": "1c6ccf17f0194ed4f4b68d2ecb3ad884fb219df00115fdcea2f6cd2e37fe7cba"
+    },
+    {
+      "title": "Experimental design and scoring shape model rankings across biological AI benchmarks",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.40659v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "benchmark"
+      ],
+      "scope_rationale": "Statistical audit of leaderboard stability across six biological AI benchmarks explicitly analyzing the HEST histopathology-to-spatial-transcriptomics foundation model benchmark.",
+      "evidence_basis": "item_level_full_pdf_review",
+      "source_url": "https://arxiv.org/abs/2612.40659v1",
+      "title_sha256": "0fbcf3660030e2675b4267c206d5a65a98ea452d9f72ee28577500219bd541a5"
+    },
+    {
+      "title": "A general route to volumetric segmentation under annotation scarcity",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.09.16.752170v2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "segmentation"
+      ],
+      "scope_rationale": "Trains 3D volumetric cell segmentation neural networks on PSF-matched synthetic cellular microscopy volumes to eliminate axial over-prediction.",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.16.752170v2",
+      "title_sha256": "c90be737de88cbe14de1e053540a1318c024d736972b2b5f2c18377346226342"
+    },
+    {
+      "title": "Study of Loss Functions in Deep Learning Based Nuclei Segmentation of Chromatin-Sensitive Partial Wave Spectroscopic Microscopy Images",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.18.775392v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "transformer",
+        "segmentation"
+      ],
+      "scope_rationale": "Proposes HGAT-Former (hybrid attention-Transformer UNet) and NC3 contour-core consistency loss for nuclei segmentation across 1,380 label-free csPWS cancer cell microscopy images.",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775392v1",
+      "title_sha256": "bc0eb8df6ccab2c15815d6466e481ce9444189cb886fb781091a7fe88732368b"
+    },
+    {
+      "title": "Image denoising is critical for 3D cell segmentation and quantitative lineage analysis",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.15.774345v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "segmentation",
+        "transformer"
+      ],
+      "scope_rationale": "Introduces Bioimage Feature Suite 2 (BFS2) coupling 3D contrast restoration with fine-tuned Cellpose-SAM segmentation and cell division tracking evaluated against HOCT.",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774345v1",
+      "title_sha256": "6b75a56b02e17e871f20002371b4e1d4269f3f65bb444c09d900fe862b8a7ee6"
+    },
+    {
+      "title": "Speed, resolution and generalisation in intraoperative artificial intelligence for glioma surgery: a systematic review of diagnostic performance and transportability",
+      "paper_urls": [
+        "https://doi.org/10.21203/rs.3.rs-11743819/v1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "artificial intelligence"
+      ],
+      "scope_rationale": "Systematic review of 43 intraoperative pathology/stimulated Raman histology and virtual-staining AI models (including foundation models such as FastGlioma) assessing transportability, uncertainty, and failure modes.",
+      "evidence_basis": "item_level_abstract_and_rs_metadata_review",
+      "source_url": "https://www.researchsquare.com/article/rs-11743819/v1",
+      "title_sha256": "b1b7ce8e702aacfaadf91ddb9c0542bab447d0875a2c1bc501f5b9d08548f69c"
     }
   ]
 }

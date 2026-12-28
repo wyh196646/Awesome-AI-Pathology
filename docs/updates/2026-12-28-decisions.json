@@ -1,0 +1,115 @@
+{
+  "audit": "2026-12-28.json",
+  "screening_summary": {
+    "automated_triage_batches": {
+      "arxiv_atom_2026_12_12_to_12_27": 173,
+      "arxiv_html_2026_12_12_to_12_27": 0,
+      "medrxiv_2026_12_12_to_12_27": 52,
+      "biorxiv_2026_12_12_to_12_27_dedup": 260,
+      "rxiv_pathology_category": 31,
+      "europepmc_updated_2026_12_12_to_12_27": 1147
+    },
+    "item_level_abstract_reviewed": {
+      "arxiv_unmatched": 116,
+      "arxiv_existing_updates": 55,
+      "medrxiv_unmatched": 46,
+      "biorxiv_unmatched_dedup": 240,
+      "europepmc_recent_unmatched_ge_2026_12_21": 165,
+      "pending_and_crossref_checks": 25
+    },
+    "full_text_html_pdf_verified": [
+      "2602.06674v2 (CytoCrowd -> HTML + DBLP WWW 2026 -> admitted to The Web Conference 2026)",
+      "2612.32789v1 (Do XAI Metrics Agree -> OpenAlex + CVF CVPRW 2026 -> promoted to CVPR 2026 Workshops)",
+      "2510.06113v3 (FeatProto -> Crossref 10.1109/jbhi.2026.3710553 -> promoted to 2026 IEEE JBHI)",
+      "2612.40632v1 (HTML -> pathology FM encoder + proportion head on H&E -> admitted)",
+      "2612.36713v1 (mcDINO -> HTML -> H&E Camelyon + microscopy benchmarks -> admitted)",
+      "2612.35396v1 (HTML -> 45 AI readers on Gleason2019/SICAPv2 -> admitted)",
+      "2612.20671v1 (PDF -> photonic CNN on BloodMNIST -> admitted)",
+      "2612.40659v1 (PDF -> audits HEST pathology benchmark -> admitted)",
+      "2612.33166v1 (HTML -> handcrafted Tchebichef moments + SVM/RF/kNN, no DL -> excluded)",
+      "2612.33516v1 (CS2 -> HTML -> text-only cell spatial sentences, no histology images -> excluded)",
+      "2612.34031v1 (LUMINA -> PDF -> rigid wsireg + StarDist QC only, no DL -> excluded)",
+      "2612.29604v1 (SliceGaussian -> HTML -> non-neural 3D Gaussian optimization on connectomics EM -> excluded)",
+      "2612.21473v2 (Weight Footprints -> HTML -> general vision footprint across TissueMNIST/faces/traffic signs; excluded as general vision method)"
+    ]
+  },
+  "decisions": [
+    {
+      "action": "formal_promotion",
+      "from": "2025 arXiv",
+      "to": "2026 IEEE Journal of Biomedical and Health Informatics",
+      "title": "Multimodal Feature Prototype Learning for Interpretable and Discriminative Cancer Survival Prediction",
+      "paper_url": "https://doi.org/10.1109/jbhi.2026.3710553",
+      "preprint_url": "https://arxiv.org/abs/2510.06113v3"
+    },
+    {
+      "action": "formal_promotion",
+      "from": "2026 arXiv",
+      "to": "2026 CVPR 2026 Workshops",
+      "title": "Do XAI Metrics Agree in Digital Pathology? A Cross-Dataset Study of Explainer Evaluation in Clinically Relevant Histology Models",
+      "paper_url": "https://openaccess.thecvf.com/content/CVPR2026W/PHAROS-AIF-MIH/html/Budhkar_Do_XAI_Metrics_Agree_in_Digital_Pathology_A_Cross-Dataset_Study_CVPRW_2026_paper.html",
+      "preprint_url": "https://arxiv.org/abs/2612.32789v1"
+    },
+    {
+      "action": "pending_resolved_and_admitted",
+      "from": "pending_metadata_checks (arXiv:2602.06674)",
+      "to": "2026 The Web Conference 2026",
+      "title": "CytoCrowd: A Multi-Annotator Benchmark Dataset for Cytology Image Analysis",
+      "paper_url": "https://dl.acm.org/doi/10.1145/3774904.3792891",
+      "preprint_url": "https://arxiv.org/abs/2602.06674v2"
+    },
+    {
+      "action": "revision_and_badge_updates",
+      "count": 11,
+      "items": [
+        "DiagMIL (2026 MICCAI 2026): added arXiv:2612.33087v1 preprint and GitHub code badges",
+        "CoPath (2026 IEEE JBHI): added arXiv:2504.13754v5 preprint badge",
+        "MIMIR (2026 arXiv:2612.38098v1): added GitHub code badge",
+        "HistoDelta (2026 arXiv:2612.31846v1): added project website badge",
+        "Trust, but Countersign (2026 arXiv:2612.37636v1): added project website badge",
+        "MMDA-BCST (2026 arXiv:2611.39556): updated v1 -> v2",
+        "AI-based characterization of lymphoid structures (2026 arXiv:2611.12855): updated v1 -> v2",
+        "PathDense (2026 arXiv:2612.30310): updated v1 -> v2",
+        "Decomposing scanner batch effects (2026 bioRxiv:757122): updated v1 -> v2",
+        "Beyond the noisy ground truth (2026 bioRxiv:773232): updated v1 -> v2",
+        "HistoGym (2024 arXiv:2408.08847): updated v1 -> v2 (superseded notice)"
+      ]
+    },
+    {
+      "action": "new_preprints_admitted",
+      "count": 16,
+      "items": [
+        "arXiv:2605.08566v2 (MicroDiffuse3D)",
+        "arXiv:2606.25924v3 (Diffusion Priors for Fluorescence Microscopy)",
+        "arXiv:2612.20671v1 (Photonic CNN on BloodMNIST)",
+        "arXiv:2612.23905v1 (Deep Microscopy Super-Resolution)",
+        "arXiv:2612.24339v1 (SODA Sperm Morphology)",
+        "arXiv:2612.32586v1 (FractalTME IMC/CODEX)",
+        "arXiv:2612.35396v1 (AI Readers Shared Misses incl. Prostate Pathology)",
+        "arXiv:2612.35066v1 (FiBREncoder+ Optical Biopsy)",
+        "arXiv:2612.36713v1 (mcDINO)",
+        "arXiv:2612.40613v1 (CoCoMIL Certified Pathology MIL)",
+        "arXiv:2612.40632v1 (Image-Oriented ST Deconvolution on H&E)",
+        "arXiv:2612.40659v1 (Biological AI Leaderboard Audit incl. HEST)",
+        "bioRxiv:10.64898/2026.09.16.752170v2 (Volumetric Cell Segmentation)",
+        "bioRxiv:10.64898/2026.12.18.775392v1 (HGAT-Former csPWS Nuclei Segmentation)",
+        "bioRxiv:10.64898/2026.12.15.774345v1 (BFS2 3D Cell Segmentation)",
+        "Research Square:10.21203/rs.3.rs-11743819/v1 (Intraoperative Glioma AI Systematic Review)"
+      ]
+    },
+    {
+      "action": "key_exclusions",
+      "items": [
+        "arXiv:2612.33166v1: Handcrafted Tchebichef moments + SVM/RF/kNN; no DL model proposed",
+        "arXiv:2612.33516v1 (CS2): Text-only spatial cell sentences without pathology/tissue images",
+        "arXiv:2612.34031v1 (LUMINA): Classical rigid wsireg + StarDist QC only; no DL model",
+        "arXiv:2612.30409v1 (Lesion-CLIP) & arXiv:2612.20265v1: Radiology 3D CT / fastMRI+ only",
+        "arXiv:2612.21782v1 (GutAge): Colonoscopy endoscopy images only",
+        "bioRxiv:775307v1 (MX-CNN): Plant leaf cell-wall microscopy",
+        "bioRxiv:773525v1 (SIGMA), 775275v1 (ComFlow), 690257v2 (SLOPER), 772618v1 (MAISE), 773614v1 (hdbench): Image-free spatial omics or non-DL",
+        "bioRxiv:774206v1 (STARE), 767049v2: Non-DL registration or routine commercial segmentation only",
+        "Research Square:rs-11934418/v1: Handcrafted descriptors + PCA/UMAP + classical clustering"
+      ]
+    }
+  ]
+}

@@ -23,7 +23,7 @@ See the [verified journal policy](config/journal-policy.json).
 
 ## Highlights
 
-- 📚 4,250 curated publication entries in computational pathology and tissue imaging
+- 📚 4,267 curated publication entries in computational pathology and tissue imaging
 - 🧠 Foundation models, WSI analysis, VLMs, agents, and image-coupled spatial omics
 - 🏛️ Top conferences and journals: CVPR, ICCV, NeurIPS, ICML, ICLR, MICCAI, MIDL, Nature, Cell, Lancet, IEEE TPAMI, IEEE TMI, IEEE TIP, IEEE JBHI, IEEE TCSVT, IEEE TMM, IJCV, MedIA
 - 📊 Year-by-year and venue-by-venue paper tracking
@@ -131,7 +131,7 @@ Earlier years remain on this page.
 
 # 2026
 
-**1,796 publications** · [Browse the complete 2026 list](papers/2026.md)
+**1,814 publications** · [Browse the complete 2026 list](papers/2026.md)
 
 - [Nature](papers/2026.md#nature) (2)
 - [Nature Medicine](papers/2026.md#nature-medicine) (6)
@@ -175,6 +175,7 @@ Earlier years remain on this page.
 - [Proceedings Of The National Academy Of Sciences Of The United States Of America](papers/2026.md#proceedings-of-the-national-academy-of-sciences-of-the-united-states-of-america) (2)
 - [Science Bulletin](papers/2026.md#science-bulletin) (1)
 - [CVPR 2026](papers/2026.md#cvpr-2026) (37)
+- [CVPR 2026 Workshops](papers/2026.md#cvpr-2026-workshops) (1)
 - [ICLR 2026](papers/2026.md#iclr-2026) (12)
 - [ICML 2026](papers/2026.md#icml-2026) (15)
 - [NeurIPS 2026](papers/2026.md#neurips-2026) (30)
@@ -182,13 +183,13 @@ Earlier years remain on this page.
 - [MICCAI 2026](papers/2026.md#miccai-2026) (98)
 - [MICCAI 2026 Workshops](papers/2026.md#miccai-2026-workshops) (75)
 - [AAAI 2026](papers/2026.md#aaai-2026) (21)
-- [The Web Conference 2026](papers/2026.md#the-web-conference-2026) (1)
+- [The Web Conference 2026](papers/2026.md#the-web-conference-2026) (2)
 - [MIDL 2026](papers/2026.md#midl-2026) (23)
 - [ECCV 2026](papers/2026.md#eccv-2026) (20)
 - [IJCAI 2026](papers/2026.md#ijcai-2026) (4)
 - [WACV 2026](papers/2026.md#wacv-2026) (13)
-- [arXiv](papers/2026.md#arxiv) (683)
-- [bioRxiv](papers/2026.md#biorxiv) (160)
+- [arXiv](papers/2026.md#arxiv) (694)
+- [bioRxiv](papers/2026.md#biorxiv) (163)
 - [medRxiv](papers/2026.md#medrxiv) (94)
 - [TechRxiv](papers/2026.md#techrxiv) (1)
 - [BMVC 2026 Workshops](papers/2026.md#bmvc-2026-workshops) (1)
@@ -199,7 +200,7 @@ Earlier years remain on this page.
 - [CBMS 2026](papers/2026.md#cbms-2026) (1)
 - [ICETCI 2026](papers/2026.md#icetci-2026) (1)
 - [ICIP 2026](papers/2026.md#icip-2026) (1)
-- [Research Square](papers/2026.md#research-square) (69)
+- [Research Square](papers/2026.md#research-square) (70)
 - [Preprints.org](papers/2026.md#preprintsorg) (10)
 - [ScienceOpen Preprints](papers/2026.md#scienceopen-preprints) (1)
 - [SSRN](papers/2026.md#ssrn) (5)
@@ -218,7 +219,7 @@ Earlier years remain on this page.
 - [Computer Methods and Programs in Biomedicine](papers/2026.md#computer-methods-and-programs-in-biomedicine) (14)
 - [Computerized Medical Imaging and Graphics](papers/2026.md#computerized-medical-imaging-and-graphics) (8)
 - [Histopathology](papers/2026.md#histopathology) (7)
-- [IEEE Journal of Biomedical and Health Informatics](papers/2026.md#ieee-journal-of-biomedical-and-health-informatics) (14)
+- [IEEE Journal of Biomedical and Health Informatics](papers/2026.md#ieee-journal-of-biomedical-and-health-informatics) (15)
 - [IEEE Transactions on Biomedical Engineering](papers/2026.md#ieee-transactions-on-biomedical-engineering) (1)
 - [Journal of Biomedical Informatics](papers/2026.md#journal-of-biomedical-informatics) (2)
 - [Laboratory Investigation](papers/2026.md#laboratory-investigation) (7)
@@ -232,7 +233,7 @@ Earlier years remain on this page.
 
 # 2025
 
-**1,015 publications** · [Browse the complete 2025 list](papers/2025.md)
+**1,014 publications** · [Browse the complete 2025 list](papers/2025.md)
 
 - [Nature](papers/2025.md#nature) (1)
 - [Nature Medicine](papers/2025.md#nature-medicine) (2)
@@ -284,7 +285,7 @@ Earlier years remain on this page.
 - [EMNLP 2025](papers/2025.md#emnlp-2025) (2)
 - [MIDL 2025](papers/2025.md#midl-2025) (12)
 - [ML4H 2025](papers/2025.md#ml4h-2025) (3)
-- [arXiv](papers/2025.md#arxiv) (334)
+- [arXiv](papers/2025.md#arxiv) (333)
 - [bioRxiv](papers/2025.md#biorxiv) (10)
 - [medRxiv](papers/2025.md#medrxiv) (12)
 - [ISBI 2025](papers/2025.md#isbi-2025) (7)
