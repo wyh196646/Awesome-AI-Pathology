@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-28",
+  "utc_cutoff": "2026-12-27",
+  "before_count": 4250,
+  "after_count": 4267,
+  "net_change": 17,
+  "added_count": 17,
+  "promoted_count": 2,
+  "updated_existing_count": 11,
+  "removed_or_withdrawn_count": 0,
+  "counts_by_year": {
+    "2026": 1814,
+    "2025": 1014,
+    "2024": 768,
+    "2023": 519,
+    "2022": 72,
+    "2021": 35,
+    "2020": 21,
+    "2019": 16,
+    "2018": 5,
+    "2017": 2,
+    "2016": 1
+  },
+  "counts_by_type": {
+    "journal": 1538,
+    "conference": 1000,
+    "preprint": 1728,
+    "technical_report": 1
+  },
+  "source_checkpoints": {
+    "arxiv": "2026-12-27",
+    "biorxiv": "2026-12-27",
+    "medrxiv": "2026-12-27",
+    "europepmc_last_retrieval_until": "2026-12-27",
+    "europepmc_last_successful_until": null
+  },
+  "validation": {
+    "journal_policy": "pass",
+    "deep_learning_scope": "pass",
+    "refresh_index": "pass",
+    "unittest_count": 51,
+    "unittest_status": "pass",
+    "max_file_bytes": 343988
+  }
+}

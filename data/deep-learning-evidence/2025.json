@@ -7232,18 +7232,6 @@
       "source_url": "https://arxiv.org/abs/2510.08603v1"
     },
     {
-      "title": "Multimodal Feature Prototype Learning for Interpretable and Discriminative Cancer Survival Prediction",
-      "title_sha256": "05e25bd3da58f8ec2fd5b8f7c238b5efb997b1b925c86dbdc033d27e8b3cc310",
-      "paper_urls": [
-        "https://arxiv.org/abs/2510.06113"
-      ],
-      "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "http://arxiv.org/abs/2510.06113v2"
-    },
-    {
       "title": "A Hierarchical Geometry-guided Transformer for Histological Subtyping of Primary Liver Cancer",
       "title_sha256": "91cd8c6d0b32ba3ed449ee44fe5cdfa42fca9ebbb96cbdf6cd3e39f914c444b7",
       "paper_urls": [

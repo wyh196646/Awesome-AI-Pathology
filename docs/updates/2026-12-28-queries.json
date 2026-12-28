@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-28",
+  "cutoff_utc": "2026-12-27",
+  "primary_collectors": {
+    "arxiv": {
+      "status": "complete",
+      "since": "2026-12-12",
+      "until": "2026-12-27",
+      "retrieved_unique": 281,
+      "candidates": 173,
+      "unmatched": 116,
+      "excluded_flagged": 2,
+      "existing_matches": 55,
+      "command": "py scripts/search_preprints.py --sources arxiv --until 2026-12-27 --cache-dir .cache/weekly-2026-12-28-arxiv --output .cache/candidates-2026-12-28-arxiv.json",
+      "checkpoint_advanced_to": "2026-12-27"
+    },
+    "arxiv_html": {
+      "status": "complete",
+      "mode": "official_HTML_original_announcement_supplement",
+      "since": "2026-12-12",
+      "until": "2026-12-27",
+      "terms": [
+        "pathology",
+        "histopathology",
+        "histology",
+        "pathologist",
+        "whole slide",
+        "cytology"
+      ],
+      "retrieved_unique": 0,
+      "candidates": 0,
+      "note": "Official arXiv advanced search returned 'Sorry, your query returned no results' for this range; completeness refers only to these query pages and Atom API covered submittedDate + lastUpdatedDate.",
+      "command": "py scripts/search_arxiv_html.py --since 2026-12-12 --until 2026-12-27 --cache-dir .cache/weekly-2026-12-28-arxiv-html --output .cache/arxiv-html-2026-12-28.json"
+    },
+    "medrxiv": {
+      "status": "complete",
+      "since": "2026-12-12",
+      "until": "2026-12-27",
+      "retrieved_unique": 922,
+      "candidates": 52,
+      "unmatched": 46,
+      "existing_matches": 6,
+      "command": "py scripts/search_preprints.py --sources medrxiv --until 2026-12-27 --cache-dir .cache/weekly-2026-12-28-medrxiv --output .cache/candidates-2026-12-28-medrxiv.json",
+      "checkpoint_advanced_to": "2026-12-27"
+    },
+    "biorxiv_chunks": {
+      "status": "complete",
+      "since": "2026-12-12",
+      "until": "2026-12-27",
+      "chunks": [
+        {
+          "since": "2026-12-12",
+          "until": "2026-12-15",
+          "retrieved_unique": 952,
+          "candidates": 91
+        },
+        {
+          "since": "2026-12-16",
+          "until": "2026-12-19",
+          "retrieved_unique": 1100,
+          "candidates": 90
+        },
+        {
+          "since": "2026-12-20",
+          "until": "2026-12-23",
+          "retrieved_unique": 973,
+          "candidates": 67
+        },
+        {
+          "since": "2026-12-24",
+          "until": "2026-12-27",
+          "retrieved_unique": 205,
+          "candidates": 19
+        }
+      ],
+      "dedup_candidates_reviewed": 260,
+      "unmatched": 240,
+      "existing_matches": 20,
+      "checkpoint_advanced_to": "2026-12-27"
+    },
+    "rxiv_pathology_category": {
+      "status": "complete",
+      "since": "2026-12-12",
+      "until": "2026-12-27",
+      "category": "pathology",
+      "biorxiv_retrieved_unique": 25,
+      "medrxiv_retrieved_unique": 6,
+      "total_candidates": 31,
+      "command": "py scripts/search_preprints.py --category pathology --sources biorxiv medrxiv --since 2026-12-12 --until 2026-12-27 --cache-dir .cache/weekly-2026-12-28-rxiv-path --output .cache/candidates-2026-12-28-rxiv-path.json"
+    }
+  },
+  "additional_collectors": {
+    "europepmc_preprints": {
+      "status": "complete",
+      "date_field": "updated",
+      "since": "2026-12-12",
+      "until": "2026-12-27",
+      "retrieved_unique": 2101,
+      "candidates": 1147,
+      "recent_unmatched_reviewed_ge_2026_12_21": 165,
+      "errors": [],
+      "retrieval_cursor_advanced_to": "2026-12-27",
+      "successful_checkpoint_advanced": false,
+      "command": "py scripts/search_additional_preprints.py --date-field updated --until 2026-12-27 --cache-dir .cache/weekly-2026-12-28-additional --output .cache/additional-2026-12-28.json"
+    },
+    "research_square_checks": {
+      "checked_count": 12,
+      "command": "py scripts/search_additional_preprints.py --check-research-square ... --cache-dir .cache/weekly-2026-12-28-rs --output .cache/rs-status-2026-12-28.json",
+      "results": {
+        "admitted": "10.21203/rs.3.rs-11743819/v1 (preprint_no_formal_link, first_posted 2026-12-25)",
+        "excluded_non_dl": "10.21203/rs.3.rs-11934418/v1 (handcrafted descriptors + PCA/UMAP + classical clustering)",
+        "sentinel_fuji": "10.21203/rs.3.rs-9949149/v1 (preprint_no_formal_link, first_posted 2026-08-06)",
+        "pending_reconfirmed_no_formal_link": 9
+      }
+    }
+  },
+  "official_domain_cross_checks": [
+    {
+      "domain": "researchsquare.com",
+      "query": "\"pathology\" OR \"histopathology\" OR \"whole-slide\" OR \"spatial transcriptomics\" \"deep learning\" 2026",
+      "status": "checked_covered_via_europepmc_and_direct_rs",
+      "finding": "Surfaced HistAgent (already in 2026.md); rs-11743819/v1 verified and admitted from Europe PMC delta."
+    },
+    {
+      "domain": "ssrn.com",
+      "query": "\"pathology\" OR \"histopathology\" OR \"whole-slide\" OR \"spatial transcriptomics\" 2026",
+      "status": "checked_no_new_late_dec_hit",
+      "coverage_boundary": "Web search index sparse for late-Dec 2026 SSRN items."
+    },
+    {
+      "domain": "preprints.org",
+      "query": "\"histopathology\" OR \"pathology\" \"deep learning\" \"December 2026\"",
+      "status": "checked_covered_existing_plus_biobank_review",
+      "finding": "DisagreePathVLM and quality-aware augmentation entries already covered; 202612.2246.v1 (biobank infrastructure review) evaluated and excluded as general biobanking policy review."
+    },
+    {
+      "domain": "authorea.com",
+      "query": "\"pathology\" OR \"histopathology\" OR \"whole-slide\" OR \"spatial transcriptomics\" 2026",
+      "status": "checked_no_new_late_dec_hit",
+      "coverage_boundary": "Web search index partial coverage."
+    },
+    {
+      "domain": "techrxiv.org",
+      "query": "\"pathology\" OR \"histopathology\" OR \"whole-slide\" OR \"spatial transcriptomics\" 2026",
+      "status": "checked_out_of_scope_hit",
+      "finding": "Returned Information-Theoretic Methods in Spatial Transcriptomics (Feb 2026, general information-theoretic ST review without histology-image focus)."
+    },
+    {
+      "domain": "osf.io",
+      "query": "preprints \"pathology\" OR \"histopathology\" OR \"whole-slide\" 2026",
+      "status": "checked_non_paper_or_protocol_excluded",
+      "coverage_boundary": "Scoping-review protocols and case reports excluded."
+    },
+    {
+      "domain": "scienceopen.com",
+      "query": "histopathology OR pathology \"deep learning\" preprint 2026",
+      "status": "checked_no_new_late_dec_hit",
+      "coverage_boundary": "Web search index partial coverage."
+    }
+  ],
+  "sentinels": {
+    "Pivot_arXiv_2612.31811v1": "present_in_papers_2026_md",
+    "PathCowork_arXiv_2610.39441v1": "present_in_papers_2026_md",
+    "Fuji_RS_10.21203_rs.3.rs-9949149_v1": "present_in_papers_2026_md_preprint_no_formal_link",
+    "BRIGHT_SSRN_6506743": "present_dedup_with_arXiv_2603.03030_in_papers_2026_md"
+  }
+}
