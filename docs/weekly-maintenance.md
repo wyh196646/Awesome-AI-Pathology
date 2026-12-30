@@ -240,12 +240,29 @@ this checkout available. See the [official scheduling documentation](https://lea
    query, date filter, page, advertised total and its actual limitations. Search
    engine snapshots alone do not prove a complete recent interval. In particular,
    original-announcement searches do not recover all older revised papers.
-   The standard-library helper `scripts/search_arxiv_html.py --since YYYY-01-01
-   --until YYYY-12-31 --output .cache/arxiv-html-year.json` reproduces a supplementary
-   six-term, original-announcement search. Its `complete` flag describes only the
-   requested query pages. It preserves partial records on failure and requires
-   independent first-posted verification for revisions. Use `--terms` for explicit
-   additional queries; the helper's defaults are not the full configured keyword set.
+   The standard-library helper `scripts/search_arxiv_html.py --since YYYY-MM-01
+   --until YYYY-MM-DD --output .cache/arxiv-html.json` reproduces a supplementary
+   six-term HTML search defaulting to `--date-type submitted_date` (because arXiv's
+   advanced-search `announced_date_first` filter intermittently returns empty results).
+   Its `complete` flag describes only the requested query pages. It preserves partial
+   records on failure and requires independent first-posted verification for revisions.
+   Use `--terms` for explicit additional queries; the helper's defaults are not the
+   full configured keyword set.
+
+7. **Formal allowlist journal incremental sweep (`scripts/search_journals.py`)**:
+   Every weekly run also executes `py scripts/search_journals.py --since <since>
+   --until <previous_utc_day> --output <path>` to capture online-first and newly
+   indexed formal publications across all SCIE + CAS 2025 Major Zone 1/2 allowlist
+   journals (`config/journal-policy.json`). The collector combines batched Europe PMC
+   non-preprint queries (`NOT SRC:PPR`) across all allowlist ISSNs with Crossref
+   ISSN queries across core computational pathology, medical imaging, and AI journals
+   (`--crossref-scope core`, or `all` for full sweeps). Because Crossref omits abstracts
+   for some publishers, title-matched hits flagged with `abstract_missing: true` MUST
+   have their abstracts and methods verified from PubMed, Europe PMC, arXiv, or the
+   official publisher page before admission. Matched preprints are promoted to their
+   earliest verified Online-First / Early Access / Epub year while preserving links,
+   badges, and repositories. Advance `additional_sources.formal_journals` checkpoints in
+   `data/weekly-update-state.json` only after full retrieval and review complete.
    Re-screen complete Rxiv interval responses with the expanded keywords. For
    historical pathology backfill, run each year separately with
    `--category pathology --sources biorxiv medrxiv --since YYYY-01-01 --until YYYY-12-31`

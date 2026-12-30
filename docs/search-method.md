@@ -35,9 +35,9 @@ MLLM、空间组学和检索，入库只记一次。记录检索覆盖的年份�
 | [arXiv](https://arxiv.org/) | 标题和摘要检索；官方摘要页核实题名、首次提交、版本、DOI 和撤回状态 |
 | [arXiv Atom API](https://info.arxiv.org/help/api/user-manual.html) | 同时按 `submittedDate`（防周末提交公告延迟漏检）与 `lastUpdatedDate`（追踪修订）分批查询并校验分页；配合 `search_arxiv_html.py` 交叉核查；失败必须单独报告 |
 | [bioRxiv / medRxiv API](https://api.biorxiv.org/) | 分页拉取指定日期内各分类的完整元数据，再筛标题和摘要；逐年补查 Pathology 分类；按 DOI 核实版本历史 |
-| [Crossref](https://www.crossref.org/) | 核对 DOI、作者、正式发表关系、出版社、卷期和年份；辅助发现改题名的正式版本 |
-| [PubMed](https://pubmed.ncbi.nlm.nih.gov/) | 补充生物医学摘要和出版身份；不能单独证明中科院分区 |
-| [Europe PMC](https://europepmc.org/) | 按年检索其他平台已索引预印本的标题与摘要，保留分页、版本及正式版本线索 |
+| [Crossref](https://www.crossref.org/) | 按 ISSN/日期增量检索核心期刊新上线论文（含无摘要记录的题名初筛）并核对 DOI、作者、正式发表关系、出版社、卷期与年份 |
+| [PubMed](https://pubmed.ncbi.nlm.nih.gov/) | 补充生物医学摘要、Crossref 无摘要条目的全文/摘要核验及出版身份；不能单独证明中科院分区 |
+| [Europe PMC](https://europepmc.org/) | 按年/周检索扩展预印本及全量白名单正式期刊（`NOT SRC:PPR`）的标题与摘要，保留分页、版本及正式版本线索 |
 | Research Square、SSRN、Preprints.org、Authorea、TechRxiv、OSF、ScienceOpen、SciELO Preprints | 官方站点补查与原始论文状态核实，和索引检索并行执行 |
 | 官方出版社、会议与作者代码库 | 核实正式题名、录用/出版状态、研究输入和代码；社交媒体仅提供线索 |
 
@@ -51,6 +51,7 @@ arXiv 接口限流时，可以使用官方检索网页补查，并记录查询�
 
 扩展平台从 2023-01-01 开始独立补查，不受原三平台 2026-09-21 首次滚动窗口限制。
 Europe PMC 历史补查使用 `FIRST_PDATE`，周更使用 `UPDATE_DATE`，逐页核对结果总数。
+正式期刊白名单增量检索由 `scripts/search_journals.py` 执行，覆盖 `config/journal-policy.json` 全部允许期刊（Europe PMC `NOT SRC:PPR` 分批检索）及核心计算病理/医学影像/人工智能期刊（Crossref 按 ISSN 与 `from-index-date`/`from-created-date` 检索）；对 Crossref 返回 `abstract_missing: true` 且标题命中的条目，必须在入库前通过 PubMed、arXiv 或官方出版商页面核实摘要与深度学习方法。`scripts/search_arxiv_html.py` 默认使用 `--date-type submitted_date`（规避 `announced_date_first` 返回空结果的官网检索异常），与 arXiv Atom API 形成双保险交叉补检。
 索引未覆盖的 SSRN 等论文通过官方域名搜索补查，逐年结合关键词查询。域名搜索里的年份
 只是检索线索，实际归档仍核实首次发布日期。PubMed 和 PMC 也用于追溯原始平台及正式版本。
 Zenodo、OSF 的数据集、项目主页和代码存档须先区分文献类型，不能直接当作论文收录。

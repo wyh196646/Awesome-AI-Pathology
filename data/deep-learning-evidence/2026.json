@@ -16018,20 +16018,6 @@
       "source_url": "https://www.medrxiv.org/content/10.64898/2026.02.13.26346163v1"
     },
     {
-      "title": "Deep Learning-Based Screening for POLE mutations on Histopathology Slides in Endometrial Cancer",
-      "title_sha256": "3e297f512e30c706bed6442b07037d447a4bde20de08d8e7aee5962825d8f82a",
-      "paper_urls": [
-        "https://doi.org/10.64898/2026.02.06.26345335"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Deep Learning"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.02.06.26345335v1"
-    },
-    {
       "title": "Vision Transformers Based AI Models For Predicting Colorectal Cancer from Digital Pathology WSI: Use Case Of MHIST dataset",
       "title_sha256": "4d7aa712ddf004495d05884618b27fedff6f81eb79e9fd79a3884805d7dab93c",
       "paper_urls": [
@@ -19617,17 +19603,6 @@
       "scope_rationale": "Develops cytoTAILOR, an annotation-informed cyCIF IBD biopsy phenotyping pipeline evaluating VAE and CNN learned representations against CellSighter and Nimbus across 618,547 cells.",
       "evidence_basis": "Primary paper abstract",
       "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769942v1"
-    },
-    {
-      "title": "STITCH: Spatial Transcriptomics Imputation via Flow Matching with Internal Learning",
-      "title_sha256": "5da4f43c911f8b7b4453f1d5ccc38a8fc8a9d23d5551846cc9870d65be001cd5",
-      "paper_urls": [
-        "https://www.biorxiv.org/content/10.64898/2026.06.03.729557v2"
-      ],
-      "relation": "research",
-      "scope_rationale": "Presents STITCH, combining a spatial-aware graph autoencoder with optimal-transport and point-wise conditional flow matching for 2D/3D spatial transcriptomics atlas imputation.",
-      "evidence_basis": "Primary paper abstract",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.03.729557v2"
     },
     {
       "title": "Foundation-model cell features with multiple instance learning versus a whole-field neural network for leukemia subtyping from microscope-captured blood smear images: internal and external validation",
@@ -24440,6 +24415,1680 @@
       "evidence_basis": "item_level_abstract_and_rs_metadata_review",
       "source_url": "https://www.researchsquare.com/article/rs-11743819/v1",
       "title_sha256": "b1b7ce8e702aacfaadf91ddb9c0542bab447d0875a2c1bc501f5b9d08548f69c"
+    },
+    {
+      "title": "STITCH: Spatial transcriptomics imputation via flow matching with internal learning",
+      "title_sha256": "5da4f43c911f8b7b4453f1d5ccc38a8fc8a9d23d5551846cc9870d65be001cd5",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1015028",
+        "https://www.biorxiv.org/content/10.64898/2026.06.03.729557v2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "flow matching"
+      ],
+      "scope_rationale": "Promoted from bioRxiv preprint to PLOS Computational Biology (online 2026-12-21); internal neural flow matching framework for spatial transcriptomics imputation.",
+      "evidence_basis": "crossref_and_europepmc_journal_promotion",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1015028"
+    },
+    {
+      "title": "Genome-anchored foundation model embeddings improve molecular prediction from histology images",
+      "title_sha256": "ccfc26620fb93fb7beab0cad0e16a6ff35d5c30d696db6b445cec4aea442b3ce",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41467-026-78947-2",
+        "https://arxiv.org/abs/2506.19681"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model"
+      ],
+      "scope_rationale": "Promoted from 2025 arXiv preprint to Nature Communications (online 2026-11-02); genome-anchored foundation model embeddings for molecular prediction from H&E histology.",
+      "evidence_basis": "crossref_and_europepmc_journal_promotion",
+      "source_url": "https://doi.org/10.1038/s41467-026-78947-2"
+    },
+    {
+      "title": "PathVLM-R1: A Reinforcement Learning-Driven Reasoning Model for Pathology Visual-Language Tasks",
+      "title_sha256": "b5a3bab11901a4932c0aabd8e01538985803de95a2af39254140683d3178a53c",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3762750",
+        "https://arxiv.org/abs/2504.09258"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "vision-language model",
+        "reinforcement learning"
+      ],
+      "scope_rationale": "Promoted from 2025 arXiv preprint to IEEE Journal of Biomedical and Health Informatics (online 2026-12-15); reinforcement learning-driven vision-language reasoning model for computational pathology.",
+      "evidence_basis": "crossref_and_europepmc_journal_promotion",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3762750"
+    },
+    {
+      "title": "Efficient Multimodal Computational Pathology via Bilateral Reinforcement Reasoning",
+      "title_sha256": "14a305c00e143a3a5f5ceac0ed7b5ba1692a842e1d89681004fb6400937cc9ab",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmi.2026.3767412",
+        "https://arxiv.org/abs/2505.15687"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multimodal",
+        "reinforcement learning"
+      ],
+      "scope_rationale": "Promoted from 2025 arXiv preprint (Discovering Pathology Rationale and Token Allocation for Efficient Multimodal Pathology Reasoning) to IEEE Transactions on Medical Imaging (2026); bilateral reinforcement learning for multimodal pathology reasoning.",
+      "evidence_basis": "crossref_and_author_matched_arxiv_promotion",
+      "source_url": "https://doi.org/10.1109/tmi.2026.3767412"
+    },
+    {
+      "title": "OnSight Pathology as a real time platform agnostic computational pathology companion for histopathology",
+      "title_sha256": "099fa6e0ba09a58f15578f159687750c93f0544d070bf57be1f41999e52546e3",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41467-026-80658-7",
+        "https://arxiv.org/abs/2512.04187"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Promoted from 2025 arXiv preprint to Nature Communications (online 2026-12-21); real-time computational pathology companion integrated with histopathology slides.",
+      "evidence_basis": "nature_article_and_crossref_promotion",
+      "source_url": "https://doi.org/10.1038/s41467-026-80658-7"
+    },
+    {
+      "title": "Deep learning-based screening for POLE mutations on histopathology slides in mismatch repair-proficient endometrial cancer",
+      "title_sha256": "9b0038b1cfe8be289991273473ea2ae761a3dcd41dd8be6f4cc738295ec7c5e6",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41698-026-01809-z",
+        "https://doi.org/10.64898/2026.02.06.26345335"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Promoted from 2026 medRxiv preprint to npj Precision Oncology (online 2026-12-14); deep learning model predicting POLE mutations from H&E endometrial cancer histopathology slides.",
+      "evidence_basis": "crossref_journal_promotion",
+      "source_url": "https://doi.org/10.1038/s41698-026-01809-z"
+    },
+    {
+      "title": "Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies",
+      "title_sha256": "0a659a60ab63ba1a3950c0c3b2e612300569fe94d35a030ff6bbae5e2a5a3966",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.46827v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "diffusion",
+        "variational autoencoder"
+      ],
+      "scope_rationale": "arXiv abstract review: diffusion/VAE artifact detector false-alarm analysis on prostate biopsy WSIs.",
+      "evidence_basis": "item_level_abstract_and_primary_source_review",
+      "source_url": "https://arxiv.org/abs/2612.46827v1"
+    },
+    {
+      "title": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "title_sha256": "24f8a1243e36de33136c77fbdf2f357b120e50e437778c7815502277fdef2025",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.45919v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "vision-language model",
+        "large language model"
+      ],
+      "scope_rationale": "arXiv abstract review: neuro-symbolic VLM/LLM staging framework for scanned clinical pathology reports in endometrial cancer.",
+      "evidence_basis": "item_level_abstract_and_primary_source_review",
+      "source_url": "https://arxiv.org/abs/2612.45919v1"
+    },
+    {
+      "title": "Bounding Regional Context in Multi-Scale Whole-Slide Classification",
+      "title_sha256": "32736fee028a1c6c3b6a0d1c9265d79f632aebc5f9d377e6dc4f057f00a3d1c8",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.45223v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiple instance learning"
+      ],
+      "scope_rationale": "arXiv abstract review: PathBox multi-scale WSI MIL using bounded hyperrectangle region-patch intersection.",
+      "evidence_basis": "item_level_abstract_and_primary_source_review",
+      "source_url": "https://arxiv.org/abs/2612.45223v1"
+    },
+    {
+      "title": "OpenFuse: An Extensible, Zero-Retraining Framework for Pathology Foundation Model Fusion",
+      "title_sha256": "0191d272e8e4d5d5921cff13457bd79f277043a8a4efb1eeb4d724a3eae5f935",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.43182v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model"
+      ],
+      "scope_rationale": "arXiv abstract review: zero-retraining multi-PFM fusion framework across computational pathology benchmarks.",
+      "evidence_basis": "item_level_abstract_and_primary_source_review",
+      "source_url": "https://arxiv.org/abs/2612.43182v1"
+    },
+    {
+      "title": "CASAGE: Cell-Adaptive Spatial Aggregation for Single-Cell Gene Expression Prediction from Histology",
+      "title_sha256": "76ae280af4eb618527b28d0c03cbe4bc76b91917a23f2476efc447138f2cb15a",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.43165v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "spatial aggregation"
+      ],
+      "scope_rationale": "arXiv abstract review: cell-adaptive neural spatial aggregation model predicting Xenium gene expression from H&E histology.",
+      "evidence_basis": "item_level_abstract_and_primary_source_review",
+      "source_url": "https://github.com/lanfz2000/CASAGE"
+    },
+    {
+      "title": "What a virtual stain reads from the specimen and what it fills in from training",
+      "title_sha256": "efadd2773ec27f4cac1bfbc94d749b192eaa2b96c3bfd116ce49fa99f23129b0",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.41721v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "virtual staining",
+        "convolutional neural network"
+      ],
+      "scope_rationale": "arXiv abstract review: spatial input ablation study analyzing convolutional receptive-field memorization vs specimen-reading in virtual staining.",
+      "evidence_basis": "item_level_abstract_and_primary_source_review",
+      "source_url": "https://arxiv.org/abs/2612.41721v1"
+    },
+    {
+      "title": "Explainable Multiclass Classification of Hematological Malignancies with Quantitative Attribution Analysis",
+      "title_sha256": "d20da2bf2bdc5d19565f24c1556f1ef60e11dafb24400d9ba12b5959a63b9754",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.46177v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "convolutional neural network",
+        "ResNet-50"
+      ],
+      "scope_rationale": "arXiv abstract review: CNN evaluation (GoogLeNet, ResNet-50, EfficientNet-B0) and attribution faithfulness on 32,715 hematological microscopy images.",
+      "evidence_basis": "item_level_abstract_and_primary_source_review",
+      "source_url": "https://arxiv.org/abs/2612.46177v1"
+    },
+    {
+      "title": "Which Slides to Label? Choosing Training Slides and Planning Random Validation Samples for Pathology AI",
+      "title_sha256": "ca0352bd01ad1d12b18f897e1021997b3e253a1d100d73f755368fe5584d0c2c",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.43153v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model"
+      ],
+      "scope_rationale": "arXiv abstract and HTML review: foundation-model feature slide selection and acceptance sampling for pathology AI validation.",
+      "evidence_basis": "item_level_abstract_and_primary_source_review",
+      "source_url": "https://arxiv.org/abs/2612.43153v1"
+    },
+    {
+      "title": "Seeing Is Not Knowing: Evaluating the Fidelity of Spatial Gene Expression Prediction from Histopathology Images",
+      "title_sha256": "5875b46b567a9f5fcb2906d3b4b8a193e491fca76823d34c2bc630c61246bc1c",
+      "paper_urls": [
+        "https://arxiv.org/abs/2612.43174v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "deep learning"
+      ],
+      "scope_rationale": "arXiv abstract review: analytical and empirical evaluation of SEAL/STPath deep learning spatial gene expression models from H&E WSIs.",
+      "evidence_basis": "item_level_abstract_and_primary_source_review",
+      "source_url": "https://github.com/Amritpal-001/SeeingIsNotKnowing"
+    },
+    {
+      "title": "PAST: enhancing pathology foundation models with synthesized spatial transcriptomics in a composable framework",
+      "title_sha256": "6ec0f0da958c717559a19015ac1ba5febc4db95588538cd259d83577d82d5463",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.23.776577v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model"
+      ],
+      "scope_rationale": "bioRxiv abstract review: composable framework aligning pathology foundation models with synthesized spatial transcriptomics across 230 WSI experiments.",
+      "evidence_basis": "item_level_abstract_and_primary_source_review",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776577v1"
+    },
+    {
+      "title": "AI Driven Quality Control: Siamese ConvNeXt-Based Deep Learning Model for Block-Slide Tissue Section Completeness in Histopathology",
+      "title_sha256": "6a23824b3b411d734787ddf2d3fb2f00ef843e0ca117613ce985992039d05fe8",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.23.773798v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "ConvNeXt",
+        "deep learning"
+      ],
+      "scope_rationale": "bioRxiv abstract review: Siamese ConvNeXt deep learning model verifying tissue-block to H&E slide completeness.",
+      "evidence_basis": "item_level_abstract_and_primary_source_review",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.773798v1"
+    },
+    {
+      "title": "Development and Evaluation of a Convolutional Neural Network for Binary Classification of Colorectal Cancer Histopathological Images",
+      "title_sha256": "fbb08f887dc954578a88989f9550c94b98d148e91efab9749a679a1f21b3bbfc",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.27.777037v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "convolutional neural network",
+        "VGG16"
+      ],
+      "scope_rationale": "bioRxiv abstract review: transfer-learned VGG16 CNN evaluated across NCT-CRC-HE-100K, CRC-VAL-HE-7K, and LC25000.",
+      "evidence_basis": "item_level_abstract_and_primary_source_review",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.27.777037v1"
+    },
+    {
+      "title": "Prognostic validation of the AI-based Stratipath Breast medical device in a North American case series",
+      "title_sha256": "a5073b0b8b99d2ba4bf107ed94d39ab65ccbef1b609ef00e46fa56bd3e930d5c",
+      "paper_urls": [
+        "https://www.medrxiv.org/content/10.64898/2026.12.27.26371343v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "convolutional neural network"
+      ],
+      "scope_rationale": "medRxiv abstract and clinical device verification: validation of the CE-IVDR CNN-based Stratipath Breast WSI prognostic system across 362 ER+/HER2- H&E WSIs.",
+      "evidence_basis": "item_level_abstract_and_primary_source_review",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.27.26371343v1"
+    },
+    {
+      "title": "spEnhance: trustworthy super-resolution reconstruction across spatial omics modalities",
+      "title_sha256": "074abefa1b4abfdad57153335b00b38ad530cd97b90a9ac7ea331514feca650f",
+      "paper_urls": [
+        "https://doi.org/10.21203/rs.3.rs-11765483/v1"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph neural network",
+        "vision transformer",
+        "HIPT",
+        "UNI"
+      ],
+      "scope_rationale": "Research Square metadata and primary GitHub repository verification: integrates H&E histology image encoders (HIPT/UNI/ViT) with torch-geometric spatial graph neural networks for spatial omics super-resolution.",
+      "evidence_basis": "item_level_abstract_and_primary_source_review",
+      "source_url": "https://github.com/dsong-lab/spEnhance"
+    },
+    {
+      "title": "PathUniDet: A Lightweight Shared Model for Segmentation and Keypoint Detection in Computational Pathology",
+      "title_sha256": "c1aa6b7614ff7cae6c4afa960095fa3cf957c6da79e7408f8aa73f04cd197ebc",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3768125"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "PathUniDet is a PyTorch unified segmentation and keypoint detection framework using task prompts and dynamic convolutional kernels for computational pathology images (verified via IEEE JBHI metadata and primary repository README).",
+      "evidence_basis": "github_primary_readme_and_crossref",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3768125"
+    },
+    {
+      "title": "Dynamic Ensemble of Multiple Pathology Foundation Models for Domain-Generalized Whole-Slide Multiple-Instance Learning",
+      "title_sha256": "5e43639048314894f56ed07c1ce40ec61ecbaa444a851e92079dd95a8a44d66b",
+      "paper_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3767082"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "multiple instance learning"
+      ],
+      "scope_rationale": "Proposes a dynamic ensemble framework fusing multiple pathology foundation models for domain-generalized whole-slide multiple-instance learning.",
+      "evidence_basis": "crossref_metadata_and_web_verification",
+      "source_url": "https://doi.org/10.1109/tcsvt.2026.3767082"
+    },
+    {
+      "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+      "title_sha256": "c23e2f4bca25c8f28f67e0be3bb4721ca6cf3feb9062119afa70a753d767a7de",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41467-026-79748-3"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model"
+      ],
+      "scope_rationale": "Develops and externally validates BCaCAD, a pathology foundation model-based system for breast cancer epithelial delineation, subtyping, and grading.",
+      "evidence_basis": "nature_article_page_abstract",
+      "source_url": "https://www.nature.com/articles/s41467-026-79748-3"
+    },
+    {
+      "title": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures",
+      "title_sha256": "a04a46fc2cf6e63527db47cf8d5a659042021e06dbf9ac6082d82a0a51e9255d",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41467-026-81144-w"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "convolutional neural network"
+      ],
+      "scope_rationale": "Combines multiplexed tissue protein and RNA imaging with Cellpose-SAM nuclear segmentation and convolutional neural network classifiers to map subcellular spatial architectures.",
+      "evidence_basis": "nature_article_page_methods",
+      "source_url": "https://www.nature.com/articles/s41467-026-81144-w"
+    },
+    {
+      "title": "Deep learning framework for predicting fumarate hydratase deficient renal cell carcinoma from whole slide images",
+      "title_sha256": "cddc664aaa36b8667675e4a8812ce0b09566b3549b91ac1065dcbe10326a92b4",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41467-026-80959-x"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Proposes WCH-FHPM, a deep learning framework predicting FH-deficient renal cell carcinoma directly from routine H&E whole-slide images across four test cohorts.",
+      "evidence_basis": "nature_article_page_abstract",
+      "source_url": "https://www.nature.com/articles/s41467-026-80959-x"
+    },
+    {
+      "title": "ARSD-MIL: Weakly supervised histopathological whole-slide image classification via abnormality ranking and robust self-distillation",
+      "title_sha256": "5aa9240af19cada5fcfc744852438c514a09368693e9b899aa39a7629309da82",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.115463"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiple instance learning"
+      ],
+      "scope_rationale": "Proposes ARSD-MIL using benign prototype memory banks and self-distillation for weakly supervised histopathological whole-slide image classification (online Dec 2026).",
+      "evidence_basis": "crossref_and_author_page_abstract",
+      "source_url": "https://doi.org/10.1016/j.patcog.2026.115463"
+    },
+    {
+      "title": "HistoSpatial enables interpretable molecular prediction from colorectal cancer histology through spatial tissue ecology modeling",
+      "title_sha256": "d788ab7387567ec1ab2b35733988de2192b43917ac60ba9c0240a77f06c6dfdc",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41746-026-03445-0"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multimodal",
+        "artificial intelligence"
+      ],
+      "scope_rationale": "Presents HistoSpatial, an interpretable multimodal computational pathology framework encoding H&E whole-slide tissue architecture for molecular and diagnostic prediction.",
+      "evidence_basis": "nature_article_page_abstract",
+      "source_url": "https://www.nature.com/articles/s41746-026-03445-0"
+    },
+    {
+      "title": "AI with prognostic potential for recurrence risk stratification in acral melanoma using case-level whole-slide learning",
+      "title_sha256": "05104bd2597f4cdc25223531a32180204d1fc5ec818f2c22e1570b79a5379faa",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41746-026-03605-2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiple instance learning"
+      ],
+      "scope_rationale": "Develops a case-level multiple-instance learning framework aggregating tumor-enriched WSI patches for recurrence risk stratification in acral melanoma.",
+      "evidence_basis": "nature_article_page_abstract",
+      "source_url": "https://www.nature.com/articles/s41746-026-03605-2"
+    },
+    {
+      "title": "HG-Cervix: Hierarchical multi-source heterogeneous data fusion via multi-graph representation learning for cervical cytopathology whole-slide image classification",
+      "title_sha256": "eedabcd8964d4ceed4711ed3b791a5891e4ac5e4d8a48766f594fa200471e34f",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.115591"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph representation learning",
+        "multimodal"
+      ],
+      "scope_rationale": "Proposes HG-Cervix, hierarchical multi-source heterogeneous data fusion via multi-graph representation learning for cervical cytopathology whole-slide image classification.",
+      "evidence_basis": "crossref_and_title_explicit",
+      "source_url": "https://doi.org/10.1016/j.patcog.2026.115591"
+    },
+    {
+      "title": "Vision-language semantic-guided weakly supervised histological semantic segmentation with activation relocalization and mutual learning",
+      "title_sha256": "98b7b63512b741d04ce9c49473b64458556bbeada40e27f726c7201c5dbd30bd",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.115623"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "vision-language",
+        "weakly supervised"
+      ],
+      "scope_rationale": "Introduces vision-language semantic-guided weakly supervised histological semantic segmentation with activation relocalization and mutual learning.",
+      "evidence_basis": "crossref_and_title_explicit",
+      "source_url": "https://doi.org/10.1016/j.patcog.2026.115623"
+    },
+    {
+      "title": "Comparative Evaluation of Whole Slide Aggregation Strategies for Recurrence Prediction Across Two Squamous Carcinoma Cohorts",
+      "title_sha256": "c2c59b5292aedfea53e1b7a2d1d11cd4f27df56ce5d07f780aefa6f0ede10334",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.labinv.2026.106191"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "transformer",
+        "TransMIL"
+      ],
+      "scope_rationale": "Verified Laboratory Investigation article in SCIE and CAS 2025 Major Zone 2: Purpose Pathology foundation models enable diverse approaches to whole-slide image (WSI) analysis, but the extent to which increasingly complex aggregation strategies improve downstream predictive performance remains unc...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.labinv.2026.106191"
+    },
+    {
+      "title": "Morphological phenotype organisation across whole-slide images for KRAS mutation prediction in colorectal cancer",
+      "title_sha256": "b5370d3d560a817ead351dfe961f9106aa3a9cf4f45f8a45366a1a32319dab3e",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2026.109716"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiple instance learning",
+        "weakly supervised"
+      ],
+      "scope_rationale": "Verified Computer Methods and Programs in Biomedicine article in SCIE and CAS 2025 Major Zone 2: Background and objective Predicting Kirsten rat sarcoma viral oncogene homolog (KRAS) mutation status in colorectal cancer (CRC) from routine hematoxylin and eosin (H&E)-stained whole-slide images (WSIs) may provide a co...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2026.109716"
+    },
+    {
+      "title": "Artificial Intelligence Unveils a Universal Histopathologic Signature of DICER1 Mutations in Thyroid Follicular Epithelial Lesions",
+      "title_sha256": "ca1f039929ceef59ce8135e8043a878decb0c7c9c1a2a4eee7472b98995ed06a",
+      "paper_urls": [
+        "https://doi.org/10.1097/pas.0000000000002662"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "multiple instance learning"
+      ],
+      "scope_rationale": "Verified The American Journal of Surgical Pathology article in SCIE and CAS 2025 Major Zone 1: DICER1 RNase IIIb hotspot mutations occur across the entire behavioral spectrum of thyroid follicular epithelial lesions, yet a practical, cross-spectrum morphologic criterion for routine adult surgical pathology has rem...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1097/pas.0000000000002662"
+    },
+    {
+      "title": "Knowledge-Guided Multimodal Learning for Interpretable Prediction of Pathological Complete Response and Survival in Breast Cancer",
+      "title_sha256": "552ab863dfb59092b8f65b22b9ae8ce8a80151992f32b271d3990090700bf8d0",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.labinv.2026.106169"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "vision-language",
+        "foundation model"
+      ],
+      "scope_rationale": "Verified Laboratory Investigation article in SCIE and CAS 2025 Major Zone 2: Purpose Pretreatment estimation of pathological complete response to neoadjuvant chemotherapy may support risk stratification and future response-adapted clinical studies in breast cancer. However, existing deep learning...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.labinv.2026.106169"
+    },
+    {
+      "title": "Multimodal fusion-based deep learning model for predicting the response to immunotherapy combined with chemotherapy in cancer",
+      "title_sha256": "4cb88460f23467f5724e31e0fc49cde19da3d41e84c2faa4e26a451420ec1967",
+      "paper_urls": [
+        "https://doi.org/10.1136/gutjnl-2026-339969"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "multimodal"
+      ],
+      "scope_rationale": "Verified Gut article in SCIE and CAS 2025 Major Zone 1: Background Immunotherapy combined with chemotherapy (ICC) has emerged as a promising therapeutic strategy for cancer treatment. Nevertheless, accurately predicting patient response to ICC remains a substantial clinical c...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1136/gutjnl-2026-339969"
+    },
+    {
+      "title": "Ordinal Gaussian Processes for Gleason grading: Enhancing performance and calibration across foundation model rankability scores",
+      "title_sha256": "79141ce0f2fe4441c6205050d8c231ab9a3b045608429fbbdd102d0ae58d71d8",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cmpb.2026.109700"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "ordinal Gaussian processes"
+      ],
+      "scope_rationale": "Verified Computer Methods and Programs in Biomedicine article in SCIE and CAS 2025 Major Zone 2: Background and objective Gleason grading of prostate cancer is a critical clinical task inherently defined by an ordinal progression of tissue deterioration. However, most automated computational approaches simplify this...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.cmpb.2026.109700"
+    },
+    {
+      "title": "Prognostic Significance of Artificial Intelligence (AI)-Quantified Central Tumor-Infiltrating Lymphocytes in Bladder Cancer",
+      "title_sha256": "9558c0b206c5c3dcaac3e1c2b330ca29cc12dac0a607bf75bcd35dc28afd1f69",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.labinv.2026.106183"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "tissue segmentation",
+        "cell detection",
+        "whole-slide model"
+      ],
+      "scope_rationale": "Verified Laboratory Investigation article in SCIE and CAS 2025 Major Zone 2: Purpose Tumor-infiltrating lymphocytes (TILs) are associated with clinical outcomes in bladder cancer; however, conventional assessment methods are limited by subjective scoring and interobserver variability. We aimed to...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.labinv.2026.106183"
+    },
+    {
+      "title": "Young athletes with repetitive head injury show neuropathological predictors of neuropsychiatric and cognitive symptoms using deep learning",
+      "title_sha256": "f4206f17ddda36bc70baca0cdb1da5b03de01d0b867f9bcd58167af4642e30fb",
+      "paper_urls": [
+        "https://doi.org/10.1007/s00401-026-03109-z"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "multiple instance learning"
+      ],
+      "scope_rationale": "Verified Acta Neuropathologica article in SCIE and CAS 2025 Major Zone 1: Repetitive head impacts (RHI), such as the concussive and nonconcussive injuries sustained by contact sports athletes, can lead to a progressive neurodegenerative disorder termed chronic traumatic encephalopathy (CTE). N...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1007/s00401-026-03109-z"
+    },
+    {
+      "title": "Automated Eosinophil Quantification in Nasal Polyp Histopathology Using Hematoxylin-Enhanced Deep Learning With Reviewable Detection",
+      "title_sha256": "c24651257284f60d33716edfc0a257043251052b894392b75286a410d2638d3b",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.labinv.2026.106189"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "YOLOv8"
+      ],
+      "scope_rationale": "Verified Laboratory Investigation article in SCIE and CAS 2025 Major Zone 2: Purpose Quantitative tissue eosinophilia is used to characterize type 2 inflammation in chronic rhinosinusitis with nasal polyps (CRSwNP), but manual hematoxylin and eosin (H&E) counting is labor-intensive and vulnerable...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.labinv.2026.106189"
+    },
+    {
+      "title": "Multiscale Spatial Integration of Histology and Transcriptomics Uncovers Hidden Architecture of the Tumor Microenvironment",
+      "title_sha256": "c6f40ac138593579129e819c33852e4750336b5fd000bae501754f0c5204521e",
+      "paper_urls": [
+        "https://doi.org/10.1158/0008-5472.can-26-2170"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "contrastive learning",
+        "attention"
+      ],
+      "scope_rationale": "Verified Cancer Research article in SCIE and CAS 2025 Major Zone 1: Discovering higher-order motifs in the tumor microenvironment (TME) requires resolving the interplay of morphology, gene expression, and spatial context. Current spatial transcriptomics (ST) methods analyze these dimensi...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1158/0008-5472.can-26-2170"
+    },
+    {
+      "title": "Multimodal Oncology Agent for IDH1 Mutation Prediction in Diffuse Glioma",
+      "title_sha256": "60cdcd6361f2d5158d6f3ba4d29089d453c959e51bf13c093a310ce212586308",
+      "paper_urls": [
+        "https://doi.org/10.1109/tbme.2026.3764093"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "large language model",
+        "foundation model",
+        "agent"
+      ],
+      "scope_rationale": "Verified IEEE Transactions on Biomedical Engineering article in SCIE and CAS 2025 Major Zone 2: Objective IDH1 mutation status is a defining molecular marker in adult-type diffuse glioma, associated with distinct prognosis and therapeutic profiles. This work proposes a Multimodal Oncology Agent (MOA) that autonomou...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1109/tbme.2026.3764093"
+    },
+    {
+      "title": "A Comprehensive Benchmark of Foundation Models Fine-Tuning for Cytological Image Classification",
+      "title_sha256": "8fa17e199bb8a09906a402031a41e70cad3600c7fa01e7db02a5b1518326d840",
+      "paper_urls": [
+        "https://doi.org/10.1109/tbme.2026.3766486"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "LoRA",
+        "vision transformer"
+      ],
+      "scope_rationale": "Verified IEEE Transactions on Biomedical Engineering article in SCIE and CAS 2025 Major Zone 2: Objective Cytological image classification remains challenging for deep learning because annotated datasets are scarce and expert labeling is costly. Foundation models offer strong transfer capabilities in low-data regim...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1109/tbme.2026.3766486"
+    },
+    {
+      "title": "Decoding fibrosis: Transcriptomic and clinical insights via AI-derived collagen deposition phenotypes in MASLD",
+      "title_sha256": "7ce654f47afb7e399d04504dac51a86bd814b574456a5b847ce1d97fa0cd2248",
+      "paper_urls": [
+        "https://doi.org/10.1097/hep.0000000000001811"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Verified Hepatology (Baltimore, Md.) article in SCIE and CAS 2025 Major Zone 1: Background and aims Histological assessment is foundational to multi-omics studies of liver disease, yet conventional fibrosis staging lacks resolution, and quantitative metrics like collagen proportionate area (CPA) fai...",
+      "evidence_basis": "primary_method_section",
+      "source_url": "https://doi.org/10.1097/hep.0000000000001811"
+    },
+    {
+      "title": "Real-World Evaluation of Artificial Intelligence (AI)-Based Tumor Cell Content Quantification for Molecular Tumor Profiling",
+      "title_sha256": "d9a7da277e5d0b61af2eeabc13862e94bd6915dcb95ae3cdaa99da32c81c86db",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.labinv.2026.106157"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "AI tumor quantification"
+      ],
+      "scope_rationale": "Verified Laboratory Investigation article in SCIE and CAS 2025 Major Zone 2: Purpose Repeated evidence demonstrates limited reproducibility and accuracy of visual quantification (VQ) of tumor cell content (TCC) by clinical pathologists for downstream molecular testing. Artificial intelligence (AI...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.labinv.2026.106157"
+    },
+    {
+      "title": "Deep learning-based discovery of chronic and acute inflammation as histomorphological biomarkers of pathologic complete response to neoadjuvant chemoradiotherapy in locally advanced rectal cancer",
+      "title_sha256": "9123c7ea33e566e038b89dad75111d8fb6464e149abaee2e3a1f486a2418593a",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.ajpath.2026.12.003"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "foundation model"
+      ],
+      "scope_rationale": "Verified The American Journal of Pathology article in SCIE and CAS 2025 Major Zone 2: Accurate prediction of pathological complete response (pCR) to neoadjuvant chemoradiotherapy (nCRT) from pretreatment biopsies in locally advanced rectal cancer (LARC) could spare non-responders from unnecessary treatmen...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.ajpath.2026.12.003"
+    },
+    {
+      "title": "Federated Learning Model for the Histological Diagnosis of Well-Differentiated Adipocytic Tumors Built from Whole Slide Images of 2211 Cases",
+      "title_sha256": "d0d22c2d88fd20cbd510db93e22e51228854e03a263e63a26bfce3e2d18ecb58",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.modpat.2026.101134"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "federated learning",
+        "foundation model",
+        "multiple instance learning"
+      ],
+      "scope_rationale": "Verified Modern Pathology article in SCIE and CAS 2025 Major Zone 1: Atypical lipomatous tumors/well-differentiated liposarcomas (ALT/WDL) are rare adipocytic tumors that often mimic benign lipomas on routine histology, frequently requiring MDM2 fluorescence in situ hybridization (FISH) f...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.modpat.2026.101134"
+    },
+    {
+      "title": "Genomic Profiling of Treatment Naïve Pancreatic Ductal Adenocarcinoma by Deep Learning-based Whole Slide Image Segmentation",
+      "title_sha256": "428ef6cce323e299df01eb27854ff9b33cdd02d7854327a47c936773c1066c60",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.modpat.2026.101133"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "segmentation"
+      ],
+      "scope_rationale": "Verified Modern Pathology article in SCIE and CAS 2025 Major Zone 1: We investigated the significance of tumor epithelial components in pancreatic ductal adenocarcinoma (PDAC) and the genetic implications from histopathology whole slide image analysis. PDAC is characterized by its dense s...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.modpat.2026.101133"
+    },
+    {
+      "title": "A deep learning algorithm to assist with differentiation of feline inflammatory bowel disease and epitheliotropic small intestinal lymphoma using whole-slide images of mucosal pinch biopsies",
+      "title_sha256": "bbf5b816fb68bddb1f6d86a224d0780c6e9eccadaeb7981e04e1ab23bd36d315",
+      "paper_urls": [
+        "https://doi.org/10.1177/03009858261510136"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "CLAM",
+        "multiple instance learning"
+      ],
+      "scope_rationale": "Verified Veterinary Pathology article in SCIE and CAS 2025 Major Zone 2: Histological differentiation between feline inflammatory bowel disease (IBD) and epitheliotropic small intestinal lymphoma (SIL) based on routine hematoxylin and eosin-stained endoscopic biopsy specimens can be challengi...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1177/03009858261510136"
+    },
+    {
+      "title": "PathCombo: A unified multi-expert framework for universal pathological image analysis across heterogeneous cancer types",
+      "title_sha256": "71056871d8848ee757889a53437227445981c73f9f0ebf190e1b0bc3fb0b5873",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.compmedimag.2026.102850"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "mixture of experts",
+        "multiple instance learning"
+      ],
+      "scope_rationale": "Verified Computerized Medical Imaging and Graphics article in SCIE and CAS 2025 Major Zone 2: Computational pathology enables automated cancer diagnosis from whole slide images (WSIs), yet current deep learning methods predominantly require training separate models for each cancer type and diagnostic task. This p...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.compmedimag.2026.102850"
+    },
+    {
+      "title": "Dual-Foundation-Model Ensemble Predicts Gene Expression in Muscle-Invasive Bladder Cancer for Patient Outcome Stratification",
+      "title_sha256": "1ace3c453fcbb34d12359b57bb9fce753b108765f4b156b8975d40e3ce7c4953",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.modpat.2026.101092"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model"
+      ],
+      "scope_rationale": "Verified Modern Pathology article in SCIE and CAS 2025 Major Zone 1: Muscle-invasive bladder cancer exhibits significant heterogeneity in clinical outcomes and treatment responses. Although gene expression profiling has provided important biological and prognostic insight, transcriptomic...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.modpat.2026.101092"
+    },
+    {
+      "title": "MorphoGeneST: Morphology-guided spatial transcriptomics inference via mixture-of-experts and distance-aware graph transformers",
+      "title_sha256": "039a82cb2adf815f79c4746c2ad66121370856bf7f217e853a889d0a5988d31d",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.artmed.2026.103582"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph transformer",
+        "ConvNeXt",
+        "mixture-of-experts"
+      ],
+      "scope_rationale": "Verified Artificial Intelligence in Medicine article in SCIE and CAS 2025 Major Zone 2: Background and objective Spatial transcriptomics (ST) is vital for profiling the tumor microenvironment but is limited by prohibitive costs. Inferring ST from routine H&E images presents a scalable alternative. However,...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.artmed.2026.103582"
+    },
+    {
+      "title": "An interpretable deep learning framework for predicting MSI, EBV, HER2, and Claudin18.2 status in gastric cancer: a multicenter cohort study",
+      "title_sha256": "dc7f9f530c1e7ff60bfece88792722f239d8c5470010d911a0be87b344c8cfb3",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.modpat.2026.101138"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Verified Modern Pathology article in SCIE and CAS 2025 Major Zone 1: Gastric cancer (GC) remains one of the most prevalent malignancies worldwide, and identifying its specific molecular characteristics is crucial for personalized targeted therapy. However, traditional laboratory testing m...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.modpat.2026.101138"
+    },
+    {
+      "title": "Structuring and retrieval of veterinary pathology reports using an open-source large language model pipeline",
+      "title_sha256": "8d58f6426d19fa025cd6f2ca51833f89ac477424b722fa7527eebc8d8dcb30a0",
+      "paper_urls": [
+        "https://doi.org/10.1177/03009858261514072"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "large language model"
+      ],
+      "scope_rationale": "Verified Veterinary Pathology article in SCIE and CAS 2025 Major Zone 2: Veterinary pathology departments manage extensive archives stored in diverse formats across decades; migration to new software is typically time-consuming, costly, and incomplete. We developed an open-source pipeline tha...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1177/03009858261514072"
+    },
+    {
+      "title": "TranStain: Transformer-based Stain Normalization Method for Cancer Image Analysis",
+      "title_sha256": "194de927abe1d4a5c544130ffd3bc8662726b00a2ae850023753801800ef3be0",
+      "paper_urls": [
+        "https://doi.org/10.1109/tmi.2026.3766947"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Swin Transformer",
+        "CycleGAN"
+      ],
+      "scope_rationale": "Verified IEEE Transactions on Medical Imaging article in SCIE and CAS 2025 Major Zone 1: Color consistency in histopathology plays an important role in the development of reliable computer-aided diagnosis systems. However, staining variations caused by different staining protocols, slide preparation, and sca...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1109/tmi.2026.3766947"
+    },
+    {
+      "title": "Spatial omics in cancer: a review of computational approaches and vision of AI-driven analysis",
+      "title_sha256": "588a53f4d82696f1af93b1ce6017e6322e19984aca80232a36e6d954b05acbea",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.ygeno.2026.111340"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "convolutional neural network",
+        "graph neural network",
+        "foundation model"
+      ],
+      "scope_rationale": "Verified Genomics article in SCIE and CAS 2025 Major Zone 2: Predicting patient response to cancer treatments remains a challenge due to tumor heterogeneity and complex tumor microenvironments (TMEs). Modern spatial genomics technologies enable gene expression profiling alongside...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.ygeno.2026.111340"
+    },
+    {
+      "title": "Prototype-enhanced hierarchical graph neural network for gastrointestinal cancer analysis in whole slide images",
+      "title_sha256": "17a0f5102d50e32631bde51f8b1fee4453b6ff91ae8e050317bd6379e0286b77",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2026.104415"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph neural network",
+        "cross-attention"
+      ],
+      "scope_rationale": "Verified Medical Image Analysis article in SCIE and CAS 2025 Major Zone 1: Accurate survival prediction and staging of gastrointestinal (GI) cancers from histopathology whole slide images (WSIs) remain highly challenging due to the extreme heterogeneity of tumor morphologies and tissue architec...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.media.2026.104415"
+    },
+    {
+      "title": "Virtual staining in the multimodal era: A systematic review of algorithms and applications",
+      "title_sha256": "8b56174db1fbf9a5ff6480a44679506212f93dda1233b1f2650fd8a774580679",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2026.104422"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "generative AI",
+        "diffusion",
+        "GAN"
+      ],
+      "scope_rationale": "Verified Medical Image Analysis article in SCIE and CAS 2025 Major Zone 1: Histopathological diagnosis remains the clinical gold standard, but its complex, multi-step workflow creates considerable efficiency bottlenecks. Recently, generative AI, particularly GANs and diffusion models, has drive...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.media.2026.104422"
+    },
+    {
+      "title": "Learning discriminative prototypes via Variational Information Bottleneck for multimodal cancer survival prediction",
+      "title_sha256": "a497f034cf3fbdada722255c9b61dff16f236355b0c397b329e68e3f83af9cba",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2026.104361"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "variational information bottleneck",
+        "multimodal"
+      ],
+      "scope_rationale": "Verified Medical Image Analysis article in SCIE and CAS 2025 Major Zone 1: Survival prediction is critical in cancer research for forecasting patient outcomes and optimizing treatment strategies. While integrating histopathology whole-slide images (WSIs) with genomic profiles holds promise for...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.media.2026.104361"
+    },
+    {
+      "title": "PaGeNet: Multiscale pathology and genomic data fusion for predicting HER2-low expression in breast cancer",
+      "title_sha256": "3f6a4f58594461ce9b9423a9fcb4f1f566141bb941aebb7a4a3a1fbc9dc9a209",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.media.2026.104424"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multimodal",
+        "neural network"
+      ],
+      "scope_rationale": "Verified Medical Image Analysis article in SCIE and CAS 2025 Major Zone 1: Breast cancer, the most prevalent malignancy among women worldwide, requires precise identification of human epidermal growth factor receptor 2 (HER2) expression status for optimal therapeutic decision-making and prognos...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.media.2026.104424"
+    },
+    {
+      "title": "Leveraging artificial intelligence to predict immune-checkpoint inhibitors efficacy in proficient mismatch repair metastatic colorectal cancer",
+      "title_sha256": "9c5fa70f8dfa725b645ce02f6f42fe6ad638866210c703dfc6214ad5c612088f",
+      "paper_urls": [
+        "https://doi.org/10.1158/1078-0432.ccr-26-2664"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "AI pathology biomarker"
+      ],
+      "scope_rationale": "Verified Clinical Cancer Research article in SCIE and CAS 2025 Major Zone 1: Purpose To develop an AI-powered biomarker predicting immune checkpoint inhibitor (ICI) efficacy in proficient mismatch repair (pMMR) metastatic colorectal cancer (mCRC). Experimental design Lunit SCOPE IO platform quant...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1158/1078-0432.ccr-26-2664"
+    },
+    {
+      "title": "Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP",
+      "title_sha256": "13e9de0d444e24e100b2559bd9c9ce007dfbbdcda663fa4619fd0dcc4dff9365",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41588-026-02846-x"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Verified Nature Genetics article in SCIE and CAS 2025 Major Zone 1: Spatial omics technologies have revolutionized our ability to map transcriptomic, proteomic or metabolomic profiles within tissue contexts. However, existing spatial multi-omics approaches emphasize clustering or domain...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41588-026-02846-x"
+    },
+    {
+      "title": "A semi-supervised deep learning framework (TBMNet) for automatic tumor budding quantification: real-world validation and clinical utility in stage II colorectal cancer",
+      "title_sha256": "0f44602e7e71d9d0daac3e188e15774a97de6a39c485efdeabc37c228a94155c",
+      "paper_urls": [
+        "https://doi.org/10.1186/s12967-026-08944-y"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "semi-supervised learning"
+      ],
+      "scope_rationale": "Verified Journal of Translational Medicine article in SCIE and CAS 2025 Major Zone 2: Background Tumor budding (TB) is a clinically important prognostic marker in colorectal cancer (CRC), but its assessment remains subjective and its biological basis is incompletely understood. We developed an artificial...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1186/s12967-026-08944-y"
+    },
+    {
+      "title": "Interpretative diagnostic model for neuroblastoma metastases using bone marrow cytology",
+      "title_sha256": "949ba15e4b19cd81dfe4e1837bba8d83d0628f16fc878a0a6847aa5b988ffc80",
+      "paper_urls": [
+        "https://doi.org/10.1186/s12967-026-08069-2"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "convolutional neural network",
+        "multiple instance learning"
+      ],
+      "scope_rationale": "Verified Journal of Translational Medicine article in SCIE and CAS 2025 Major Zone 2: BACKGROUND: Bone marrow (BM) is the most common site of metastatic disease at diagnosis and a frequent site of relapse in neuroblastoma. Digital cytology images of BM smears offer a rich data source for artificial intell...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1186/s12967-026-08069-2"
+    },
+    {
+      "title": "LMRNet: a biopsy-derived deep learning model for predicting lymph node metastasis in early gastric cancer with pathological interpretability",
+      "title_sha256": "02f621d4bca0e83986f75e645b9dfd161b4b1eaa65ed8fd5244fa78922576855",
+      "paper_urls": [
+        "https://doi.org/10.1186/s12967-026-08966-6"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "Swin Transformer",
+        "ConvNeXt",
+        "HoVer-Net"
+      ],
+      "scope_rationale": "Verified Journal of Translational Medicine article in SCIE and CAS 2025 Major Zone 2: Introduction Early gastric cancer (EGC) typically carries a favorable prognosis, and many patients can achieve curative outcomes through local resection when lymph node metastasis (LNM) is absent. Therefore, reliable pre...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1186/s12967-026-08966-6"
+    },
+    {
+      "title": "Spatial multi-omics and AI for decoding tumor heterogeneity: implications for target discovery and therapy resistance",
+      "title_sha256": "19115c5fa38e0558d187d71704b9868e801df2bf8edbccb60b660c947237c247",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.neo.2026.101385"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "graph-based",
+        "multimodal"
+      ],
+      "scope_rationale": "Verified Neoplasia article in SCIE and CAS 2025 Major Zone 2: Tumor heterogeneity remains a major bottleneck for effective cancer therapy because many determinants of target expression, biomarker performance, and treatment resistance are spatially organized within the tumor ecosyst...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.neo.2026.101385"
+    },
+    {
+      "title": "Integrating AI-Based Digital Pathology with Spatial Transcriptomics for Deeper Insight",
+      "title_sha256": "b798262ffcda4aa9eb42d2b62fa6c19620612129e59c3d795a040fe1a164235c",
+      "paper_urls": [
+        "https://doi.org/10.4143/crt.2026.0795"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "artificial intelligence",
+        "vision-omics"
+      ],
+      "scope_rationale": "Verified Cancer Research and Treatment article in SCIE and CAS 2025 Major Zone 2: Histopathology preserves tissue architecture, whereas spatial transcriptomics measures gene expression within its native spatial context. Integrating these modalities with artificial intelligence (AI) can link morphology...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.4143/crt.2026.0795"
+    },
+    {
+      "title": "Development and validation of an interpretable prediction model using spatial patterns of tumor-infiltrating lymphocytes in H&E-stained whole-slide images for immune subtyping of lung adenocarcinoma",
+      "title_sha256": "457b5d15bb1511b6306145d48b71a0717bdbc372da3ea1bf349a66d6b715ffde",
+      "paper_urls": [
+        "https://doi.org/10.3389/fimmu.2026.1773927"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "segmentation"
+      ],
+      "scope_rationale": "Verified Frontiers in Immunology article in SCIE and CAS 2025 Major Zone 2: Objective To develop an interpretable prediction model for lung adenocarcinoma immune subtyping by quantifying spatial distribution patterns of tumor-infiltrating lymphocytes in H&E whole-slide images, providing a comput...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.3389/fimmu.2026.1773927"
+    },
+    {
+      "title": "Spatial heterogeneity of the tumor immune microenvironment across ovarian cancer histologic subtypes: an AI-generated virtual multiplex immunofluorescence study",
+      "title_sha256": "bd145b8c6c1590b5ab2e715469b4a450c99ea83b6ca3d67747ef307750590ca4",
+      "paper_urls": [
+        "https://doi.org/10.3389/fimmu.2026.1900803"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "virtual staining"
+      ],
+      "scope_rationale": "Verified Frontiers in Immunology article in SCIE and CAS 2025 Major Zone 2: Objective We aimed to decode the spatial tumor immune microenvironment (TIME) across histologic subtypes of ovarian cancer (OC) using artificial intelligence (AI)-generated virtual multiplex immunofluorescence (mIF). Met...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.3389/fimmu.2026.1900803"
+    },
+    {
+      "title": "Deep learning-based radiomics and pathomics for decoding tumor microenvironment and predicting immunotherapy outcomes in gastric cancer",
+      "title_sha256": "e87e343db5fa3e3385d8c601f3ea255e8b10c03d0f4d5f627aaf6e0406852fdf",
+      "paper_urls": [
+        "https://doi.org/10.3389/fimmu.2026.1970256"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning",
+        "multimodal"
+      ],
+      "scope_rationale": "Verified Frontiers in Immunology article in SCIE and CAS 2025 Major Zone 2: Although immune checkpoint inhibitors have reshaped the therapeutic landscape of gastric cancer, durable responses are achieved in only a minority of patients. The tumor microenvironment, particularly immune-cell composi...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.3389/fimmu.2026.1970256"
+    },
+    {
+      "title": "CODAvision: best practices and a user-friendly interface for rapid, customizable segmentation of medical images",
+      "title_sha256": "6bbd5280a0cb8ad7932020e01428dee6390d799acc160601b53625438252473a",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41596-026-01404-3"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "semantic segmentation"
+      ],
+      "scope_rationale": "Verified Nature Protocols article in SCIE and CAS 2025 Major Zone 2: Image-based machine learning tools are powerful resources for analyzing medical images, with deep learning-based semantic segmentation commonly utilized to enable the spatial quantification of structures visible in image...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41596-026-01404-3"
+    },
+    {
+      "title": "Deep learning-based analysis of routine histopathology slides predicts response to PARP inhibitors in high grade serous ovarian cancer",
+      "title_sha256": "4e465bb1a783d4a45b4c223ba79ba7e2ebc0872431afeafc0a33104e62856ae8",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41467-026-79239-5"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Verified Nature Communications article in SCIE and CAS 2025 Major Zone 1: PARP inhibitors (PARPi) have transformed the treatment of high-grade serous tubo-ovarian cancer (HGSOC), but current predictive biomarkers lack accuracy, scalability, and availability. Here, we present an AI framework th...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41467-026-79239-5"
+    },
+    {
+      "title": "Comparative analysis of end-to-end learning and foundation models for clinical-grade prostate pathology",
+      "title_sha256": "d112f5a97c7304b1e34ff0db17bb370baab81c7db6eb49a2eff3facebb4594c6",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41467-026-78996-7"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "end-to-end learning"
+      ],
+      "scope_rationale": "Verified Nature Communications article in SCIE and CAS 2025 Major Zone 1: Foundation models (FMs) using self-supervised pre-training are widely advocated as a universal solution for pathology, yet their advantages over task-specific (TS) models remain unclear. Here we show, using over 100,000...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41467-026-78996-7"
+    },
+    {
+      "title": "A data fusion deep learning approach for accurate organelle-based classification of cancer cells",
+      "title_sha256": "8257c927ef6ee0a7582f312135c56519496f07a68af2c7eb54d71fbab0480a79",
+      "paper_urls": [
+        "https://doi.org/10.1007/s13755-025-00425-8"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Verified Health Information Science and Systems article in SCIE and CAS 2025 Major Zone 2: Purpose Microscopy-based cancer cell classification traditionally relies on cell-based morphological features, while subcellular organelle organization remains underutilized. Existing machine learning methods often requi...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1007/s13755-025-00425-8"
+    },
+    {
+      "title": "Performance of artificial intelligence-assisted cytology and high-risk human papillomavirus testing for cervical cancer screening",
+      "title_sha256": "5f51eafddfc003757d3d5cc90513eaba25f0485f6d988d4c66a6f28854522218",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41467-026-78739-8"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "convolutional neural network"
+      ],
+      "scope_rationale": "Verified Nature Communications article in SCIE and CAS 2025 Major Zone 1: Evidence comparing cervical cancer screening strategies that combine artificial intelligence-assisted liquid-based cytology (AI-LBC) and high-risk human papillomavirus (HR-HPV) testing in large-scale populations is limit...",
+      "evidence_basis": "nature_article_page_methods",
+      "source_url": "https://doi.org/10.1038/s41467-026-78739-8"
+    },
+    {
+      "title": "KnowCyto-Net: Semantic Evidence Grounding for Weakly Supervised Cervical Cytology Whole-Slide Screening",
+      "title_sha256": "8e08b746026654a74b98364a4c7b2735c7f4c146ff9fd294d0bdc747c54e6dae",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3767061"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multiple instance learning",
+        "weakly supervised"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics article in SCIE and CAS 2025 Major Zone 2: Liquid-based cervical cytology is a cornerstone of cervical cancer screening, but automated whole-slide image (WSI) analysis remains challenging because diagnostically relevant abnormal cells are extremely sparse and sli...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3767061"
+    },
+    {
+      "title": "CoMIL: A Contrastive CNN-Transformer Framework With Multi-Instance Learning for Whole-Slide Pathology Image Classification",
+      "title_sha256": "e3a1b72cba70958f0aab7e3c70bf55891136a6bf1d186cd51eea516d85b36761",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3669663"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Transformer",
+        "CNN",
+        "multiple instance learning"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics article in SCIE and CAS 2025 Major Zone 2: Whole slide image (WSI) classification faces challenges due to gigapixel scale and weak supervision, often struggling to balance global context with local details. We propose CoMIL, a dual-branch framework based on symme...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3669663"
+    },
+    {
+      "title": "GC³-StainNet: Global Color Consistency Constraint-based Stain Normalization Network for Pathological Whole-slide Images",
+      "title_sha256": "393dae154e389aa3c2bb6585070d611737818ad723311e074e08532629e3b166",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3763804"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "CycleGAN",
+        "disentangled representation learning"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics article in SCIE and CAS 2025 Major Zone 2: Variations in tissue preparation, staining protocols, and digitization introduce stain inconsistencies across hematoxylin and eosin (H&E)-stained whole-slide images (WSIs), undermining diagnostic reliability and limiting...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3763804"
+    },
+    {
+      "title": "PyraMamba: A Topology-Aware Framework for T-Cell Mediated Rejection Assessment in Liver Whole-Slide Images",
+      "title_sha256": "261d8e318bcfd468b26ad58861ea79776780466685be44994a782ef8251b1bb8",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3766785"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "state-space",
+        "Mamba",
+        "weakly supervised"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics article in SCIE and CAS 2025 Major Zone 2: Accurate assessment of T-cell mediated rejection (TCMR) after liver transplantation requires integrating microscopic inflammatory and injury-related cues with their anatomical context, which makes automated TCMR assessme...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3766785"
+    },
+    {
+      "title": "SCNODE: Single Blood Cell Image Recognition via a Hybrid Neural ODE Approach",
+      "title_sha256": "18ba20a46f96bc6dd7706ba5c41545bcbc56f73e2832a29e0679a2fddc10f2e4",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3760824"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Neural ODE"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics article in SCIE and CAS 2025 Major Zone 2: Morphological examination of bone marrow cells remains a critical step in diagnosing hematopoietic disorders, yet its automation is challenging due to severe class imbalance and subtle morphological differences among cli...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3760824"
+    },
+    {
+      "title": "DeepLNM: A Multimodal Model for Predicting Lymph Node Metastasis in Colorectal Cancer",
+      "title_sha256": "22525608711af981877b3abec74297e49b4a093599081040208ec9977dcee312",
+      "paper_urls": [
+        "https://doi.org/10.1002/advs.77860"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "multimodal"
+      ],
+      "scope_rationale": "Verified Advanced Science article in SCIE and CAS 2025 Major Zone 1: Accurate assessment of lymph node metastasis (LNM) is critical for prognostic stratification and treatment selection in colorectal cancer (CRC), yet imaging and routine pathology can yield false-negative/false-positive r...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1002/advs.77860"
+    },
+    {
+      "title": "Serial H&E Pathology Reveals Progression-Associated Nuclear Size Drift as a Longitudinal Digital Readout of Bladder Cancer Evolution",
+      "title_sha256": "99b7f30e8ab4381100dd53ab985811711ecff5cb6d4bdebd3291541e9a465295",
+      "paper_urls": [
+        "https://doi.org/10.1002/advs.78299"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "nuclear morphometry"
+      ],
+      "scope_rationale": "Verified Advanced Science article in SCIE and CAS 2025 Major Zone 1: Serial pathological specimens are routinely generated during bladder cancer surveillance, but their temporal information remains underused in computational pathology. This study develops a longitudinal digital pathology...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1002/advs.78299"
+    },
+    {
+      "title": "High-quality annotated histopathological skin melanoma subtype slides for AI model development and validation",
+      "title_sha256": "1dde0c8189931d856fe58c8f5c13728e15b9ec05dcd1eae3d227f8d2be4531fc",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41597-026-08123-0"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Verified Scientific Data article in SCIE and CAS 2025 Major Zone 2: Cutaneous melanoma (CM) is a highly aggressive form of skin cancer requiring accurate subtype classification for effective prognosis and treatment. To address the scarcity of high-quality datasets, we curated 82 Hematoxy...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41597-026-08123-0"
+    },
+    {
+      "title": "Imaging and hyperspectral data from colorectal cancer tissue samples for multimodal machine learning models",
+      "title_sha256": "2caec9d4f95a71937b52c91db19da9fb5af9658210d206dc96cfb9351cd824ad",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41597-026-07873-1"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "multimodal",
+        "machine learning"
+      ],
+      "scope_rationale": "Verified Scientific Data article in SCIE and CAS 2025 Major Zone 2: Colorectal cancer is one of the most common and deadly cancer types worldwide, with diagnosis and treatment outcomes heavily relying on histopathological assessment. While Whole Slide Images remain the gold standard for...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41597-026-07873-1"
+    },
+    {
+      "title": "Foundation Model-Enabled Pathology-Informed MRI Model for Preoperative Prediction of Vessels Encapsulating Tumor Clusters in Resectable Hepatocellular Carcinoma: A Multicenter Retrospective Study",
+      "title_sha256": "8e6128eb2d2cafda79a0b0c49132407d2e427c441fe9b2576083aff7b74a4b1d",
+      "paper_urls": [
+        "https://doi.org/10.1002/advs.78135"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model"
+      ],
+      "scope_rationale": "Verified Advanced Science article in SCIE and CAS 2025 Major Zone 1: Vessels encapsulating tumor clusters (VETC) are an aggressive vascular phenotype of hepatocellular carcinoma that is usually determined after surgery. A foundation model-enabled framework for pathology-informed VETC pred...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1002/advs.78135"
+    },
+    {
+      "title": "Semi-supervised Virtual IHC Staining via Pseudo-label Guided Contrastive Learning on Inconsistently Paired Training Data",
+      "title_sha256": "48c4dc594194032f3b3aca7929b62894234689c8dee733356205d01aa5e0bdb6",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3767672"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "contrastive learning",
+        "virtual staining"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics article in SCIE and CAS 2025 Major Zone 2: Virtual immunohistochemical (IHC) staining, which aims to transform easily available hematoxylin and eosin (H&E) images into informative IHC images without additional laboratory procedures, has attracted increasing atten...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3767672"
+    },
+    {
+      "title": "Multimodal Data Integration Stratifies Gastric Cancer and Highlights MERTK⁺ Macrophages as a Potential Therapeutic Target",
+      "title_sha256": "b3bb55388bb63c8f81a21cd70bec51926623771b6f8df9846ea356e394fd5197",
+      "paper_urls": [
+        "https://doi.org/10.1002/advs.79130"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Verified Advanced Science article in SCIE and CAS 2025 Major Zone 1: Gastric cancer (GC) exhibits high heterogeneity that complicates patient stratification and treatment strategy. In this study, we developed POST (Precision Oncology guided by Single-cell Techniques), a multimodal framewo...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1002/advs.79130"
+    },
+    {
+      "title": "Breaking Fidelity Bottleneck in Virtual Restaining via Tissue-Feature-Aware Reference Matching",
+      "title_sha256": "86ef95afa3a964e55f5303889ad90a14512c3f58163e75f981188071fa91481c",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3767562"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "generative model",
+        "virtual staining"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics article in SCIE and CAS 2025 Major Zone 2: Virtual pathological restaining digitally translates histopathology images across staining domains, providing an alternative to labor-intensive and irreversible physical staining. Existing reference-guided methods have p...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3767562"
+    },
+    {
+      "title": "When Does Curriculum Learning Help Downstream Classification with Pathology Foundation Models? Evidence from Three Multi-Annotated Cohorts",
+      "title_sha256": "0d53e0a734603b1abcc3a6c1e081c1b0c9eeb64bded148824243543889a1f4d1",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3767478"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "curriculum learning"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics article in SCIE and CAS 2025 Major Zone 2: Pathology foundation models (FMs) provide strong visual representations, but downstream classifiers usually treat all training samples equally regardless of their inherent difficulty or ambiguity. In this work, we study...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3767478"
+    },
+    {
+      "title": "Learning Hierarchical Organization for Histopathology Image Analysis",
+      "title_sha256": "1afada794649fa701eef6eaa381ab966e7c661b7df1842d99b10283832044c93",
+      "paper_urls": [
+        "https://doi.org/10.1109/tnnls.2026.3758426"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "hypergraph",
+        "Mamba",
+        "deep learning"
+      ],
+      "scope_rationale": "Verified IEEE Transactions on Neural Networks and Learning Systems article in SCIE and CAS 2025 Major Zone 1: Histopathology image analysis is fundamental to computational pathology, as it provides quantitative insights into tissue organization and cellular morphology that are critical for accurate disease diagnosis and prognosi...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1109/tnnls.2026.3758426"
+    },
+    {
+      "title": "CervixMT-MoE: Position-Aware Mixture-of-Experts for Multi-Task Cervical Cell Classification",
+      "title_sha256": "088c6a6b2f502a2e11d1b374f0222b71f959b69e04c8c76bc8721d4e9284b844",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3762954"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "mixture-of-experts"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics article in SCIE and CAS 2025 Major Zone 2: Automated cervical cell classification is critical for scalable cancer screening. Existing deep learning approaches treat each cell image in isolation. They overlook the clinical correlation between cell position within...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3762954"
+    },
+    {
+      "title": "Image2Gene: A Minimalist and Weakly-Supervised Framework for Morphology-Aligned Gene Expression Prediction From Histology Images",
+      "title_sha256": "f22c1680a1293a44435d5f31fa753c7128ae06779b5a7cb544999f53a71358fd",
+      "paper_urls": [
+        "https://doi.org/10.1109/jbhi.2026.3691387"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "contrastive learning",
+        "weakly supervised"
+      ],
+      "scope_rationale": "Verified IEEE Journal of Biomedical and Health Informatics article in SCIE and CAS 2025 Major Zone 2: Gene expression prediction from histological images offers a promising approach for spatial transcriptome analysis without expensive sequencing. We present Image2Gene, a simple yet effective weakly supervised contrastive...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1109/jbhi.2026.3691387"
+    },
+    {
+      "title": "A validated digital prostate model for clinical decision support",
+      "title_sha256": "95193730d3dd83f371d648fd5f4bf775d8ca9fd2ead1f75932688cc6614a7f5a",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41551-026-01839-9"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multimodal",
+        "artificial intelligence"
+      ],
+      "scope_rationale": "Verified Nature Biomedical Engineering article in SCIE and CAS 2025 Major Zone 1: Digital organs are artificial intelligence frameworks that learn to forecast disease progression from large-scale clinical and molecular data, and represent a promising approach for predicting the long-term course of com...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41551-026-01839-9"
+    },
+    {
+      "title": "Flexible Integration of Structurally Diverse Spatial Multi-Omics With AgaeSMO",
+      "title_sha256": "47d0565a1f1f53ca5ef7fe2b5a67f6dd674aa8f9a5b3e123433c47f7d24e332f",
+      "paper_urls": [
+        "https://doi.org/10.1002/advs.78141"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "graph attention network",
+        "graph auto-encoder"
+      ],
+      "scope_rationale": "Verified Advanced Science article in SCIE and CAS 2025 Major Zone 1: Spatial multi-omics (transcriptome, epigenome, proteome, metabolome, morphomics), provide near-panoramic omics profiles across tissues. However, cross-integration of structurally unpaired and underutilized morphomic data...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1002/advs.78141"
+    },
+    {
+      "title": "A Generalizable Multimodal Model for Treatment-Stratified Risk and Survival Assessment under Real-World Constraints: A Multi-Center Study of Colorectal Cancer",
+      "title_sha256": "15b74a17929c9f161bdcb5e02a2f2120e00da7cb1416ba8cf130c8efca5e6a56",
+      "paper_urls": [
+        "https://doi.org/10.1002/advs.78019"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multimodal",
+        "deep learning"
+      ],
+      "scope_rationale": "Verified Advanced Science article in SCIE and CAS 2025 Major Zone 1: Integrating histopathology, genomic, and clinical phenotypes holds promise for improving prognostic patient stratification, including within treatment-defined subgroups, in colorectal cancer (CRC). However, ensuring the...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1002/advs.78019"
+    },
+    {
+      "title": "Multitask Deep Learning Model for Predicting Lymph Node Metastasis and Disease-Free Survival From Cytology Images in Bladder Cancer: A Multicenter Study With Pan-Cytology Validation",
+      "title_sha256": "60658d23f482b3956eb8fe4583e42c7f60ff1ef5b73ef583e9be469acda61e34",
+      "paper_urls": [
+        "https://doi.org/10.1002/advs.76577"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "self-supervised pretraining"
+      ],
+      "scope_rationale": "Verified Advanced Science article in SCIE and CAS 2025 Major Zone 1: Accurate prediction of lymph node metastasis (LNM) and survival outcomes is crucial for personalized treatment in bladder cancer, yet remains clinically challenging. This study aimed to develop a Cytology-based multitask...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1002/advs.76577"
+    },
+    {
+      "title": "Inferring tumor dependency maps from histopathology through imputed transcriptomics",
+      "title_sha256": "1e9a89f5d0e89a8ac2a1b3bbe3953bbc30723bef40fd8489aa408fd964cfcb7a",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41698-026-01655-z"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "weakly supervised"
+      ],
+      "scope_rationale": "Verified npj Precision Oncology article in SCIE and CAS 2025 Major Zone 1: Gene dependency maps from cancer cell lines define context-specific essential genes, but comparable dependencies in tumors remain largely inaccessible. This gap limits the identification of actionable therapeutic vulnera...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41698-026-01655-z"
+    },
+    {
+      "title": "A comprehensive computational pathology atlas for multi-cancer tumor microenvironment characterization and prognosis prediction",
+      "title_sha256": "062f726f17ee2e278e721661733f85b36b100765b21b83a7175a92f5bff09279",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41746-026-03181-5"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Verified npj Digital Medicine article in SCIE and CAS 2025 Major Zone 1: H&E-stained tissue specimens represent the gold standard for tumor diagnosis, yet many deep learning models for prognosis often function as opaque systems with limited clinical interpretability. To address this, we devel...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41746-026-03181-5"
+    },
+    {
+      "title": "Automated pancreatic cancer pathology image segmentation using deep learning to quantify lymphocyte stroma ratio",
+      "title_sha256": "0dbfa0f75fb8e5a529669e9f15063cd6f81f7cfd0e8ec72655446c01e4286c9c",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41746-026-03207-y"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Vision Transformer"
+      ],
+      "scope_rationale": "Verified npj Digital Medicine article in SCIE and CAS 2025 Major Zone 1: Pancreatic ductal adenocarcinoma (PDAC) exhibits profound tumor microenvironment heterogeneity, and conventional prognostic tools often fail to adequately quantify critical features like the lymphocyte-stroma ratio (LSR)...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41746-026-03207-y"
+    },
+    {
+      "title": "Benchmarking of pathology foundation models for assessing HER2 amplification and CEP17 polysomy in breast cancer",
+      "title_sha256": "65d564c6136deecc89625a9064533888ccfa7962bd184c93b69e2f81e4035dfe",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41523-026-01036-6"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "foundation model",
+        "CLAM"
+      ],
+      "scope_rationale": "Verified npj Breast Cancer article in SCIE and CAS 2025 Major Zone 2: Accurate assessment of Human Epidermal Growth Factor Receptor 2 (HER2) amplification and Chromosome 17 (CEP17) copy number is critical for breast cancer treatment, yet diagnostically equivocal (IHC 2+) cases remain a cli...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41523-026-01036-6"
+    },
+    {
+      "title": "Spatial structures of tumor and immune cells shape outcomes in ER⁺HER2⁻ and triple-negative breast cancer",
+      "title_sha256": "afc97371527726c0ba673dd97762e1becdd74573d4c308ccff8302c57a08eaf5",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41523-026-01028-6"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Verified npj Breast Cancer article in SCIE and CAS 2025 Major Zone 2: Immune infiltration is prognostic in triple-negative breast cancer (TNBC), but its role in ER⁺HER2 - disease remains unclear, and conventional scoring may overlook spatial context. We analyzed tumors from 1,037 women ≤50...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41523-026-01028-6"
+    },
+    {
+      "title": "Deep learning predicts gene rearrangements from histopathology in large B-cell lymphoma",
+      "title_sha256": "360c3f9ec50dab339f3f1ffda6cb19440094e55c93752ffdf80b12dbd1fe8361",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41746-026-03238-5"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "weakly supervised"
+      ],
+      "scope_rationale": "Verified npj Digital Medicine article in SCIE and CAS 2025 Major Zone 1: Large B-cell lymphomas are molecularly heterogeneous mature B-cell neoplasms in which assessment of MYC, BCL2, and BCL6 rearrangement status contributes to integrated diagnosis, risk stratification, and treatment plannin...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41746-026-03238-5"
+    },
+    {
+      "title": "Artificial intelligence for microsatellite instability detection in precision oncology: a systematic review from 2015 to 2025",
+      "title_sha256": "79feedb8fb3311ade677e87f641a3cf076ae98845e4f66732a86f246e9632284",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41698-026-01708-3"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning",
+        "artificial intelligence"
+      ],
+      "scope_rationale": "Verified npj Precision Oncology article in SCIE and CAS 2025 Major Zone 1: Microsatellite instability (MSI) and mismatch repair deficiency (dMMR) are clinically actionable biomarkers that guide immunotherapy selection and prognostic stratification across multiple solid tumors. Polymerase chain...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41698-026-01708-3"
+    },
+    {
+      "title": "Deep learning-based automated Nottingham histological grading of canine invasive mammary carcinoma with a preliminary cross-species exploration on feline mammary carcinoma",
+      "title_sha256": "95a69fbbc910d0ebb84e34870e1cd609ee906c0e0513697b9f285c3809a760a3",
+      "paper_urls": [
+        "https://doi.org/10.3389/fvets.2026.1998039"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning",
+        "transformer"
+      ],
+      "scope_rationale": "Verified Frontiers in Veterinary Science article in SCIE and CAS 2025 Major Zone 2: The Nottingham histological grading system (NHGS) for canine invasive mammary carcinoma relies on visual assessment, and inter-observer agreement remains below the accepted threshold for reliability, being lowest for nuc...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.3389/fvets.2026.1998039"
+    },
+    {
+      "title": "A single-cell-informed digital pathology framework for stemness-driven risk stratification and therapeutic vulnerability in laryngeal squamous cell carcinoma",
+      "title_sha256": "1e28fa84df74e10b550776ab3defe18d5ae90ec0fdbe909812f807b0e3d843cd",
+      "paper_urls": [
+        "https://doi.org/10.3389/fcell.2026.1930975"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "ResNet-50",
+        "deep learning"
+      ],
+      "scope_rationale": "Verified Frontiers in Cell and Developmental Biology article in SCIE and CAS 2025 Major Zone 2: Background and objective Laryngeal squamous cell carcinoma (LSCC) contains diverse malignant-cell states, and stem-like programs are thought to contribute to treatment failure and poor survival. We sought to define stemn...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.3389/fcell.2026.1930975"
+    },
+    {
+      "title": "Prospective clinical implementation study of MetAssist 1.0 for colorectal lymph node metastasis detection",
+      "title_sha256": "de22a5382973a614a49a60d967e9a922fbb9551685124c3d9bc22259dbd657a3",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.ebiom.2026.106588"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Verified eBioMedicine article in SCIE and CAS 2025 Major Zone 1: Background Colorectal cancer prognosis and treatment planning depend on accurate lymph node assessment. However, the histopathological evaluation is time-consuming and error-prone, especially with micro-metastases. We as...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.ebiom.2026.106588"
+    },
+    {
+      "title": "AI-assisted iTIL scoring in melanoma lymph node metastases associates with neoadjuvant immunotherapy response",
+      "title_sha256": "6a8aadd279b42c6fccf9ae52a713694363537b58f98414cfe79e90961ca373ac",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41698-026-01648-y"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Verified npj Precision Oncology article in SCIE and CAS 2025 Major Zone 1: Neoadjuvant immune checkpoint blockade is becoming the standard of care for stage III melanoma, and biomarkers to refine these regimens are urgently needed. Intratumoral tumor-infiltrating lymphocytes (iTIL) are essentia...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41698-026-01648-y"
+    },
+    {
+      "title": "MSCF-Net: unified multi-scale feature disentanglement for co-registered nucleus segmentation and virtual staining",
+      "title_sha256": "0b5db377f6dce41d54c974bcc47c274d59469cabc8a4edf88760a16ba48100d7",
+      "paper_urls": [
+        "https://doi.org/10.3389/fcell.2026.1818305"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "virtual staining",
+        "adversarial"
+      ],
+      "scope_rationale": "Verified Frontiers in Cell and Developmental Biology article in SCIE and CAS 2025 Major Zone 2: Background Integrated single-cell morpho-molecular analysis is vital for precision pathology, yet accurate nuclear instance segmentation from standard histopathology images remains challenging due to staining variability...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.3389/fcell.2026.1818305"
+    },
+    {
+      "title": "Interpretable multi-modal hierarchical framework to support cytomorphological analysis of hematologic cancers",
+      "title_sha256": "b16b1e2eddd53c587f9aca38e3188cb6c200c52666ef371e909d0a76a0fa1818",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41746-026-03145-9"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "multi-instance learning",
+        "multimodal"
+      ],
+      "scope_rationale": "Verified npj Digital Medicine article in SCIE and CAS 2025 Major Zone 1: Cytomorphological analysis of bone marrow aspirate (BMA) and peripheral blood smears (PBS) remains a diagnostic cornerstone in hematology. Machine-assisted analysis could support diagnostic workflows, but remains challen...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s41746-026-03145-9"
+    },
+    {
+      "title": "Toward Clinical Adoption of Spatial Omics and Computational Pathology in Oncology",
+      "title_sha256": "81d3c9ab631b2aea8cb30b89b065688c6bf5d76653cbb20f3431679e9e727fff",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41746-026-03157-5"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "deep learning",
+        "graph neural network"
+      ],
+      "scope_rationale": "Verified npj Digital Medicine article in SCIE and CAS 2025 Major Zone 1: Spatial omics technologies map molecular information within intact tissue architecture, revealing how cellular organization and interactions shape tumor biology, therapeutic responses, resistance, and relapse. Advances i...",
+      "evidence_basis": "nature_article_page_methods",
+      "source_url": "https://doi.org/10.1038/s41746-026-03157-5"
+    },
+    {
+      "title": "A habitat-pathology-clinical transformer model for precision prognostication of neoadjuvant immunochemotherapy in ESCC",
+      "title_sha256": "e1bbc4b56771538659fa801cd712b8a293000f532619bee1de9ac7d2ffd3c5ee",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.isci.2026.118158"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "Transformer",
+        "ResNet50",
+        "multi-instance learning"
+      ],
+      "scope_rationale": "Verified iScience article in SCIE and CAS 2025 Major Zone 2: Esophageal squamous cell carcinoma (ESCC) shows marked inter-patient heterogeneity in response to neoadjuvant immunochemotherapy (NICT), highlighting the need for reliable pre-treatment predictors. In this multicenter st...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.isci.2026.118158"
+    },
+    {
+      "title": "The deep learning framework Hist2Prot infers single-cell spatial proteomics from histology to predict biomarkers and clinical outcomes",
+      "title_sha256": "3230790031170180bd13396a9f7421de2b14cb37d744ab4b2ea92be95dcc217a",
+      "paper_urls": [
+        "https://doi.org/10.1038/s43018-026-01270-8"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "deep learning"
+      ],
+      "scope_rationale": "Verified Nature Cancer article in SCIE and CAS 2025 Major Zone 1: Spatial proteomics enables high-resolution mapping of protein expression within the tumor microenvironment, but its routine clinical application remains limited by cost, technical complexity and restricted tissue coverag...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1038/s43018-026-01270-8"
+    },
+    {
+      "title": "Vision-language models in digital pathology: A systematic review of their applications and limitations",
+      "title_sha256": "5f32afc6a9edb0b543fcebaf0907069401160bf6c03b946ca19906d8d6ebdaa2",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.isci.2026.118420"
+      ],
+      "relation": "supporting_resource",
+      "method_terms": [
+        "vision-language model"
+      ],
+      "scope_rationale": "Verified iScience article in SCIE and CAS 2025 Major Zone 2: Vision-language models integrate histopathological images and text for computational pathology, but architectural heterogeneity and inconsistent evaluation complicate assessments of clinical readiness. Following Preferre...",
+      "evidence_basis": "item_level_abstract_review",
+      "source_url": "https://doi.org/10.1016/j.isci.2026.118420"
     }
   ]
 }

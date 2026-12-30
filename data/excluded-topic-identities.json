@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "normalization": "SHA256 of NFKD HTML-unescaped lowercase title with non-ASCII-alphanumeric removed; paper identities normalized via scripts/search_preprints.py",
   "purpose": "Prevent removed out-of-scope non-pathology works (pure single-cell sequencing without histopathology images, image-free spatial omics, Cell Painting drug perturbation screens, non-pathology clinical/radiology modalities, and generic ML benchmarks) from returning as candidates.",
   "audit": "docs/updates/2026-12-27-pathology-scope-purge-and-arxiv-recovery.md",
@@ -973,7 +973,8 @@
     "doi:10.64898/2026.12.16.774720",
     "doi:10.64898/2026.12.17.773713",
     "doi:10.64898/2026.12.18.775067",
-    "doi:10.7150/thno.125381"
+    "doi:10.7150/thno.125381",
+    "doi:10.20944/preprints202612.2246"
   ],
   "title_sha256": [
     "001260aa8746d6a9df49591368fb333bc668e5f81b2d1ee4cbf4e5a5daa75890",
@@ -2060,6 +2061,7 @@
     "feec81c0cc143f1ca7825c51215d64113c9ac60c777e6bcb1aa3f47feb27bbab",
     "ff3a9a4fb43fd94ec2abc41bef4c8333d56f2b82e57bc267ae135112d668424d",
     "ff54926ebe7c152118f7c3cff2fc085d5fd4de5dae4d87219a6431afe022c575",
-    "ff85ca039013ba2267229ce8ee91acd2583a9ba7669b6c2686f5c3bab0b5c2d0"
+    "ff85ca039013ba2267229ce8ee91acd2583a9ba7669b6c2686f5c3bab0b5c2d0",
+    "a3a04c12e0478d262c28e7c8f88e216fa1d88e315759eec9212bd7ebda38a164"
   ]
 }

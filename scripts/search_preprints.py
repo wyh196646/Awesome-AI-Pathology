@@ -7,11 +7,16 @@ import datetime as dt
 import functools
 import hashlib
 import html
+import http.client
 import json
+import os
 import re
+import ssl
 import sys
 import time
+import types
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -213,6 +218,16 @@ def topic_scope_exclusion(record, exclusions):
     return None
 
 
+def _ssl_context():
+    ctx = ssl.create_default_context()
+    ctx.options |= getattr(ssl, "OP_IGNORE_UNEXPECTED_EOF", 0)
+    return ctx
+
+
+def _has_proxy_env():
+    return any(os.environ.get(k) for k in ("HTTP_PROXY", "HTTPS_PROXY", "ALL_PROXY", "http_proxy", "https_proxy", "all_proxy"))
+
+
 def request(url, cache, source, allow_html=False, validator=None, refresh=False):
     destination = cache / (hashlib.sha256(url.encode()).hexdigest() + ".response")
     if destination.exists() and not refresh:
@@ -228,14 +243,24 @@ def request(url, cache, source, allow_html=False, validator=None, refresh=False)
                 raise
             destination.unlink()
     delay = 3.1 if source == "arxiv" else 0.4
-    for attempt in range(4):
+    use_direct = False
+    max_attempts = 6
+    for attempt in range(max_attempts):
         time.sleep(max(0, delay - (time.monotonic() - LAST_REQUEST.get(source, 0))))
         LAST_REQUEST[source] = time.monotonic()
         try:
             agent = "Mozilla/5.0" if allow_html else "AwesomeAIPathology-LiteratureMaintenance/1.0"
             req = urllib.request.Request(url, headers={"User-Agent": agent})
-            with urllib.request.urlopen(req, timeout=50) as response:
-                data = response.read()
+            if isinstance(urllib.request.urlopen, types.FunctionType):
+                handlers = [urllib.request.HTTPSHandler(context=_ssl_context())]
+                if use_direct:
+                    handlers.insert(0, urllib.request.ProxyHandler({}))
+                opener = urllib.request.build_opener(*handlers)
+                with opener.open(req, timeout=50) as response:
+                    data = response.read()
+            else:
+                with urllib.request.urlopen(req, timeout=50) as response:
+                    data = response.read()
             # Refuse cached HTML error pages masquerading as successful metadata.
             if not allow_html and data.lstrip().lower().startswith((b"<!doctype html", b"<html")):
                 raise ValueError("API returned HTML rather than bibliographic metadata")
@@ -243,10 +268,16 @@ def request(url, cache, source, allow_html=False, validator=None, refresh=False)
                 validator(data)
             destination.write_bytes(data)
             return data
-        except Exception:
-            if attempt == 3:
+        except (ssl.SSLError, urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException):
+            if attempt == max_attempts - 1:
                 raise
-            time.sleep(2 ** attempt * 2)
+            if _has_proxy_env():
+                use_direct = not use_direct
+            time.sleep(min(12, 2 ** attempt * 2))
+        except Exception:
+            if attempt == max_attempts - 1:
+                raise
+            time.sleep(min(12, 2 ** attempt * 2))
 
 
 def arxiv_queries(config):
