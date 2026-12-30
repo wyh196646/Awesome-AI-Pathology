@@ -6504,18 +6504,6 @@
       "source_url": "https://arxiv.org/abs/2512.04564"
     },
     {
-      "title": "OnSight Pathology: A real-time platform-agnostic computational pathology companion for histopathology",
-      "title_sha256": "70c0913d831b999462be19a08b14dba5a8f2dbc32dd42757de40039307b80587",
-      "paper_urls": [
-        "https://arxiv.org/abs/2512.04187"
-      ],
-      "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://arxiv.org/abs/2512.04187v1"
-    },
-    {
       "title": "Cross-Stain Contrastive Learning for Paired Immunohistochemistry and Histopathology Slide Representation Learning",
       "title_sha256": "cd6630aa6157e4fd3970d26a9f40ba8281641eeb2c303176b756384fb9b6f853",
       "paper_urls": [
@@ -8461,20 +8449,6 @@
       "source_url": "https://arxiv.org/abs/2506.20964v2"
     },
     {
-      "title": "Genome-Anchored Foundation Model Embeddings Improve Molecular Prediction from Histology Images",
-      "title_sha256": "ccfc26620fb93fb7beab0cad0e16a6ff35d5c30d696db6b445cec4aea442b3ce",
-      "paper_urls": [
-        "https://arxiv.org/abs/2506.19681"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "Foundation Model"
-      ],
-      "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
-      "evidence_basis": "explicit_method_in_title_and_metadata",
-      "source_url": "https://arxiv.org/abs/2506.19681v1"
-    },
-    {
       "title": "Quantitative Benchmarking of Anomaly Detection Methods in Digital Pathology",
       "title_sha256": "f1e6254cde66621fa050752149c09f2d791d6793edf186f5eb8e9282bd4ef625",
       "paper_urls": [
@@ -8780,18 +8754,6 @@
       "scope_rationale": "Title explicitly identifies a deep-learning method or a study directly about such methods.",
       "evidence_basis": "explicit_method_in_title_and_metadata",
       "source_url": "https://arxiv.org/abs/2505.17457v2"
-    },
-    {
-      "title": "Discovering Pathology Rationale and Token Allocation for Efficient Multimodal Pathology Reasoning",
-      "title_sha256": "cf64eeb7d8eb6335791187b07a324e8c51e30b80811b6070d58d201a4d70f818",
-      "paper_urls": [
-        "https://arxiv.org/abs/2505.15687"
-      ],
-      "relation": "research",
-      "method_terms": [],
-      "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
-      "evidence_basis": "item_level_context_review",
-      "source_url": "https://arxiv.org/abs/2505.15687v1"
     },
     {
       "title": "Any-to-Any Learning in Computational Pathology via Triplet Multimodal Pretraining",
@@ -9115,22 +9077,6 @@
       "scope_rationale": "Reviewed task, named model family and available abstract/method descriptions establish substantive neural representation/prediction/generation, evaluation of deep models, or a directly supporting resource. Frozen neural features, learned MIL aggregation and model-focused statistical analysis qualify.",
       "evidence_basis": "item_level_context_review",
       "source_url": "https://arxiv.org/abs/2504.10526v1"
-    },
-    {
-      "title": "PathVLM-R1: A Reinforcement Learning-Driven Reasoning Model for Pathology Visual-Language Tasks",
-      "title_sha256": "b5a3bab11901a4932c0aabd8e01538985803de95a2af39254140683d3178a53c",
-      "paper_urls": [
-        "https://arxiv.org/abs/2504.09258"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "VLMs",
-        "Vision-Language Models",
-        "visual language model"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://arxiv.org/abs/2504.09258v2"
     },
     {
       "title": "PathSegDiff: Pathology Segmentation using Diffusion model representations",
@@ -14301,6 +14247,22 @@
       "scope_rationale": "We validated our framework across four major cancer cohorts from The Cancer Genome Atlas (TCGA) using five pretrained deep learning models to generate patch embeddings, including both supervised CNNs and large self-supervised foundation models.",
       "evidence_basis": "Primary paper abstract",
       "source_url": "https://arxiv.org/abs/2511.07560v2"
+    },
+    {
+      "title": "Virtual staining of label-free tissue in imaging mass spectrometry",
+      "title_sha256": "511270e504e3b481e4e49fd989fc9f3a1476707213660663530160ba8ebf5b4b",
+      "paper_urls": [
+        "https://doi.org/10.1126/sciadv.adv0741",
+        "https://arxiv.org/abs/2411.13120"
+      ],
+      "relation": "research",
+      "method_terms": [
+        "virtual staining",
+        "deep learning"
+      ],
+      "scope_rationale": "Promoted from 2024 arXiv preprint to Science Advances (online 2025-08-01); deep learning virtual staining of label-free tissue in imaging mass spectrometry.",
+      "evidence_basis": "crossref_and_europepmc_journal_promotion",
+      "source_url": "https://doi.org/10.1126/sciadv.adv0741"
     }
   ]
 }

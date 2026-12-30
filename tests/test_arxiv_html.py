@@ -63,6 +63,31 @@ class ArxivHTMLTests(unittest.TestCase):
         self.assertEqual(len(data["records"]), 200)
         self.assertIn("Pagination limit", data["source_status"]["arxiv"]["errors"][0])
 
+    def test_default_uses_submitted_date_and_supports_date_type_override(self):
+        captured_urls = []
+
+        def fake_fetch(url):
+            captured_urls.append(url)
+            return "Sorry, your query returned no results"
+
+        with tempfile.TemporaryDirectory() as directory:
+            dest_default = Path(directory) / "default.json"
+            dest_first = Path(directory) / "first.json"
+            with patch.object(module, "CACHE", Path(directory)), \
+                    patch.object(module, "fetch", side_effect=fake_fetch), \
+                    contextlib.redirect_stdout(io.StringIO()):
+                with patch.object(sys, "argv", ["search_arxiv_html.py", "--since", "2026-12-12", "--until", "2026-12-29", "--output", str(dest_default)]):
+                    self.assertEqual(module.main(), 0)
+                with patch.object(sys, "argv", ["search_arxiv_html.py", "--since", "2026-12-12", "--until", "2026-12-29", "--date-type", "submitted_date_first", "--output", str(dest_first)]):
+                    self.assertEqual(module.main(), 0)
+            data_default = json.loads(dest_default.read_text(encoding="utf-8"))
+            data_first = json.loads(dest_first.read_text(encoding="utf-8"))
+        self.assertIn("date-date_type=submitted_date", captured_urls[0])
+        self.assertIn("order=-submitted_date", captured_urls[0])
+        self.assertEqual(data_default["source_status"]["arxiv"]["date_type"], "submitted_date")
+        self.assertIn("date-date_type=submitted_date_first", captured_urls[1])
+        self.assertEqual(data_first["source_status"]["arxiv"]["date_type"], "submitted_date_first")
+
 
 if __name__ == "__main__":
     unittest.main()

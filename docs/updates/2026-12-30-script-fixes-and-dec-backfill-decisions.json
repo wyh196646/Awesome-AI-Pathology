@@ -1,0 +1,772 @@
+{
+  "audit": "2026-12-30-script-fixes-and-dec-backfill.json",
+  "screening_summary": {
+    "automated_triage_batches": {
+      "arxiv_atom_2026_12_24_to_12_29": 56,
+      "arxiv_html_submitted_date_2026_12_15_to_12_29": 97,
+      "biorxiv_2026_12_27_to_12_29": 44,
+      "medrxiv_2026_12_27_to_12_29": 7,
+      "europepmc_preprints_2026_12_14_to_12_29": 1103,
+      "formal_journals_europepmc_crossref_2026_12_01_to_12_29": 2918
+    },
+    "item_level_abstract_and_external_checks": {
+      "arxiv_atom_unmatched": 45,
+      "arxiv_html_only_unmatched": 25,
+      "europepmc_strong_pathology_dl_triaged": 48,
+      "journal_abstract_missing_verified": 10,
+      "research_square_page_checks": 2
+    },
+    "verified_exclusions": [
+      "arXiv:2612.34294v1 (PitNET H&E DL): x:doi=10.1186/s12911-026-03918-y in BMC Medical Informatics and Decision Making (CAS 2025 Major Zone 3 -> excluded and logged in excluded-journal-identities.json)",
+      "Research Square:10.21203/rs.3.rs-10460501/v1: vorDoi=10.1038/s41598-026-84011-2 in Scientific Reports (CAS 2025 Major Zone 3 -> excluded and logged in excluded-journal-identities.json)",
+      "Preprints.org:10.20944/preprints202612.2246.v1: general biobanking infrastructure and governance review without core pathology DL method/benchmark contribution -> excluded and logged in excluded-topic-identities.json",
+      "doi:10.1016/j.landig.2026.101075 (CTransNet): CT-only radiology without histopathology images",
+      "doi:10.1038/s41523-026-01039-3 (GPSai): bulk DNA/RNA sequencing only without pathology images",
+      "doi:10.1038/s41467-026-79991-8: optical meta-pupil hardware study outside computational pathology",
+      "doi:10.1038/s43018-026-01318-9: editorial research highlight rather than primary research/review",
+      "doi:10.1111/his.70350: Letter to the Editor commentary rather than DL research"
+    ]
+  },
+  "summary_counts": {
+    "formal_promotions": 7,
+    "new_preprints": 14,
+    "new_formal_journals": 92,
+    "total_new_entries": 106,
+    "journal_venue_breakdown": {
+      "2026 IEEE Journal of Biomedical and Health Informatics": 11,
+      "2026 IEEE Transactions on Circuits and Systems for Video Technology": 1,
+      "2026 Nature Communications": 6,
+      "2026 Pattern Recognition": 3,
+      "2026 npj Digital Medicine": 7,
+      "2026 Laboratory Investigation": 5,
+      "2026 Computer Methods and Programs in Biomedicine": 2,
+      "2026 The American Journal of Surgical Pathology": 1,
+      "2026 Gut": 1,
+      "2026 Acta Neuropathologica": 1,
+      "2026 Cancer Research": 1,
+      "2026 IEEE Transactions on Biomedical Engineering": 2,
+      "2026 Hepatology (Baltimore, Md.)": 1,
+      "2026 The American Journal of Pathology": 1,
+      "2026 Modern Pathology": 4,
+      "2026 Veterinary Pathology": 2,
+      "2026 Computerized Medical Imaging and Graphics": 1,
+      "2026 Artificial Intelligence in Medicine": 1,
+      "2026 IEEE Transactions on Medical Imaging": 1,
+      "2026 Genomics": 1,
+      "2026 Medical Image Analysis": 4,
+      "2026 Clinical Cancer Research": 1,
+      "2026 Nature Genetics": 1,
+      "2026 Journal of Translational Medicine": 3,
+      "2026 Neoplasia": 1,
+      "2026 Cancer Research and Treatment": 1,
+      "2026 Frontiers in Immunology": 3,
+      "2026 Nature Protocols": 1,
+      "2026 Health Information Science and Systems": 1,
+      "2026 Advanced Science": 7,
+      "2026 Scientific Data": 2,
+      "2026 IEEE Transactions on Neural Networks and Learning Systems": 1,
+      "2026 Nature Biomedical Engineering": 1,
+      "2026 npj Precision Oncology": 3,
+      "2026 npj Breast Cancer": 2,
+      "2026 Frontiers in Veterinary Science": 1,
+      "2026 Frontiers in Cell and Developmental Biology": 2,
+      "2026 eBioMedicine": 1,
+      "2026 iScience": 2,
+      "2026 Nature Cancer": 1
+    }
+  },
+  "decisions": [
+    {
+      "action": "formal_promotion",
+      "from": "2026 preprint",
+      "to": "2026 PLOS Computational Biology",
+      "title": "STITCH: Spatial transcriptomics imputation via flow matching with internal learning",
+      "paper_url": "https://doi.org/10.1371/journal.pcbi.1015028",
+      "preprint_url": "https://www.biorxiv.org/content/10.64898/2026.06.03.729557v2"
+    },
+    {
+      "action": "formal_promotion",
+      "from": "2025 preprint",
+      "to": "2026 Nature Communications",
+      "title": "Genome-anchored foundation model embeddings improve molecular prediction from histology images",
+      "paper_url": "https://doi.org/10.1038/s41467-026-78947-2",
+      "preprint_url": "https://arxiv.org/abs/2506.19681"
+    },
+    {
+      "action": "formal_promotion",
+      "from": "2025 preprint",
+      "to": "2026 IEEE Journal of Biomedical and Health Informatics",
+      "title": "PathVLM-R1: A Reinforcement Learning-Driven Reasoning Model for Pathology Visual-Language Tasks",
+      "paper_url": "https://doi.org/10.1109/jbhi.2026.3762750",
+      "preprint_url": "https://arxiv.org/abs/2504.09258"
+    },
+    {
+      "action": "formal_promotion",
+      "from": "2025 preprint",
+      "to": "2026 IEEE Transactions on Medical Imaging",
+      "title": "Efficient Multimodal Computational Pathology via Bilateral Reinforcement Reasoning",
+      "paper_url": "https://doi.org/10.1109/tmi.2026.3767412",
+      "preprint_url": "https://arxiv.org/abs/2505.15687"
+    },
+    {
+      "action": "formal_promotion",
+      "from": "2024 preprint",
+      "to": "2025 Science Advances",
+      "title": "Virtual staining of label-free tissue in imaging mass spectrometry",
+      "paper_url": "https://doi.org/10.1126/sciadv.adv0741",
+      "preprint_url": "https://arxiv.org/abs/2411.13120"
+    },
+    {
+      "action": "formal_promotion",
+      "from": "2025 preprint",
+      "to": "2026 Nature Communications",
+      "title": "OnSight Pathology as a real time platform agnostic computational pathology companion for histopathology",
+      "paper_url": "https://doi.org/10.1038/s41467-026-80658-7",
+      "preprint_url": "https://arxiv.org/abs/2512.04187"
+    },
+    {
+      "action": "formal_promotion",
+      "from": "2026 preprint",
+      "to": "2026 npj Precision Oncology",
+      "title": "Deep learning-based screening for POLE mutations on histopathology slides in mismatch repair-proficient endometrial cancer",
+      "paper_url": "https://doi.org/10.1038/s41698-026-01809-z",
+      "preprint_url": "https://doi.org/10.64898/2026.02.06.26345335"
+    },
+    {
+      "action": "admit_preprint",
+      "venue": "2026 arXiv",
+      "title": "Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies",
+      "paper_url": "https://arxiv.org/abs/2612.46827v1"
+    },
+    {
+      "action": "admit_preprint",
+      "venue": "2026 arXiv",
+      "title": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "paper_url": "https://arxiv.org/abs/2612.45919v1"
+    },
+    {
+      "action": "admit_preprint",
+      "venue": "2026 arXiv",
+      "title": "Bounding Regional Context in Multi-Scale Whole-Slide Classification",
+      "paper_url": "https://arxiv.org/abs/2612.45223v1"
+    },
+    {
+      "action": "admit_preprint",
+      "venue": "2026 arXiv",
+      "title": "OpenFuse: An Extensible, Zero-Retraining Framework for Pathology Foundation Model Fusion",
+      "paper_url": "https://arxiv.org/abs/2612.43182v1"
+    },
+    {
+      "action": "admit_preprint",
+      "venue": "2026 arXiv",
+      "title": "CASAGE: Cell-Adaptive Spatial Aggregation for Single-Cell Gene Expression Prediction from Histology",
+      "paper_url": "https://arxiv.org/abs/2612.43165v1"
+    },
+    {
+      "action": "admit_preprint",
+      "venue": "2026 arXiv",
+      "title": "What a virtual stain reads from the specimen and what it fills in from training",
+      "paper_url": "https://arxiv.org/abs/2612.41721v1"
+    },
+    {
+      "action": "admit_preprint",
+      "venue": "2026 arXiv",
+      "title": "Explainable Multiclass Classification of Hematological Malignancies with Quantitative Attribution Analysis",
+      "paper_url": "https://arxiv.org/abs/2612.46177v1"
+    },
+    {
+      "action": "admit_preprint",
+      "venue": "2026 arXiv",
+      "title": "Which Slides to Label? Choosing Training Slides and Planning Random Validation Samples for Pathology AI",
+      "paper_url": "https://arxiv.org/abs/2612.43153v1"
+    },
+    {
+      "action": "admit_preprint",
+      "venue": "2026 arXiv",
+      "title": "Seeing Is Not Knowing: Evaluating the Fidelity of Spatial Gene Expression Prediction from Histopathology Images",
+      "paper_url": "https://arxiv.org/abs/2612.43174v1"
+    },
+    {
+      "action": "admit_preprint",
+      "venue": "2026 bioRxiv",
+      "title": "PAST: enhancing pathology foundation models with synthesized spatial transcriptomics in a composable framework",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776577v1"
+    },
+    {
+      "action": "admit_preprint",
+      "venue": "2026 bioRxiv",
+      "title": "AI Driven Quality Control: Siamese ConvNeXt-Based Deep Learning Model for Block-Slide Tissue Section Completeness in Histopathology",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.773798v1"
+    },
+    {
+      "action": "admit_preprint",
+      "venue": "2026 bioRxiv",
+      "title": "Development and Evaluation of a Convolutional Neural Network for Binary Classification of Colorectal Cancer Histopathological Images",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.27.777037v1"
+    },
+    {
+      "action": "admit_preprint",
+      "venue": "2026 medRxiv",
+      "title": "Prognostic validation of the AI-based Stratipath Breast medical device in a North American case series",
+      "paper_url": "https://www.medrxiv.org/content/10.64898/2026.12.27.26371343v1"
+    },
+    {
+      "action": "admit_preprint",
+      "venue": "2026 Research Square",
+      "title": "spEnhance: trustworthy super-resolution reconstruction across spatial omics modalities",
+      "paper_url": "https://doi.org/10.21203/rs.3.rs-11765483/v1"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Journal of Biomedical and Health Informatics",
+      "title": "PathUniDet: A Lightweight Shared Model for Segmentation and Keypoint Detection in Computational Pathology",
+      "paper_url": "https://doi.org/10.1109/jbhi.2026.3768125"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Transactions on Circuits and Systems for Video Technology",
+      "title": "Dynamic Ensemble of Multiple Pathology Foundation Models for Domain-Generalized Whole-Slide Multiple-Instance Learning",
+      "paper_url": "https://doi.org/10.1109/tcsvt.2026.3767082"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Nature Communications",
+      "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+      "paper_url": "https://doi.org/10.1038/s41467-026-79748-3"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Nature Communications",
+      "title": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures",
+      "paper_url": "https://doi.org/10.1038/s41467-026-81144-w"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Nature Communications",
+      "title": "Deep learning framework for predicting fumarate hydratase deficient renal cell carcinoma from whole slide images",
+      "paper_url": "https://doi.org/10.1038/s41467-026-80959-x"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Pattern Recognition",
+      "title": "ARSD-MIL: Weakly supervised histopathological whole-slide image classification via abnormality ranking and robust self-distillation",
+      "paper_url": "https://doi.org/10.1016/j.patcog.2026.115463"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 npj Digital Medicine",
+      "title": "HistoSpatial enables interpretable molecular prediction from colorectal cancer histology through spatial tissue ecology modeling",
+      "paper_url": "https://doi.org/10.1038/s41746-026-03445-0"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 npj Digital Medicine",
+      "title": "AI with prognostic potential for recurrence risk stratification in acral melanoma using case-level whole-slide learning",
+      "paper_url": "https://doi.org/10.1038/s41746-026-03605-2"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Pattern Recognition",
+      "title": "HG-Cervix: Hierarchical multi-source heterogeneous data fusion via multi-graph representation learning for cervical cytopathology whole-slide image classification",
+      "paper_url": "https://doi.org/10.1016/j.patcog.2026.115591"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Pattern Recognition",
+      "title": "Vision-language semantic-guided weakly supervised histological semantic segmentation with activation relocalization and mutual learning",
+      "paper_url": "https://doi.org/10.1016/j.patcog.2026.115623"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Laboratory Investigation",
+      "title": "Comparative Evaluation of Whole Slide Aggregation Strategies for Recurrence Prediction Across Two Squamous Carcinoma Cohorts",
+      "paper_url": "https://doi.org/10.1016/j.labinv.2026.106191"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Computer Methods and Programs in Biomedicine",
+      "title": "Morphological phenotype organisation across whole-slide images for KRAS mutation prediction in colorectal cancer",
+      "paper_url": "https://doi.org/10.1016/j.cmpb.2026.109716"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 The American Journal of Surgical Pathology",
+      "title": "Artificial Intelligence Unveils a Universal Histopathologic Signature of DICER1 Mutations in Thyroid Follicular Epithelial Lesions",
+      "paper_url": "https://doi.org/10.1097/pas.0000000000002662"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Laboratory Investigation",
+      "title": "Knowledge-Guided Multimodal Learning for Interpretable Prediction of Pathological Complete Response and Survival in Breast Cancer",
+      "paper_url": "https://doi.org/10.1016/j.labinv.2026.106169"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Gut",
+      "title": "Multimodal fusion-based deep learning model for predicting the response to immunotherapy combined with chemotherapy in cancer",
+      "paper_url": "https://doi.org/10.1136/gutjnl-2026-339969"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Computer Methods and Programs in Biomedicine",
+      "title": "Ordinal Gaussian Processes for Gleason grading: Enhancing performance and calibration across foundation model rankability scores",
+      "paper_url": "https://doi.org/10.1016/j.cmpb.2026.109700"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Laboratory Investigation",
+      "title": "Prognostic Significance of Artificial Intelligence (AI)-Quantified Central Tumor-Infiltrating Lymphocytes in Bladder Cancer",
+      "paper_url": "https://doi.org/10.1016/j.labinv.2026.106183"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Acta Neuropathologica",
+      "title": "Young athletes with repetitive head injury show neuropathological predictors of neuropsychiatric and cognitive symptoms using deep learning",
+      "paper_url": "https://doi.org/10.1007/s00401-026-03109-z"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Laboratory Investigation",
+      "title": "Automated Eosinophil Quantification in Nasal Polyp Histopathology Using Hematoxylin-Enhanced Deep Learning With Reviewable Detection",
+      "paper_url": "https://doi.org/10.1016/j.labinv.2026.106189"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Cancer Research",
+      "title": "Multiscale Spatial Integration of Histology and Transcriptomics Uncovers Hidden Architecture of the Tumor Microenvironment",
+      "paper_url": "https://doi.org/10.1158/0008-5472.can-26-2170"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Transactions on Biomedical Engineering",
+      "title": "Multimodal Oncology Agent for IDH1 Mutation Prediction in Diffuse Glioma",
+      "paper_url": "https://doi.org/10.1109/tbme.2026.3764093"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Transactions on Biomedical Engineering",
+      "title": "A Comprehensive Benchmark of Foundation Models Fine-Tuning for Cytological Image Classification",
+      "paper_url": "https://doi.org/10.1109/tbme.2026.3766486"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Hepatology (Baltimore, Md.)",
+      "title": "Decoding fibrosis: Transcriptomic and clinical insights via AI-derived collagen deposition phenotypes in MASLD",
+      "paper_url": "https://doi.org/10.1097/hep.0000000000001811"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Laboratory Investigation",
+      "title": "Real-World Evaluation of Artificial Intelligence (AI)-Based Tumor Cell Content Quantification for Molecular Tumor Profiling",
+      "paper_url": "https://doi.org/10.1016/j.labinv.2026.106157"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 The American Journal of Pathology",
+      "title": "Deep learning-based discovery of chronic and acute inflammation as histomorphological biomarkers of pathologic complete response to neoadjuvant chemoradiotherapy in locally advanced rectal cancer",
+      "paper_url": "https://doi.org/10.1016/j.ajpath.2026.12.003"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Modern Pathology",
+      "title": "Federated Learning Model for the Histological Diagnosis of Well-Differentiated Adipocytic Tumors Built from Whole Slide Images of 2211 Cases",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2026.101134"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Modern Pathology",
+      "title": "Genomic Profiling of Treatment Naïve Pancreatic Ductal Adenocarcinoma by Deep Learning-based Whole Slide Image Segmentation",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2026.101133"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Veterinary Pathology",
+      "title": "A deep learning algorithm to assist with differentiation of feline inflammatory bowel disease and epitheliotropic small intestinal lymphoma using whole-slide images of mucosal pinch biopsies",
+      "paper_url": "https://doi.org/10.1177/03009858261510136"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Computerized Medical Imaging and Graphics",
+      "title": "PathCombo: A unified multi-expert framework for universal pathological image analysis across heterogeneous cancer types",
+      "paper_url": "https://doi.org/10.1016/j.compmedimag.2026.102850"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Modern Pathology",
+      "title": "Dual-Foundation-Model Ensemble Predicts Gene Expression in Muscle-Invasive Bladder Cancer for Patient Outcome Stratification",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2026.101092"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Artificial Intelligence in Medicine",
+      "title": "MorphoGeneST: Morphology-guided spatial transcriptomics inference via mixture-of-experts and distance-aware graph transformers",
+      "paper_url": "https://doi.org/10.1016/j.artmed.2026.103582"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Modern Pathology",
+      "title": "An interpretable deep learning framework for predicting MSI, EBV, HER2, and Claudin18.2 status in gastric cancer: a multicenter cohort study",
+      "paper_url": "https://doi.org/10.1016/j.modpat.2026.101138"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Veterinary Pathology",
+      "title": "Structuring and retrieval of veterinary pathology reports using an open-source large language model pipeline",
+      "paper_url": "https://doi.org/10.1177/03009858261514072"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Transactions on Medical Imaging",
+      "title": "TranStain: Transformer-based Stain Normalization Method for Cancer Image Analysis",
+      "paper_url": "https://doi.org/10.1109/tmi.2026.3766947"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Genomics",
+      "title": "Spatial omics in cancer: a review of computational approaches and vision of AI-driven analysis",
+      "paper_url": "https://doi.org/10.1016/j.ygeno.2026.111340"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Medical Image Analysis",
+      "title": "Prototype-enhanced hierarchical graph neural network for gastrointestinal cancer analysis in whole slide images",
+      "paper_url": "https://doi.org/10.1016/j.media.2026.104415"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Medical Image Analysis",
+      "title": "Virtual staining in the multimodal era: A systematic review of algorithms and applications",
+      "paper_url": "https://doi.org/10.1016/j.media.2026.104422"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Medical Image Analysis",
+      "title": "Learning discriminative prototypes via Variational Information Bottleneck for multimodal cancer survival prediction",
+      "paper_url": "https://doi.org/10.1016/j.media.2026.104361"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Medical Image Analysis",
+      "title": "PaGeNet: Multiscale pathology and genomic data fusion for predicting HER2-low expression in breast cancer",
+      "paper_url": "https://doi.org/10.1016/j.media.2026.104424"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Clinical Cancer Research",
+      "title": "Leveraging artificial intelligence to predict immune-checkpoint inhibitors efficacy in proficient mismatch repair metastatic colorectal cancer",
+      "paper_url": "https://doi.org/10.1158/1078-0432.ccr-26-2664"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Nature Genetics",
+      "title": "Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP",
+      "paper_url": "https://doi.org/10.1038/s41588-026-02846-x"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Journal of Translational Medicine",
+      "title": "A semi-supervised deep learning framework (TBMNet) for automatic tumor budding quantification: real-world validation and clinical utility in stage II colorectal cancer",
+      "paper_url": "https://doi.org/10.1186/s12967-026-08944-y"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Journal of Translational Medicine",
+      "title": "Interpretative diagnostic model for neuroblastoma metastases using bone marrow cytology",
+      "paper_url": "https://doi.org/10.1186/s12967-026-08069-2"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Journal of Translational Medicine",
+      "title": "LMRNet: a biopsy-derived deep learning model for predicting lymph node metastasis in early gastric cancer with pathological interpretability",
+      "paper_url": "https://doi.org/10.1186/s12967-026-08966-6"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Neoplasia",
+      "title": "Spatial multi-omics and AI for decoding tumor heterogeneity: implications for target discovery and therapy resistance",
+      "paper_url": "https://doi.org/10.1016/j.neo.2026.101385"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Cancer Research and Treatment",
+      "title": "Integrating AI-Based Digital Pathology with Spatial Transcriptomics for Deeper Insight",
+      "paper_url": "https://doi.org/10.4143/crt.2026.0795"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Frontiers in Immunology",
+      "title": "Development and validation of an interpretable prediction model using spatial patterns of tumor-infiltrating lymphocytes in H&E-stained whole-slide images for immune subtyping of lung adenocarcinoma",
+      "paper_url": "https://doi.org/10.3389/fimmu.2026.1773927"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Frontiers in Immunology",
+      "title": "Spatial heterogeneity of the tumor immune microenvironment across ovarian cancer histologic subtypes: an AI-generated virtual multiplex immunofluorescence study",
+      "paper_url": "https://doi.org/10.3389/fimmu.2026.1900803"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Frontiers in Immunology",
+      "title": "Deep learning-based radiomics and pathomics for decoding tumor microenvironment and predicting immunotherapy outcomes in gastric cancer",
+      "paper_url": "https://doi.org/10.3389/fimmu.2026.1970256"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Nature Protocols",
+      "title": "CODAvision: best practices and a user-friendly interface for rapid, customizable segmentation of medical images",
+      "paper_url": "https://doi.org/10.1038/s41596-026-01404-3"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Nature Communications",
+      "title": "Deep learning-based analysis of routine histopathology slides predicts response to PARP inhibitors in high grade serous ovarian cancer",
+      "paper_url": "https://doi.org/10.1038/s41467-026-79239-5"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Nature Communications",
+      "title": "Comparative analysis of end-to-end learning and foundation models for clinical-grade prostate pathology",
+      "paper_url": "https://doi.org/10.1038/s41467-026-78996-7"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Health Information Science and Systems",
+      "title": "A data fusion deep learning approach for accurate organelle-based classification of cancer cells",
+      "paper_url": "https://doi.org/10.1007/s13755-025-00425-8"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Nature Communications",
+      "title": "Performance of artificial intelligence-assisted cytology and high-risk human papillomavirus testing for cervical cancer screening",
+      "paper_url": "https://doi.org/10.1038/s41467-026-78739-8"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Journal of Biomedical and Health Informatics",
+      "title": "KnowCyto-Net: Semantic Evidence Grounding for Weakly Supervised Cervical Cytology Whole-Slide Screening",
+      "paper_url": "https://doi.org/10.1109/jbhi.2026.3767061"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Journal of Biomedical and Health Informatics",
+      "title": "CoMIL: A Contrastive CNN-Transformer Framework With Multi-Instance Learning for Whole-Slide Pathology Image Classification",
+      "paper_url": "https://doi.org/10.1109/jbhi.2026.3669663"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Journal of Biomedical and Health Informatics",
+      "title": "GC³-StainNet: Global Color Consistency Constraint-based Stain Normalization Network for Pathological Whole-slide Images",
+      "paper_url": "https://doi.org/10.1109/jbhi.2026.3763804"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Journal of Biomedical and Health Informatics",
+      "title": "PyraMamba: A Topology-Aware Framework for T-Cell Mediated Rejection Assessment in Liver Whole-Slide Images",
+      "paper_url": "https://doi.org/10.1109/jbhi.2026.3766785"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Journal of Biomedical and Health Informatics",
+      "title": "SCNODE: Single Blood Cell Image Recognition via a Hybrid Neural ODE Approach",
+      "paper_url": "https://doi.org/10.1109/jbhi.2026.3760824"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Advanced Science",
+      "title": "DeepLNM: A Multimodal Model for Predicting Lymph Node Metastasis in Colorectal Cancer",
+      "paper_url": "https://doi.org/10.1002/advs.77860"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Advanced Science",
+      "title": "Serial H&E Pathology Reveals Progression-Associated Nuclear Size Drift as a Longitudinal Digital Readout of Bladder Cancer Evolution",
+      "paper_url": "https://doi.org/10.1002/advs.78299"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Scientific Data",
+      "title": "High-quality annotated histopathological skin melanoma subtype slides for AI model development and validation",
+      "paper_url": "https://doi.org/10.1038/s41597-026-08123-0"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Scientific Data",
+      "title": "Imaging and hyperspectral data from colorectal cancer tissue samples for multimodal machine learning models",
+      "paper_url": "https://doi.org/10.1038/s41597-026-07873-1"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Advanced Science",
+      "title": "Foundation Model-Enabled Pathology-Informed MRI Model for Preoperative Prediction of Vessels Encapsulating Tumor Clusters in Resectable Hepatocellular Carcinoma: A Multicenter Retrospective Study",
+      "paper_url": "https://doi.org/10.1002/advs.78135"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Journal of Biomedical and Health Informatics",
+      "title": "Semi-supervised Virtual IHC Staining via Pseudo-label Guided Contrastive Learning on Inconsistently Paired Training Data",
+      "paper_url": "https://doi.org/10.1109/jbhi.2026.3767672"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Advanced Science",
+      "title": "Multimodal Data Integration Stratifies Gastric Cancer and Highlights MERTK⁺ Macrophages as a Potential Therapeutic Target",
+      "paper_url": "https://doi.org/10.1002/advs.79130"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Journal of Biomedical and Health Informatics",
+      "title": "Breaking Fidelity Bottleneck in Virtual Restaining via Tissue-Feature-Aware Reference Matching",
+      "paper_url": "https://doi.org/10.1109/jbhi.2026.3767562"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Journal of Biomedical and Health Informatics",
+      "title": "When Does Curriculum Learning Help Downstream Classification with Pathology Foundation Models? Evidence from Three Multi-Annotated Cohorts",
+      "paper_url": "https://doi.org/10.1109/jbhi.2026.3767478"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Transactions on Neural Networks and Learning Systems",
+      "title": "Learning Hierarchical Organization for Histopathology Image Analysis",
+      "paper_url": "https://doi.org/10.1109/tnnls.2026.3758426"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Journal of Biomedical and Health Informatics",
+      "title": "CervixMT-MoE: Position-Aware Mixture-of-Experts for Multi-Task Cervical Cell Classification",
+      "paper_url": "https://doi.org/10.1109/jbhi.2026.3762954"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 IEEE Journal of Biomedical and Health Informatics",
+      "title": "Image2Gene: A Minimalist and Weakly-Supervised Framework for Morphology-Aligned Gene Expression Prediction From Histology Images",
+      "paper_url": "https://doi.org/10.1109/jbhi.2026.3691387"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Nature Biomedical Engineering",
+      "title": "A validated digital prostate model for clinical decision support",
+      "paper_url": "https://doi.org/10.1038/s41551-026-01839-9"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Advanced Science",
+      "title": "Flexible Integration of Structurally Diverse Spatial Multi-Omics With AgaeSMO",
+      "paper_url": "https://doi.org/10.1002/advs.78141"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Advanced Science",
+      "title": "A Generalizable Multimodal Model for Treatment-Stratified Risk and Survival Assessment under Real-World Constraints: A Multi-Center Study of Colorectal Cancer",
+      "paper_url": "https://doi.org/10.1002/advs.78019"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Advanced Science",
+      "title": "Multitask Deep Learning Model for Predicting Lymph Node Metastasis and Disease-Free Survival From Cytology Images in Bladder Cancer: A Multicenter Study With Pan-Cytology Validation",
+      "paper_url": "https://doi.org/10.1002/advs.76577"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 npj Precision Oncology",
+      "title": "Inferring tumor dependency maps from histopathology through imputed transcriptomics",
+      "paper_url": "https://doi.org/10.1038/s41698-026-01655-z"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 npj Digital Medicine",
+      "title": "A comprehensive computational pathology atlas for multi-cancer tumor microenvironment characterization and prognosis prediction",
+      "paper_url": "https://doi.org/10.1038/s41746-026-03181-5"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 npj Digital Medicine",
+      "title": "Automated pancreatic cancer pathology image segmentation using deep learning to quantify lymphocyte stroma ratio",
+      "paper_url": "https://doi.org/10.1038/s41746-026-03207-y"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 npj Breast Cancer",
+      "title": "Benchmarking of pathology foundation models for assessing HER2 amplification and CEP17 polysomy in breast cancer",
+      "paper_url": "https://doi.org/10.1038/s41523-026-01036-6"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 npj Breast Cancer",
+      "title": "Spatial structures of tumor and immune cells shape outcomes in ER⁺HER2⁻ and triple-negative breast cancer",
+      "paper_url": "https://doi.org/10.1038/s41523-026-01028-6"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 npj Digital Medicine",
+      "title": "Deep learning predicts gene rearrangements from histopathology in large B-cell lymphoma",
+      "paper_url": "https://doi.org/10.1038/s41746-026-03238-5"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 npj Precision Oncology",
+      "title": "Artificial intelligence for microsatellite instability detection in precision oncology: a systematic review from 2015 to 2025",
+      "paper_url": "https://doi.org/10.1038/s41698-026-01708-3"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Frontiers in Veterinary Science",
+      "title": "Deep learning-based automated Nottingham histological grading of canine invasive mammary carcinoma with a preliminary cross-species exploration on feline mammary carcinoma",
+      "paper_url": "https://doi.org/10.3389/fvets.2026.1998039"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Frontiers in Cell and Developmental Biology",
+      "title": "A single-cell-informed digital pathology framework for stemness-driven risk stratification and therapeutic vulnerability in laryngeal squamous cell carcinoma",
+      "paper_url": "https://doi.org/10.3389/fcell.2026.1930975"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 eBioMedicine",
+      "title": "Prospective clinical implementation study of MetAssist 1.0 for colorectal lymph node metastasis detection",
+      "paper_url": "https://doi.org/10.1016/j.ebiom.2026.106588"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 npj Precision Oncology",
+      "title": "AI-assisted iTIL scoring in melanoma lymph node metastases associates with neoadjuvant immunotherapy response",
+      "paper_url": "https://doi.org/10.1038/s41698-026-01648-y"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Frontiers in Cell and Developmental Biology",
+      "title": "MSCF-Net: unified multi-scale feature disentanglement for co-registered nucleus segmentation and virtual staining",
+      "paper_url": "https://doi.org/10.3389/fcell.2026.1818305"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 npj Digital Medicine",
+      "title": "Interpretable multi-modal hierarchical framework to support cytomorphological analysis of hematologic cancers",
+      "paper_url": "https://doi.org/10.1038/s41746-026-03145-9"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 npj Digital Medicine",
+      "title": "Toward Clinical Adoption of Spatial Omics and Computational Pathology in Oncology",
+      "paper_url": "https://doi.org/10.1038/s41746-026-03157-5"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 iScience",
+      "title": "A habitat-pathology-clinical transformer model for precision prognostication of neoadjuvant immunochemotherapy in ESCC",
+      "paper_url": "https://doi.org/10.1016/j.isci.2026.118158"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 Nature Cancer",
+      "title": "The deep learning framework Hist2Prot infers single-cell spatial proteomics from histology to predict biomarkers and clinical outcomes",
+      "paper_url": "https://doi.org/10.1038/s43018-026-01270-8"
+    },
+    {
+      "action": "admit_journal",
+      "venue": "2026 iScience",
+      "title": "Vision-language models in digital pathology: A systematic review of their applications and limitations",
+      "paper_url": "https://doi.org/10.1016/j.isci.2026.118420"
+    }
+  ]
+}

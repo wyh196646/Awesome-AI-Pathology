@@ -3,16 +3,16 @@
   "bootstrap_since": "2026-09-21",
   "sources": {
     "arxiv": {
-      "last_successful_until": "2026-12-27"
+      "last_successful_until": "2026-12-29"
     },
     "biorxiv": {
-      "last_successful_until": "2026-12-27"
+      "last_successful_until": "2026-12-29"
     },
     "medrxiv": {
-      "last_successful_until": "2026-12-27"
+      "last_successful_until": "2026-12-29"
     }
   },
-  "last_audit": "2026-12-28",
+  "last_audit": "2026-12-30",
   "pending_publication_checks": [],
   "pending_metadata_checks": [
     {
@@ -523,14 +523,14 @@
   ],
   "pending_recall_review": {
     "scope_revision": "2026-12-27",
-    "retrieval_cutoff_utc": "2026-12-27",
+    "retrieval_cutoff_utc": "2026-12-29",
     "pending_item_level_review": 0,
     "pending_total": 0,
-    "arxiv_revision_coverage": "complete_atom_submitted_and_updated_2026-12-12_to_12-27_plus_html_2026-12-12_to_12-27",
-    "biorxiv_interval_coverage": "complete_2026-12-12_to_12-27_chunked_plus_pathology_triaged",
-    "medrxiv_interval_coverage": "complete_2026-12-12_to_12-27_plus_pathology_triaged",
+    "arxiv_revision_coverage": "complete_atom_submitted_and_updated_2026-12-24_to_12-29_plus_html_submitted_date_2026-12-15_to_12-29",
+    "biorxiv_interval_coverage": "complete_2026-12-27_to_12-29_chunked_plus_pathology_triaged",
+    "medrxiv_interval_coverage": "complete_2026-12-27_to_12-29_plus_pathology_triaged",
     "checkpoint_rule": "Recover pending records and complete strict computational-pathology + deep-learning triage before advancing that source checkpoint.",
-    "latest_batch": "docs/updates/2026-12-28.json"
+    "latest_batch": "docs/updates/2026-12-30-script-fixes-and-dec-backfill.json"
   },
   "pending_conference_checks": [
     {
@@ -585,7 +585,7 @@
     "europepmc_preprints": {
       "last_successful_until": null,
       "bootstrap_since": "2023-01-01",
-      "last_retrieval_until": "2026-12-27",
+      "last_retrieval_until": "2026-12-29",
       "retrieval_status": "complete",
       "review_status": "pathology_backlog_triaged_for_2026-12-21_and_12-27_delta_historical_2023_2026_queue_preserved",
       "pending_index_candidates": 28428,
@@ -602,7 +602,20 @@
       "checkpoint_rule": "Finish source review and publish before advancing. Retrieve recent updates independently while preserving the historical queue.",
       "pending_manifest_format": "consolidated_snapshot",
       "pending_snapshot_date": "2026-11-30",
-      "latest_delta": "docs/updates/2026-12-28.json"
+      "latest_delta": "docs/updates/2026-12-30-script-fixes-and-dec-backfill.json"
+    },
+    "formal_journals": {
+      "last_successful_until": "2026-12-29",
+      "last_retrieval_until": "2026-12-29",
+      "bootstrap_since": "2026-12-01",
+      "retrieval_status": "complete",
+      "sources": [
+        "europepmc",
+        "crossref"
+      ],
+      "crossref_scope": "core",
+      "checkpoint_rule": "Query Europe PMC (NOT SRC:PPR) across all SCIE + CAS 2025 Major Zone 1-2 allowlist ISSNs and Crossref across core computational pathology/medical-imaging journals; verify abstractless Crossref hits externally and promote matching tracked preprints before advancing.",
+      "latest_batch": "docs/updates/2026-12-30-script-fixes-and-dec-backfill.json"
     }
   }
 }

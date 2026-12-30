@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-30",
+  "cutoff_utc": "2026-12-29",
+  "script_fixes": {
+    "arxiv_html": "Changed default --date-type from announced_date_first (which returned 0 results on arXiv advanced search) to submitted_date (-submitted_date sort) and added alternating proxy/direct retry with SSL EOF handling.",
+    "search_preprints": "Upgraded request() retry loop (max_attempts=6) with _ssl_context() on attempt 0 and alternating proxy/direct fallback on transient proxy/TLS errors.",
+    "search_journals": "Added new incremental SCIE + CAS 2025 Major Zone 1-2 formal journal collector covering Europe PMC (NOT SRC:PPR across 242 allowlist journals / 416 ISSNs) and Crossref core venues, plus noise/errata/meeting-abstract filtering.",
+    "sidecar": "Kept CRON_TZ=Asia/Shanghai 0 14 * * 1 unchanged; added py scripts/search_journals.py command grant and weekly journal-sweep instructions."
+  },
+  "primary_collectors": {
+    "arxiv": {
+      "status": "complete",
+      "since": "2026-12-24",
+      "until": "2026-12-29",
+      "retrieved_unique": 87,
+      "candidates": 56,
+      "unmatched": 45,
+      "command": "py scripts/search_preprints.py --sources arxiv --since 2026-12-24 --until 2026-12-29 --cache-dir .cache/backfill-2026-12-30-arxiv --output .cache/candidates-2026-12-30-arxiv.json",
+      "checkpoint_advanced_to": "2026-12-29"
+    },
+    "arxiv_html": {
+      "status": "complete",
+      "mode": "official_HTML_supplement",
+      "date_type": "submitted_date",
+      "since": "2026-12-15",
+      "until": "2026-12-29",
+      "terms": [
+        "pathology",
+        "histopathology",
+        "histology",
+        "pathologist",
+        "whole slide",
+        "cytology"
+      ],
+      "retrieved_unique": 127,
+      "candidates": 97,
+      "html_only_unmatched_beyond_atom": 25,
+      "errors": [],
+      "command": "py scripts/search_arxiv_html.py --since 2026-12-15 --until 2026-12-29 --cache-dir .cache/backfill-2026-12-30-arxiv-html --output .cache/arxiv-html-2026-12-30.json"
+    },
+    "biorxiv": {
+      "status": "complete",
+      "since": "2026-12-27",
+      "until": "2026-12-29",
+      "retrieved_unique": 575,
+      "candidates": 44,
+      "checkpoint_advanced_to": "2026-12-29"
+    },
+    "medrxiv": {
+      "status": "complete",
+      "since": "2026-12-27",
+      "until": "2026-12-29",
+      "retrieved_unique": 133,
+      "candidates": 7,
+      "checkpoint_advanced_to": "2026-12-29"
+    }
+  },
+  "additional_collectors": {
+    "europepmc_preprints": {
+      "status": "complete",
+      "date_field": "updated",
+      "since": "2026-12-14",
+      "until": "2026-12-29",
+      "retrieved_unique": 2057,
+      "candidates": 1103,
+      "strong_pathology_dl_triaged": 48,
+      "errors": [],
+      "retrieval_cursor_advanced_to": "2026-12-29",
+      "successful_checkpoint_advanced": false,
+      "command": "py scripts/search_additional_preprints.py --date-field updated --since 2026-12-14 --until 2026-12-29 --cache-dir .cache/backfill-2026-12-30-add-preprints --output .cache/additional-preprints-2026-12-30.json"
+    },
+    "formal_journals": {
+      "status": "complete",
+      "date_field": "updated",
+      "since": "2026-12-01",
+      "until": "2026-12-29",
+      "allowlist_journals": 242,
+      "allowlist_issns": 416,
+      "europepmc_records": 3119,
+      "crossref_added": 2596,
+      "combined_unique_records": 5715,
+      "candidates": 2918,
+      "errors": [],
+      "checkpoint_advanced_to": "2026-12-29",
+      "command": "py scripts/search_journals.py --since 2026-12-01 --until 2026-12-29 --cache-dir .cache/backfill-2026-12-30-journals --output .cache/journals-2026-12-30.json"
+    },
+    "research_square_checks": {
+      "checked_count": 2,
+      "command": "py scripts/search_additional_preprints.py --check-research-square 10.21203/rs.3.rs-10460501/v1 10.21203/rs.3.rs-11765483/v1 --output .cache/rs-check-2026-12-30.json",
+      "results": [
+        {
+          "doi": "10.21203/rs.3.rs-10460501/v1",
+          "formal_doi": "10.1038/s41598-026-84011-2",
+          "journal": "Scientific Reports",
+          "decision": "excluded_cas_zone3_and_recorded_in_excluded_journal_identities"
+        },
+        {
+          "doi": "10.21203/rs.3.rs-11765483/v1",
+          "formal_doi": null,
+          "status": "preprint_no_formal_link",
+          "decision": "admitted_with_github_code_verified"
+        }
+      ]
+    }
+  },
+  "official_domain_cross_checks": [
+    {
+      "domain": "papers.ssrn.com",
+      "status": "checked",
+      "finding": "Web cross-check around late December 2026 computational pathology preprints; BRIGHT SSRN:6506743 remains deduplicated with arXiv:2603.03030."
+    },
+    {
+      "domain": "researchsquare.com",
+      "status": "checked_with_rs_inspector",
+      "finding": "spEnhance (rs-11765483/v1) verified as preprint_no_formal_link with Graph/UNI pathology evidence; rs-10460501/v1 linked to Scientific Reports and excluded."
+    },
+    {
+      "domain": "preprints.org",
+      "status": "checked",
+      "finding": "202612.2246.v1 (general biobanking policy/infrastructure review) excluded and logged in excluded-topic-identities.json."
+    },
+    {
+      "domain": "authorea.com",
+      "status": "checked_plus_crossref_prefix_10.22541",
+      "finding": "Inspected 50 of 999 Dec 2026 Authorea items via Crossref prefix 10.22541 plus site search; 0 computational pathology DL hits."
+    },
+    {
+      "domain": "techrxiv.org",
+      "status": "checked_plus_crossref_prefix_10.36227",
+      "finding": "Crossref prefix 10.36227 query for Dec 2026 computational pathology returned 0 hits."
+    },
+    {
+      "domain": "osf.io",
+      "status": "checked",
+      "finding": "No qualifying peer-reviewed or standalone computational pathology DL manuscript beyond tracked items."
+    },
+    {
+      "domain": "scienceopen.com",
+      "status": "checked",
+      "finding": "No new late-December 2026 computational pathology preprints."
+    }
+  ],
+  "sentinels": {
+    "Pivot_arXiv_2612.31811v1": "present_in_papers_2026_md_line_1453",
+    "PathCowork_arXiv_2610.39441v1": "present_in_papers_2026_md_line_1160",
+    "Fuji_RS_10.21203_rs.3.rs-9949149_v1": "present_in_papers_2026_md_line_1795",
+    "BRIGHT_SSRN_6506743": "present_dedup_with_arXiv_2603.03030_line_1081"
+  }
+}

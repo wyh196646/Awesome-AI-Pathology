@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "policy": "config/journal-policy.json",
   "normalization": "SHA256 of NFKD HTML-unescaped lowercase title with non-ASCII-alphanumeric removed",
   "purpose": "Prevent removed formal journal publications outside SCIE + CAS 2025 major zones 1-2 from returning as new preprint candidates",
@@ -2082,7 +2082,9 @@
     "doi:10.7554/elife.96713",
     "doi:10.7717/peerj.17184",
     "doi:10.7717/peerj.19729",
-    "doi:10.7717/peerj.21548"
+    "doi:10.7717/peerj.21548",
+    "doi:10.1038/s41598-026-84011-2",
+    "doi:10.21203/rs.3.rs-10460501"
   ],
   "title_sha256": [
     "0011d2a12e7b873d2ec726fed6b8945d806cfc94fed2b0e92753fa87a15e7ca9",
@@ -4104,6 +4106,7 @@
     "ff7834caccc4e690ccc230391b2e2ee0ab93c3364c68ce6c98db03ae9e55ca97",
     "ff783b60e92cc70abed7a260c9d97a5933fb6fe05daecc60334ce88a9311e55f",
     "ffac0c4b8ae635b9defdfe1568ef477d1c24b6dcd43b518501a1a7aa2a17a744",
-    "ffdfa471e0199b8c359d3e3ef76e927023a958dcb2bb92db71203ad107559c3c"
+    "ffdfa471e0199b8c359d3e3ef76e927023a958dcb2bb92db71203ad107559c3c",
+    "b34a7b2ade159f5598e11fa397d59e20fb3d326fa567182265a4bea328981df0"
   ]
 }

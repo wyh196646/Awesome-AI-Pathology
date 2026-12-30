@@ -5086,20 +5086,6 @@
       "source_url": "https://arxiv.org/abs/2411.15237v1"
     },
     {
-      "title": "Virtual Staining of Label-Free Tissue in Imaging Mass Spectrometry",
-      "title_sha256": "511270e504e3b481e4e49fd989fc9f3a1476707213660663530160ba8ebf5b4b",
-      "paper_urls": [
-        "https://arxiv.org/abs/2411.13120"
-      ],
-      "relation": "research",
-      "method_terms": [
-        "diffusion model"
-      ],
-      "scope_rationale": "Abstract describes a neural/deep-learning component in the research workflow.",
-      "evidence_basis": "abstract_method_component",
-      "source_url": "https://arxiv.org/abs/2411.13120v1"
-    },
-    {
       "title": "Leveraging Computational Pathology AI for Noninvasive Optical Imaging Analysis Without Retraining",
       "title_sha256": "756a5be7aefb2536315c1ff408120792fb5f33baecc9ba362697850b63fce8de",
       "paper_urls": [
